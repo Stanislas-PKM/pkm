@@ -1,0 +1,36 @@
+/* Finitions visuelles (chargé après style.css) */
+:root { --muted: #aab4ab; --gap: clamp(3.5rem, 7.5vw, 6rem); }
+@media (max-width: 600px) {
+  h1 { font-size: clamp(2rem, 8.5vw, 2.6rem); }
+  body { padding-bottom: 4.5rem; }
+}
+.btn { white-space: normal; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-top: 1.6rem; }
+.link-quiet { color: var(--muted); font-size: .95rem; text-underline-offset: 4px; }
+.link-quiet:hover { color: var(--ivory); }
+.card, .feature-list li { transition: transform .2s ease, border-color .2s ease; }
+.card:hover { transform: translateY(-3px); border-color: var(--gold-dim); }
+
+/* Bandeau guide gratuit */
+.guide-band { display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: center; background: var(--card); border: 1px solid var(--gold-dim); border-radius: 14px; padding: clamp(1.5rem, 4vw, 2.6rem); }
+.guide-band h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); margin-bottom: .4rem; }
+.guide-band p { margin: 0; }
+@media (max-width: 700px) { .guide-band { grid-template-columns: 1fr; } }
+
+/* Barre fixe mobile */
+.sticky-cta { display: none; }
+@media (max-width: 700px) {
+  .sticky-cta { display: block; position: fixed; inset: auto 0 0 0; z-index: 50; padding: .7rem 1rem calc(.7rem + env(safe-area-inset-bottom)); background: rgba(13,17,14,.94); backdrop-filter: blur(8px); border-top: 1px solid var(--line); transform: translateY(110%); transition: transform .25s ease; }
+  .sticky-cta.on { transform: none; }
+  .sticky-cta .btn { display: block; text-align: center; padding: .95rem 1rem; }
+}
+
+/* Vignette vidéo (la vidéo ne se charge qu'au clic) */
+.yt-facade { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: #000 center/cover no-repeat; cursor: pointer; }
+.yt-facade::after { content: ""; position: absolute; left: 50%; top: 50%; width: 68px; height: 68px; margin: -34px 0 0 -34px; border-radius: 50%; background: var(--gold) ; box-shadow: 0 0 34px rgba(200,165,95,.45); }
+.yt-facade::before { content: ""; position: absolute; left: 50%; top: 50%; z-index: 1; margin: -11px 0 0 -7px; border-left: 20px solid var(--on-gold); border-top: 12px solid transparent; border-bottom: 12px solid transparent; }
+.yt-facade:hover::after { background: var(--gold-lit); }
+
+/* Apparition douce */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.in { opacity: 1; transform: none; }
