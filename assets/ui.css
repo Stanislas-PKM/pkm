@@ -54,7 +54,7 @@ body { font-size: 1.125rem; line-height: 1.65; }
 
 /* Ligne de preuve du hero */
 .proof-row { display: flex; flex-wrap: wrap; gap: 1.2rem 2.2rem; margin: 1.8rem 0 0; padding: 1.2rem 0 0; border-top: 1px solid var(--line); list-style: none; }
-.proof-row li { display: flex; flex-direction: column; min-width: 8.5rem; }
+.proof-row li { display: flex; flex-direction: column; min-width: 8.5rem; max-width: 12rem; }
 .proof-row strong { font-family: var(--serif, 'Playfair Display', serif); font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--gold); line-height: 1.1; font-weight: 600; }
 .proof-row span { font-size: .95rem; color: var(--muted); line-height: 1.35; margin-top: .25rem; }
 .proof-note { font-size: .85rem; color: var(--muted); margin: .9rem 0 0; }
