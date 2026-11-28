@@ -58,3 +58,7 @@ body { font-size: 1.125rem; line-height: 1.65; }
 .proof-row strong { font-family: var(--serif, 'Playfair Display', serif); font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--gold); line-height: 1.1; font-weight: 600; }
 .proof-row span { font-size: .95rem; color: var(--muted); line-height: 1.35; margin-top: .25rem; }
 .proof-note { font-size: .85rem; color: var(--muted); margin: .9rem 0 0; }
+
+/* Nouveaux visuels */
+.hero-split img { object-position: 78% center; border: 1px solid var(--gold-dim); box-shadow: 0 24px 60px rgba(0,0,0,.55), 0 0 0 1px rgba(200,165,95,.08); }
+.optin { background: linear-gradient(rgba(13,17,14,.62), rgba(13,17,14,.72)), url(img/cta-poker.jpg) center/cover no-repeat; border: 1px solid var(--gold-dim); border-radius: 16px; padding: clamp(2rem, 5vw, 4rem) clamp(1.2rem, 4vw, 3rem); }
