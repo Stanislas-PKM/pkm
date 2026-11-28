@@ -71,3 +71,13 @@ body { font-size: 1.125rem; line-height: 1.65; }
 @media (max-width: 900px) { .proof-strip .proof-row { grid-template-columns: repeat(2, 1fr); } .proof-strip .proof-row li:last-child { grid-column: 1 / -1; } }
 .hero-split { align-items: start; }
 .hero-split img { aspect-ratio: 5 / 4; }
+
+/* Témoignages multiples (section sous le hero) */
+.tgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; margin-top: 2.5rem; text-align: left; }
+.tcard { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; transition: border-color .2s ease, transform .2s ease; }
+.tcard:hover { border-color: var(--gold-dim); transform: translateY(-3px); }
+.tcard .video { border-radius: 0; margin: 0; }
+.tcard figcaption { padding: 1.1rem 1.2rem 1.3rem; display: flex; flex-direction: column; gap: .3rem; }
+.tcard strong { font-family: var(--serif); font-size: 1.45rem; color: var(--gold); font-weight: 600; line-height: 1.2; }
+.tcard span { color: var(--muted); font-size: 1rem; line-height: 1.4; }
+@media (max-width: 900px) { .tgrid { grid-template-columns: 1fr; } }
