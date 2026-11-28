@@ -55,7 +55,7 @@ HEAD_COMMON = """<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v=3">
-<link rel="stylesheet" href="/assets/blog.css?v=1">"""
+<link rel="stylesheet" href="/assets/blog.css?v=2">"""
 
 NAV = """<header class="nav" id="nav">
   <div class="wrap nav-inner">
@@ -350,15 +350,10 @@ def render_index(reg):
         cards = []
         for e in entries:
             display, _ = date_fr(e.get("published_at"))
-            fi = e.get("featured_image") or {}
-            thumb = (f'<div class="post-thumb-wrap"><img class="post-thumb" src="{esc(fi["url"])}" '
-                     f'alt="" loading="lazy" decoding="async"></div>\n        ') if fi.get("url") else ""
             cards.append(f"""      <a class="post-card" href="/blog/{esc(e["slug"])}/">
-        {thumb}<div class="post-body">
         <span class="post-date">Rédigé par Vincent Coach Poker</span>
         <h2>{fr(e["title"])}</h2>
         <p>{fr(e.get("meta_description", ""))}</p>
-        </div>
       </a>""")
         body = '<div class="post-list">\n' + "\n".join(cards) + "\n    </div>"
     else:
