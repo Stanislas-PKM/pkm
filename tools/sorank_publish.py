@@ -364,7 +364,7 @@ def render_index(reg):
 <main>
   <section class="wrap">
     <div class="blog-head">
-      <img src="/assets/img/vincent-budapest.jpg" alt="Vincent Bellepaume, coach poker, aux tables du Duna Poker">
+      <img src="/assets/img/blog-banniere.webp" alt="Table de poker : jetons et cartes sur le feutre vert">
       <div class="blog-head-text">
         <h1>Le blog</h1>
         <p class="lead">Stratégie, mental, bankroll : tout pour progresser vers la rentabilité.</p>
