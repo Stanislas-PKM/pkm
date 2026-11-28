@@ -34,3 +34,27 @@
 /* Apparition douce */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
 .reveal.in { opacity: 1; transform: none; }
+
+/* Lisibilité : texte, étiquettes, cartes (visuel uniquement) */
+body { font-size: 1.125rem; line-height: 1.65; }
+.lead { font-size: 1.22rem; }
+.badge { font-size: .82rem; letter-spacing: .16em; }
+.card p, .step p, .num-cell p, .member p, .faq details p { font-size: 1.08rem; line-height: 1.6; color: var(--body); }
+.num-cell p, .member p { color: var(--muted); }
+.nav .btn { font-size: .85rem; }
+.btn { min-height: 48px; }
+
+/* FAQ plus lisible */
+.faq { max-width: 760px; }
+.faq summary { font-size: 1.1rem; letter-spacing: 0; text-transform: none; padding-block: 1.2rem; }
+.faq summary::after { font-size: 1.6rem; }
+
+/* Espaces entre sections */
+.section { padding-block: clamp(3rem, 6.5vw, 5rem); }
+
+/* Ligne de preuve du hero */
+.proof-row { display: flex; flex-wrap: wrap; gap: 1.2rem 2.2rem; margin: 1.8rem 0 0; padding: 1.2rem 0 0; border-top: 1px solid var(--line); list-style: none; }
+.proof-row li { display: flex; flex-direction: column; min-width: 8.5rem; }
+.proof-row strong { font-family: var(--serif, 'Playfair Display', serif); font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--gold); line-height: 1.1; font-weight: 600; }
+.proof-row span { font-size: .95rem; color: var(--muted); line-height: 1.35; margin-top: .25rem; }
+.proof-note { font-size: .85rem; color: var(--muted); margin: .9rem 0 0; }
