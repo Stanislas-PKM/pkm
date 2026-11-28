@@ -141,3 +141,10 @@ body { font-size: 1.125rem; line-height: 1.65; }
 /* Bandeau du guide avec visuel */
 .guide-band { background-image: linear-gradient(90deg, rgba(13,17,14,.95) 45%, rgba(13,17,14,.55)), url(/assets/img/guide-sablier.jpg); background-size: cover; background-position: center; }
 @media (max-width: 700px) { .hero-cta .btn { display: block; width: 100%; text-align: center; } .guide-band { background-image: linear-gradient(rgba(13,17,14,.9), rgba(13,17,14,.8)), url(/assets/img/guide-sablier.jpg); } }
+/* Cartes à 3 blocs : plus de présence */
+.cards-3 .card { display: flex; flex-direction: column; justify-content: flex-start; min-height: 15rem; padding: 2.4rem 2rem 2rem; border-radius: 14px; background: linear-gradient(160deg, rgba(201,168,92,.07), rgba(255,255,255,0) 55%), var(--card); border-color: var(--gold-dim); overflow: hidden; }
+.cards-3 .card::after { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: linear-gradient(90deg, var(--gold), transparent 80%); }
+.cards-3 .card svg { box-sizing: content-box; width: 30px; height: 30px; padding: 14px; margin-bottom: 1.6rem; border: 1px solid var(--gold-dim); border-radius: 50%; background: rgba(201,168,92,.08); color: var(--gold); flex: none; }
+.cards-3 .card::before { top: 1.2rem; right: 1.5rem; font-size: 3rem; color: rgba(201,168,92,.38); }
+.cards-3 .card p { font-family: var(--serif); font-size: 1.35rem; line-height: 1.4; color: var(--ivory); }
+@media (max-width: 700px) { .cards-3 .card { min-height: 0; } }
