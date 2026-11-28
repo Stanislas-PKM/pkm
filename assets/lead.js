@@ -26,10 +26,14 @@
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: payload })
       .then(function (r) {
         if (!r.ok) throw new Error('relay');
+        return r.json();
+      })
+      .then(function (j) {
+        if (j.url) document.getElementById('dl-btn').href = j.url;
         if (window.gtag) gtag('event', 'generate_lead', { method: 'guide-7-fuites' });
         document.getElementById('step-form').hidden = true;
         document.getElementById('step-done').hidden = false;
-        document.getElementById('dl-btn').click();
+        if (j.url) document.getElementById('dl-btn').click();
       })
       .catch(function () {
         btn.disabled = false; btn.textContent = 'Télécharger le guide gratuit';
