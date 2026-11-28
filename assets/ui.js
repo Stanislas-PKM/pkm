@@ -23,3 +23,21 @@
   var bar = document.querySelector('.sticky-cta');
   if (bar) addEventListener('scroll', function () { bar.classList.toggle('on', scrollY > 500); }, { passive: true });
 })();
+
+// Zoom des captures (page Témoignages)
+(function () {
+  document.addEventListener('click', function (e) {
+    var img = e.target.closest && e.target.closest('.proof img');
+    if (!img) return;
+    var box = document.createElement('div');
+    box.className = 'lightbox'; box.setAttribute('role', 'dialog');
+    var big = document.createElement('img');
+    big.alt = img.alt; big.src = img.src.replace(/sz=w\d+/, 'sz=w1600');
+    var x = document.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', 'Fermer'); x.textContent = '×';
+    box.appendChild(big); box.appendChild(x);
+    function close() { box.remove(); document.removeEventListener('keydown', onKey); }
+    function onKey(ev) { if (ev.key === 'Escape') close(); }
+    box.addEventListener('click', close); document.addEventListener('keydown', onKey);
+    document.body.appendChild(box);
+  });
+})();
