@@ -7,6 +7,7 @@
     b.style.backgroundImage = 'url(https://i.ytimg.com/vi/' + m[1] + '/hqdefault.jpg)';
     b.setAttribute('aria-label', 'Lire la vidéo : ' + (f.title || ''));
     b.addEventListener('click', function () {
+      if (window.gtag) gtag('event', 'lecture_video', { video_id: m[1], video_title: f.title || '' });
       f.src = f.src + (f.src.indexOf('?') < 0 ? '?' : '&') + 'autoplay=1';
       f.removeAttribute('loading'); b.replaceWith(f);
     });
@@ -41,3 +42,16 @@
     document.body.appendChild(box);
   });
 })();
+
+// Mesure des clics (Google Analytics)
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a || !window.gtag) return;
+  var h = a.getAttribute('href'), name = null;
+  if (h.indexOf('widget/bookings') > -1) name = 'clic_audit';
+  else if (h.indexOf('guide-7-fuites') > -1) name = 'clic_guide';
+  else if (h.indexOf('youtube.com/@') > -1) name = 'clic_youtube';
+  if (!name) return;
+  var zone = a.closest('.sticky-cta') ? 'barre-mobile' : a.closest('.nav') ? 'menu' : a.closest('.hero-split, .hero') ? 'hero' : a.closest('.guide-band') ? 'bandeau-guide' : a.closest('.cta-band') ? 'bloc-appel' : a.closest('footer') ? 'pied' : 'page';
+  gtag('event', name, { zone: zone, page_type: 'site', transport_type: 'beacon' });
+});

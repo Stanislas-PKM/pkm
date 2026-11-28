@@ -51,11 +51,10 @@ GA_SNIPPET = """<!-- Google tag (gtag.js) -->
   gtag('config', 'G-CPT7XVET5W');
 </script>"""
 
-HEAD_COMMON = """<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=3">
-<link rel="stylesheet" href="/assets/blog.css?v=2">"""
+HEAD_COMMON = """<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=3">"""
 
 NAV = """<header class="nav" id="nav">
   <div class="wrap nav-inner">
@@ -69,6 +68,7 @@ NAV = """<header class="nav" id="nav">
       <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
       <li><a href="/temoignages/">Témoignages</a></li>
       <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/guide-7-fuites/">Guide gratuit</a></li>
       <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
     </ul>
   </div>
@@ -117,7 +117,9 @@ FOOTER = """<footer class="footer">
     nav.classList.toggle('menu-open', open);
     toggle.setAttribute('aria-expanded', open);
   });
-</script>"""
+</script>
+<div class="sticky-cta"><a class="btn" href="/guide-7-fuites/">Télécharger le guide gratuit</a></div>
+<script src="/assets/blog.js?v=1" defer></script>"""
 
 BLOG_CSS = """<style>
   .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
@@ -364,7 +366,7 @@ def render_index(reg):
 <main>
   <section class="wrap">
     <div class="blog-head">
-      <img src="/assets/img/blog-banniere.webp" alt="Table de poker : jetons et cartes sur le feutre vert">
+      <img src="/assets/img/blog-banniere.webp" width="1400" height="800" alt="Table de poker : jetons et cartes sur le feutre vert">
       <div class="blog-head-text">
         <h1>Le blog</h1>
         <p class="lead">Stratégie, mental, bankroll : tout pour progresser vers la rentabilité.</p>
