@@ -110,3 +110,21 @@ body { font-size: 1.125rem; line-height: 1.65; }
 .lightbox button { position: absolute; top: 1rem; right: 1.2rem; background: none; border: 0; color: var(--ivory); font-size: 2.4rem; line-height: 1; cursor: pointer; }
 
 .split-media img { border: 1px solid var(--gold-dim); box-shadow: 0 20px 50px rgba(0,0,0,.5); }
+
+/* Page Mon parcours */
+.parcours .page-top img { width: 100%; max-width: none; aspect-ratio: 16 / 8; border-radius: 14px 14px 0 0; -webkit-mask-image: linear-gradient(#000 40%, transparent 100%); mask-image: linear-gradient(#000 40%, transparent 100%); }
+.parcours .page-top h1 { position: relative; margin: -8rem 0 0; padding: 0 clamp(1rem, 4vw, 3rem); max-width: 22ch; text-shadow: 0 2px 22px rgba(0,0,0,.7); }
+@media (max-width: 700px) { .parcours .page-top h1 { margin-top: -5rem; } .parcours .page-top img { aspect-ratio: 4 / 3; } }
+.parcours main { counter-reset: chap; }
+.parcours .chap h2::before { counter-increment: chap; content: "Chapitre 0" counter(chap); display: block; font-family: var(--sans); font-size: .8rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin-bottom: .9rem; }
+.parcours .lead, .parcours .narrow p, .parcours .intro-strong { color: var(--body); }
+.parcours .lead { font-size: 1.15rem; line-height: 1.75; }
+.parcours .intro-strong { color: var(--ivory); font-size: 1.3rem; }
+.parcours .split-media img, .parcours .split img { border: 1px solid var(--gold-dim); box-shadow: 0 20px 50px rgba(0,0,0,.5); }
+.parcours .signature { border-left: 2px solid var(--gold); padding-left: 1.4rem; margin-top: 2.2rem; }
+.parcours .signature-name { font-family: var(--serif); font-size: 1.8rem; color: var(--gold); }
+.cta-band { padding-block: var(--gap) 0; }
+.cta-band-in { text-align: center; border: 1px solid var(--gold-dim); border-radius: 16px; padding: clamp(2rem, 5vw, 3.5rem) clamp(1.2rem, 4vw, 3rem); background: linear-gradient(rgba(13,17,14,.6), rgba(13,17,14,.8)), url(img/cta-poker.jpg) center/cover no-repeat; }
+.cta-band-in h2 { margin: 0 0 .8rem; }
+.cta-band-in p { color: var(--body); margin: 0 auto; max-width: 40em; }
+.cta-band-btns { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 1.8rem !important; }
