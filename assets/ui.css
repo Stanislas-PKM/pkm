@@ -62,3 +62,12 @@ body { font-size: 1.125rem; line-height: 1.65; }
 /* Nouveaux visuels */
 .hero-split img { object-position: 78% center; border: 1px solid var(--gold-dim); box-shadow: 0 24px 60px rgba(0,0,0,.55), 0 0 0 1px rgba(200,165,95,.08); }
 .optin { background: linear-gradient(rgba(13,17,14,.62), rgba(13,17,14,.72)), url(img/cta-poker.jpg) center/cover no-repeat; border: 1px solid var(--gold-dim); border-radius: 16px; padding: clamp(2rem, 5vw, 4rem) clamp(1.2rem, 4vw, 3rem); }
+
+/* Bande de preuve sous le hero */
+.proof-strip { padding-block: 2.2rem 0; }
+.proof-strip .proof-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem 1.5rem; margin: 0; padding: 1.6rem 0 0; border-top: 1px solid var(--gold-dim); }
+.proof-strip .proof-row li { min-width: 0; max-width: none; text-align: center; align-items: center; }
+.proof-strip .proof-note { text-align: center; }
+@media (max-width: 900px) { .proof-strip .proof-row { grid-template-columns: repeat(2, 1fr); } .proof-strip .proof-row li:last-child { grid-column: 1 / -1; } }
+.hero-split { align-items: start; }
+.hero-split img { aspect-ratio: 5 / 4; }
