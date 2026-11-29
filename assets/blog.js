@@ -10,7 +10,7 @@
     if (h2.length >= 4) {
       var box = document.createElement('aside');
       box.className = 'blog-mid';
-      box.innerHTML = '<p><strong>Diagnostic offert :</strong> 10 questions pour trouver la fuite qui te coûte le plus cher. Le guide des 7 fuites t\'est offert à la fin.</p>' +
+      box.innerHTML = '<p><strong>Diagnostic offert :</strong> 9 questions pour trouver la fuite qui te coûte le plus cher. Le guide des 7 fuites t\'est offert à la fin.</p>' +
         '<a class="btn" href="/diagnostic/" data-zone="milieu-article">Faire le diagnostic</a>';
       h2[2].parentNode.insertBefore(box, h2[2]);
     }

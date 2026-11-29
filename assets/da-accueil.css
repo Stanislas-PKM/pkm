@@ -196,3 +196,10 @@
  .da-patron-g{gap:32px}
  .da-final>img{aspect-ratio:16/10}
 }
+/* 30/11 : essai de main retiré, le guide prend la colonne de droite */
+.da-diag-g>.da-guide{grid-template-columns:1fr;gap:22px;margin:0;padding:0;border:0;justify-items:start}
+.da-diag-g>.da-guide .da-guide-img{width:min(260px,70%)}
+@media (max-width:960px){
+ .da-diag-g>.da-guide{order:3;grid-template-columns:110px 1fr;gap:16px;margin-top:40px;padding-top:28px;border-top:var(--filet);border-top-color:rgba(232,177,74,.28);align-items:center}
+ .da-diag-g>.da-guide .da-guide-img{width:auto}
+}

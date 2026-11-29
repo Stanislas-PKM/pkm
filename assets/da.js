@@ -32,7 +32,7 @@
     res.innerHTML = (s
       ? '<strong>Fuite repérée : payer la river « pour voir »</strong>Contre la majorité des joueurs, ce call est l\'une des pertes les plus régulières d\'une session.'
       : '<strong>Bon réflexe</strong>Un joueur passif qui se réveille à la river a presque toujours la main.') +
-      '<br><a href="/diagnostic/" data-zone="essai-accueil">Faire les 10 questions et voir ta fuite n°1</a>';
+      '<br><a href="/diagnostic/" data-zone="essai-accueil">Faire les 9 questions et voir ta fuite n°1</a>';
     res.hidden = false;
     if (window.gtag) gtag('event', 'essai_diagnostic', { reponse: s });
   });

@@ -121,7 +121,7 @@ FOOTER = """<footer class="footer">
   });
 </script>
 <div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
-<script src="/assets/blog.js?v=3" defer></script>"""
+<script src="/assets/blog.js?v=4" defer></script>"""
 
 BLOG_CSS = """<style>
   .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
@@ -327,7 +327,7 @@ def render_article(entry, content):
     <div class="blog-cta">
       <div>
         <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
-        <p>Le diagnostic offert en 10 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
       </div>
       <div class="blog-cta-btns">
         <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
@@ -378,7 +378,7 @@ def render_index(reg):
     <div class="blog-cta">
       <div>
         <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
-        <p>Le diagnostic offert en 10 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
       </div>
       <div class="blog-cta-btns">
         <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>

@@ -23,7 +23,7 @@
       a: ['Regardes ton téléphone', 'Suis le coup sans rien noter', 'Observes et notes chaque joueur'],
       why: 'En live, tu n\'as ni HUD ni statistiques. Tout ce que tu sais de tes adversaires, c\'est ce que tu observes.',
       fix: 'Numérote les sièges et note une ligne par joueur : ce qu\'il joue, ses sizings, ses showdowns.' },
-    { t: 'Jouer tout le monde pareil',
+    { t: 'Jouer tout le monde pareil', skip: true, // question retirée (30/11) : fuite non évaluée, vue pendant l'audit
       q: 'Le joueur assis à ta gauche, c\'est quel type de joueur ?',
       a: ['Aucune idée', 'Une vague idée', 'Je le sais et j\'adapte mon jeu'],
       why: 'La même main se joue de trois façons différentes selon qui est en face. Sans lecture de tes adversaires, tu laisses l\'essentiel sur la table.',
@@ -59,7 +59,7 @@
   // Liste des étapes : le profil, puis les fuites (un joueur 100 % online saute les deux questions propres au live)
   function steps() {
     var l = PROFILE.map(function (p, i) { return { type: 'p', i: i }; });
-    LEAKS.forEach(function (k, i) { if (!(k.live && st.profile.play === 'online')) l.push({ type: 'l', i: i }); });
+    LEAKS.forEach(function (k, i) { if (!k.skip && !(k.live && st.profile.play === 'online')) l.push({ type: 'l', i: i }); });
     return l;
   }
 
@@ -132,7 +132,7 @@
     });
     var lab = { 2: ['hi', 'Prioritaire'], 1: ['mid', 'À surveiller'], 0: ['ok', 'Solide'] };
     return '<ol class="quiz-rank">' + order.map(function (i) {
-      var s = st.scores[i], l = s == null ? ['na', 'Propre au live, non évaluée'] : lab[s];
+      var s = st.scores[i], l = s == null ? ['na', LEAKS[i].skip ? 'À voir pendant l\'audit' : 'Propre au live, non évaluée'] : lab[s];
       return '<li class="' + l[0] + '"><span class="quiz-tag">' + l[1] + '</span><strong>Fuite ' + num(i) + ' · ' + esc(LEAKS[i].t) + '</strong>' +
         (s ? '<p>' + esc(LEAKS[i].fix) + '</p>' : '') + '</li>';
     }).join('') + '</ol>';
