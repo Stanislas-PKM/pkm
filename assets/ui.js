@@ -50,8 +50,24 @@ document.addEventListener('click', function (e) {
   var h = a.getAttribute('href'), name = null;
   if (h.indexOf('widget/bookings') > -1) name = 'clic_audit';
   else if (h.indexOf('guide-7-fuites') > -1) name = 'clic_guide';
+  else if (h.indexOf('/diagnostic') > -1) name = 'clic_diagnostic';
   else if (h.indexOf('youtube.com/@') > -1) name = 'clic_youtube';
   if (!name) return;
-  var zone = a.closest('.sticky-cta') ? 'barre-mobile' : a.closest('.nav') ? 'menu' : a.closest('.hero-split, .hero') ? 'hero' : a.closest('.guide-band') ? 'bandeau-guide' : a.closest('.cta-band') ? 'bloc-appel' : a.closest('footer') ? 'pied' : 'page';
+  var zone = a.getAttribute('data-zone') || a.closest('.quiz-box') ? (a.getAttribute('data-zone') || 'diagnostic') : a.closest('.sticky-cta') ? 'barre-mobile' : a.closest('.nav') ? 'menu' : a.closest('.hero-split, .hero') ? 'hero' : a.closest('.guide-band') ? 'bandeau-guide' : a.closest('.cta-band') ? 'bloc-appel' : a.closest('footer') ? 'pied' : 'page';
   gtag('event', name, { zone: zone, page_type: 'site', transport_type: 'beacon' });
 });
+
+// Invitation au diagnostic : après 45 s ou 60 % de défilement, une seule fois par visiteur
+(function () {
+  if (/^\/(diagnostic|guide-7-fuites|quizz|cgv|mentions-legales)\//.test(location.pathname)) return;
+  try { if (localStorage.getItem('pkm_inv')) return; } catch (e) { return; }
+  var done = false;
+  function go() {
+    if (done) return; done = true;
+    removeEventListener('scroll', onScroll);
+    var s = document.createElement('script'); s.src = '/assets/invite.js?v=1'; document.body.appendChild(s);
+  }
+  function onScroll() { var h = document.documentElement; if (scrollY / Math.max(1, h.scrollHeight - innerHeight) > .6) go(); }
+  addEventListener('scroll', onScroll, { passive: true });
+  setTimeout(go, 45000);
+})();

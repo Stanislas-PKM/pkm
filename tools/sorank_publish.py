@@ -119,7 +119,7 @@ FOOTER = """<footer class="footer">
   });
 </script>
 <div class="sticky-cta"><a class="btn" href="/guide-7-fuites/">Télécharger le guide gratuit</a></div>
-<script src="/assets/blog.js?v=1" defer></script>"""
+<script src="/assets/blog.js?v=2" defer></script>"""
 
 BLOG_CSS = """<style>
   .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
@@ -401,6 +401,7 @@ def render_sitemap(reg):
         (f"{SITE}/la-salle-du-temps/", "0.9", None),
         (f"{SITE}/mon-parcours/", "0.8", None),
         (f"{SITE}/temoignages/", "0.7", None),
+        (f"{SITE}/diagnostic/", "0.7", None),
         (f"{SITE}/cgv/", "0.3", None),
         (f"{SITE}/mentions-legales/", "0.3", None),
     ]
