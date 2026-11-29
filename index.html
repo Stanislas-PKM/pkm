@@ -26,8 +26,8 @@
 <link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css?v=4">
 <link rel="stylesheet" href="assets/ui.css?v=15">
-<link rel="stylesheet" href="/assets/da.css?v=3">
-<link rel="stylesheet" href="/assets/da-accueil.css?v=3">
+<link rel="stylesheet" href="/assets/da.css?v=4">
+<link rel="stylesheet" href="/assets/da-accueil.css?v=4">
 </head>
 <body class="da-accueil">
 
@@ -52,7 +52,7 @@
 
   <!-- HERO -->
   <section class="da-hero">
-    <img class="da-hero-img" src="assets/img/da/d-hero-gant.webp" srcset="assets/img/da/d-hero-gant-900.webp 900w, assets/img/da/d-hero-gant.webp 1672w" sizes="(max-width:760px) 160vw, 100vw" alt="Main gantée qui pose un jeton d'or près d'une paire d'as sur un tapis de poker vert" width="1672" height="941" fetchpriority="high">
+    <img class="da-hero-img" src="assets/img/da/d2-hero.webp" srcset="assets/img/da/d2-hero-900.webp 900w, assets/img/da/d2-hero.webp 1671w" sizes="(max-width:760px) 160vw, 100vw" alt="Main gantée qui retourne la river sur un tapis de poker vert" width="1672" height="941" fetchpriority="high">
     <div class="wrap">
       <div class="da-hero-txt">
       <h1>On aide les joueurs de poker à devenir rentables et à générer un revenu régulier aux tables</h1>
@@ -93,9 +93,10 @@
         </ol>
         <a class="btn" href="/diagnostic/" data-zone="section-diagnostic">Faire le diagnostic offert</a>
       </div>
-      <div class="da-q" id="da-q">
+      <div class="da-q-cadre"><div class="da-q" id="da-q">
         <p class="da-q-top"><span>Une des 10 situations</span><span>Essaie</span></p>
         <div class="da-q-bar"><i></i></div>
+        <div class="pcs da-q-board" aria-label="Board : roi de pique, 9 de cœur, 4 de trèfle, 7 de carreau, 2 de cœur"><x-c c="Ks" s=".46"></x-c><x-c c="9h" s=".46"></x-c><x-c c="4c" s=".46"></x-c><x-c c="7d" s=".46"></x-c><x-c c="2h" s=".46"></x-c></div>
         <p class="da-h3">Un joueur passif mise gros à la river et tu as une main moyenne.</p>
         <div class="da-q-opts">
           <button type="button" data-s="2">Je paye, il peut bluffer</button>
@@ -103,6 +104,17 @@
           <button type="button" data-s="0">Je me couche</button>
         </div>
         <div class="da-q-res" hidden></div>
+      </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="da-guide">
+        <div class="da-guide-img"><img src="assets/img/guide-7-fuites-apercu.jpg" alt="Aperçu flouté du guide PDF Les 7 fuites qui vident ta bankroll" width="760" height="800" loading="lazy"></div>
+        <div>
+          <span class="da-lab">Offert à la fin du diagnostic</span>
+          <h2>Les 7 fuites qui vident ta bankroll</h2>
+          <p>Le guide PDF offert de 12 pages pour repérer les erreurs qui te coûtent le plus en cash game live.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -128,21 +140,9 @@
   </section>
 
 
-  <!-- GUIDE GRATUIT -->
-  <section class="wrap" style="padding-bottom:var(--gap)">
-    <div class="guide-band">
-      <div>
-        <h2>Les 7 fuites qui vident ta bankroll</h2>
-        <p>Le guide PDF offert de 12 pages pour repérer les erreurs qui te coûtent le plus en cash game live.</p>
-      </div>
-      <div class="guide-band-act"><a class="btn btn-outline" href="/diagnostic/" data-zone="bandeau-guide">Faire le diagnostic offert</a><span>Le guide t'est offert à la fin du diagnostic.</span></div>
-    </div>
-  </section>
-
-
   <!-- ACCOMPAGNEMENT -->
   <section class="da-offre">
-    <img src="assets/img/da/d-table.webp" srcset="assets/img/da/d-table-900.webp 900w, assets/img/da/d-table.webp 1672w" sizes="(max-width:760px) 100vw, 80vw" alt="" width="1672" height="941" loading="lazy">
+    <img src="assets/img/da/d2-salon.webp" srcset="assets/img/da/d2-salon-900.webp 900w, assets/img/da/d2-salon.webp 1672w" sizes="(max-width:760px) 100vw, 80vw" alt="" width="1672" height="941" loading="lazy">
     <div class="wrap">
       <div class="da-bloc">
         <span class="badge">Devenir libre financièrement avec le poker</span>
@@ -163,6 +163,23 @@
           </li>
         </ul>
         <a class="btn btn-outline" href="la-salle-du-temps/">Découvrir La Salle du Temps</a>
+      </div>
+    </div>
+    <div class="wrap da-piliers">
+      <h2 class="da-piliers-t">La solution n°1 pour les joueurs <br>de poker</h2>
+      <div class="cards-3">
+        <div class="card">
+          <svg class="icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.5a3 3 0 0 0-3 3c-1.8 0-3.2 1.3-3.2 3.1 0 .6.2 1.2.5 1.7a3.2 3.2 0 0 0 1 5.6 3 3 0 0 0 4.7 2V4.5Z"/><path d="M12 4.5a3 3 0 0 1 3 3c1.8 0 3.2 1.3 3.2 3.1 0 .6-.2 1.2-.5 1.7a3.2 3.2 0 0 1-1 5.6 3 3 0 0 1-4.7 2V4.5Z"/></svg>
+          <p>Une méthode de prise de décision basée sur les probabilités</p>
+        </div>
+        <div class="card">
+          <svg class="icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.6 12 20l-7.5-7.4A5 5 0 0 1 12 6.1a5 5 0 0 1 7.5 6.5Z"/><path d="M4.8 12.5h3.4l1.6-2.8 2.4 4.6 1.6-2.8h4.6"/></svg>
+          <p>Une préparation mentale pour performer aux tables</p>
+        </div>
+        <div class="card">
+          <svg class="icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg>
+          <p>Un suivi personnalisé</p>
+        </div>
       </div>
     </div>
   </section>
@@ -190,7 +207,7 @@
   <!-- QUI SUIS-JE -->
   <section class="da-patron">
     <div class="wrap da-patron-g">
-      <div class="da-niche"><div class="da-cannelure"></div><div class="split-media"><img src="assets/img/vincent-table.webp" alt="Vincent en tournoi de poker" width="1558" height="1009" loading="lazy"></div><div class="da-cannelure"></div></div>
+      <div class="da-niche"><div class="da-cannelure"></div><div class="split-media"><img src="assets/img/da/p-vincent-table.webp" srcset="assets/img/da/p-vincent-table-760.webp 760w, assets/img/da/p-vincent-table.webp 1558w" sizes="(max-width:760px) 100vw, 560px" alt="Vincent en tournoi de poker" width="1558" height="1009" loading="lazy"></div><div class="da-cannelure"></div></div>
       <div>
         <span class="da-lab">Le patron</span>
         <h2>Qui suis-je&nbsp;?</h2>
@@ -203,34 +220,16 @@
     </div>
   </section>
 
-  <!-- PILIERS -->
-  <section class="section section-line wrap center">
-    <h2>La solution n°1 pour les joueurs<br>de poker</h2>
-    <p style="margin-top:2rem"><a class="btn btn-outline" href="la-salle-du-temps/">Découvrir La Salle du Temps</a></p>
-    <div class="cards-3">
-      <div class="card">
-        <svg class="icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.5a3 3 0 0 0-3 3c-1.8 0-3.2 1.3-3.2 3.1 0 .6.2 1.2.5 1.7a3.2 3.2 0 0 0 1 5.6 3 3 0 0 0 4.7 2V4.5Z"/><path d="M12 4.5a3 3 0 0 1 3 3c1.8 0 3.2 1.3 3.2 3.1 0 .6-.2 1.2-.5 1.7a3.2 3.2 0 0 1-1 5.6 3 3 0 0 1-4.7 2V4.5Z"/></svg>
-        <p>Une méthode de prise de décision basée sur les probabilités</p>
-      </div>
-      <div class="card">
-        <svg class="icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.6 12 20l-7.5-7.4A5 5 0 0 1 12 6.1a5 5 0 0 1 7.5 6.5Z"/><path d="M4.8 12.5h3.4l1.6-2.8 2.4 4.6 1.6-2.8h4.6"/></svg>
-        <p>Une préparation mentale pour performer aux tables</p>
-      </div>
-      <div class="card">
-        <svg class="icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg>
-        <p>Un suivi personnalisé</p>
-      </div>
-    </div>
-  </section>
-
-
   <!-- FAQ -->
-  <section class="section section-line wrap center">
-    <span class="badge">F.A.Q</span>
-    <h2>Questions fréquentes sur La Salle du Temps</h2>
-    <p class="lead">Clarifie tes doutes pour te lancer en confiance dans l'aventure La Salle du Temps</p>
+  <section class="section section-line wrap da-faq">
+    <div class="da-faq-t">
+      <span class="badge">F.A.Q</span>
+      <h2>Questions fréquentes sur La Salle du Temps</h2>
+      <p class="lead">Clarifie tes doutes pour te lancer en confiance dans l'aventure La Salle du Temps</p>
+      <p class="da-faq-cta"><a class="btn" href="/diagnostic/" data-zone="faq">Faire le diagnostic offert</a></p>
+    </div>
 
-    <div class="faq" style="text-align:left">
+    <div class="faq">
       <details open>
         <summary>Qu'est-ce que La Salle du Temps&nbsp;?</summary>
         <p>La Salle du Temps est un mentorat destiné aux joueurs de poker qui veulent développer un revenu régulier aux tables. Je les aide à générer un revenu stable en CashGame, tournoi ou autres formats.</p>
@@ -277,7 +276,7 @@
 
   <!-- OPT-IN -->
   <section class="da-final" id="formation-offerte">
-    <img src="assets/img/da/d-penthouse.webp" srcset="assets/img/da/d-penthouse-900.webp 900w, assets/img/da/d-penthouse.webp 1671w" sizes="100vw" alt="" width="1671" height="941" loading="lazy">
+    <img src="assets/img/da/d2-ville.webp" srcset="assets/img/da/d2-ville-900.webp 900w, assets/img/da/d2-ville.webp 1672w" sizes="100vw" alt="" width="1671" height="941" loading="lazy">
     <div class="wrap">
       <div class="da-final-txt">
         <span class="badge">YouTube</span>

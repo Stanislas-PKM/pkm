@@ -1,0 +1,29 @@
+/* Page /diagnostic/ dans la DA aérographe (chargé après da.css) */
+.da-quiz main{position:relative;overflow:hidden;isolation:isolate}
+.da-quiz .quiz-hero::before{opacity:.6}
+.da-quiz .quiz-hero h1{text-shadow:0 2px 24px rgba(0,0,0,.8)}
+.da-quiz .quiz-hero .lead{color:#C9CEC6;text-shadow:0 1px 12px rgba(0,0,0,.9)}
+/* boîte du quiz : table de feutre sous un cadre à gradins doré */
+.da-quiz .quiz-wrap{filter:drop-shadow(1px 0 0 rgba(232,177,74,.7)) drop-shadow(-1px 0 0 rgba(232,177,74,.7)) drop-shadow(0 1px 0 rgba(232,177,74,.7)) drop-shadow(0 -1px 0 rgba(232,177,74,.7))}
+.da-quiz .quiz-box{position:relative;border:0;border-radius:0;clip-path:var(--cadre);padding:56px clamp(1.2rem,4vw,2.6rem) 2rem;
+ background:radial-gradient(ellipse 90% 60% at 50% 25%,#1B5E43 0%,#0F3A2A 55%,#04140D 100%)}
+.da-quiz .quiz-box::before{content:"";position:absolute;inset:0;background:var(--spatter);opacity:.2;mix-blend-mode:overlay;pointer-events:none}
+.da-quiz .quiz-box>*{position:relative}
+.da-quiz .quiz-bar{height:3px;border-radius:0;background:rgba(232,177,74,.18)}
+.da-quiz .quiz-bar i{background:var(--or)}
+.da-quiz .quiz-count{text-transform:none;letter-spacing:0;font-weight:600;color:var(--or-3)}
+.da-quiz .quiz-opt{border-radius:6px;background:rgba(0,0,0,.38);border:1px solid rgba(239,230,210,.18);color:var(--creme)}
+.da-quiz .quiz-opt:hover,.da-quiz .quiz-opt:focus-visible{border-color:var(--or);background:rgba(232,177,74,.08)}
+.da-quiz .quiz-fix{border-radius:0;background:rgba(0,0,0,.3)}
+.da-quiz .quiz-fix strong,.da-quiz .quiz-tag{text-transform:none;letter-spacing:0}
+.da-quiz .quiz-rank li{border-radius:0;background:rgba(0,0,0,.32);border-color:rgba(232,177,74,.16)}
+.da-quiz .quiz-rank li::before{font-family:Fraunces,Georgia,serif;color:var(--or)}
+.da-quiz .lead-box input[type=text],.da-quiz .lead-box input[type=email],.da-quiz .lead-box input[type=tel]{border-radius:6px;background:rgba(0,0,0,.45)}
+.da-quiz .quiz-guide{border-radius:0;background:rgba(0,0,0,.32);border-color:rgba(232,177,74,.22)}
+/* agenda GHL : passe-partout or autour du blanc */
+.da-quiz .quiz-book{border-radius:0;padding:10px;background:#04140D;outline:1px solid rgba(232,177,74,.55);outline-offset:-1px}
+.da-quiz .quiz-book iframe{background:#fff;max-height:1000px}
+/* comment ça marche : losanges numérotés, sans cartes arrondies */
+.da-quiz .quiz-how li{border-radius:0;border:0;border-top:var(--filet);background:linear-gradient(180deg,rgba(15,58,42,.35),rgba(4,20,13,.6))}
+.da-quiz .quiz-how li::before{content:counter(h);font:700 .8rem Inter,sans-serif;color:var(--on-gold);background:var(--or);width:28px;height:28px;display:grid;place-items:center;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);margin-bottom:.9rem}
+@media(max-width:760px){

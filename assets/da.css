@@ -7,6 +7,7 @@
 @font-face{font-family:Fraunces;font-weight:400 700;font-display:swap;src:url(/assets/fonts/fraunces-var.woff2) format("woff2")}
 
 :root{
+ --gap:clamp(3rem,6vw,5.25rem);
  --noir:#000;--vert:#0F3A2A;--vert-2:#1B5E43;--vert-3:#2E8A62;--vert-nuit:#04140D;
  --or:#E8B14A;--or-2:#B9781F;--or-3:#FFE2A2;--cerise:#B8122B;--cerise-2:#7A0A1B;--creme:#EFE6D2;--doux:#8E9A92;--sourd:#5E6A62;
  --filet:1px solid rgba(232,177,74,.4);
@@ -75,7 +76,7 @@ img{border-radius:0}
  background:linear-gradient(180deg,rgba(15,58,42,.35),rgba(4,20,13,.6))}
 .cards-3 .card{border-top:var(--filet);min-height:13rem}
 .cards-3 .card::after{display:none}
-.cards-3 .card::before{font-family:Inter,sans-serif;font-weight:500;color:var(--or-3);opacity:.85}
+.cards-3 .card::before{font-family:Inter,sans-serif;font-weight:500;color:rgba(239,230,210,.45)!important;opacity:1;font-size:1.6rem!important}
 .cards-3 .card svg,.card svg,.goal svg{border-radius:0;border:0;background:none;padding:0;width:34px;height:34px;color:var(--or);transform:none}
 .cards-3 .card p,.card p{font-family:Inter,sans-serif;font-weight:600;font-size:1.02rem;letter-spacing:0;text-transform:none;line-height:1.5;color:var(--creme)}
 .card:hover{transform:none;border-color:transparent}
@@ -120,16 +121,16 @@ img{border-radius:0}
 
 /* bandeaux d'appel */
 .guide-band{border:0;border-radius:0;position:relative;
- background:linear-gradient(90deg,rgba(0,0,0,.96) 40%,rgba(0,0,0,.35)),url(/assets/img/da/d-fuites.webp) right center/cover no-repeat}
+ background:linear-gradient(90deg,rgba(0,0,0,.96) 40%,rgba(0,0,0,.35)),url(/assets/img/da/d2-hero.webp) right center/cover no-repeat}
 .guide-band::before,.cta-band-in::before,.optin::before,.brand-cta::before,.blog-mid::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;border-top:var(--filet);border-bottom:var(--filet)}
-.cta-band-in,.cta-band-in.cta-city{position:relative;border:0;border-radius:0;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.85)),url(/assets/img/da/d-penthouse.webp) center/cover no-repeat}
-.optin{position:relative;border:0;border-radius:0;box-shadow:none;background:linear-gradient(90deg,rgba(0,0,0,.2),rgba(0,0,0,.92) 55%),url(/assets/img/da/d-penthouse.webp) left center/cover no-repeat}
+.cta-band-in,.cta-band-in.cta-city{position:relative;border:0;border-radius:0;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.85)),url(/assets/img/da/d2-ville.webp) center/cover no-repeat}
+.optin{position:relative;border:0;border-radius:0;box-shadow:none;background:linear-gradient(90deg,rgba(0,0,0,.2),rgba(0,0,0,.92) 55%),url(/assets/img/da/d2-ville.webp) left center/cover no-repeat}
 .optin input{border-radius:0;background:rgba(4,20,13,.7);border:0;border-bottom:1px solid rgba(232,177,74,.5);color:var(--creme)}
 input,select,textarea{border-radius:0}
 
 /* en-têtes des pages intérieures */
 .hero-bleed{border-bottom:0;position:relative}
-.hero-bleed--salle{background-image:linear-gradient(90deg,rgba(0,0,0,.94) 30%,rgba(0,0,0,.35) 75%),linear-gradient(180deg,rgba(0,0,0,.6),transparent 30%,transparent 70%,#000),url(/assets/img/da/d-porte.webp);background-position:center,center,right center;background-size:cover}
+.hero-bleed--salle{background-image:linear-gradient(90deg,rgba(0,0,0,.94) 30%,rgba(0,0,0,.35) 75%),linear-gradient(180deg,rgba(0,0,0,.6),transparent 30%,transparent 70%,#000),url(/assets/img/da/d2-salon.webp);background-position:center,center,right center;background-size:cover}
 .hero-bleed--temo{background-image:linear-gradient(180deg,rgba(0,0,0,.75),rgba(0,0,0,.4) 40%,#000),url(/assets/img/da/d-skyline.webp);background-position:center,center bottom;background-size:cover}
 .hero-bleed .hero{text-shadow:0 2px 24px rgba(0,0,0,.85)}
 .parcours .page-top{position:relative}
@@ -138,10 +139,10 @@ input,select,textarea{border-radius:0}
 .parcours .page-top img{border-radius:0!important}
 .parcours .chap h2::before{font-family:Inter,sans-serif;font-weight:600;letter-spacing:0;color:var(--or)}
 .signature-name{font-family:Fraunces,Georgia,serif;font-style:normal;color:var(--or)}
-.lead-hero{background-image:url(/assets/img/da/d-fuites.webp)!important}
+.lead-hero{background-image:url(/assets/img/da/d2-hero.webp)!important;background-position:right 62%!important;background-size:cover!important}
 .quiz-hero{position:relative}
 .quiz-hero::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:100vw;height:100%;z-index:-1;
- background:linear-gradient(180deg,rgba(0,0,0,.55),#000 95%),url(/assets/img/da/d-salon.webp) center 40%/cover no-repeat;opacity:.75}
+ background:linear-gradient(180deg,rgba(0,0,0,.55),#000 95%),url(/assets/img/da/d2-ville-900.webp) 20% 40%/cover no-repeat;opacity:.75}
 
 /* pied de page */
 .footer{background:#000;border-top:0;position:relative}
@@ -188,7 +189,7 @@ td,th{border-color:rgba(232,177,74,.16)!important}
  .btn{font-size:.78rem;letter-spacing:0;padding:1.05rem 1.3rem .95rem}
  .badge,.da-lab{font-size:.7rem;letter-spacing:0;gap:12px}
  .badge::before,.center .badge::after,.da-lab::before,.da-c .da-lab::after{width:26px}
- .guide-band{background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.96) 60%),url(/assets/img/da/d-fuites.webp) center top/cover no-repeat}
+ .guide-band{background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.96) 60%),url(/assets/img/da/d2-hero.webp) center top/cover no-repeat}
  .nav-menu{background:#000}
 }
 /* menu : une seule ligne */
@@ -204,8 +205,8 @@ td,th{border-color:rgba(232,177,74,.16)!important}
 .cards-3 .card h3+p{margin-top:.4rem}
 .da-accueil .cards-3 .card p{font-family:Inter,sans-serif;font-weight:600;font-size:1rem;letter-spacing:0;text-transform:none;line-height:1.5;color:var(--creme)}
 /* en-têtes illustrés plus présents */
-.hero-bleed--salle{background-image:linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.1) 80%),linear-gradient(180deg,rgba(0,0,0,.55),transparent 25%,transparent 70%,#000),url(/assets/img/da/d-porte.webp)}
-.optin{background:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(0,0,0,.9),rgba(0,0,0,.55) 75%),url(/assets/img/da/d-penthouse.webp) center/cover no-repeat}
+.hero-bleed--salle{background-image:linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.1) 80%),linear-gradient(180deg,rgba(0,0,0,.55),transparent 25%,transparent 70%,#000),url(/assets/img/da/d2-salon.webp)}
+.optin{background:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(0,0,0,.95),rgba(0,0,0,.72) 80%),url(/assets/img/da/d2-ville.webp) center/cover no-repeat}
 /* La Salle du Temps : texte à gauche, la porte dessinée à droite */
 .hero-bleed--salle{background-position:center,center,72% center}
 .hero-bleed--salle .hero{text-align:left;padding-block:clamp(6rem,12vw,10rem) clamp(4rem,8vw,7rem)}
@@ -313,3 +314,6 @@ h1 em,h2 em,.da-h2 em{color:rgba(239,230,210,.62)}
  .da-accueil .cards-3 .card+.card{border-left:0!important}
  .proof-row span{font-size:.8rem}
 }
+/* un seul bouton doré plein : le diagnostic ; YouTube passe en contour */
+.btn[href*="youtube.com/@"]{background:transparent!important;color:var(--creme)!important;box-shadow:inset 0 0 0 1px rgba(239,230,210,.28)!important}
+.btn[href*="youtube.com/@"]:hover{background:rgba(232,177,74,.08)!important;color:var(--or-3)!important}

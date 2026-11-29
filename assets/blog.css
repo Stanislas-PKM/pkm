@@ -31,7 +31,7 @@ article.prose { padding-top: 2.5rem !important; }
 }
 
 /* Encart guide au milieu de l'article */
-.blog-mid { margin: 2.6rem 0; padding: 1.3rem 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; justify-content: space-between; border: 1px solid var(--gold-dim); border-left: 3px solid var(--gold); border-radius: 12px; background: rgba(200,165,95,.06); }
+.blog-mid { margin: 2.6rem 0; padding: 1.3rem 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; justify-content: space-between; border: 1px solid var(--gold-dim); border-radius: 12px; background: rgba(200,165,95,.06); }
 .blog-mid p { margin: 0; flex: 1 1 260px; font-size: 1.02rem; line-height: 1.5; }
 .prose .blog-mid a.btn { color: var(--on-gold); text-decoration: none; }
 .blog-mid .btn { padding: .9rem 1.5rem; font-size: .78rem; }
