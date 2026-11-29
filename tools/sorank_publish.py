@@ -55,7 +55,7 @@ HEAD_COMMON = """<link rel="preload" href="/assets/fonts/inter.woff2" as="font" 
 <link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=4">
 <link rel="stylesheet" href="/assets/blog.css?v=5">
-<link rel="stylesheet" href="/assets/da.css?v=5">"""
+<link rel="stylesheet" href="/assets/da.css?v=6">"""
 
 NAV = """<header class="nav" id="nav">
   <div class="wrap nav-inner">
@@ -169,6 +169,12 @@ BLOG_CSS = """<style>
   .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
   .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
   .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
   .post-header { max-width: 760px; margin-inline: auto; }
   .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
   .post-cover {

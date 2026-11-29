@@ -342,3 +342,17 @@ h1 em,h2 em,.da-h2 em{color:rgba(239,230,210,.62)}
  .car-btn{display:none!important}
  .car-track{gap:12px}
 }
+/* ===== Ordinateur : passe d'alignement (30/11) ===== */
+@media (min-width:961px){
+ /* bloc YouTube de fin de page : pleine largeur, illustration à gauche, texte à droite (comme l'accueil) */
+ .optin{max-width:none;min-height:420px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;padding:64px 64px 64px 52%!important;background:linear-gradient(90deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.85) 50%,#000 72%),url(/assets/img/da/d2-ville.webp) left center/auto 100% no-repeat!important}
+ .optin h2{margin:0}
+ .optin .lead{margin:1.2rem 0 1.8rem!important;max-width:34em!important}
+ .optin p{margin-inline:0}
+ /* colonnes de texte étroites alignées sur le bord gauche des autres sections */
+ main .wrap.narrow{width:min(100% - 2.5rem,var(--wrap));max-width:none}
+ main .wrap.narrow>*{max-width:800px}
+ main .wrap.narrow>img{max-width:800px}
+ /* filet de section seul au milieu du vide : retiré quand la section précédente a déjà un fond */
+ .da-offre+.section-line::before,.da-patron+.section-line::before{display:none}
+}
