@@ -26,4 +26,11 @@
 /* comment ça marche : losanges numérotés, sans cartes arrondies */
 .da-quiz .quiz-how li{border-radius:0;border:0;border-top:var(--filet);background:linear-gradient(180deg,rgba(15,58,42,.35),rgba(4,20,13,.6))}
 .da-quiz .quiz-how li::before{content:counter(h);font:700 .8rem Inter,sans-serif;color:var(--on-gold);background:var(--or);width:28px;height:28px;display:grid;place-items:center;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);margin-bottom:.9rem}
-@media(max-width:760px){
+@media(max-width:760px){@media(max-width:760px){
+ .da-quiz .quiz-hero{padding-top:1.5rem}
+ .da-quiz .quiz-hero h1{font-size:1.8rem}
+ .da-quiz .quiz-hero .lead{font-size:.98rem}
+ .da-quiz .quiz-how ol{gap:0}
+ .da-quiz .quiz-how li{display:grid;grid-template-columns:36px 1fr;column-gap:12px;padding:1rem 0;background:none}
+ .da-quiz .quiz-how li::before{grid-row:span 2;margin:0}
+}

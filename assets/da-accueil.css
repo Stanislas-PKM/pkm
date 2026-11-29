@@ -168,3 +168,31 @@
   mask:linear-gradient(90deg,transparent,#000 24%),linear-gradient(180deg,transparent,#000 14%,#000 80%,transparent);mask-composite:intersect}
 }
 @media (max-width:760px){.da-accueil .da-hero-img{object-position:78% center}}
+
+/* ===== Accueil mobile : passe d'optimisation (29/11) ===== */
+@media (max-width:760px){
+ .da-hero-img{aspect-ratio:16/10!important;object-position:70% 40%!important;margin-top:56px}
+ .da-hero::before{height:70px}
+ .da-hero-txt{margin-top:-28px}
+ .da-hero h1{font-size:1.75rem;line-height:1.15}
+ .da-hero .lead{font-size:1rem}
+ .da-hero .hero-cta{margin-top:1.4rem}
+ .da-diag{padding:52px 0 48px}
+ .da-diag .lead{margin-top:1rem;font-size:1rem}
+ .da-etapes{margin:1.4rem 0 1.6rem;gap:10px}
+ .da-etapes li{font-size:.94rem}
+ .da-q{padding:38px 16px 18px}
+ .da-q .da-h3{font-size:1.06rem;margin-bottom:14px}
+ .da-q-board{margin-bottom:16px}
+ .da-q-opts button{padding:12px 14px;font-size:.94rem}
+ .da-guide{grid-template-columns:110px 1fr;gap:16px;margin-top:36px;padding-top:24px;align-items:center}
+ .da-guide .da-lab{font-size:.74rem}
+ .da-accueil .da-offre>img{aspect-ratio:16/10;object-position:30% 45%}
+ .da-piliers{padding-top:28px}
+ .da-accueil .cards-3 .card{padding:12px 0!important}
+ .da-patron .da-niche{grid-template-columns:1fr}
+ .da-patron .da-cannelure{display:none}
+ .da-niche .split-media img{aspect-ratio:4/3;object-position:center 30%}
+ .da-patron-g{gap:32px}
+ .da-final>img{aspect-ratio:16/10}
+}

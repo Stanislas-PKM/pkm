@@ -317,3 +317,28 @@ h1 em,h2 em,.da-h2 em{color:rgba(239,230,210,.62)}
 /* un seul bouton doré plein : le diagnostic ; YouTube passe en contour */
 .btn[href*="youtube.com/@"]{background:transparent!important;color:var(--creme)!important;box-shadow:inset 0 0 0 1px rgba(239,230,210,.28)!important}
 .btn[href*="youtube.com/@"]:hover{background:rgba(232,177,74,.08)!important;color:var(--or-3)!important}
+
+/* ===== Mobile : passe d'optimisation (29/11) ===== */
+@media (max-width:760px){
+ /* bande de chiffres : une ligne qui défile au doigt au lieu d'une grille de 3 étages */
+ .proof-row,.da-ligne .proof-row{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:0!important;margin-inline:-20px;padding:1.2rem 20px 0!important;scrollbar-width:none;-webkit-mask:linear-gradient(90deg,#000 85%,transparent);mask:linear-gradient(90deg,#000 85%,transparent)}
+ .proof-row::-webkit-scrollbar{display:none}
+ .proof-row,.da-ligne .proof-row{scroll-padding-inline:20px}
+ .faq details,.faq details:first-child{padding:.35rem 0!important}
+ .faq details p{margin-top:.2rem}
+ .proof-row li{flex:0 0 38%!important;max-width:none!important;min-width:0!important;scroll-snap-align:start;text-align:left!important;padding-right:14px;align-items:flex-start!important}
+ .proof-row strong{font-size:1.2rem!important}
+ .proof-row span{font-size:.76rem!important;line-height:1.35}
+ .proof-row::before{left:20px;right:20px}
+ .proof-note{font-size:.72rem;text-align:left;margin-top:.6rem}
+ /* titres et sections plus compacts */
+ h2{font-size:1.65rem}
+ .section{padding-block:3rem}
+ /* en-tête de La Salle du Temps : l'image en bandeau, le texte dessous */
+ .hero-bleed--salle{background-image:linear-gradient(180deg,rgba(0,0,0,.1) 0,rgba(0,0,0,.25) 130px,#000 225px),url(/assets/img/da/d2-salon-900.webp)!important;background-size:cover,100% auto!important;background-position:center,center top!important;background-repeat:no-repeat!important}
+ .hero-bleed--salle .hero{padding-top:13rem!important;padding-bottom:2.5rem!important}
+ .hero-cta-row .btn,.hero-bleed .btn{width:100%;text-align:center}
+ /* carrousel : on fait défiler au doigt, les flèches ne masquent plus les vidéos */
+ .car-btn{display:none!important}
+ .car-track{gap:12px}
+}
