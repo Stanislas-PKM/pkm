@@ -10,7 +10,7 @@
     if (h2.length >= 4) {
       var box = document.createElement('aside');
       box.className = 'blog-mid';
-      box.innerHTML = '<p><strong>Guide gratuit :</strong> les 7 fuites qui vident ta bankroll, en PDF de 12 pages.</p>' +
+      box.innerHTML = '<p><strong>Guide offert :</strong> les 7 fuites qui vident ta bankroll, en PDF de 12 pages.</p>' +
         '<a class="btn" href="/guide-7-fuites/" data-zone="milieu-article">Recevoir le guide</a>';
       h2[2].parentNode.insertBefore(box, h2[2]);
     }

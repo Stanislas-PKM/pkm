@@ -113,7 +113,7 @@
       '<h3>Reçois ton classement complet des 7 fuites</h3>' +
       '<p class="muted-s">' + (guideFits()
         ? 'Tes fuites classées par priorité, et le guide PDF de 12 pages pour les corriger une par une.'
-        : 'Tes fuites classées par priorité, le guide PDF de 12 pages, et un audit gratuit pour adapter le plan à ton format.') + '</p>' +
+        : 'Tes fuites classées par priorité, le guide PDF de 12 pages, et un audit offert pour adapter le plan à ton format.') + '</p>' +
       '<form id="quiz-form" novalidate>' +
       '<label>Prénom<input type="text" name="first_name" autocomplete="given-name" required></label>' +
       '<label>E-mail<input type="email" name="email" autocomplete="email" required></label>' +
@@ -145,9 +145,9 @@
   function showDone(url) {
     var audit = '<h3>Et si on regardait ton jeu ensemble ?</h3>' +
       '<p>' + (guideFits()
-        ? 'Réserve un audit gratuit avec moi : on part de ce classement pour trouver tes 2 ou 3 fuites prioritaires et ce que je changerais en premier.'
-        : 'Le guide est écrit pour le cash game live. Pour ton format, le plus utile est l\'audit gratuit : on part de ce classement et on l\'adapte à ton jeu.') + '</p>' +
-      '<p><a class="btn" href="' + BOOK + '" target="_blank" rel="noopener">Réserver mon appel gratuit</a></p>';
+        ? 'Réserve un audit offert avec moi : on part de ce classement pour trouver tes 2 ou 3 fuites prioritaires et ce que je changerais en premier.'
+        : 'Le guide est écrit pour le cash game live. Pour ton format, le plus utile est l\'audit offert : on part de ce classement et on l\'adapte à ton jeu.') + '</p>' +
+      '<p><a class="btn" href="' + BOOK + '" target="_blank" rel="noopener">Réserver mon appel offert</a></p>';
     var guide = '<h3>Ton guide est prêt</h3><p class="muted-s">Les 7 fuites en détail, une checklist de session à imprimer. Lien valable 24 heures.</p>' +
       '<p><a class="btn' + (guideFits() ? '' : ' btn-ghost') + '" id="quiz-dl" href="' + esc(url || '/guide-7-fuites/') + '"' + (url ? ' download' : '') + '>Télécharger le guide PDF</a></p>';
     box.innerHTML = '<p class="eyebrow">Ton classement complet</p><h2 class="quiz-q" tabindex="-1">' + (st.top < 0 ? 'Les 7 fuites passées en revue' : 'Tes 7 fuites, par ordre de priorité') + '</h2>' +

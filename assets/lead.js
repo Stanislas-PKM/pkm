@@ -36,7 +36,7 @@
         if (j.url) document.getElementById('dl-btn').click();
       })
       .catch(function () {
-        btn.disabled = false; btn.textContent = 'Télécharger le guide gratuit';
+        btn.disabled = false; btn.textContent = 'Télécharger le guide offert';
         fail('Un problème est survenu. Réessaie dans un instant.');
       });
   });

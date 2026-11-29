@@ -5,7 +5,7 @@
   function ga(name, p) { if (window.gtag) gtag('event', name, p || {}); }
   var bar = document.querySelector('.sticky-cta'), link = bar && bar.querySelector('a');
   if (link && getComputedStyle(bar).display !== 'none') {
-    link.textContent = 'Diagnostic gratuit : trouve ta fuite n°1';
+    link.textContent = 'Diagnostic offert : trouve ta fuite n°1';
     link.href = '/diagnostic/';
     link.setAttribute('data-zone', 'invitation-barre');
     ga('quiz_invite_vue', { format: 'barre' });
@@ -25,9 +25,9 @@
   document.head.appendChild(css);
   var box = document.createElement('aside');
   box.className = 'quiz-invite';
-  box.setAttribute('aria-label', 'Diagnostic gratuit');
+  box.setAttribute('aria-label', 'Diagnostic offert');
   box.innerHTML = '<button type="button" class="qi-x" aria-label="Fermer">×</button>' +
-    '<p class="qi-eyebrow">Diagnostic gratuit · 2 minutes</p>' +
+    '<p class="qi-eyebrow">Diagnostic offert · 2 minutes</p>' +
     '<p class="qi-title">Quelle fuite te coûte le plus cher ?</p>' +
     '<p class="qi-text">Dix questions, et ton résultat s\'affiche tout de suite, sans e-mail.</p>' +
     '<a class="qi-btn" href="/diagnostic/" data-zone="invitation-carte">Faire le diagnostic</a>';
