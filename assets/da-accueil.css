@@ -1,0 +1,165 @@
+/* DA aérographe : sections de l'accueil (la tour, de la rue au penthouse) */
+.da-accueil .nav{position:fixed;left:0;right:0;top:0;background:linear-gradient(180deg,rgba(0,0,0,.85),rgba(0,0,0,0));-webkit-backdrop-filter:none;backdrop-filter:none}
+.da-accueil .nav.da-scroll{background:rgba(0,0,0,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.da-accueil .nav::after{opacity:0;transition:opacity .3s}.da-accueil .nav.da-scroll::after{opacity:1}
+.da-h2{font-family:Federo,Georgia,serif;text-transform:uppercase;letter-spacing:.05em;line-height:1.06;color:var(--creme);font-size:clamp(1.9rem,3.8vw,3.4rem);margin:0}
+.da-h2 em{font-style:normal;color:var(--or)}
+.da-h3{font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:1.1rem;letter-spacing:.14em;text-transform:uppercase;line-height:1.3;color:var(--creme);margin:.7rem 0}
+.da-c{text-align:center}
+
+/* HERO : la main gantée, le texte dans le noir */
+.da-hero{position:relative;min-height:min(900px,100vh);display:flex;align-items:center;overflow:hidden;padding:120px 0 40px}
+.da-hero-img{position:absolute;top:0;right:0;width:64%;height:100%;object-fit:cover;object-position:right center;
+ -webkit-mask:linear-gradient(90deg,transparent,#000 30%);mask:linear-gradient(90deg,transparent,#000 30%)}
+.da-hero::before{content:"";position:absolute;left:0;right:0;top:0;height:200px;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.85),transparent)}
+.da-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:240px;z-index:1;background:linear-gradient(180deg,transparent,#000)}
+.da-hero .wrap{position:relative;z-index:3}
+.da-hero-txt{max-width:600px}
+.da-hero h1{font-size:clamp(2rem,3.5vw,3.15rem);line-height:1.1em;margin-bottom:1.4rem;
+ background:linear-gradient(180deg,#FFFFFF 12%,#EFE6D2 44%,#6E7A72 54%,#C9C0AC 55%,#EFE6D2 88%) 0 0/100% 1.1em repeat-y;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 rgba(0,0,0,.6))}
+.da-hero .lead{font-size:1.12rem;line-height:1.7;max-width:520px;color:#B4BBB1}
+.da-hero .hero-cta{display:flex;flex-wrap:wrap;gap:1rem 1.2rem;margin-top:2rem}
+.da-hero .da-credit{bottom:18px}
+
+/* ligne de preuves sous le hero */
+.da-ligne{padding-top:0!important;padding-bottom:2rem}
+.da-ligne .proof-row{display:grid;grid-template-columns:repeat(5,1fr);gap:1.4rem;margin-top:0}
+.da-ligne .proof-row li{max-width:none;min-width:0}
+.da-ligne .proof-note{margin-top:1rem;font-size:.8rem}
+
+/* LE COUP DU SOIR : vraie table sous la lampe, cartes codées posées sur le feutre */
+.da-spot{padding:130px 0 120px;overflow:hidden}
+.da-salon{position:relative;width:100%;max-width:1640px;margin:10px auto 0;aspect-ratio:1672/941}
+.da-salon>img{width:100%;height:100%;object-fit:cover;-webkit-mask:radial-gradient(ellipse 62% 70% at 50% 50%,#000 70%,transparent 100%);mask:radial-gradient(ellipse 62% 70% at 50% 50%,#000 70%,transparent 100%)}
+.da-sur{position:absolute;left:50%;top:63%;transform:translate(-50%,-50%) perspective(1100px) rotateX(46deg);display:flex;flex-direction:column;align-items:center;gap:26px}
+.da-sur .pc{--s:.92;box-shadow:0 10px 14px rgba(0,0,0,.55)}
+.da-sur .da-moi .pc{--s:.74}
+.da-row{display:flex;gap:12px;align-items:flex-end}
+.da-moi{display:flex;gap:8px;margin-left:40px}
+.da-chiffres{font-family:"Josefin Sans",sans-serif;font-weight:600;letter-spacing:.3em;text-transform:uppercase;font-size:15px;color:rgba(239,230,210,.8);white-space:nowrap}
+.da-chiffres b{font-weight:700;font-size:30px;letter-spacing:.06em;color:var(--creme);margin:0 30px 0 12px;vertical-align:-4px}
+.da-chiffres b.o{color:var(--or)}
+.da-choix{display:flex;justify-content:center;gap:60px;margin-top:10px}
+.da-choix button{font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:14px;letter-spacing:.34em;text-transform:uppercase;border:0;color:var(--creme);cursor:pointer;padding:0 0 10px;
+ background:linear-gradient(var(--creme),var(--creme)) 50% 100%/30px 1px no-repeat}
+.da-choix button.f{color:var(--or);background-image:linear-gradient(var(--or),var(--or))}
+.da-choix button:hover{background-size:100% 1px}
+.da-verdict{display:none;margin:60px auto 0;max-width:640px}
+.da-verdict.on{display:block;animation:daIn .5s ease}
+@keyframes daIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.da-gros{font-family:Federo,serif;text-transform:uppercase;letter-spacing:.06em;font-size:110px;line-height:1;
+ background:linear-gradient(180deg,#FF5A6E 0%,#E0243F 46%,var(--cerise-2) 50%,var(--cerise) 52%,#E0243F 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.da-verdict p{font-size:17px;line-height:1.7;color:var(--doux);margin-top:18px}
+.da-duo{display:flex;justify-content:center;gap:80px;margin-top:34px}
+.da-duo b{display:block;font-family:"Josefin Sans",sans-serif;font-weight:300;font-size:64px;line-height:1;color:var(--creme)}
+.da-duo b.o{color:var(--or)}
+.da-duo span{font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--doux)}
+
+/* L'ÉQUATION : 4 tours dessinées, la première allumée */
+.da-code{padding:120px 0 0;overflow:hidden}
+.da-code-t{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:10px;gap:80px}
+.da-code-t .lead{max-width:440px;margin:0}
+.da-ville{position:relative;width:100%;aspect-ratio:1672/941}
+.da-ville>img{width:100%;height:100%;object-fit:cover;-webkit-mask:linear-gradient(180deg,transparent,#000 12%,#000 90%,transparent);mask:linear-gradient(180deg,transparent,#000 12%,#000 90%,transparent)}
+.da-face{position:absolute;bottom:8%;display:flex;flex-direction:column;justify-content:flex-end;z-index:2}
+.da-face p{margin:0}
+.f1{left:12%;width:19.5%}
+.f2{left:39.6%;width:12.2%;align-items:center;text-align:center}
+.f3{left:60.4%;width:11.4%;align-items:center;text-align:center}
+.f4{left:81%;width:12.5%;align-items:center;text-align:center}
+.da-face .n{font-family:"Josefin Sans",sans-serif;font-weight:300;font-size:80px;line-height:1;color:rgba(46,138,98,.45)}
+.f1 .n{color:var(--or-3);font-size:72px}
+.da-face>p:not(.da-h3){font-size:14.5px;line-height:1.6;color:rgba(239,230,210,.85)}
+.da-face .m{font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:rgba(232,177,74,.7);margin-top:10px;line-height:1.6}
+.da-ech{display:flex;gap:12px;margin-top:20px}
+.da-ech>div{font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:10px;letter-spacing:.2em;color:rgba(239,230,210,.5);text-align:center}
+.da-ech>div.on{color:var(--or-3)}
+.da-ech .pcs{gap:3px;margin-bottom:7px}
+
+/* L'ESCALIER */
+.da-rangs{position:relative;display:grid;grid-template-columns:48% 1fr;min-height:980px}
+.da-rangs>img{width:100%;height:100%;object-fit:cover}
+.da-rangs::before{content:"";position:absolute;left:0;top:0;bottom:0;width:48%;z-index:1;pointer-events:none;background:linear-gradient(180deg,#000,transparent 14%,transparent 84%,#000),linear-gradient(90deg,transparent 68%,#000)}
+.da-rangs-txt{position:relative;z-index:2;padding:130px 64px 110px 70px;align-self:center}
+.da-rangs-txt .lead{margin-top:1.6rem;max-width:520px}
+.da-paliers{margin-top:48px;display:flex;flex-direction:column-reverse;max-width:520px}
+.pal{display:grid;grid-template-columns:46px 1fr auto;align-items:center;padding:12px 0}
+.pal i{width:calc(6px + var(--k)*1.6px);height:calc(6px + var(--k)*1.6px);background:var(--or);transform:rotate(45deg);opacity:calc(.25 + var(--k)*.09);box-shadow:0 0 calc(var(--k)*3px) var(--or)}
+.pal b{font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:15px;letter-spacing:.3em;text-transform:uppercase;color:rgba(239,230,210,calc(.4 + var(--k)*.07))}
+.pal span{font-size:13px;color:var(--doux)}
+.pal.ici b{color:var(--or)}.pal.ici span{color:var(--creme)}
+
+/* témoignages vidéo */
+.da-temo{background:radial-gradient(ellipse 70% 60% at 50% 60%,rgba(15,58,42,.42),transparent 70%)}
+
+/* LE SALON PRIVÉ : l'offre posée à côté de la table */
+.da-offre{position:relative;min-height:860px;display:flex;align-items:center;overflow:hidden;padding:80px 0}
+.da-offre>img{position:absolute;left:0;top:0;height:100%;width:62%;object-fit:cover;object-position:left center;
+ -webkit-mask:linear-gradient(90deg,#000 55%,transparent);mask:linear-gradient(90deg,#000 55%,transparent)}
+.da-offre::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,#000,transparent 16%,transparent 84%,#000)}
+.da-offre .wrap{position:relative;z-index:2}
+.da-bloc{margin-left:auto;max-width:560px;background:radial-gradient(ellipse at 60% 50%,rgba(0,0,0,.85),rgba(0,0,0,.5) 70%,transparent);padding:1rem 0}
+.da-bloc .feature-list{margin:2rem 0}
+
+/* LE BUREAU DU PATRON */
+.da-patron{padding:110px 0 140px}
+.da-patron-g{display:grid;grid-template-columns:minmax(0,560px) 1fr;gap:80px;align-items:center}
+.da-niche{display:grid;grid-template-columns:28px 1fr 28px;align-items:stretch}
+.da-niche .split-media img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% center}
+.da-cit{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:1.75rem;line-height:1.35;color:var(--or);margin:0 0 1.4rem}
+.da-route{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin:2rem 0 0;font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--doux)}
+.da-route i{width:5px;height:5px;background:var(--or);transform:rotate(45deg);opacity:.6}
+.da-route span:last-child{color:var(--or)}
+
+/* APPEL FINAL : le penthouse */
+.da-final{position:relative;min-height:800px;display:flex;align-items:center;overflow:hidden}
+.da-final>img{position:absolute;top:0;left:-170px;width:calc(100% + 170px);height:100%;object-fit:cover;object-position:left center;
+ -webkit-mask:linear-gradient(180deg,transparent,#000 14%);mask:linear-gradient(180deg,transparent,#000 14%)}
+.da-final .wrap{position:relative;z-index:2}
+.da-final-txt{margin-left:auto;max-width:480px}
+.da-final-txt .lead{margin:1.5rem 0 2rem!important}
+
+@media (max-width:960px){
+ .da-ligne .proof-row{grid-template-columns:repeat(3,1fr)}
+ .da-patron-g{grid-template-columns:1fr;gap:50px}
+}
+@media (max-width:760px){
+ .da-hero{display:block;min-height:0;padding:0 0 30px}
+ .da-hero-img{position:relative;width:100%;height:auto;aspect-ratio:4/3.2;object-position:72% center;-webkit-mask:linear-gradient(180deg,#000 60%,transparent);mask:linear-gradient(180deg,#000 60%,transparent)}
+ .da-hero::after{display:none}.da-hero::before{height:110px}
+ .da-hero-txt{margin-top:-40px;max-width:none}
+ .da-hero h1{font-size:1.85rem}
+ .da-hero .hero-cta .btn{width:100%}
+ .da-ligne .proof-row{grid-template-columns:1fr 1fr}
+ .da-spot{padding:80px 0 70px}
+ .da-salon{width:150%;margin-left:-25%}
+ .da-sur{gap:12px;top:64%}
+ .da-sur .pc{--s:.42!important}.da-sur .da-moi .pc{--s:.36!important}
+ .da-moi{margin-left:14px}.da-row{gap:5px}
+ .da-chiffres{font-size:8px}.da-chiffres b{font-size:14px;margin:0 12px 0 6px}
+ .da-choix{gap:40px}
+ .da-gros{font-size:72px}.da-duo{gap:40px}.da-duo b{font-size:46px}
+ .da-code{padding:80px 0 0}
+ .da-code-t{display:block}.da-code-t .lead{margin-top:20px}
+ .da-ville{aspect-ratio:auto;display:flex;flex-direction:column}
+ .da-ville>img{aspect-ratio:1672/941;height:auto;width:150%;max-width:none;margin-left:-4%;object-position:left center}
+ .da-face{position:relative;left:auto!important;bottom:auto;width:auto!important;padding:24px 22px 0;align-items:flex-start!important;text-align:left!important}
+ .da-face.f1{margin-top:-10px}
+ .da-face.f2,.da-face.f3,.da-face.f4{flex-direction:row;justify-content:flex-start;align-items:baseline!important;gap:18px;padding-top:14px;border-top:1px solid rgba(232,177,74,.15);margin:14px 22px 0;padding-left:0}
+ .da-face .n{font-size:44px}.f1 .n{font-size:56px}
+ .da-rangs{display:block;min-height:0}
+ .da-rangs>img{height:520px}
+ .da-rangs::before{width:100%;height:520px;bottom:auto;background:linear-gradient(180deg,#000,transparent 14%,transparent 62%,#000 100%)}
+ .da-rangs-txt{padding:0 22px 70px;margin-top:-10px}
+ .da-offre{display:block;min-height:0;padding:0 0 70px}
+ .da-offre>img{position:relative;width:100%;height:auto;aspect-ratio:16/10;-webkit-mask:linear-gradient(180deg,#000 60%,transparent);mask:linear-gradient(180deg,#000 60%,transparent)}
+ .da-offre::before{display:none}
+ .da-bloc{max-width:none;background:none}
+ .da-patron{padding:60px 0 80px}
+ .da-niche{grid-template-columns:16px 1fr 16px}
+ .da-cit{font-size:1.4rem}
+ .da-route{font-size:11px;gap:12px 16px}
+ .da-final{display:block;min-height:0;padding-bottom:70px}
+ .da-final>img{position:relative;left:0;width:100%;height:auto;aspect-ratio:4/3.4;object-position:28% center;-webkit-mask:linear-gradient(180deg,transparent,#000 14%,#000 70%,transparent);mask:linear-gradient(180deg,transparent,#000 14%,#000 70%,transparent)}
+ .da-final-txt{margin:-30px 0 0;max-width:none}
+}

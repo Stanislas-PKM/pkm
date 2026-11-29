@@ -23,11 +23,13 @@
 <meta property="og:image" content="assets/img/poker-table.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/federo-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css?v=4">
 <link rel="stylesheet" href="assets/ui.css?v=15">
+<link rel="stylesheet" href="/assets/da.css?v=1">
+<link rel="stylesheet" href="/assets/da-accueil.css?v=1">
 </head>
-<body>
+<body class="da-accueil">
 
 <header class="nav" id="nav">
   <div class="wrap nav-inner">
@@ -49,8 +51,10 @@
 <main>
 
   <!-- HERO -->
-  <section class="wrap hero-split">
-    <div>
+  <section class="da-hero">
+    <img class="da-hero-img" src="assets/img/da/d-hero-gant.webp" alt="Main gantée qui pose un jeton d'or près d'une paire d'as sur un tapis de poker vert" width="1672" height="941" fetchpriority="high">
+    <div class="wrap">
+      <div class="da-hero-txt">
       <h1>On aide les joueurs de poker à devenir rentables et à générer un revenu régulier aux tables</h1>
       <p class="lead">Découvrez comment générer jusqu'à 5000&nbsp;€ par mois grâce au poker, sans subir la variance.</p>
       <div class="hero-cta">
@@ -59,11 +63,12 @@
       </div>
       <p style="margin:1.2rem 0 0"><a class="link-quiet" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">ou découvre la chaîne YouTube</a></p>
     </div>
-    <img src="assets/img/hero-poker.webp" alt="Table de poker en pleine partie" width="1600" height="900" fetchpriority="high">
+    </div>
+    <span class="da-credit">Illustrations générées (ChatGPT), style dirigé</span>
   </section>
 
   <!-- PREUVES -->
-  <section class="wrap proof-strip">
+    <div class="wrap proof-strip da-ligne">
     <ul class="proof-row">
       <li><strong>150+</strong><span>élèves accompagnés en 2 ans</span></li>
       <li><strong>+20&nbsp;000&nbsp;€</strong><span>en 30 jours pour Adrien, élève</span></li>
@@ -72,10 +77,81 @@
       <li><strong>7 à 10&nbsp;000&nbsp;€</strong><span>par mois pour Guillaume, à Marrakech</span></li>
     </ul>
     <p class="proof-note">Résultats d'élèves, non garantis. Ils dépendent du travail et de la variance.</p>
+  </div>
+
+
+  <!-- LE COUP DU SOIR -->
+  <section class="da-spot da-c">
+    <div class="wrap">
+      <span class="da-lab">Le coup du soir</span>
+      <p class="da-h2">Tu <em>payes&nbsp;?</em></p>
+    </div>
+    <div class="da-salon">
+      <img src="assets/img/da/d-salon.webp" alt="" width="1672" height="941" loading="lazy">
+      <div class="da-sur">
+        <div class="da-row"><x-c c="Jd"></x-c><x-c c="Tc"></x-c><x-c c="7d"></x-c><x-c c="3s"></x-c><x-c c="2c"></x-c><span class="da-moi"><x-c c="Qs" s=".8"></x-c><x-c c="Qh" s=".8"></x-c></span></div>
+        <div class="da-chiffres">Pot<b>252&nbsp;€</b>Il mise<b class="o">400&nbsp;€</b></div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="da-choix"><button type="button" data-choix="paye">Je paye</button><button type="button" class="f" data-choix="fold">Je fold</button></div>
+      <div class="da-verdict" id="da-verdict" aria-live="polite">
+        <div class="da-gros">Fold.</div>
+        <div class="da-duo"><div><b>11&nbsp;%</b><span>tes Dames gagnent</span></div><div><b class="o">38&nbsp;%</b><span>il t'en faut</span></div></div>
+        <p>Sa mise de 400&nbsp;€ contient 65 combinaisons, tes Dames n'en battent que 7. Ce call perd presque 9 fois sur 10. C'est ce genre de décision qu'on corrige en audit.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- L'ÉQUATION 3D -->
+  <section class="da-code" id="methode">
+    <div class="wrap">
+      <div class="da-code-t">
+        <div><span class="da-lab">La méthode</span><p class="da-h2">L'Équation 3D.<br><em>4 questions, une décision.</em></p></div>
+        <p class="lead">La première tour, je te l'allume. Les trois autres restent dans le noir jusqu'à ce que tu entres.</p>
+      </div>
+    </div>
+    <div class="da-ville">
+      <img src="assets/img/da/d-tours.webp" alt="" width="1672" height="941" loading="lazy">
+      <div class="da-face f1">
+        <span class="n">1</span>
+        <p class="da-h3">La percussion de sa range</p>
+        <p>Est-ce que ce board touche fort les mains avec lesquelles il mise&nbsp;? Plus la percussion est forte, moins tes paires valent cher.</p>
+        <div class="da-ech">
+          <div class="on"><div class="pcs"><x-c c="Jd" s=".3"></x-c><x-c c="Tc" s=".3"></x-c><x-c c="7d" s=".3"></x-c></div>FORTE</div>
+          <div><div class="pcs"><x-c c="Ks" s=".3"></x-c><x-c c="8h" s=".3"></x-c><x-c c="4c" s=".3"></x-c></div>MOYENNE</div>
+          <div><div class="pcs"><x-c c="7s" s=".3"></x-c><x-c c="4h" s=".3"></x-c><x-c c="2c" s=".3"></x-c></div>FAIBLE</div>
+        </div>
+      </div>
+      <div class="da-face f2"><span class="n">2</span><span class="m">Réservé aux membres</span></div>
+      <div class="da-face f3"><span class="n">3</span><span class="m">Réservé aux membres</span></div>
+      <div class="da-face f4"><span class="n">4</span><span class="m">Réservé aux membres</span></div>
+      <span class="da-credit">Illustration générée (ChatGPT), style dirigé</span>
+    </div>
+  </section>
+
+  <!-- L'ESCALIER -->
+  <section class="da-rangs">
+    <img src="assets/img/da/d-escalier.webp" alt="" width="1024" height="1536" loading="lazy">
+    <div class="da-rangs-txt">
+      <span class="da-lab">L'escalier</span>
+      <p class="da-h2">8 paliers.<br><em>De Recrue à Légende.</em></p>
+      <p class="lead">Personne ne monte tout l'escalier en une soirée. On sait où tu en es, on sait quel est le prochain palier.</p>
+      <div class="da-paliers">
+        <div class="pal ici" style="--k:1"><i></i><b>Recrue</b><span>tu es ici</span></div>
+        <div class="pal" style="--k:2"><i></i><b>Joueur</b><span></span></div>
+        <div class="pal" style="--k:3"><i></i><b>Appliqué</b><span></span></div>
+        <div class="pal" style="--k:4"><i></i><b>Régulier</b><span></span></div>
+        <div class="pal" style="--k:5"><i></i><b>Stratège</b><span></span></div>
+        <div class="pal" style="--k:6"><i></i><b>Tireur</b><span></span></div>
+        <div class="pal" style="--k:7"><i></i><b>Maître</b><span></span></div>
+        <div class="pal" style="--k:8"><i></i><b>Légende</b><span>le dernier étage</span></div>
+      </div>
+    </div>
   </section>
 
   <!-- VIDEO PRINCIPALE -->
-  <section class="section wrap center">
+  <section class="section wrap center da-temo">
     <h2>Ils ont rejoint La Salle du Temps pour devenir rentables au poker</h2>
     <div class="tgrid">
       <figure class="tcard">
@@ -94,6 +170,7 @@
     <p class="proof-note">Résultats d'élèves, non garantis.</p>
   </section>
 
+
   <!-- GUIDE GRATUIT -->
   <section class="wrap" style="padding-bottom:var(--gap)">
     <div class="guide-band">
@@ -105,10 +182,12 @@
     </div>
   </section>
 
+
   <!-- ACCOMPAGNEMENT -->
-  <section class="section section-line">
-    <div class="wrap split">
-      <div>
+  <section class="da-offre">
+    <img src="assets/img/da/d-table.webp" alt="" width="1672" height="941" loading="lazy">
+    <div class="wrap">
+      <div class="da-bloc">
         <span class="badge">Devenir libre financièrement avec le poker</span>
         <h2>La solution n°1 pour les joueurs de poker</h2>
         <p class="lead">Avec La Salle du Temps, tu vas accéder à toutes les clés pour générer jusqu'à 5000&nbsp;€ tous les mois grâce au poker, sans dépendre de la chance et sans jouer des limites énormes.</p>
@@ -127,9 +206,6 @@
           </li>
         </ul>
         <a class="btn" href="la-salle-du-temps/">Découvrir La Salle du Temps</a>
-      </div>
-      <div class="split-media">
-        <img src="assets/img/poker-lounge.webp" alt="Joueurs autour d'une table de poker feutrée" width="1024" height="1024" loading="lazy">
       </div>
     </div>
   </section>
@@ -153,17 +229,19 @@
     </div>
   </section>
 
+
   <!-- QUI SUIS-JE -->
-  <section class="section section-line">
-    <div class="wrap split">
-      <div class="split-media">
-        <img src="assets/img/vincent-table.webp" alt="Vincent en tournoi de poker" width="1558" height="1009" loading="lazy">
-      </div>
+  <section class="da-patron">
+    <div class="wrap da-patron-g">
+      <div class="da-niche"><div class="da-cannelure"></div><div class="split-media"><img src="assets/img/vincent-table.webp" alt="Vincent en tournoi de poker" width="1558" height="1009" loading="lazy"></div><div class="da-cannelure"></div></div>
       <div>
+        <span class="da-lab">Le patron</span>
         <h2>Qui suis-je&nbsp;?</h2>
+        <p class="da-cit">« Chaque gros pot, je le joue avec les mêmes 4&nbsp;questions. »</p>
         <p>Moi c'est Vincent, je vis pleinement du poker depuis plusieurs années. J'ai commencé à grinder en 2019. Entre-temps, je suis passé par les tables de Montréal, Vegas et Malte, et je vis aujourd'hui à Budapest. L'année dernière, j'ai généré plus de 100&nbsp;000&nbsp;€ de profit aux tables.</p>
         <p>Aujourd'hui, j'accompagne les joueurs à passer de perdant ou break-even à libre financièrement grâce au poker, en les aidant à générer entre 1500 et 5000&nbsp;€ tous les mois (suivant le temps passé aux tables).</p>
         <p style="margin-top:2rem"><a class="btn btn-outline" href="mon-parcours/">Découvrir mon parcours</a></p>
+        <div class="da-route"><span>Montréal</span><i></i><span>Vegas</span><i></i><span>Malte</span><i></i><span>Budapest</span></div>
       </div>
     </div>
   </section>
@@ -187,6 +265,7 @@
       </div>
     </div>
   </section>
+
 
   <!-- FAQ -->
   <section class="section section-line wrap center">
@@ -238,18 +317,20 @@
     </div>
   </section>
 
+
   <!-- OPT-IN -->
-  <section class="section section-line" id="formation-offerte">
+  <section class="da-final" id="formation-offerte">
+    <img src="assets/img/da/d-penthouse.webp" alt="" width="1671" height="941" loading="lazy">
     <div class="wrap">
-      <div class="optin">
+      <div class="da-final-txt">
         <span class="badge">YouTube</span>
         <h2>Progresse gratuitement sur YouTube</h2>
         <p class="lead" style="margin:1.5rem auto 2rem; max-width:40em">Stratégie, mindset, bankroll&nbsp;: retrouve toutes mes vidéos pour progresser vers la rentabilité.</p>
         <p><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></p>
       </div>
     </div>
+    <span class="da-credit" style="left:20px;right:auto">Illustration générée (ChatGPT), style dirigé</span>
   </section>
-
 </main>
 
 <footer class="footer">
@@ -322,5 +403,6 @@
 
 <div class="sticky-cta"><a class="btn" href="/guide-7-fuites/">Télécharger le guide offert</a></div>
 <script src="assets/ui.js?v=4"></script>
+<script src="assets/da.js?v=1"></script>
 </body>
 </html>

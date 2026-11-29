@@ -52,9 +52,10 @@ GA_SNIPPET = """<!-- Google tag (gtag.js) -->
 </script>"""
 
 HEAD_COMMON = """<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/federo-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=4">
-<link rel="stylesheet" href="/assets/blog.css?v=4">"""
+<link rel="stylesheet" href="/assets/blog.css?v=4">
+<link rel="stylesheet" href="/assets/da.css?v=1">"""
 
 NAV = """<header class="nav" id="nav">
   <div class="wrap nav-inner">
@@ -366,7 +367,7 @@ def render_index(reg):
 <main>
   <section class="wrap">
     <div class="blog-head">
-      <img src="/assets/img/blog-banniere.webp" width="1400" height="800" alt="Table de poker : jetons et cartes sur le feutre vert">
+      <img src="/assets/img/da/blog-banniere-da.webp" width="1400" height="800" alt="Table de poker : jetons et cartes sur le feutre vert">
       <div class="blog-head-text">
         <h1>Le blog</h1>
         <p class="lead">Stratégie, mental, bankroll : tout pour progresser vers la rentabilité.</p>
