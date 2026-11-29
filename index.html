@@ -23,11 +23,11 @@
 <meta property="og:image" content="assets/img/poker-table.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/federo-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css?v=4">
 <link rel="stylesheet" href="assets/ui.css?v=15">
-<link rel="stylesheet" href="/assets/da.css?v=1">
-<link rel="stylesheet" href="/assets/da-accueil.css?v=1">
+<link rel="stylesheet" href="/assets/da.css?v=2">
+<link rel="stylesheet" href="/assets/da-accueil.css?v=2">
 </head>
 <body class="da-accueil">
 
@@ -52,7 +52,7 @@
 
   <!-- HERO -->
   <section class="da-hero">
-    <img class="da-hero-img" src="assets/img/da/d-hero-gant.webp" alt="Main gantée qui pose un jeton d'or près d'une paire d'as sur un tapis de poker vert" width="1672" height="941" fetchpriority="high">
+    <img class="da-hero-img" src="assets/img/da/d-hero-gant.webp" srcset="assets/img/da/d-hero-gant-900.webp 900w, assets/img/da/d-hero-gant.webp 1672w" sizes="(max-width:760px) 160vw, 100vw" alt="Main gantée qui pose un jeton d'or près d'une paire d'as sur un tapis de poker vert" width="1672" height="941" fetchpriority="high">
     <div class="wrap">
       <div class="da-hero-txt">
       <h1>On aide les joueurs de poker à devenir rentables et à générer un revenu régulier aux tables</h1>
@@ -80,29 +80,6 @@
   </div>
 
 
-  <!-- LE COUP DU SOIR -->
-  <section class="da-spot da-c">
-    <div class="wrap">
-      <span class="da-lab">Le coup du soir</span>
-      <p class="da-h2">Tu <em>payes&nbsp;?</em></p>
-    </div>
-    <div class="da-salon">
-      <img src="assets/img/da/d-salon.webp" alt="" width="1672" height="941" loading="lazy">
-      <div class="da-sur">
-        <div class="da-row"><x-c c="Jd"></x-c><x-c c="Tc"></x-c><x-c c="7d"></x-c><x-c c="3s"></x-c><x-c c="2c"></x-c><span class="da-moi"><x-c c="Qs" s=".8"></x-c><x-c c="Qh" s=".8"></x-c></span></div>
-        <div class="da-chiffres">Pot<b>252&nbsp;€</b>Il mise<b class="o">400&nbsp;€</b></div>
-      </div>
-    </div>
-    <div class="wrap">
-      <div class="da-choix"><button type="button" data-choix="paye">Je paye</button><button type="button" class="f" data-choix="fold">Je fold</button></div>
-      <div class="da-verdict" id="da-verdict" aria-live="polite">
-        <div class="da-gros">Fold.</div>
-        <div class="da-duo"><div><b>11&nbsp;%</b><span>tes Dames gagnent</span></div><div><b class="o">38&nbsp;%</b><span>il t'en faut</span></div></div>
-        <p>Sa mise de 400&nbsp;€ contient 65 combinaisons, tes Dames n'en battent que 7. Ce call perd presque 9 fois sur 10. C'est ce genre de décision qu'on corrige en audit.</p>
-      </div>
-    </div>
-  </section>
-
   <!-- L'ÉQUATION 3D -->
   <section class="da-code" id="methode">
     <div class="wrap">
@@ -112,7 +89,7 @@
       </div>
     </div>
     <div class="da-ville">
-      <img src="assets/img/da/d-tours.webp" alt="" width="1672" height="941" loading="lazy">
+      <img src="assets/img/da/d-tours.webp" srcset="assets/img/da/d-tours-900.webp 900w, assets/img/da/d-tours.webp 1672w" sizes="(max-width:760px) 150vw, 1240px" alt="" width="1672" height="941" loading="lazy">
       <div class="da-face f1">
         <span class="n">1</span>
         <p class="da-h3">La percussion de sa range</p>
@@ -132,7 +109,7 @@
 
   <!-- L'ESCALIER -->
   <section class="da-rangs">
-    <img src="assets/img/da/d-escalier.webp" alt="" width="1024" height="1536" loading="lazy">
+    <img src="assets/img/da/d-escalier.webp" srcset="assets/img/da/d-escalier-700.webp 700w, assets/img/da/d-escalier.webp 1024w" sizes="(max-width:760px) 100vw, 44vw" alt="" width="1024" height="1536" loading="lazy">
     <div class="da-rangs-txt">
       <span class="da-lab">L'escalier</span>
       <p class="da-h2">8 paliers.<br><em>De Recrue à Légende.</em></p>
@@ -185,7 +162,7 @@
 
   <!-- ACCOMPAGNEMENT -->
   <section class="da-offre">
-    <img src="assets/img/da/d-table.webp" alt="" width="1672" height="941" loading="lazy">
+    <img src="assets/img/da/d-table.webp" srcset="assets/img/da/d-table-900.webp 900w, assets/img/da/d-table.webp 1672w" sizes="(max-width:760px) 100vw, 80vw" alt="" width="1672" height="941" loading="lazy">
     <div class="wrap">
       <div class="da-bloc">
         <span class="badge">Devenir libre financièrement avec le poker</span>
@@ -249,7 +226,7 @@
   <!-- PILIERS -->
   <section class="section section-line wrap center">
     <h2>La solution n°1 pour les joueurs<br>de poker</h2>
-    <p style="margin-top:2rem"><a class="btn" href="la-salle-du-temps/">Découvrir La Salle du Temps</a></p>
+    <p style="margin-top:2rem"><a class="btn btn-outline" href="la-salle-du-temps/">Découvrir La Salle du Temps</a></p>
     <div class="cards-3">
       <div class="card">
         <svg class="icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.5a3 3 0 0 0-3 3c-1.8 0-3.2 1.3-3.2 3.1 0 .6.2 1.2.5 1.7a3.2 3.2 0 0 0 1 5.6 3 3 0 0 0 4.7 2V4.5Z"/><path d="M12 4.5a3 3 0 0 1 3 3c1.8 0 3.2 1.3 3.2 3.1 0 .6-.2 1.2-.5 1.7a3.2 3.2 0 0 1-1 5.6 3 3 0 0 1-4.7 2V4.5Z"/></svg>
@@ -320,13 +297,13 @@
 
   <!-- OPT-IN -->
   <section class="da-final" id="formation-offerte">
-    <img src="assets/img/da/d-penthouse.webp" alt="" width="1671" height="941" loading="lazy">
+    <img src="assets/img/da/d-penthouse.webp" srcset="assets/img/da/d-penthouse-900.webp 900w, assets/img/da/d-penthouse.webp 1671w" sizes="100vw" alt="" width="1671" height="941" loading="lazy">
     <div class="wrap">
       <div class="da-final-txt">
         <span class="badge">YouTube</span>
         <h2>Progresse gratuitement sur YouTube</h2>
         <p class="lead" style="margin:1.5rem auto 2rem; max-width:40em">Stratégie, mindset, bankroll&nbsp;: retrouve toutes mes vidéos pour progresser vers la rentabilité.</p>
-        <p><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></p>
+        <p><a class="btn btn-outline" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></p>
       </div>
     </div>
     <span class="da-credit" style="left:20px;right:auto">Illustration générée (ChatGPT), style dirigé</span>
@@ -402,7 +379,7 @@
 </script>
 
 <div class="sticky-cta"><a class="btn" href="/guide-7-fuites/">Télécharger le guide offert</a></div>
-<script src="assets/ui.js?v=4"></script>
-<script src="assets/da.js?v=1"></script>
+<script src="assets/ui.js?v=5"></script>
+<script src="assets/da.js?v=2"></script>
 </body>
 </html>

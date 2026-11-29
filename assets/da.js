@@ -1,4 +1,4 @@
-/* DA aérographe : cartes à jouer codées (<x-c c="Qs" s=".8">) et coup du soir de l'accueil. */
+/* DA aérographe : cartes à jouer codées (<x-c c="Qs" s=".8">). */
 (function () {
   var SU = { s: '♠', h: '♥', d: '♦', c: '♣' };
   document.querySelectorAll('x-c').forEach(function (el) {
@@ -10,13 +10,6 @@
     n.setAttribute('aria-label', rk + ' ' + { s: 'pique', h: 'cœur', d: 'carreau', c: 'trèfle' }[su]);
     n.innerHTML = '<span class="rk">' + rk + '</span><span class="su">' + SU[su] + '</span>';
     el.replaceWith(n);
-  });
-  var v = document.getElementById('da-verdict');
-  document.querySelectorAll('.da-choix button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      if (v) v.classList.add('on');
-      if (window.gtag) gtag('event', 'spot_reponse', { choix: b.getAttribute('data-choix') });
-    });
   });
 })();
 (function () {

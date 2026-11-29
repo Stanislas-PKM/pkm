@@ -71,3 +71,17 @@ document.addEventListener('click', function (e) {
   addEventListener('scroll', onScroll, { passive: true });
   setTimeout(go, 45000);
 })();
+/* FAQ : une seule réponse ouverte à la fois (moins de défilement), et la question reste visible */
+(function () {
+  document.querySelectorAll('.faq').forEach(function (faq) {
+    var items = faq.querySelectorAll('details');
+    items.forEach(function (d) {
+      d.addEventListener('toggle', function () {
+        if (!d.open) return;
+        items.forEach(function (o) { if (o !== d) o.open = false; });
+        var r = d.getBoundingClientRect();
+        if (r.top < 70) d.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      });
+    });
+  });
+})();

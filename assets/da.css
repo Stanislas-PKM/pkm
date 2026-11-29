@@ -2,13 +2,9 @@
    Vincent Coach Poker · DA « Aérographe déco vert », style DESSIN
    Couche chargée APRÈS les autres feuilles sur toutes les pages : elle repeint le site
    sans toucher aux textes. Noir + vert feutre + or de lampe + cerise.
-   Titres Federo, étiquettes et boutons Josefin Sans, texte Inter, citation Bodoni Moda italique.
+   Titres Fraunces (casse normale), tout le reste en Inter ; pas de capitales espacées (retouche 2 du 29/11).
    ========================================================================== */
-@font-face{font-family:Federo;font-display:swap;src:url(/assets/fonts/federo-400.woff2) format("woff2")}
-@font-face{font-family:"Josefin Sans";font-weight:300;font-display:swap;src:url(/assets/fonts/josefin-sans-300.woff2) format("woff2")}
-@font-face{font-family:"Josefin Sans";font-weight:600;font-display:swap;src:url(/assets/fonts/josefin-sans-600.woff2) format("woff2")}
-@font-face{font-family:"Josefin Sans";font-weight:700;font-display:swap;src:url(/assets/fonts/josefin-sans-700.woff2) format("woff2")}
-@font-face{font-family:"Bodoni Moda";font-style:italic;font-weight:500;font-display:swap;src:url(/assets/fonts/bodoni-moda-500i.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-weight:400 700;font-display:swap;src:url(/assets/fonts/fraunces-var.woff2) format("woff2")}
 
 :root{
  --noir:#000;--vert:#0F3A2A;--vert-2:#1B5E43;--vert-3:#2E8A62;--vert-nuit:#04140D;
@@ -20,7 +16,7 @@
  /* jetons du site d'origine, repeints */
  --bg:#000;--bg-soft:#04140D;--card:#05110C;--ivory:#EFE6D2;--body:#B4BBB1;--muted:#8E9A92;
  --gold:#E8B14A;--gold-lit:#FFE2A2;--gold-dim:rgba(232,177,74,.38);--on-gold:#1A0E02;--line:rgba(232,177,74,.16);
- --serif:Federo,Georgia,serif;
+ --serif:Fraunces,Georgia,serif;
 }
 
 html,body{background:#000}
@@ -31,35 +27,35 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9990;o
 ::selection{background:var(--or);color:#1A0E02}
 
 /* ---------- typographie ---------- */
-h1,h2{font-family:Federo,Georgia,serif;font-weight:400;text-transform:uppercase;letter-spacing:.05em;line-height:1.08;color:var(--creme)}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:400;text-transform:none;letter-spacing:-.01em;line-height:1.08;color:var(--creme)}
 h1{font-size:clamp(2.1rem,4.4vw,3.7rem)}
 h2{font-size:clamp(1.75rem,3.3vw,2.9rem)}
-h3{font-family:"Josefin Sans",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.14em;line-height:1.35;font-size:1.06rem;color:var(--creme)}
+h3{font-family:Inter,sans-serif;font-weight:600;text-transform:none;letter-spacing:0;line-height:1.35;font-size:1.06rem;color:var(--creme)}
 h1 em,h2 em,.accent{font-style:normal;color:var(--or)}
 .lead{color:var(--doux)}
 strong{color:var(--creme)}
 a{color:var(--creme)}
 /* étiquette à double filet doré (ancien badge) */
 .badge,.da-lab{display:inline-flex;align-items:center;gap:16px;background:none;border:0;border-radius:0;padding:0;margin-bottom:1.4rem;
- font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:.8rem;letter-spacing:.38em;text-transform:uppercase;color:var(--or)}
+ font-family:Inter,sans-serif;font-weight:600;font-size:.8rem;letter-spacing:0;text-transform:none;color:var(--or)}
 .badge::before,.da-lab::before{content:"";flex:none;width:40px;height:5px;border-top:1px solid var(--or);border-bottom:1px solid var(--or);opacity:.7}
 .center .badge::after,.da-c .da-lab::after{content:"";flex:none;width:40px;height:5px;border-top:1px solid var(--or);border-bottom:1px solid var(--or);opacity:.7}
 
 /* ---------- boutons ---------- */
 .btn,.nav .btn{position:relative;display:inline-block;border:0;border-radius:0;cursor:pointer;text-decoration:none;text-align:center;
- font-family:"Josefin Sans",sans-serif;font-weight:700;font-size:.86rem;letter-spacing:.24em;text-transform:uppercase;line-height:1.3;
+ font-family:Inter,sans-serif;font-weight:600;font-size:.86rem;letter-spacing:0;text-transform:none;line-height:1.3;
  color:#1A0E02;padding:1.15rem 2.1rem 1rem;background:var(--or-btn);box-shadow:0 18px 40px -14px rgba(232,177,74,.5);transition:filter .2s,transform .2s}
 .btn:hover{filter:brightness(1.08);transform:translateY(-1px);background:var(--or-btn);color:#1A0E02}
 .btn-outline,.btn.btn-outline{background:transparent;color:var(--or);box-shadow:inset 0 0 0 1px rgba(232,177,74,.7)}
 .btn-outline:hover,.btn.btn-outline:hover{background:rgba(232,177,74,.08);color:var(--or-3)}
-.link-quiet{font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:.78rem;letter-spacing:.26em;text-transform:uppercase;color:var(--creme);text-decoration:none;
+.link-quiet{font-family:Inter,sans-serif;font-weight:600;font-size:.78rem;letter-spacing:0;text-transform:none;color:var(--creme);text-decoration:none;
  padding-bottom:8px;background:linear-gradient(var(--or),var(--or)) 0 100%/36px 2px no-repeat}
 
 /* ---------- en-tête ---------- */
 .nav{background:rgba(0,0,0,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:0;box-shadow:none}
 .nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;border-top:1px solid rgba(232,177,74,.22);border-bottom:1px solid rgba(232,177,74,.12);pointer-events:none}
-.brand{font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:.95rem;letter-spacing:.42em;text-transform:uppercase;color:var(--creme)}
-.nav-menu a:not(.btn){font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(239,230,210,.8)}
+.brand{font-family:Inter,sans-serif;font-weight:600;font-size:.95rem;letter-spacing:0;text-transform:none;color:var(--creme)}
+.nav-menu a:not(.btn){font-family:Inter,sans-serif;font-weight:600;font-size:.72rem;letter-spacing:0;text-transform:none;color:rgba(239,230,210,.8)}
 .nav-menu a[aria-current="page"]:not(.btn){color:var(--creme);background:linear-gradient(var(--or),var(--or)) 0 100%/100% 1px no-repeat;padding-bottom:4px}
 .nav .btn{font-size:.72rem;padding:.8rem 1.2rem .7rem;box-shadow:none}
 .nav-toggle span{background:var(--or)}
@@ -80,15 +76,15 @@ img{border-radius:0}
  background:linear-gradient(180deg,rgba(15,58,42,.35),rgba(4,20,13,.6))}
 .cards-3 .card{border-top:var(--filet);min-height:13rem}
 .cards-3 .card::after{display:none}
-.cards-3 .card::before{font-family:"Josefin Sans",sans-serif;font-weight:300;color:var(--or-3);opacity:.85}
+.cards-3 .card::before{font-family:Inter,sans-serif;font-weight:500;color:var(--or-3);opacity:.85}
 .cards-3 .card svg,.card svg,.goal svg{border-radius:0;border:0;background:none;padding:0;width:34px;height:34px;color:var(--or);transform:none}
-.cards-3 .card p,.card p{font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:1.02rem;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;color:var(--creme)}
+.cards-3 .card p,.card p{font-family:Inter,sans-serif;font-weight:600;font-size:1.02rem;letter-spacing:0;text-transform:none;line-height:1.5;color:var(--creme)}
 .card:hover{transform:none;border-color:transparent}
 .feature-list li{background:none;border:0;border-bottom:1px solid rgba(232,177,74,.16);border-radius:0;padding-left:0}
 .feature-list svg,.icon-gold{color:var(--or)}
-.stat-value,.num-cell h3 .accent{font-family:"Josefin Sans",sans-serif;font-weight:300;color:var(--or-3)}
-.stat-label,.num-label,.step-label,.member-role{font-family:"Josefin Sans",sans-serif;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--or)}
-.chip{border-radius:0;border:1px solid rgba(232,177,74,.4);background:transparent;font-family:"Josefin Sans",sans-serif;font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+.stat-value,.num-cell h3 .accent{font-family:Inter,sans-serif;font-weight:500;color:var(--or-3)}
+.stat-label,.num-label,.step-label,.member-role{font-family:Inter,sans-serif;font-weight:600;letter-spacing:0;text-transform:none;color:var(--or)}
+.chip{border-radius:0;border:1px solid rgba(232,177,74,.4);background:transparent;font-family:Inter,sans-serif;font-weight:600;letter-spacing:0;text-transform:none;font-size:.78rem}
 .chip::before{border-radius:0;transform:rotate(45deg);background:var(--or)}
 .stats{border-color:var(--line)}
 .stat + .stat{border-color:var(--line)}
@@ -96,7 +92,7 @@ img{border-radius:0}
 /* chiffres de preuve */
 .proof-row{border-top:0;position:relative;padding-top:1.6rem}
 .proof-row::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;border-top:1px solid rgba(232,177,74,.35);border-bottom:1px solid rgba(232,177,74,.35)}
-.proof-row strong{font-family:"Josefin Sans",sans-serif;font-weight:600;letter-spacing:.12em;color:var(--creme);font-size:clamp(1.15rem,2vw,1.45rem)}
+.proof-row strong{font-family:Inter,sans-serif;font-weight:600;letter-spacing:0;color:var(--creme);font-size:clamp(1.15rem,2vw,1.45rem)}
 .proof-row span{font-size:.84rem;color:var(--doux);letter-spacing:.02em}
 .proof-note{color:var(--sourd)}
 
@@ -107,10 +103,10 @@ img{border-radius:0}
 .tcard .video{clip-path:var(--cadre)}
 .tcard{filter:drop-shadow(1px 0 0 rgba(232,177,74,.6)) drop-shadow(-1px 0 0 rgba(232,177,74,.6)) drop-shadow(0 1px 0 rgba(232,177,74,.6)) drop-shadow(0 -1px 0 rgba(232,177,74,.6))}
 .tcard figcaption{background:#000}
-.tcard strong{font-family:"Josefin Sans",sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:1.05rem;color:var(--or)}
+.tcard strong{font-family:Inter,sans-serif;font-weight:600;letter-spacing:0;text-transform:none;font-size:1.05rem;color:var(--or)}
 .car-btn{border-radius:0;background:#000;border:1px solid rgba(232,177,74,.6);color:var(--or)}
 .car-btn:hover{background:var(--or);color:#1A0E02}
-.vert-name{font-family:"Josefin Sans",sans-serif;font-weight:600;letter-spacing:.24em;text-transform:uppercase;font-size:.78rem;color:var(--doux)}
+.vert-name{font-family:Inter,sans-serif;font-weight:600;letter-spacing:0;text-transform:none;font-size:.78rem;color:var(--doux)}
 .proof-grid .proof{border-radius:0;border:0;background:#000}
 .lightbox{background:rgba(0,0,0,.94)}
 
@@ -118,7 +114,7 @@ img{border-radius:0}
 .faq{border-top:var(--filet)}
 .faq details,.faq details:first-child{border:0;border-bottom:1px solid rgba(232,177,74,.18);border-radius:0;background:transparent;padding:1.4rem 0}
 .faq details[open]{background:transparent;border-color:rgba(232,177,74,.18)}
-.faq summary{font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:1rem;letter-spacing:.12em;text-transform:uppercase;line-height:1.45;color:var(--creme)}
+.faq summary{font-family:Inter,sans-serif;font-weight:600;font-size:1rem;letter-spacing:0;text-transform:none;line-height:1.45;color:var(--creme)}
 .faq summary::after{content:"";width:9px;height:9px;border:0;background:var(--or);transform:rotate(45deg);opacity:.7;margin-top:.4rem;flex:none}
 .faq details[open] summary::after{transform:rotate(45deg);opacity:1;box-shadow:0 0 10px var(--or)}
 .faq details p{color:var(--doux)}
@@ -141,8 +137,8 @@ input,select,textarea{border-radius:0}
 .parcours .page-top::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:100vw;height:100%;z-index:-1;
  background:linear-gradient(180deg,rgba(0,0,0,.5),#000 92%),url(/assets/img/da/d-rue.webp) center 30%/cover no-repeat;opacity:.9}
 .parcours .page-top img{border-radius:0!important}
-.parcours .chap h2::before{font-family:"Josefin Sans",sans-serif;font-weight:600;letter-spacing:.38em;color:var(--or)}
-.signature-name{font-family:"Bodoni Moda",serif;font-style:italic;color:var(--or)}
+.parcours .chap h2::before{font-family:Inter,sans-serif;font-weight:600;letter-spacing:0;color:var(--or)}
+.signature-name{font-family:Fraunces,Georgia,serif;font-style:normal;color:var(--or)}
 .lead-hero{background-image:url(/assets/img/da/d-fuites.webp)!important}
 .quiz-hero{position:relative}
 .quiz-hero::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:100vw;height:100%;z-index:-1;
@@ -151,12 +147,12 @@ input,select,textarea{border-radius:0}
 /* pied de page */
 .footer{background:#000;border-top:0;position:relative}
 .footer::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:min(1200px,calc(100% - 3rem));height:5px;border-top:1px solid rgba(232,177,74,.3);border-bottom:1px solid rgba(232,177,74,.3)}
-.footer-brand{font-family:"Josefin Sans",sans-serif;font-weight:600;letter-spacing:.42em;text-transform:uppercase;font-size:.95rem;color:var(--creme)}
-.footer h3{font-family:"Josefin Sans",sans-serif;font-size:.78rem;letter-spacing:.3em;color:var(--or)}
-.footer a{font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--doux)}
+.footer-brand{font-family:Inter,sans-serif;font-weight:600;letter-spacing:0;text-transform:none;font-size:.95rem;color:var(--creme)}
+.footer h3{font-family:Inter,sans-serif;font-size:.78rem;letter-spacing:0;color:var(--or)}
+.footer a{font-family:Inter,sans-serif;font-weight:600;font-size:.76rem;letter-spacing:0;text-transform:none;color:var(--doux)}
 .footer a:hover{color:var(--or)}
 .footer-bottom{border-color:rgba(232,177,74,.14);color:var(--sourd)}
-.footer-bottom a{letter-spacing:.12em}
+.footer-bottom a{letter-spacing:0}
 
 /* barre fixe mobile */
 .sticky-cta{background:rgba(0,0,0,.92);border-top:1px solid rgba(232,177,74,.3)}
@@ -165,22 +161,22 @@ input,select,textarea{border-radius:0}
 .prose h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin-top:2.4em}
 .prose h3{font-size:1rem}
 .prose a{color:var(--or)}
-.prose blockquote{border-left:2px solid var(--or);font-family:"Bodoni Moda",serif;font-style:italic;color:var(--or-3)}
+.prose blockquote{border-left:2px solid var(--or);font-family:Fraunces,Georgia,serif;font-style:normal;color:var(--or-3)}
 table{border-color:rgba(232,177,74,.2)}
-th{font-family:"Josefin Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--or)}
+th{font-family:Inter,sans-serif;letter-spacing:0;text-transform:none;color:var(--or)}
 td,th{border-color:rgba(232,177,74,.16)!important}
 
 /* invitation au diagnostic (invite.js) */
 .quiz-invite{background:#000!important;border:0!important;border-radius:0!important;clip-path:var(--cadre);padding-top:2.2rem!important;
  box-shadow:none!important;filter:drop-shadow(1px 0 0 rgba(232,177,74,.8)) drop-shadow(-1px 0 0 rgba(232,177,74,.8)) drop-shadow(0 1px 0 rgba(232,177,74,.8)) drop-shadow(0 -1px 0 rgba(232,177,74,.8))}
-.quiz-invite .qi-eyebrow{font-family:"Josefin Sans",sans-serif!important;letter-spacing:.3em!important;color:var(--or)!important}
-.quiz-invite .qi-title{font-family:Federo,serif!important;text-transform:uppercase;letter-spacing:.05em}
-.quiz-invite a.qi-btn{border-radius:0!important;background:var(--or-btn)!important;font-family:"Josefin Sans",sans-serif!important;font-weight:700!important;letter-spacing:.22em!important}
+.quiz-invite .qi-eyebrow{font-family:Inter,sans-serif!important;letter-spacing:0!important;color:var(--or)!important}
+.quiz-invite .qi-title{font-family:Fraunces,Georgia,serif!important;text-transform:none;letter-spacing:-.01em}
+.quiz-invite a.qi-btn{border-radius:0!important;background:var(--or-btn)!important;font-family:Inter,sans-serif!important;font-weight:600!important;letter-spacing:0!important}
 
 /* ---------- cartes à jouer codées (jamais dessinées par l'IA) ---------- */
 .pc{position:relative;display:inline-flex;flex-direction:column;justify-content:space-between;width:calc(var(--s,1)*84px);height:calc(var(--s,1)*118px);border-radius:calc(var(--s,1)*7px);
  background:linear-gradient(165deg,#FFFDF6,var(--creme) 60%,#DCCFB4);color:#06120C;box-shadow:0 calc(var(--s,1)*16px) calc(var(--s,1)*24px) rgba(0,0,0,.6);
- padding:calc(var(--s,1)*8px) calc(var(--s,1)*10px);font-family:"Josefin Sans",sans-serif;font-weight:700;line-height:.85;flex:none}
+ padding:calc(var(--s,1)*8px) calc(var(--s,1)*10px);font-family:Inter,sans-serif;font-weight:600;line-height:.85;flex:none}
 .pc::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:.35;mix-blend-mode:multiply;background:var(--spatter)}
 .pc.r{color:var(--cerise)}
 .pc .rk{font-size:calc(var(--s,1)*44px)}
@@ -190,8 +186,8 @@ td,th{border-color:rgba(232,177,74,.16)!important}
 @media (max-width:760px){
  h1{font-size:clamp(1.9rem,8vw,2.6rem)}
  h2{font-size:clamp(1.55rem,6.6vw,2.1rem)}
- .btn{font-size:.78rem;letter-spacing:.18em;padding:1.05rem 1.3rem .95rem}
- .badge,.da-lab{font-size:.7rem;letter-spacing:.28em;gap:12px}
+ .btn{font-size:.78rem;letter-spacing:0;padding:1.05rem 1.3rem .95rem}
+ .badge,.da-lab{font-size:.7rem;letter-spacing:0;gap:12px}
  .badge::before,.center .badge::after,.da-lab::before,.da-c .da-lab::after{width:26px}
  .da-credit{position:relative;display:block;inset:auto!important;padding:10px 22px 0;white-space:normal;font-size:10px}
  .guide-band{background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.96) 60%),url(/assets/img/da/d-fuites.webp) center top/cover no-repeat}
@@ -201,14 +197,14 @@ td,th{border-color:rgba(232,177,74,.16)!important}
 .nav-menu{gap:1.8rem}
 .nav-menu a{white-space:nowrap}
 .brand{white-space:nowrap}
-@media (min-width:961px) and (max-width:1240px){.nav-menu{gap:1.2rem}.nav-menu a:not(.btn){letter-spacing:.14em}.brand{letter-spacing:.3em;font-size:.85rem}}
+@media (min-width:961px) and (max-width:1240px){.nav-menu{gap:1.2rem}.nav-menu a:not(.btn){letter-spacing:0}.brand{letter-spacing:0;font-size:.85rem}}
 /* blog : bouton YouTube discret, masqué tant que le menu manque de place */
 .nav-menu a.btn[href*="youtube.com"]{background:transparent;color:var(--creme);box-shadow:inset 0 0 0 1px rgba(239,230,210,.3)}
 @media (min-width:961px) and (max-width:1600px){.nav-menu li:has(> a.btn[href*="youtube.com"]){display:none}}
 /* descriptions des cartes : texte courant, pas en capitales */
 .card p,.cards-3 .card p{font-family:Inter,sans-serif;font-weight:400;font-size:.95rem;letter-spacing:0;text-transform:none;line-height:1.6;color:var(--doux)}
 .cards-3 .card h3+p{margin-top:.4rem}
-.da-accueil .cards-3 .card p{font-family:"Josefin Sans",sans-serif;font-weight:600;font-size:1rem;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;color:var(--creme)}
+.da-accueil .cards-3 .card p{font-family:Inter,sans-serif;font-weight:600;font-size:1rem;letter-spacing:0;text-transform:none;line-height:1.5;color:var(--creme)}
 /* en-têtes illustrés plus présents */
 .hero-bleed--salle{background-image:linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.1) 80%),linear-gradient(180deg,rgba(0,0,0,.55),transparent 25%,transparent 70%,#000),url(/assets/img/da/d-porte.webp)}
 .optin{background:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(0,0,0,.9),rgba(0,0,0,.55) 75%),url(/assets/img/da/d-penthouse.webp) center/cover no-repeat}
@@ -220,7 +216,102 @@ td,th{border-color:rgba(232,177,74,.16)!important}
 .hero-bleed--salle .hero-media{display:none}
 @media (max-width:760px){.hero-bleed--salle{background-position:center,center,65% center}.hero-bleed--salle .hero{padding-top:12rem}}
 @media (min-width:761px){.hero-bleed--salle{background-size:cover,cover,auto 100%;background-repeat:no-repeat;background-position:center,center,calc(100% + 22vw) center}}
-@media (max-width:960px){.brand{letter-spacing:.24em;font-size:.82rem;min-width:0}.nav-inner{gap:1rem}.nav-toggle{flex:none}}
-@media (max-width:380px){.brand{letter-spacing:.16em;font-size:.76rem}}
+@media (max-width:960px){.brand{letter-spacing:0;font-size:.82rem;min-width:0}.nav-inner{gap:1rem}.nav-toggle{flex:none}}
+@media (max-width:380px){.brand{letter-spacing:0;font-size:.76rem}}
 .post-card{min-width:0}.post-card *{overflow-wrap:break-word;min-width:0}
 h1,h2,h3{overflow-wrap:break-word}
+
+/* ===== Retouche 2 (29/11) : typo calme, boutons sobres, rythme plus court ===== */
+h1,h2,.da-h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-optical-sizing:auto;letter-spacing:-.015em;line-height:1.12;text-wrap:balance}
+h3,.da-h3{font-family:Inter,sans-serif;font-weight:600;font-size:1.08rem;letter-spacing:-.005em;line-height:1.4}
+p,li{text-wrap:pretty}
+.prose p,.lead{max-width:68ch}
+/* étiquette : petite, casse normale, un seul filet court */
+.badge,.da-lab{font-family:Inter,sans-serif;font-weight:600;font-size:.86rem;letter-spacing:0;gap:10px;margin-bottom:1rem}
+.badge::before,.da-lab::before,.center .badge::after,.da-c .da-lab::after{width:22px;height:0;border-bottom:0;opacity:.8}
+/* boutons : aplat or, casse normale, pas de dégradé ni de lueur */
+.btn,.nav .btn{font-family:Inter,sans-serif;font-weight:600;font-size:1rem;letter-spacing:0;line-height:1.25;
+ padding:.9rem 1.5rem;border-radius:6px;background:var(--or);color:#1A0E02;box-shadow:none;transition:background-color .15s,transform .15s}
+.btn:hover{background:#F2C468;filter:none;transform:none;color:#1A0E02}
+.btn:active{transform:translateY(1px)}
+.btn-outline,.btn.btn-outline{background:transparent;color:var(--creme);box-shadow:inset 0 0 0 1px rgba(239,230,210,.28)}
+.btn-outline:hover,.btn.btn-outline:hover{background:rgba(239,230,210,.06);color:var(--creme);box-shadow:inset 0 0 0 1px rgba(239,230,210,.5)}
+.nav .btn{font-size:.9rem;padding:.6rem 1rem}
+.link-quiet{font-family:Inter,sans-serif;font-weight:500;font-size:.95rem;letter-spacing:0;padding-bottom:3px;background-size:100% 1px;background-image:linear-gradient(rgba(232,177,74,.6),rgba(232,177,74,.6))}
+.link-quiet:hover{color:var(--or-3)}
+:focus-visible{outline:2px solid var(--or-3);outline-offset:3px}
+/* en-tête et pied */
+.brand,.footer-brand{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:1.12rem;letter-spacing:-.01em}
+.nav-menu a:not(.btn){font-family:Inter,sans-serif;font-weight:500;font-size:.92rem;letter-spacing:0;color:rgba(239,230,210,.78)}
+.nav-menu a:not(.btn):hover{color:var(--creme)}
+.footer a{font-family:Inter,sans-serif;font-weight:400;font-size:.92rem;letter-spacing:0}
+.footer h3{font-size:.86rem;letter-spacing:0}
+/* chiffres : serif, sans majuscules autour */
+.stat-value,.num-cell h3 .accent,.cards-3 .card::before{font-family:Fraunces,Georgia,serif;font-weight:500}
+.stat-label,.num-label,.step-label,.member-role,.chip,th{font-size:.86rem;letter-spacing:0}
+.proof-row strong{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.01em}
+.card p,.cards-3 .card p,.da-accueil .cards-3 .card p{font-family:Inter,sans-serif;font-weight:500;font-size:1rem;letter-spacing:0;line-height:1.55;color:var(--creme)}
+.tcard strong{font-size:1.02rem;letter-spacing:0}
+.faq summary{font-family:Inter,sans-serif;font-weight:600;font-size:1.02rem;letter-spacing:0;line-height:1.45;min-height:44px}
+.vert-name{font-size:.88rem;letter-spacing:0}
+.quiz-invite .qi-title{font-family:Fraunces,Georgia,serif!important;letter-spacing:-.01em}
+.quiz-invite .qi-eyebrow{letter-spacing:0!important}
+.quiz-invite a.qi-btn{border-radius:6px!important;background:var(--or)!important;letter-spacing:0!important;font-weight:600!important}
+/* ancres : le titre ne passe plus sous l'en-tête fixe */
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important;transition:none!important}}
+@media (max-width:760px){
+ .btn{font-size:1rem;padding:.95rem 1.2rem}
+ .badge,.da-lab{font-size:.82rem;gap:8px}
+ .nav-menu a:not(.btn){font-size:1.05rem;padding:.7rem 0;display:block}
+}
+/* mobile : moins de défilement */
+@media (max-width:760px){
+
+ /* témoignages vidéo : bande horizontale au lieu de 3 blocs empilés */
+ .tgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:2rem -22px 0;padding:0 22px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .tgrid::-webkit-scrollbar{display:none}
+ .tgrid .tcard{flex:0 0 84%;scroll-snap-align:center}
+ /* 3 piliers : lignes compactes */
+ .da-accueil .cards-3{gap:0!important}
+ .da-accueil .cards-3 .card{flex-direction:row!important;align-items:center;gap:16px;min-height:0!important;padding:16px 0!important;border-top:1px solid rgba(232,177,74,.16)!important;background:none!important}
+ .da-accueil .cards-3 .card:last-child{border-bottom:1px solid rgba(232,177,74,.16)!important}
+ .da-accueil .cards-3 .card svg{margin:0!important;padding:10px!important;width:22px;height:22px;flex:none}
+ .da-accueil .cards-3 .card::before{position:static!important;order:3;margin-left:auto;font-size:1.5rem!important}
+ .da-accueil .cards-3 .card::after{display:none}
+ .faq details summary{padding-top:.9rem;padding-bottom:.9rem}
+}
+/* restes de capitales espacées (guide, diagnostic, Mon parcours) */
+.eyebrow,.quiz-count,.quiz-fix strong,.quiz-tag,.parcours .chap h2::before{text-transform:none!important;letter-spacing:0!important;font-family:Inter,sans-serif!important;font-weight:600}
+.post-date{text-transform:none!important;letter-spacing:0!important;font-family:Inter,sans-serif!important;font-size:.82rem!important}
+/* ===== Retouche 2b : un seul doré plein par écran, moins de hauteur ===== */
+.btn:hover,.btn:focus-visible{box-shadow:none}
+.btn-outline:hover,.btn.btn-outline:hover{box-shadow:inset 0 0 0 1px rgba(239,230,210,.5)}
+.nav .btn:not(.btn-outline){background:transparent;color:var(--or-3);box-shadow:inset 0 0 0 1px rgba(232,177,74,.6)}
+.nav .btn:not(.btn-outline):hover{background:rgba(232,177,74,.1);color:var(--or-3)}
+/* étiquettes : ivoire atténué, sans trait */
+.badge,.da-lab{color:rgba(239,230,210,.6);font-size:.82rem;font-weight:500}
+.badge::before,.da-lab::before,.center .badge::after,.da-c .da-lab::after{display:none}
+/* accent des titres : ivoire doux au lieu du doré */
+h1 em,h2 em,.da-h2 em{color:rgba(239,230,210,.62)}
+/* lecture vidéo : cercle ivoire en contour, sans halo */
+.yt-facade::after{background:rgba(0,0,0,.35);box-shadow:inset 0 0 0 1.5px rgba(239,230,210,.85);transition:background .15s}
+.yt-facade::before{border-left-color:var(--creme)}
+.yt-facade:hover::after{background:rgba(0,0,0,.6)}
+/* 3 piliers : liste à filets, petits chiffres ivoire */
+.da-accueil .cards-3{gap:0;border-top:1px solid rgba(232,177,74,.16);border-bottom:1px solid rgba(232,177,74,.16);margin-top:2.4rem}
+.da-accueil .cards-3 .card{min-height:0!important;padding:1.6rem 1.6rem!important;background:none!important}
+.da-accueil .cards-3 .card+.card{border-left:1px solid rgba(232,177,74,.16)!important}
+.da-accueil .cards-3 .card::after{display:none}
+.da-accueil .cards-3 .card::before{font-size:1.25rem!important;color:rgba(239,230,210,.5)!important;top:1.5rem!important}
+.da-accueil .cards-3 .card svg{width:22px;height:22px;padding:9px;margin-bottom:1rem}
+/* FAQ plus serrée */
+.faq details summary{padding-top:1rem;padding-bottom:1rem}
+.faq details{margin:0}
+.faq details[open] summary::after{box-shadow:none}
+/* légendes de la bande de chiffres plus lisibles */
+.proof-row span{font-size:.86rem;color:#C7CCC5}
+@media (max-width:760px){
+ .da-accueil .cards-3 .card+.card{border-left:0!important}
+ .proof-row span{font-size:.8rem}
+}
