@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Qu’est-ce qu’un tournoi KO progressif et comment le jouer ? · Vincent Coach Poker</title>
+<meta name="description" content="Comprenez le tournoi KO progressif, le partage des primes, ses différences avec le KO fixe et le TKO, et les ajustements utiles en tournoi.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/quest-ce-quun-tournoi-ko-progressif/">
+<meta name="sorank-operation-id" content="1c42453e1dce58313c5b83fe9e0140d956798e81ae07d003c8cf5459b44967e8">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=4">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/guide-7-fuites/">Guide gratuit</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 29 novembre 2026</span>
+      <h1>Qu’est-ce qu’un tournoi KO progressif et comment le jouer&nbsp;?</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Joueurs réunis autour d’une table de poker, avec cartes et jetons dans une salle intérieure." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Un tournoi KO progressif, aussi appelé PKO, récompense les éliminations par une prime partiellement versée immédiatement et partiellement ajoutée à celle de l’éliminateur. La prime grossit donc au fil des sorties. Sa valeur modifie certaines décisions, mais ne remplace ni l’analyse des tapis ni la prise en compte des paliers de gains.</div>
+<p>Que vaut une élimination si votre prime augmente aussi ? Dans un <strong>tournoi KO progressif</strong>, chaque sortie peut rapporter de l’argent tout en rendant votre propre tête plus attrayante. Pour replacer ces décisions dans le cadre plus large du MTT, consultez <a href="https://vincentcoachpoker.com/blog/strategie-de-tournoi/">notre stratégie de tournoi au poker</a>.</p>
+<p>Le principe paraît simple, mais il ne suffit pas de suivre chaque tapis adverse pour gagner des primes. Il faut distinguer l’argent encaissé immédiatement de la part ajoutée à votre prime, puis vérifier la structure exacte du tournoi. Cette distinction aide à comprendre pourquoi un bounty élevé peut influencer un call sans le rendre automatiquement rentable.</p>
+<h2>Qu’est-ce qu’un tournoi KO progressif ?</h2>
+<p>Un tournoi KO progressif, ou <strong>Progressive Knockout</strong>, est un tournoi où les joueurs portent une prime. Lorsqu’un joueur élimine un adversaire, il reçoit généralement une partie de cette prime en argent. Le reste augmente la prime placée sur sa propre tête.</p>
+<p>Cette mécanique distingue le <strong>bounty progressif</strong> d’une prime fixe. Dans un KO classique, la prime ne grossit pas après une élimination. Dans un tournoi PKO, chaque élimination peut au contraire augmenter la récompense proposée à ceux qui élimineront ensuite le chasseur.</p>
+<p>Un exemple de règlement publié par FDJ montre le partage d’une prime de 4,50 € : 2,25 € sont versés à l’éliminateur et 2,25 € s’ajoutent à sa prime, qui passe ainsi à 6,75 €. Cette illustration décrit une structure précise, pas une répartition universelle. <a href="https://media.fdj.fr/static/contrib/files/pdf/reglement-poker-old.pdf" rel="noopener noreferrer" target="_blank">L’exemple réglementaire de FDJ</a> permet de visualiser le calcul.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-e01c3d0a-06ba-405e-ba71-e431ff244f8f-img-1.webp" alt="Montrer une partie de poker en salle pour accompagner l’explication des primes." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Comment la prime évolue-t-elle après une élimination ?</h2>
+<p>Imaginez que votre prime initiale soit de 10 €. Vous éliminez un adversaire dont la prime est également de 10 €. Dans une structure partageant la prime en deux, vous encaissez 5 € et ajoutez 5 € à votre propre prime, qui atteint alors 15 €.</p>
+<p>Si vous éliminez ensuite un autre joueur portant une prime de 10 €, vous recevez 5 € de plus immédiatement. Votre prime passe à 20 €. Si un adversaire vous élimine à son tour, le partage s’effectue à partir de la prime de 20 € que vous portez, selon les règles du tournoi.</p>
+<p>Il faut donc séparer deux montants : la <strong>prime immédiate</strong>, encaissée après une élimination, et la <strong>prime sur votre tête</strong>, qui ne devient pas de l’argent disponible simplement parce qu’elle a grossi. Regardez le détail du tournoi pour vérifier la répartition du droit d’entrée et la règle appliquée à la prime finale.</p>
+<h2>Quelle différence entre KO, PKO et TKO ?</h2>
+<p>La différence principale tient au traitement des primes. Un KO à prime fixe conserve le même montant pour chaque joueur. Un PKO partage habituellement la prime d’un joueur éliminé entre un paiement immédiat et une augmentation de la prime de son éliminateur. Les règles de Swiss Casinos décrivent également ce principe de progression des primes. <a href="https://online.swisscasinos.ch/fr/regles-de-jeux/?maintab=4" rel="noopener noreferrer" target="_blank">Les règles des tournois KO</a> aident à distinguer le KO du PKO.</p>
+<p>Le sigle TKO, pour « Total Knockout », désigne une structure différente, centrée sur les primes plutôt que sur une cagnotte classique distribuée selon le classement. Les détails pouvant dépendre de l’organisateur, vérifiez si une cagnotte de classement existe et quelle part de l’inscription est affectée aux éliminations. Le nom du format ne remplace pas le règlement affiché dans le lobby.</p>
+<h2>Comment intégrer la prime à vos décisions ?</h2>
+<p>Une prime améliore la valeur d’un pot seulement si vous pouvez effectivement éliminer l’adversaire. Vérifiez donc les tapis : pour sortir un joueur dans un duel à tapis, vous devez pouvoir couvrir son stack. Être simplement impliqué dans la main ne suffit pas à rendre sa prime accessible.</p>
+<p>La prime encaissable entre dans le calcul des <strong>pot odds</strong> et de votre <strong>équité de bounty</strong>. Elle peut rendre un call serré plus intéressant, surtout contre un adversaire couvert. Mais la partie ajoutée à votre prime n’est pas du cash immédiat, et un bounty ne transforme pas un call perdant en bonne décision.</p>
+<p>Un tournoi à primes demande aussi de tenir compte du moment du tournoi. À l’approche des places payées ou lorsque les écarts de gains deviennent importants, comparez la prime à la pression ICM. Pour travailler cette dimension, notre ressource sur <a href="https://vincentcoachpoker.com/blog/jouer-la-gagne-dans-les-situations-impliquant-licm/">la gestion de l’ICM en tournoi</a> complète l’analyse des décisions de fin de MTT.</p>
+<p>Ne confondez pas non plus la taille de votre tapis avec la valeur de votre prime. Votre bounty peut attirer davantage de calls adverses à mesure qu’il augmente. Une décision doit donc considérer à la fois la prime que vous pouvez gagner et celle que vous mettez en jeu.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/JZiv9jf7Bho?rel=0&amp;playsinline=1" title="Un Pot à +1.000€… Et Ma Bankroll en Jeu ! (De 100€ à 100K€ - Ep 19)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Un Pot à +1.000€… Et Ma Bankroll en Jeu ! (De 100€ à 100K€ - Ep 19)</figcaption></figure>
+<h2>Que vérifier avant de vous inscrire ?</h2>
+<p>Commencez par lire la répartition entre la cagnotte de classement, les primes et les frais. Un reportage consacré à un tournoi KO progressif à 250 € à Lyon en 2026 rapporte un gain de 3 800 € au classement et 5 500 € en primes pour le vainqueur. C’est un résultat propre à cet événement, pas une promesse de répartition pour les autres tournois. (<a href="https://poker.blog.pmu.fr/coverage_live/fpo-lyon-2026/reportage-23/" rel="noopener noreferrer" target="_blank">poker.blog.pmu.fr</a>)</p>
+<p>Vérifiez ensuite le montant de départ des primes, la fraction encaissée à chaque élimination et la règle applicable aux pots impliquant plusieurs joueurs. Enfin, regardez la structure des niveaux et le stack de départ : ils influencent le poids des primes dans vos décisions. Si vous jouez avec peu de blindes, notre guide sur <a href="https://vincentcoachpoker.com/blog/le-jeu-en-tournoi-a-moins-de-13bb/">le jeu avec un petit tapis en tournoi</a> aborde ces situations.</p>
+<p>Avant chaque call, posez-vous trois questions : pouvez-vous éliminer ce joueur, quelle part de sa prime recevrez-vous immédiatement, et le risque reste-t-il acceptable au regard des gains de classement ? Cet ordre évite de chasser une prime sans intégrer son coût en jetons.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-e01c3d0a-06ba-405e-ba71-e431ff244f8f-img-2.webp" alt="Checklist illustrée : couvrir le tapis, évaluer la prime et vérifier l’ICM." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<section class="article-conclusion"><h2>À retenir sur le tournoi KO progressif</h2><p>Le <strong>tournoi à KO progressif</strong> associe une cagnotte de classement à des primes qui évoluent après les éliminations. Retenez la différence entre le paiement encaissé et la part ajoutée à votre propre prime. Avant de payer un tapis, vérifiez que vous pouvez éliminer l’adversaire, estimez la valeur réelle du bounty et tenez compte de l’ICM lorsque les paliers de gains comptent.</p></section>
+<section class="brand-cta"><h2>Structurez vos décisions en tournoi</h2><p>En PKO, il faut relier les ranges, les tapis, les primes et la pression des paliers plutôt que décider au seul attrait d’un bounty. Notre accompagnement travaille la prise de décision au poker et s’adapte aux formats pratiqués, dont les tournois.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Salle du Temps associe suivi humain, contenu méthodologique et communauté de joueurs. L’accès se fait sur candidature et après un entretien, afin d’échanger sur vos objectifs et vos besoins. Pour en savoir plus sur cet accompagnement personnalisé, vous pouvez <a href="https://vincentcoachpoker.com/la-salle-du-temps/">découvrir l’accompagnement poker</a>.</p></section>
+<section class="article-faq"><h2>Questions fréquemment posées</h2><h3>Que signifie PKO au poker ?</h3><p>PKO signifie « Progressive Knockout ». C’est un format où une partie de la prime d’un joueur éliminé est encaissée immédiatement, tandis que l’autre augmente la prime de son éliminateur.</p><h3>Un tournoi PKO est-il identique à un KO classique ?</h3><p>Non. Dans un KO classique à prime fixe, la prime reste constante, tandis qu’en PKO elle augmente au fil des éliminations selon la structure prévue.</p><h3>La prime entière est-elle encaissée après une élimination ?</h3><p>Pas dans le mécanisme PKO habituel : seule une partie est payée immédiatement. Le reste est ajouté à la prime de l’éliminateur.</p><h3>Comment un TKO diffère-t-il d’un PKO ?</h3><p>Le TKO est centré sur les primes, alors que le PKO conserve une cagnotte de classement en plus de sa mécanique progressive. Consultez le règlement pour connaître la répartition exacte de chaque tournoi.</p><h3>Où travailler les décisions de tournoi liées aux primes ?</h3><p>La Salle du Temps propose un accompagnement personnalisé en poker qui peut être adapté au format tournoi. L’accès se fait sur candidature et après un entretien.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Les 7 fuites qui vident ta bankroll</p>
+        <p>Le guide PDF gratuit de 12 pages, ou un audit gratuit pour regarder ton jeu ensemble.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/guide-7-fuites/">Recevoir le guide</a>
+        <a class="btn btn-outline" href="https://api.leadconnectorhq.com/widget/bookings/r1-vincent" target="_blank" rel="noopener">Réserver un audit</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/guide-7-fuites/">Télécharger le guide gratuit</a></div>
+<script src="/assets/blog.js?v=1" defer></script>
+
+</body>
+</html>

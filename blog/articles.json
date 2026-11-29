@@ -1461,5 +1461,17 @@
     },
     "revision": "1795909098944041",
     "operation_id": "8674b1b6065c0ad16af36d573b54d2ffdcbdfc60d22c2502fdbe1ab627aa27e7"
+  },
+  "e01c3d0a-06ba-405e-ba71-e431ff244f8f": {
+    "slug": "quest-ce-quun-tournoi-ko-progressif",
+    "published_at": "2026-11-29T19:02:34.391Z",
+    "title": "Qu’est-ce qu’un tournoi KO progressif et comment le jouer ?",
+    "meta_description": "Comprenez le tournoi KO progressif, le partage des primes, ses différences avec le KO fixe et le TKO, et les ajustements utiles en tournoi.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Joueurs réunis autour d’une table de poker, avec cartes et jetons dans une salle intérieure."
+    },
+    "revision": "1795936228084139",
+    "operation_id": "1c42453e1dce58313c5b83fe9e0140d956798e81ae07d003c8cf5459b44967e8"
   }
 }
