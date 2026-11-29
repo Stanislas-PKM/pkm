@@ -26,8 +26,8 @@
 <link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css?v=4">
 <link rel="stylesheet" href="assets/ui.css?v=15">
-<link rel="stylesheet" href="/assets/da.css?v=2">
-<link rel="stylesheet" href="/assets/da-accueil.css?v=2">
+<link rel="stylesheet" href="/assets/da.css?v=3">
+<link rel="stylesheet" href="/assets/da-accueil.css?v=3">
 </head>
 <body class="da-accueil">
 
@@ -43,7 +43,7 @@
       <li><a href="la-salle-du-temps/">La Salle du Temps</a></li>
       <li><a href="temoignages/">Témoignages</a></li>
       <li><a href="blog/">Articles</a></li>
-      <li><a class="btn" href="/guide-7-fuites/">Guide offert</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
     </ul>
   </div>
 </header>
@@ -58,13 +58,11 @@
       <h1>On aide les joueurs de poker à devenir rentables et à générer un revenu régulier aux tables</h1>
       <p class="lead">Découvrez comment générer jusqu'à 5000&nbsp;€ par mois grâce au poker, sans subir la variance.</p>
       <div class="hero-cta">
-        <a class="btn" href="/guide-7-fuites/">Télécharger le guide offert</a>
-        <a class="btn btn-outline" href="https://api.leadconnectorhq.com/widget/bookings/r1-vincent" target="_blank" rel="noopener">Réserver un audit offert</a>
+        <a class="btn" href="/diagnostic/" data-zone="hero">Faire le diagnostic offert</a>
       </div>
       <p style="margin:1.2rem 0 0"><a class="link-quiet" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">ou découvre la chaîne YouTube</a></p>
     </div>
     </div>
-    <span class="da-credit">Illustrations générées (ChatGPT), style dirigé</span>
   </section>
 
   <!-- PREUVES -->
@@ -80,49 +78,31 @@
   </div>
 
 
-  <!-- L'ÉQUATION 3D -->
-  <section class="da-code" id="methode">
-    <div class="wrap">
-      <div class="da-code-t">
-        <div><span class="da-lab">La méthode</span><p class="da-h2">L'Équation 3D.<br><em>4 questions, une décision.</em></p></div>
-        <p class="lead">La première tour, je te l'allume. Les trois autres restent dans le noir jusqu'à ce que tu entres.</p>
+  <!-- DIAGNOSTIC OFFERT -->
+  <section class="da-diag" id="diagnostic">
+    <div class="wrap da-diag-g">
+      <div>
+        <span class="da-lab">Diagnostic offert</span>
+        <p class="da-h2">Trouve la fuite qui te coûte le plus cher.</p>
+        <p class="lead">Dix questions sur ta façon de jouer, en live comme en ligne. Ta fuite n°1 s'affiche tout de suite, sans e-mail.</p>
+        <ol class="da-etapes">
+          <li><span><strong>Tu réponds à 10 questions</strong> sur tes sessions.</span></li>
+          <li><span><strong>Tu vois ta fuite n°1</strong> et ce que tu peux corriger dès ta prochaine session.</span></li>
+          <li><span><strong>Tu reçois ton classement des 7 fuites</strong> et le guide PDF offert.</span></li>
+          <li><span><strong>Tu réserves ton audit offert</strong> avec Vincent pour en parler.</span></li>
+        </ol>
+        <a class="btn" href="/diagnostic/" data-zone="section-diagnostic">Faire le diagnostic offert</a>
       </div>
-    </div>
-    <div class="da-ville">
-      <img src="assets/img/da/d-tours.webp" srcset="assets/img/da/d-tours-900.webp 900w, assets/img/da/d-tours.webp 1672w" sizes="(max-width:760px) 150vw, 1240px" alt="" width="1672" height="941" loading="lazy">
-      <div class="da-face f1">
-        <span class="n">1</span>
-        <p class="da-h3">La percussion de sa range</p>
-        <p>Est-ce que ce board touche fort les mains avec lesquelles il mise&nbsp;? Plus la percussion est forte, moins tes paires valent cher.</p>
-        <div class="da-ech">
-          <div class="on"><div class="pcs"><x-c c="Jd" s=".3"></x-c><x-c c="Tc" s=".3"></x-c><x-c c="7d" s=".3"></x-c></div>FORTE</div>
-          <div><div class="pcs"><x-c c="Ks" s=".3"></x-c><x-c c="8h" s=".3"></x-c><x-c c="4c" s=".3"></x-c></div>MOYENNE</div>
-          <div><div class="pcs"><x-c c="7s" s=".3"></x-c><x-c c="4h" s=".3"></x-c><x-c c="2c" s=".3"></x-c></div>FAIBLE</div>
+      <div class="da-q" id="da-q">
+        <p class="da-q-top"><span>Une des 10 situations</span><span>Essaie</span></p>
+        <div class="da-q-bar"><i></i></div>
+        <p class="da-h3">Un joueur passif mise gros à la river et tu as une main moyenne.</p>
+        <div class="da-q-opts">
+          <button type="button" data-s="2">Je paye, il peut bluffer</button>
+          <button type="button" data-s="1">J'hésite, et je paye souvent</button>
+          <button type="button" data-s="0">Je me couche</button>
         </div>
-      </div>
-      <div class="da-face f2"><span class="n">2</span><span class="m">Réservé aux membres</span></div>
-      <div class="da-face f3"><span class="n">3</span><span class="m">Réservé aux membres</span></div>
-      <div class="da-face f4"><span class="n">4</span><span class="m">Réservé aux membres</span></div>
-      <span class="da-credit">Illustration générée (ChatGPT), style dirigé</span>
-    </div>
-  </section>
-
-  <!-- L'ESCALIER -->
-  <section class="da-rangs">
-    <img src="assets/img/da/d-escalier.webp" srcset="assets/img/da/d-escalier-700.webp 700w, assets/img/da/d-escalier.webp 1024w" sizes="(max-width:760px) 100vw, 44vw" alt="" width="1024" height="1536" loading="lazy">
-    <div class="da-rangs-txt">
-      <span class="da-lab">L'escalier</span>
-      <p class="da-h2">8 paliers.<br><em>De Recrue à Légende.</em></p>
-      <p class="lead">Personne ne monte tout l'escalier en une soirée. On sait où tu en es, on sait quel est le prochain palier.</p>
-      <div class="da-paliers">
-        <div class="pal ici" style="--k:1"><i></i><b>Recrue</b><span>tu es ici</span></div>
-        <div class="pal" style="--k:2"><i></i><b>Joueur</b><span></span></div>
-        <div class="pal" style="--k:3"><i></i><b>Appliqué</b><span></span></div>
-        <div class="pal" style="--k:4"><i></i><b>Régulier</b><span></span></div>
-        <div class="pal" style="--k:5"><i></i><b>Stratège</b><span></span></div>
-        <div class="pal" style="--k:6"><i></i><b>Tireur</b><span></span></div>
-        <div class="pal" style="--k:7"><i></i><b>Maître</b><span></span></div>
-        <div class="pal" style="--k:8"><i></i><b>Légende</b><span>le dernier étage</span></div>
+        <div class="da-q-res" hidden></div>
       </div>
     </div>
   </section>
@@ -155,7 +135,7 @@
         <h2>Les 7 fuites qui vident ta bankroll</h2>
         <p>Le guide PDF offert de 12 pages pour repérer les erreurs qui te coûtent le plus en cash game live.</p>
       </div>
-      <a class="btn" href="/guide-7-fuites/">Recevoir le guide</a>
+      <div class="guide-band-act"><a class="btn btn-outline" href="/diagnostic/" data-zone="bandeau-guide">Faire le diagnostic offert</a><span>Le guide t'est offert à la fin du diagnostic.</span></div>
     </div>
   </section>
 
@@ -182,7 +162,7 @@
             Accès à vie
           </li>
         </ul>
-        <a class="btn" href="la-salle-du-temps/">Découvrir La Salle du Temps</a>
+        <a class="btn btn-outline" href="la-salle-du-temps/">Découvrir La Salle du Temps</a>
       </div>
     </div>
   </section>
@@ -306,7 +286,6 @@
         <p><a class="btn btn-outline" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></p>
       </div>
     </div>
-    <span class="da-credit" style="left:20px;right:auto">Illustration générée (ChatGPT), style dirigé</span>
   </section>
 </main>
 
@@ -332,6 +311,7 @@
           <li><a href="la-salle-du-temps/">La Salle du Temps</a></li>
           <li><a href="temoignages/">Témoignages</a></li>
           <li><a href="blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
         </ul>
       </div>
     </div>
@@ -378,8 +358,8 @@
   });
 </script>
 
-<div class="sticky-cta"><a class="btn" href="/guide-7-fuites/">Télécharger le guide offert</a></div>
-<script src="assets/ui.js?v=5"></script>
-<script src="assets/da.js?v=2"></script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="assets/ui.js?v=6"></script>
+<script src="assets/da.js?v=3"></script>
 </body>
 </html>

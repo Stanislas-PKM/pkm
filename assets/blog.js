@@ -10,8 +10,8 @@
     if (h2.length >= 4) {
       var box = document.createElement('aside');
       box.className = 'blog-mid';
-      box.innerHTML = '<p><strong>Guide offert :</strong> les 7 fuites qui vident ta bankroll, en PDF de 12 pages.</p>' +
-        '<a class="btn" href="/guide-7-fuites/" data-zone="milieu-article">Recevoir le guide</a>';
+      box.innerHTML = '<p><strong>Diagnostic offert :</strong> 10 questions pour trouver la fuite qui te coûte le plus cher. Le guide des 7 fuites t\'est offert à la fin.</p>' +
+        '<a class="btn" href="/diagnostic/" data-zone="milieu-article">Faire le diagnostic</a>';
       h2[2].parentNode.insertBefore(box, h2[2]);
     }
   }
@@ -31,17 +31,3 @@
   });
 })();
 
-// Invitation au diagnostic : après 45 s ou 60 % de défilement, une seule fois par visiteur
-(function () {
-  if (/^\/(diagnostic|guide-7-fuites|quizz|cgv|mentions-legales)\//.test(location.pathname)) return;
-  try { if (localStorage.getItem('pkm_inv')) return; } catch (e) { return; }
-  var done = false;
-  function go() {
-    if (done) return; done = true;
-    removeEventListener('scroll', onScroll);
-    var s = document.createElement('script'); s.src = '/assets/invite.js?v=1'; document.body.appendChild(s);
-  }
-  function onScroll() { var h = document.documentElement; if (scrollY / Math.max(1, h.scrollHeight - innerHeight) > .6) go(); }
-  addEventListener('scroll', onScroll, { passive: true });
-  setTimeout(go, 45000);
-})();

@@ -57,20 +57,6 @@ document.addEventListener('click', function (e) {
   gtag('event', name, { zone: zone, page_type: 'site', transport_type: 'beacon' });
 });
 
-// Invitation au diagnostic : après 45 s ou 60 % de défilement, une seule fois par visiteur
-(function () {
-  if (/^\/(diagnostic|guide-7-fuites|quizz|cgv|mentions-legales)\//.test(location.pathname)) return;
-  try { if (localStorage.getItem('pkm_inv')) return; } catch (e) { return; }
-  var done = false;
-  function go() {
-    if (done) return; done = true;
-    removeEventListener('scroll', onScroll);
-    var s = document.createElement('script'); s.src = '/assets/invite.js?v=1'; document.body.appendChild(s);
-  }
-  function onScroll() { var h = document.documentElement; if (scrollY / Math.max(1, h.scrollHeight - innerHeight) > .6) go(); }
-  addEventListener('scroll', onScroll, { passive: true });
-  setTimeout(go, 45000);
-})();
 /* FAQ : une seule réponse ouverte à la fois (moins de défilement), et la question reste visible */
 (function () {
   document.querySelectorAll('.faq').forEach(function (faq) {

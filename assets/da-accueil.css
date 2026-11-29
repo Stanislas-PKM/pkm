@@ -18,7 +18,6 @@
 .da-hero h1{font-size:clamp(2.4rem,3.6vw,3.4rem);line-height:1.08;margin-bottom:1.3rem;color:var(--creme);text-shadow:0 2px 24px rgba(0,0,0,.6)}
 .da-hero .lead{font-size:1.12rem;line-height:1.7;max-width:520px;color:#B4BBB1}
 .da-hero .hero-cta{display:flex;flex-wrap:wrap;gap:1rem 1.2rem;margin-top:2rem}
-.da-hero .da-credit{bottom:18px}
 
 /* ligne de preuves sous le hero */
 .da-ligne{padding-top:0!important;padding-bottom:2rem}
@@ -28,39 +27,28 @@
 
 /* LE COUP DU SOIR : vraie table sous la lampe, cartes codées posées sur le feutre */
 
-/* L'ÉQUATION : 4 tours dessinées, la première allumée */
-.da-code{padding:96px 0 0;overflow:hidden}
-.da-code-t{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:10px;gap:80px}
-.da-code-t .lead{max-width:440px;margin:0}
-.da-ville{position:relative;width:100%;max-width:1240px;margin:0 auto;aspect-ratio:1672/941}
-.da-ville>img{width:100%;height:100%;object-fit:cover;-webkit-mask:linear-gradient(180deg,transparent,#000 12%,#000 90%,transparent);mask:linear-gradient(180deg,transparent,#000 12%,#000 90%,transparent)}
-.da-face{position:absolute;bottom:8%;display:flex;flex-direction:column;justify-content:flex-end;z-index:2}
-.da-face p{margin:0}
-.f1{left:12%;width:19.5%}
-.f2{left:39.6%;width:12.2%;align-items:center;text-align:center}
-.f3{left:60.4%;width:11.4%;align-items:center;text-align:center}
-.f4{left:81%;width:12.5%;align-items:center;text-align:center}
-.da-face .n{font-family:Inter,sans-serif;font-weight:500;font-size:80px;line-height:1;color:rgba(46,138,98,.45)}
-.f1 .n{color:var(--or-3);font-size:72px}
-.da-face>p:not(.da-h3){font-size:14.5px;line-height:1.6;color:rgba(239,230,210,.85)}
-.da-face .m{font-family:Inter,sans-serif;font-weight:600;font-size:13px;letter-spacing:0;text-transform:none;color:rgba(232,177,74,.75);margin-top:10px;line-height:1.6}
-.da-ech{display:flex;gap:12px;margin-top:20px}
-.da-ech>div{font-family:Inter,sans-serif;font-weight:600;font-size:11px;letter-spacing:.04em;color:rgba(239,230,210,.55);text-align:center}
-.da-ech>div.on{color:var(--or-3)}
-.da-ech .pcs{gap:3px;margin-bottom:7px}
-
-/* L'ESCALIER */
-.da-rangs{position:relative;overflow:hidden;display:grid;grid-template-columns:44% 1fr;min-height:760px;max-height:880px}
-.da-rangs>img{width:100%;height:100%;object-fit:cover}
-.da-rangs::before{content:"";position:absolute;left:0;top:0;bottom:0;width:44%;z-index:1;pointer-events:none;background:linear-gradient(180deg,#000,transparent 14%,transparent 84%,#000),linear-gradient(90deg,transparent 68%,#000)}
-.da-rangs-txt{position:relative;z-index:2;padding:80px 64px 80px 70px;align-self:center}
-.da-rangs-txt .lead{margin-top:1.6rem;max-width:520px}
-.da-paliers{margin-top:32px;display:flex;flex-direction:column-reverse;max-width:520px}
-.pal{display:grid;grid-template-columns:40px 1fr auto;align-items:center;padding:8px 0}
-.pal i{width:calc(6px + var(--k)*1.6px);height:calc(6px + var(--k)*1.6px);background:var(--or);transform:rotate(45deg);opacity:calc(.25 + var(--k)*.09);box-shadow:0 0 calc(var(--k)*3px) var(--or)}
-.pal b{font-family:Inter,sans-serif;font-weight:600;font-size:15px;letter-spacing:0;text-transform:none;color:rgba(239,230,210,calc(.4 + var(--k)*.07))}
-.pal span{font-size:13px;color:var(--doux)}
-.pal.ici b{color:var(--or)}.pal.ici span{color:var(--creme)}
+/* DIAGNOSTIC : l'offre centrale, avec une vraie situation du diagnostic à jouer */
+.da-diag{padding:96px 0 88px;background:radial-gradient(ellipse 60% 70% at 78% 50%,rgba(15,58,42,.5),transparent 70%)}
+.da-diag-g{display:grid;grid-template-columns:1fr minmax(0,500px);gap:72px;align-items:center}
+.da-diag .lead{margin:1.4rem 0 0;max-width:34em}
+.da-etapes{list-style:none;margin:2rem 0 2.2rem;padding:0;counter-reset:e;display:grid;gap:14px}
+.da-etapes li{counter-increment:e;display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:baseline;color:var(--body);font-size:1rem;line-height:1.55}
+.da-etapes li::before{content:counter(e);font:600 .86rem Inter,sans-serif;color:var(--or);border:1px solid var(--gold-dim);border-radius:50%;width:30px;height:30px;display:grid;place-items:center;transform:translateY(-2px)}
+.da-etapes strong{color:var(--ivory);font-weight:600}
+.da-q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:30px 30px 26px}
+.da-q-top{display:flex;justify-content:space-between;gap:12px;font:500 .84rem Inter,sans-serif;color:var(--muted);margin:0 0 18px}
+.da-q-bar{height:3px;background:rgba(232,177,74,.14);border-radius:2px;margin:0 0 22px;overflow:hidden}
+.da-q-bar i{display:block;height:100%;width:40%;background:var(--or)}
+.da-q .da-h3{font-size:1.2rem;color:var(--ivory);margin:0 0 20px;line-height:1.4}
+.da-q-opts{display:grid;gap:10px}
+.da-q-opts button{all:unset;box-sizing:border-box;cursor:pointer;padding:14px 16px;border:1px solid rgba(239,230,210,.16);border-radius:6px;color:var(--creme);font:400 .98rem/1.45 Inter,sans-serif;transition:border-color .2s,background .2s}
+.da-q-opts button:hover,.da-q-opts button:focus-visible{border-color:var(--or)}
+.da-q-opts button[aria-pressed=true]{border-color:var(--or);background:rgba(232,177,74,.08)}
+.da-q-opts button:disabled{cursor:default}
+.da-q-opts button:disabled:not([aria-pressed=true]){opacity:.45}
+.da-q-res{margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--line);color:var(--body);font-size:.95rem;line-height:1.6}
+.da-q-res strong{display:block;color:var(--or-3);font-weight:600;margin-bottom:4px}
+.da-q-res a{display:inline-block;margin-top:10px;color:var(--or);font-weight:600}
 
 /* témoignages vidéo */
 .da-temo{background:radial-gradient(ellipse 70% 60% at 50% 60%,rgba(15,58,42,.42),transparent 70%)}
@@ -104,18 +92,14 @@
  .da-hero h1{font-size:2rem}
  .da-hero .hero-cta .btn{width:100%}
  .da-ligne .proof-row{grid-template-columns:1fr 1fr}
- .da-code{padding:64px 0 0}
- .da-code-t{display:block}.da-code-t .lead{margin-top:20px}
- .da-ville{aspect-ratio:auto;display:flex;flex-direction:column}
- .da-ville>img{aspect-ratio:1672/941;height:auto;width:150%;max-width:none;margin-left:-4%;object-position:left center}
- .da-face{position:relative;left:auto!important;bottom:auto;width:auto!important;padding:24px 22px 0;align-items:flex-start!important;text-align:left!important}
- .da-face.f1{margin-top:-10px}
- .da-face.f2,.da-face.f3,.da-face.f4{flex-direction:row;justify-content:flex-start;align-items:baseline!important;gap:18px;padding-top:14px;border-top:1px solid rgba(232,177,74,.15);margin:14px 22px 0;padding-left:0}
- .da-face .n{font-size:44px}.f1 .n{font-size:56px}
- .da-rangs{display:block;min-height:0;max-height:none}
- .da-rangs>img{height:290px}
- .da-rangs::before{width:100%;height:290px;bottom:auto;background:linear-gradient(180deg,#000,transparent 14%,transparent 62%,#000 100%)}
- .da-rangs-txt{padding:0 22px 70px;margin-top:-10px}
+ .da-diag{padding:64px 0 60px}
+ .da-diag-g{display:flex;flex-direction:column;gap:0}
+ .da-diag-g>div:first-child{display:contents}
+ .da-diag-g>div>.btn{order:2;margin-top:24px}
+ .da-q{order:1}
+ .da-diag .da-lab{align-self:flex-start}
+ .da-diag .btn{width:100%;text-align:center}
+ .da-q{padding:22px 18px 20px}
  .da-offre{display:block;min-height:0;padding:0 0 56px}
  .da-offre>img{position:relative;width:100%;height:auto;aspect-ratio:16/10;-webkit-mask:linear-gradient(180deg,#000 60%,transparent);mask:linear-gradient(180deg,#000 60%,transparent)}
  .da-offre::before{display:none}
@@ -128,3 +112,6 @@
  .da-final>img{position:relative;left:0;width:100%;height:auto;aspect-ratio:4/3;object-position:28% center;-webkit-mask:linear-gradient(180deg,transparent,#000 14%,#000 70%,transparent);mask:linear-gradient(180deg,transparent,#000 14%,#000 70%,transparent)}
  .da-final-txt{margin:-30px 0 0;max-width:none}
 }
+.guide-band-act{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.guide-band-act span{font-size:.88rem;color:var(--muted)}
+@media (max-width:760px){.guide-band-act{align-items:stretch;text-align:center}.guide-band-act .btn{width:100%}}

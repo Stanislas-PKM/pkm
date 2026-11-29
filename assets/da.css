@@ -65,7 +65,6 @@ a{color:var(--creme)}
 .section-line::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:min(1200px,calc(100% - 3rem));height:5px;border-top:var(--filet);border-bottom:var(--filet);opacity:.55}
 .da-filet{height:5px;border-top:var(--filet);border-bottom:var(--filet)}
 .da-cannelure{background:repeating-linear-gradient(90deg,#030907 0 7px,#0C2A1E 7px 9px,#123A2A 9px 10px,#030907 10px 16px)}
-.da-credit{position:absolute;right:20px;bottom:14px;white-space:nowrap;font:500 11px Inter,sans-serif;letter-spacing:.06em;color:rgba(239,230,210,.42);z-index:6}
 /* cadre à gradins doré, sans balise en plus : découpe + contour par ombres */
 .split-media,.member,.proof,.da-fen{filter:drop-shadow(1px 0 0 rgba(232,177,74,.75)) drop-shadow(-1px 0 0 rgba(232,177,74,.75)) drop-shadow(0 1px 0 rgba(232,177,74,.75)) drop-shadow(0 -1px 0 rgba(232,177,74,.75))}
 .split-media img,.proof img,.da-fen img,.da-fen iframe,.da-fen .video{clip-path:var(--cadre);border-radius:0!important}
@@ -189,7 +188,6 @@ td,th{border-color:rgba(232,177,74,.16)!important}
  .btn{font-size:.78rem;letter-spacing:0;padding:1.05rem 1.3rem .95rem}
  .badge,.da-lab{font-size:.7rem;letter-spacing:0;gap:12px}
  .badge::before,.center .badge::after,.da-lab::before,.da-c .da-lab::after{width:26px}
- .da-credit{position:relative;display:block;inset:auto!important;padding:10px 22px 0;white-space:normal;font-size:10px}
  .guide-band{background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.96) 60%),url(/assets/img/da/d-fuites.webp) center top/cover no-repeat}
  .nav-menu{background:#000}
 }

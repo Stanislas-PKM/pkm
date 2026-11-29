@@ -1,5 +1,5 @@
 // Diagnostic « Quelle fuite te coûte le plus cher ? » : 3 questions de profil + 1 situation par fuite.
-// Le résultat s'affiche sans contact ; le formulaire débloque le classement complet et le guide.
+// Le résultat s'affiche sans contact ; le formulaire débloque le classement, le guide et la réservation de l'audit (agenda intégré).
 (function () {
   var ENDPOINT = 'https://harness.vincentcoach.com/pkm-lead-relay/lead';
   var BOOK = 'https://api.leadconnectorhq.com/widget/bookings/r1-vincent';
@@ -92,9 +92,7 @@
     PRIORITY.forEach(function (i) { if (st.scores[i] != null && st.scores[i] > max) { max = st.scores[i]; best = i; } });
     return best; // -1 : aucune fuite déclarée
   }
-  // Le guide est écrit pour le cash game live : pour les autres profils, l'audit passe en premier
-  function guideFits() { return st.profile.play !== 'online' && st.profile.format !== 'tournois'; }
-
+  
   function showResult() {
     var top = topLeak();
     st.top = top;
@@ -111,9 +109,7 @@
       '<hr class="sep">' +
       '<div id="quiz-gate">' +
       '<h3>Reçois ton classement complet des 7 fuites</h3>' +
-      '<p class="muted-s">' + (guideFits()
-        ? 'Tes fuites classées par priorité, et le guide PDF de 12 pages pour les corriger une par une.'
-        : 'Tes fuites classées par priorité, le guide PDF de 12 pages, et un audit offert pour adapter le plan à ton format.') + '</p>' +
+      '<p class="muted-s">Tes 7 fuites classées par priorité, le guide PDF de 12 pages, et un créneau pour ton audit offert avec Vincent.</p>' +
       '<form id="quiz-form" novalidate>' +
       '<label>Prénom<input type="text" name="first_name" autocomplete="given-name" required></label>' +
       '<label>E-mail<input type="email" name="email" autocomplete="email" required></label>' +
@@ -142,17 +138,22 @@
     }).join('') + '</ol>';
   }
 
-  function showDone(url) {
-    var audit = '<h3>Et si on regardait ton jeu ensemble ?</h3>' +
-      '<p>' + (guideFits()
-        ? 'Réserve un audit offert avec moi : on part de ce classement pour trouver tes 2 ou 3 fuites prioritaires et ce que je changerais en premier.'
-        : 'Le guide est écrit pour le cash game live. Pour ton format, le plus utile est l\'audit offert : on part de ce classement et on l\'adapte à ton jeu.') + '</p>' +
-      '<p><a class="btn" href="' + BOOK + '" target="_blank" rel="noopener">Réserver mon appel offert</a></p>';
-    var guide = '<h3>Ton guide est prêt</h3><p class="muted-s">Les 7 fuites en détail, une checklist de session à imprimer. Lien valable 24 heures.</p>' +
-      '<p><a class="btn' + (guideFits() ? '' : ' btn-ghost') + '" id="quiz-dl" href="' + esc(url || '/guide-7-fuites/') + '"' + (url ? ' download' : '') + '>Télécharger le guide PDF</a></p>';
-    box.innerHTML = '<p class="eyebrow">Ton classement complet</p><h2 class="quiz-q" tabindex="-1">' + (st.top < 0 ? 'Les 7 fuites passées en revue' : 'Tes 7 fuites, par ordre de priorité') + '</h2>' +
-      '<p class="muted-s">' + (st.top < 0 ? 'Aucune fuite nette dans tes réponses. Le guide et l\'audit servent à vérifier ça sur tes vraies mains.' : 'Travaille-les une par une, dans cet ordre : une fuite surveillée par session.') + '</p>' +
-      ranking() + '<hr class="sep">' + (guideFits() ? guide + '<hr class="sep">' + audit : audit + '<hr class="sep">' + guide);
+  function showDone(url, who) {
+    var q = '?first_name=' + encodeURIComponent(who.first_name) + '&email=' + encodeURIComponent(who.email) + '&phone=' + encodeURIComponent(who.phone);
+    var guide = '<div class="quiz-guide"><div><strong>Ton guide est prêt</strong><span>Les 7 fuites en détail et une checklist de session. Lien valable 24 heures.</span></div>' +
+      '<a class="btn btn-ghost" id="quiz-dl" href="' + esc(url || '/guide-7-fuites/') + '"' + (url ? ' download' : '') + '>Télécharger le guide PDF</a></div>';
+    box.innerHTML = '<p class="eyebrow">Dernière étape</p><h2 class="quiz-q" tabindex="-1">Réserve ton audit offert</h2>' +
+      '<p>' + (st.top < 0
+        ? 'Aucune fuite nette dans tes réponses. Pendant l\'appel, on vérifie ça sur tes vraies mains et je te dis ce que je changerais en premier.'
+        : 'Pendant l\'appel, on part de ta fuite n°1 (' + esc(LEAKS[st.top].t.toLowerCase()) + ') et je te dis ce que je changerais en premier dans ton jeu.') + '</p>' +
+      guide +
+      '<div class="quiz-book"><iframe src="' + BOOK + q + '" id="r1-vincent_booking" title="Réserver ton audit offert"></iframe></div>' +
+      '<p class="muted-s quiz-book-alt">L\'agenda ne s\'affiche pas ? <a href="' + BOOK + q + '" target="_blank" rel="noopener">Ouvre-le dans un nouvel onglet</a>.</p>' +
+      '<hr class="sep"><h3>' + (st.top < 0 ? 'Les 7 fuites passées en revue' : 'Tes 7 fuites, par ordre de priorité') + '</h3>' +
+      '<p class="muted-s">Travaille-les une par une, dans cet ordre : une fuite surveillée par session.</p>' + ranking();
+    if (!document.querySelector('script[src*="form_embed.js"]')) {
+      var sc = document.createElement('script'); sc.src = 'https://link.msgsndr.com/js/form_embed.js'; document.body.appendChild(sc);
+    }
     box.querySelector('.quiz-q').focus({ preventScroll: true });
     box.scrollIntoView({ block: 'start', behavior: 'smooth' });
   }
@@ -176,7 +177,7 @@
       .then(function (r) { if (!r.ok) throw new Error('relay'); return r.json(); })
       .then(function (j) {
         ga('generate_lead', { method: 'diagnostic', fuite: st.top < 0 ? 'aucune' : num(st.top) });
-        showDone(j.url);
+        showDone(j.url, { first_name: d.first_name.trim(), email: d.email.trim(), phone: d.phone.trim() });
       })
       .catch(function () {
         btn.disabled = false; btn.textContent = 'Voir mon classement complet';

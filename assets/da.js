@@ -19,3 +19,21 @@
   var f = function () { nav.classList.toggle('da-scroll', window.scrollY > 40); };
   window.addEventListener('scroll', f, { passive: true }); f();
 })();
+/* Accueil : une situation du diagnostic à jouer sur place */
+(function () {
+  var q = document.getElementById('da-q');
+  if (!q) return;
+  var res = q.querySelector('.da-q-res');
+  q.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-s]');
+    if (!b || b.disabled) return;
+    q.querySelectorAll('button[data-s]').forEach(function (x) { x.disabled = true; x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    var s = +b.getAttribute('data-s');
+    res.innerHTML = (s
+      ? '<strong>Fuite repérée : payer la river « pour voir »</strong>Contre la majorité des joueurs, ce call est l\'une des pertes les plus régulières d\'une session.'
+      : '<strong>Bon réflexe</strong>Un joueur passif qui se réveille à la river a presque toujours la main.') +
+      '<br><a href="/diagnostic/" data-zone="essai-accueil">Faire les 10 questions et voir ta fuite n°1</a>';
+    res.hidden = false;
+    if (window.gtag) gtag('event', 'essai_diagnostic', { reponse: s });
+  });
+})();
