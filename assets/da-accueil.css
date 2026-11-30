@@ -59,7 +59,7 @@
 
 /* LE SALON PRIVÉ : l'offre posée à côté de la table */
 .da-offre{position:relative;min-height:680px;display:flex;align-items:center;overflow:hidden;padding:64px 0}
-.da-offre>img{position:absolute;left:0;top:0;height:100%;width:62%;object-fit:cover;object-position:left center;
+.da-offre>picture>img{position:absolute;left:0;top:0;height:100%;width:62%;object-fit:cover;object-position:left center;
  -webkit-mask:linear-gradient(90deg,#000 55%,transparent);mask:linear-gradient(90deg,#000 55%,transparent)}
 .da-offre::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,#000,transparent 16%,transparent 84%,#000)}
 .da-offre .wrap{position:relative;z-index:2}
@@ -78,7 +78,7 @@
 
 /* APPEL FINAL : le penthouse */
 .da-final{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden}
-.da-final>img{position:absolute;top:0;left:-170px;width:calc(100% + 170px);height:100%;object-fit:cover;object-position:left center;
+.da-final>picture>img{position:absolute;top:0;left:-170px;width:calc(100% + 170px);height:100%;object-fit:cover;object-position:left center;
  -webkit-mask:linear-gradient(180deg,transparent,#000 14%);mask:linear-gradient(180deg,transparent,#000 14%)}
 .da-final .wrap{position:relative;z-index:2}
 .da-final-txt{margin-left:auto;max-width:480px}
@@ -105,7 +105,7 @@
  .da-diag .btn{width:100%;text-align:center}
  .da-q{padding:40px 18px 22px}
  .da-offre{display:block;min-height:0;padding:0 0 56px}
- .da-offre>img{position:relative;width:100%;height:auto;aspect-ratio:16/10;-webkit-mask:linear-gradient(180deg,#000 60%,transparent);mask:linear-gradient(180deg,#000 60%,transparent)}
+ .da-offre>picture>img{position:relative;width:100%;height:auto;aspect-ratio:16/10;-webkit-mask:linear-gradient(180deg,#000 60%,transparent);mask:linear-gradient(180deg,#000 60%,transparent)}
  .da-offre::before{display:none}
  .da-bloc{max-width:none;background:none}
  .da-patron{padding:56px 0 64px}
@@ -113,7 +113,7 @@
  .da-cit{font-size:1.4rem}
  .da-route{font-size:13px;gap:12px 16px}
  .da-final{display:block;min-height:0;padding-bottom:56px}
- .da-final>img{position:relative;left:0;width:100%;height:auto;aspect-ratio:4/3;object-position:28% center;-webkit-mask:linear-gradient(180deg,transparent,#000 14%,#000 70%,transparent);mask:linear-gradient(180deg,transparent,#000 14%,#000 70%,transparent)}
+ .da-final>picture>img{position:relative;left:0;width:100%;height:auto;aspect-ratio:4/3;object-position:28% center;-webkit-mask:linear-gradient(180deg,transparent,#000 14%,#000 70%,transparent);mask:linear-gradient(180deg,transparent,#000 14%,#000 70%,transparent)}
  .da-final-txt{margin:-30px 0 0;max-width:none}
 }
 
@@ -187,14 +187,14 @@
  .da-q-opts button{padding:12px 14px;font-size:.94rem}
  .da-guide{grid-template-columns:110px 1fr;gap:16px;margin-top:36px;padding-top:24px;align-items:center}
  .da-guide .da-lab{font-size:.74rem}
- .da-accueil .da-offre>img{aspect-ratio:16/10;object-position:30% 45%}
+ .da-accueil .da-offre>picture>img{aspect-ratio:16/10;object-position:30% 45%}
  .da-piliers{padding-top:28px}
  .da-accueil .cards-3 .card{padding:12px 0!important}
  .da-patron .da-niche{grid-template-columns:1fr}
  .da-patron .da-cannelure{display:none}
  .da-niche .split-media img{aspect-ratio:4/3;object-position:center 30%}
  .da-patron-g{gap:32px}
- .da-final>img{aspect-ratio:16/10}
+ .da-final>picture>img{aspect-ratio:16/10}
 }
 /* 30/11 : essai de main retiré, le guide prend la colonne de droite */
 .da-diag-g>.da-guide{grid-template-columns:1fr;gap:22px;margin:0;padding:0;border:0;justify-items:start}
@@ -202,4 +202,11 @@
 @media (max-width:960px){
  .da-diag-g>.da-guide{order:3;grid-template-columns:110px 1fr;gap:16px;margin-top:40px;padding-top:28px;border-top:var(--filet);border-top-color:rgba(232,177,74,.28);align-items:center}
  .da-diag-g>.da-guide .da-guide-img{width:auto}
+}
+/* 30/11 : illustrations recadrées pour le mobile (le dessin est à gauche du fichier ordinateur) */
+.da-offre>picture,.da-final>picture{display:contents}
+@media (max-width:760px){
+ .da-accueil .da-offre>picture>img,.da-final>picture>img{aspect-ratio:auto!important;height:auto;object-fit:contain;object-position:center}
+ .da-accueil .da-offre>picture>img{-webkit-mask:linear-gradient(180deg,#000 70%,transparent);mask:linear-gradient(180deg,#000 70%,transparent)}
+ .da-final>picture>img{-webkit-mask:linear-gradient(180deg,transparent,#000 12%,#000 72%,transparent);mask:linear-gradient(180deg,transparent,#000 12%,#000 72%,transparent)}
 }
