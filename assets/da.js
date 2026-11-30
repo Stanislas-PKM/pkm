@@ -30,8 +30,8 @@
     q.querySelectorAll('button[data-s]').forEach(function (x) { x.disabled = true; x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
     var s = +b.getAttribute('data-s');
     res.innerHTML = (s
-      ? '<strong>Fuite repérée : payer la river « pour voir »</strong>Contre la majorité des joueurs, ce call est l\'une des pertes les plus régulières d\'une session.'
-      : '<strong>Bon réflexe</strong>Un joueur passif qui se réveille à la river a presque toujours la main.') +
+      ? '<strong>Fuite repérée : rester à la table pour se refaire</strong>La plupart des joueurs ne perdent pas leur argent à froid. Ils le perdent pendant les deux heures qui suivent un gros coup perdu.'
+      : '<strong>Bon réflexe</strong>Fixer sa perte maximale avant de s\'asseoir, c\'est ce qui protège une session après un gros coup perdu.') +
       '<br><a href="/diagnostic/" data-zone="essai-accueil">Faire les 9 questions et voir ta fuite n°1</a>';
     res.hidden = false;
     if (window.gtag) gtag('event', 'essai_diagnostic', { reponse: s });
