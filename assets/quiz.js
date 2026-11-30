@@ -8,7 +8,7 @@
 
   var PROFILE = [
     { key: 'play', q: 'Tu joues surtout…', a: [['live', 'En live'], ['online', 'Online'], ['mixte', 'Les deux']] },
-    { key: 'format', q: 'Ton format…', a: [['cash', 'Cash game'], ['tournois', 'Tournois'], ['mixte', 'Les deux']] },
+    { key: 'format', q: 'Ton format…', a: [['cash', 'Cash game'], ['tournois', 'Tournois (MTT)'], ['spin', 'Spins'], ['mixte', 'Plusieurs formats']] },
     { key: 'goal', q: 'Ton objectif au poker…', a: [['plaisir', 'Me faire plaisir sans perdre'], ['complement', 'Un complément de revenu régulier'], ['vivre', 'En vivre']] }
   ];
   // Une situation par fuite ; réponses dans l'ordre 2 points (fuite nette), 1, 0 (solide)
@@ -141,10 +141,17 @@
     }).join('') + '</ol>';
   }
 
-  function showDone(url, who) {
+  function showDone(url, who, guides) {
     var q = '?first_name=' + encodeURIComponent(who.first_name) + '&email=' + encodeURIComponent(who.email) + '&phone=' + encodeURIComponent(who.phone);
-    var guide = '<div class="quiz-guide"><div><strong>Ton guide est prêt</strong><span>Les 7 fuites en détail et une checklist de session. Lien valable 24 heures.</span></div>' +
-      '<a class="btn btn-ghost" id="quiz-dl" href="' + esc(url || '/guide-7-fuites/') + '"' + (url ? ' download' : '') + '>Télécharger le guide PDF</a></div>';
+    // Le guide suit le format du joueur : cash game, tournois (MTT et spins), ou les deux
+    if (!guides || !guides.length) guides = [{ kind: 'cash', url: url }];
+    var GL = { cash: ['Les 7 fuites en cash game', 'Télécharger le guide cash game'], mtt: ['Les 7 fuites en tournoi', 'Télécharger le guide tournois'] };
+    var guide = guides.map(function (g, i) {
+      var l = GL[g.kind] || GL.cash;
+      return '<div class="quiz-guide"><div><strong>' + (guides.length > 1 ? l[0] : 'Ton guide est prêt') + '</strong><span>' +
+        (guides.length > 1 ? 'Le détail et une checklist de session.' : esc(l[0]) + ' en détail et une checklist de session.') + ' Lien valable 24 heures.</span></div>' +
+        '<a class="btn btn-ghost"' + (i ? '' : ' id="quiz-dl"') + ' href="' + esc(g.url || '/guide-7-fuites/') + '"' + (g.url ? ' download' : '') + '>' + l[1] + '</a></div>';
+    }).join('');
     box.innerHTML = '<p class="eyebrow">Dernière étape</p><h2 class="quiz-q" tabindex="-1">Réserve ton audit offert</h2>' +
       '<p>' + (st.top < 0
         ? 'Aucune fuite nette dans tes réponses. Pendant l\'appel, on vérifie ça sur tes vraies mains et je te dis ce que je changerais en premier.'
@@ -180,7 +187,7 @@
       .then(function (r) { if (!r.ok) throw new Error('relay'); return r.json(); })
       .then(function (j) {
         ga('generate_lead', { method: 'diagnostic', fuite: st.top < 0 ? 'aucune' : num(st.top) });
-        showDone(j.url, { first_name: d.first_name.trim(), email: d.email.trim(), phone: d.phone.trim() });
+        showDone(j.url, { first_name: d.first_name.trim(), email: d.email.trim(), phone: d.phone.trim() }, j.guides);
       })
       .catch(function () {
         btn.disabled = false; btn.textContent = 'Voir mon classement complet';
