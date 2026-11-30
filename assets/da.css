@@ -130,7 +130,7 @@ input,select,textarea{border-radius:0}
 
 /* en-têtes des pages intérieures */
 .hero-bleed{border-bottom:0;position:relative}
-.hero-bleed--salle{background-image:linear-gradient(90deg,rgba(0,0,0,.94) 30%,rgba(0,0,0,.35) 75%),linear-gradient(180deg,rgba(0,0,0,.6),transparent 30%,transparent 70%,#000),url(/assets/img/da/d2-salon.webp);background-position:center,center,right center;background-size:cover}
+.hero-bleed--salle{background-image:linear-gradient(90deg,rgba(0,0,0,.94) 30%,rgba(0,0,0,.35) 75%),linear-gradient(180deg,rgba(0,0,0,.6),transparent 30%,transparent 70%,#000),url(/assets/img/da/d3-salle-r.webp);background-position:center,center,right center;background-size:cover}
 .hero-bleed--temo{background-image:linear-gradient(180deg,rgba(0,0,0,.75),rgba(0,0,0,.4) 40%,#000),url(/assets/img/da/d-skyline.webp);background-position:center,center bottom;background-size:cover}
 .hero-bleed .hero{text-shadow:0 2px 24px rgba(0,0,0,.85)}
 .parcours .page-top{position:relative}
@@ -205,7 +205,7 @@ td,th{border-color:rgba(232,177,74,.16)!important}
 .cards-3 .card h3+p{margin-top:.4rem}
 .da-accueil .cards-3 .card p{font-family:Inter,sans-serif;font-weight:600;font-size:1rem;letter-spacing:0;text-transform:none;line-height:1.5;color:var(--creme)}
 /* en-têtes illustrés plus présents */
-.hero-bleed--salle{background-image:linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.1) 80%),linear-gradient(180deg,rgba(0,0,0,.55),transparent 25%,transparent 70%,#000),url(/assets/img/da/d2-salon.webp)}
+.hero-bleed--salle{background-image:linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.1) 80%),linear-gradient(180deg,rgba(0,0,0,.55),transparent 25%,transparent 70%,#000),url(/assets/img/da/d3-salle-r.webp)}
 .optin{background:radial-gradient(ellipse 60% 70% at 50% 50%,rgba(0,0,0,.95),rgba(0,0,0,.72) 80%),url(/assets/img/da/d2-ville.webp) center/cover no-repeat}
 /* La Salle du Temps : texte à gauche, la porte dessinée à droite */
 .hero-bleed--salle{background-position:center,center,72% center}
@@ -335,7 +335,7 @@ h1 em,h2 em,.da-h2 em{color:rgba(239,230,210,.62)}
  h2{font-size:1.65rem}
  .section{padding-block:3rem}
  /* en-tête de La Salle du Temps : l'image en bandeau, le texte dessous */
- .hero-bleed--salle{background-image:linear-gradient(180deg,rgba(0,0,0,.1) 0,rgba(0,0,0,.25) 130px,#000 225px),url(/assets/img/da/d2-salon-900.webp)!important;background-size:cover,100% auto!important;background-position:center,center top!important;background-repeat:no-repeat!important}
+ .hero-bleed--salle{background-image:linear-gradient(180deg,rgba(0,0,0,.1) 0,rgba(0,0,0,.25) 130px,#000 225px),url(/assets/img/da/d3-salle-m.webp)!important;background-size:cover,100% auto!important;background-position:center,center top!important;background-repeat:no-repeat!important}
  .hero-bleed--salle .hero{padding-top:13rem!important;padding-bottom:2.5rem!important}
  .hero-cta-row .btn,.hero-bleed .btn{width:100%;text-align:center}
  /* carrousel : on fait défiler au doigt, les flèches ne masquent plus les vidéos */
@@ -353,12 +353,13 @@ h1 em,h2 em,.da-h2 em{color:rgba(239,230,210,.62)}
  main .wrap.narrow{width:min(100% - 2.5rem,var(--wrap));max-width:none}
  main .wrap.narrow>*{max-width:800px}
  main .wrap.narrow>img{max-width:800px}
+ .hero-bleed--salle{background-position:center,center,right center!important}
  /* filet de section seul au milieu du vide : retiré quand la section précédente a déjà un fond */
  .da-offre+.section-line::before,.da-patron+.section-line::before{display:none}
 }
 /* ===== Mobile : illustrations recadrées sur le dessin (30/11) ===== */
 @media (max-width:760px){
- .hero-bleed--salle{background-image:linear-gradient(180deg,rgba(0,0,0,.15) 0,rgba(0,0,0,.2) 220px,#000 345px),url(/assets/img/da/d2-salon-m.webp)!important;background-size:cover,100% auto!important;background-position:center,center top!important}
+ .hero-bleed--salle{background-image:linear-gradient(180deg,rgba(0,0,0,.15) 0,rgba(0,0,0,.2) 220px,#000 345px),url(/assets/img/da/d3-salle-m.webp)!important;background-size:cover,100% auto!important;background-position:center,center top!important}
  .hero-bleed--salle .hero{padding-top:17.5rem!important}
  .optin{background:linear-gradient(180deg,rgba(0,0,0,0) 0,rgba(0,0,0,.25) 200px,#000 330px),url(/assets/img/da/d2-ville-m.webp) center top/100% auto no-repeat!important;padding:300px 20px 40px!important;text-align:left}
  .optin .lead{margin:1rem 0 1.5rem!important}
