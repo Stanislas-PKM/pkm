@@ -1485,5 +1485,17 @@
     },
     "revision": "1795994880134073",
     "operation_id": "e05cd452eca2892f2dae6e3c18f823c399759763ca86d1cd5f7e204b04f6e8dd"
+  },
+  "83438bc4-1e93-4023-9b9e-d103ce844018": {
+    "slug": "slowplay-nash-poker",
+    "published_at": "2026-11-30T19:03:11.444Z",
+    "title": "Set de poker SLOWPLAY Nash : jetons, formats et avis",
+    "meta_description": "slowplay nash poker : repérez les variantes 300 et 500 jetons, les valeurs imprimées et les critères pour choisir un set adapté à vos parties.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Plusieurs joueurs manipulent des jetons et des cartes autour d’une table dans une salle de poker."
+    },
+    "revision": "1796022576986512",
+    "operation_id": "59bdbf39dee7e29aa95317e1700f8cbdbf5418b33a356492235c591c02c4bc8b"
   }
 }

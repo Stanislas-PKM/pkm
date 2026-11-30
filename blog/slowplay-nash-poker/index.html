@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Set de poker SLOWPLAY Nash : jetons, formats et avis · Vincent Coach Poker</title>
+<meta name="description" content="slowplay nash poker : repérez les variantes 300 et 500 jetons, les valeurs imprimées et les critères pour choisir un set adapté à vos parties.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/slowplay-nash-poker/">
+<meta name="sorank-operation-id" content="59bdbf39dee7e29aa95317e1700f8cbdbf5418b33a356492235c591c02c4bc8b">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/da.css?v=11">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 30 novembre 2026</span>
+      <h1>Set de poker SLOWPLAY Nash&nbsp;: jetons, formats et avis</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Plusieurs joueurs manipulent des jetons et des cartes autour d’une table dans une salle de poker." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Le SLOWPLAY Nash désigne ici une gamme de jetons et de coffrets de poker, pas une méthode de jeu. Le set existe en formats de 300 ou 500 pièces, avec des versions numérotées ou sans valeurs imprimées. Pour choisir, partez du nombre de joueurs, du format de partie et de la lisibilité des jetons à table.</div>
+<p>Vous cherchez un coffret de poker au style Art déco, mais hésitez entre plusieurs compositions de jetons ? Le <strong>set de poker SLOWPLAY Nash</strong> se décline en versions de 300 ou 500 pièces, numérotées ou sans valeurs. Votre choix dépendra surtout de votre partie et de la façon dont vous souhaitez attribuer les mises. Pour travailler les décisions prises une fois les jetons distribués, consultez aussi <a href="https://vincentcoachpoker.com/blog/gto-poker/">les bases du poker GTO</a>.</p>
+<p>Le mot « Nash » peut désigner plusieurs variantes de jetons, tandis que « slowplay » est également un terme de stratégie au poker. Pour l’achat d’un coffret, vérifiez donc la configuration exacte, plutôt que de vous fier au seul nom de la gamme. Le matériau, les valeurs inscrites et la répartition des couleurs influencent l’usage à table bien davantage que l’apparence seule.</p>
+<h2>Que désigne le set de poker SLOWPLAY Nash ?</h2>
+<p>Dans cette recherche, « SLOWPLAY Nash » renvoie surtout à une gamme de jetons et à ses coffrets. La version Nash Clay présentée dans les fiches produit associe un motif inspiré de l’Art déco à des jetons décrits comme doublement injectés et dotés d’un noyau de fer. La fiche consultée en 2026 indique un diamètre de 40 mm, une épaisseur de 3,2 mm et un poids de 14 g par jeton.</p>
+<p>Ces caractéristiques concernent le modèle Clay décrit ici, pas toutes les pièces portant le nom Nash. Les pages produit distinguent les coffrets de jetons des jetons vendus séparément, et proposent plusieurs répartitions. Avant de commander, vérifiez le nombre de pièces, les valeurs imprimées et le contenu inclus dans la variante choisie.</p>
+<p>Autre point pratique : le coffret comprend deux jeux de cartes en plastique et un bouton dealer. Les boutons de petite et de grosse blindes ne sont pas indiqués comme inclus dans cette configuration. Si votre table en utilise, prévoyez de les fournir séparément.</p>
+<h2>300 ou 500 jetons : quelle configuration pour votre table ?</h2>
+<p>Imaginez une partie régulière à domicile : une boîte de 300 pièces peut suffire, tandis qu’un groupe plus nombreux ou une structure de tournoi peut justifier davantage de jetons. La gamme propose les deux formats. La fiche produit associe le format 300 pièces à une partie de 7 à 8 joueurs et le format 500 à une partie de 9 à 10 joueurs.</p>
+<p>Dans les versions sans valeurs, la composition varie aussi avec le format. Le coffret de 300 pièces comprend 100 jetons blancs, 100 rouges, 50 bleus et 50 dorés. Celui de 500 pièces comprend 150 blancs, 200 rouges, 100 bleus et 50 dorés. Ces couleurs ne définissent pas automatiquement leur valeur : c’est à l’organisateur de fixer une correspondance claire.</p>
+<p>Les versions numérotées existent en configuration « complète » ou « cœur ». La première inclut davantage de valeurs, notamment des jetons de 1 et de 500 dans la répartition de 300 pièces. La version cœur concentre les pièces sur des valeurs intermédiaires. Choisissez en fonction des mises prévues et de la structure de votre partie, pas seulement du nombre total de jetons.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Une personne tient des jetons roses à une table de poker, avec une salle de jeu floue en arrière-plan." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Jetons numérotés ou sans valeur : que privilégier ?</h2>
+<p>Le critère le plus simple à appliquer est la lisibilité. Avec des <strong>jetons numérotés</strong>, chaque joueur voit directement la valeur imprimée, ce qui facilite le comptage des mises et du pot. Cela convient particulièrement aux parties avec des participants occasionnels ou à celles où les valeurs changent peu.</p>
+<p>Les jetons sans valeur offrent une répartition des couleurs à définir vous-même. Cette souplesse devient utile si vous organisez différents formats, mais elle exige une règle simple, annoncée avant la première main et affichée à portée de vue. Évitez de modifier la valeur d’une couleur en cours de partie : cela favorise les erreurs et complique le suivi des jetons.</p>
+<p>Pour une partie d’argent, consignez le barème des couleurs et gardez-le identique pendant toute la session. Pour un tournoi, inscrivez aussi les niveaux de blindes et la procédure de changement des petites valeurs. Si vous souhaitez affiner vos mises en fonction de votre stratégie, notre ressource sur <a href="https://vincentcoachpoker.com/blog/range-et-sizing-etes-vous-un-joueur-equilibre/">l’équilibre des ranges et des sizings</a> traite de ces décisions de jeu, indépendamment du coffret utilisé.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-83438bc4-1e93-4023-9b9e-d103ce844018-img-2.webp" alt="Infographie en trois étapes : vérifier le nombre de joueurs, les valeurs des jetons et leur matière." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Clay et céramique : vérifiez le modèle exact</h2>
+<p>Le nom Nash recouvre aussi des jetons céramiques, qui ne correspondent pas nécessairement aux dimensions du modèle Clay. Une fiche produit consultée en 2026 chez <a href="https://www.galaxus.ch/en/s5/product/slowplay-nash-500-numbered-poker-chips-with-case-games-of-chance-72117073" rel="noopener noreferrer" target="_blank">Galaxus</a> décrit une version céramique de 500 pièces, de 43 mm et 12 g chacune. C’est un autre modèle : ne transposez pas ces caractéristiques à la variante Clay.</p>
+<p>Dans la version Clay décrite plus haut, le fabricant indique une double injection et un noyau de fer. La désignation « Clay » ne suffit donc pas à établir que le jeton est en argile pure. Lisez la description associée à la référence exacte, surtout si la composition ou le toucher du matériau compte dans votre décision.</p>
+<p>La mallette est présentée avec une coque en polycarbonate, un cadre en alliage d’aluminium, une serrure en alliage de zinc et une poignée. Ces éléments concernent le coffret, pas les jetons eux-mêmes. Pensez aussi à l’espace de rangement et à la facilité de transport si vous déplacez souvent votre matériel.</p>
+<h2>Ne confondez pas les jetons Nash et le slowplay stratégique</h2>
+<p>Au poker, « slowplay » désigne une manière de jouer une main forte avec prudence afin de laisser l’adversaire miser ou poursuivre. Ce choix dépend notamment de la texture du tableau et des tirages possibles. Une analyse postflop de <a href="https://media.cardplayer.com/assets/magazines/000/066/537/pdf/37_07_web.pdf" rel="noopener noreferrer" target="_blank">Card Player</a> déconseille justement le slowplay lorsque le tableau contient de nombreux tirages.</p>
+<p>Le nom du coffret et cette stratégie relèvent donc de deux sujets différents. Les jetons servent à organiser et représenter les mises ; ils ne déterminent pas la ligne à jouer. Pour structurer vos décisions au-delà du matériel, nous présentons aussi <a href="https://vincentcoachpoker.com/blog/le-processus-de-reflexion-au-poker/">le processus de réflexion au poker</a>.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/8XDqHPAH5bg?rel=0&amp;playsinline=1" title="Un spot de bluff facile ? #cashgamepoker #poker #pokerstrategy #pokerlife #cashgame #pokerlive" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Un spot de bluff facile ? #cashgamepoker #poker #pokerstrategy #pokerlife #cashgame #pokerlive</figcaption></figure>
+<section class="article-conclusion"><h2>En bref, choisissez selon votre partie</h2><p>Pour choisir un <strong>set de jetons de poker</strong>, commencez par estimer le nombre de joueurs, puis tranchez entre valeurs imprimées et couleurs à attribuer. Vérifiez ensuite la répartition précise, la matière et les accessoires fournis pour la variante ciblée. Les jetons Nash Clay décrits ici pèsent 14 g, tandis qu’une autre version Nash céramique possède des caractéristiques différentes. Enfin, séparez le choix du matériel de celui de votre stratégie à table.</p></section>
+<section class="brand-cta"><h2>Faites progresser vos décisions à table</h2><p>Un nouveau coffret facilite l’organisation d’une partie, mais ne remplace pas une méthode pour analyser vos décisions. Si vous cherchez à progresser dans votre jeu, nous proposons un accompagnement humain qui relie diagnostic des difficultés, lecture des adversaires et réflexion du préflop à la river.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Salle du Temps s’adresse aux joueurs motivés, débutants déterminés ou en stagnation, qui souhaitent structurer leur travail en cash game, en tournoi ou dans d’autres formats. L’accès se fait sur candidature après un entretien, et le suivi est adapté à la situation du joueur. Les progrès dépendent de l’engagement et de l’application de la méthode. Pour savoir si cet accompagnement correspond à votre besoin, vous pouvez <a href="https://vincentcoachpoker.com/diagnostic/">découvrir votre diagnostic poker</a>.</p></section>
+<section class="article-faq"><h2>Questions fréquemment posées</h2><h3>Les jetons SLOWPLAY Nash Clay sont-ils en argile pure ?</h3><p>La fiche du modèle Clay décrit une double injection et un noyau de fer. Le nom commercial ne suffit pas à confirmer une composition en argile pure.</p><h3>Comment choisir entre un coffret de 300 et de 500 jetons ?</h3><p>Basez votre choix sur le nombre de joueurs et la structure de la partie. Le grand format laisse davantage de marge pour une table plus nombreuse ou des valeurs plus variées.</p><h3>Quelle différence entre les versions complètes et cœur ?</h3><p>La version complète inclut davantage de valeurs de jetons. La version cœur concentre la répartition sur un nombre plus limité de valeurs, à vérifier selon le format souhaité.</p><h3>Les jetons sans valeur conviennent-ils à une partie d’argent ?</h3><p>Ils peuvent être utilisés si les valeurs de chaque couleur sont définies avant le jeu et restent constantes. Affichez le barème pour réduire les confusions lors des mises et du comptage.</p><h3>Le coaching de Vincent Coach Poker peut-il aider à progresser au-delà du matériel ?</h3><p>Oui, notre Salle du Temps est un accompagnement humain consacré à la méthode et à la prise de décision au poker. L’accès se fait sur candidature et après un entretien, avec un suivi adapté au format de jeu du participant.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=4" defer></script>
+
+</body>
+</html>
