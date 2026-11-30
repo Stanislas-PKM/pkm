@@ -100,6 +100,7 @@
  .da-diag-g{display:flex;flex-direction:column;gap:0}
  .da-diag-g>div:first-child{display:contents}
  .da-diag-g>div>.btn{order:2;margin-top:24px}
+ .da-diag-g>div>.da-guide{order:3}
  .da-q-cadre{order:1}
  .da-diag .da-lab{align-self:flex-start}
  .da-diag .btn{width:100%;text-align:center}
@@ -196,17 +197,11 @@
  .da-patron-g{gap:32px}
  .da-final>picture>img{aspect-ratio:16/10}
 }
-/* 30/11 : essai de main retiré, le guide prend la colonne de droite */
-.da-diag-g>.da-guide{grid-template-columns:1fr;gap:22px;margin:0;padding:0;border:0;justify-items:start}
-.da-diag-g>.da-guide .da-guide-img{width:min(260px,70%)}
-@media (max-width:960px){
- .da-diag-g>.da-guide{order:3;grid-template-columns:110px 1fr;gap:16px;margin-top:40px;padding-top:28px;border-top:var(--filet);border-top-color:rgba(232,177,74,.28);align-items:center}
- .da-diag-g>.da-guide .da-guide-img{width:auto}
-}
-/* 30/11 : illustrations recadrées pour le mobile (le dessin est à gauche du fichier ordinateur) */
-.da-offre>picture,.da-final>picture{display:contents}
+/* 30/11 : guide rangé sous le bouton, dans la colonne de gauche (plus de bande isolée) */
+.da-diag-g .da-guide{grid-template-columns:92px 1fr;gap:22px;margin-top:40px;padding-top:28px;align-items:center}
+.da-diag-g .da-guide h2{font-size:1.4rem;margin-bottom:.35rem}
+.da-diag-g .da-guide p{font-size:.95rem}
 @media (max-width:760px){
- .da-accueil .da-offre>picture>img,.da-final>picture>img{aspect-ratio:auto!important;height:auto;object-fit:contain;object-position:center}
- .da-accueil .da-offre>picture>img{-webkit-mask:linear-gradient(180deg,#000 70%,transparent);mask:linear-gradient(180deg,#000 70%,transparent)}
- .da-final>picture>img{-webkit-mask:linear-gradient(180deg,transparent,#000 12%,#000 72%,transparent);mask:linear-gradient(180deg,transparent,#000 12%,#000 72%,transparent)}
+ .da-diag-g .da-guide{grid-template-columns:84px 1fr;gap:16px;margin-top:32px;padding-top:24px}
+ .da-diag-g .da-guide h2{font-size:1.2rem}
 }
