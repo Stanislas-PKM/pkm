@@ -63,15 +63,18 @@
     return l;
   }
 
+  // Ordre d'affichage des réponses (index dans a) : la bonne réponse (index 2) change de place
+  var ORDER = [[0, 2, 1], [2, 0, 1], [0, 1, 2], [1, 0, 2], [2, 1, 0], [0, 2, 1], [2, 0, 1]];
+
   function showQuestion() {
-    var all = steps(), s = all[st.step], q, opts;
+    var all = steps(), s = all[st.step], q, opts, ord = null;
     if (s.type === 'p') { q = PROFILE[s.i]; opts = q.a.map(function (o) { return o[1]; }); }
-    else { q = LEAKS[s.i]; opts = q.a; }
+    else { q = LEAKS[s.i]; ord = ORDER[s.i] || [0, 1, 2]; opts = ord.map(function (k) { return q.a[k]; }); }
     box.innerHTML =
       '<div class="quiz-bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + all.length + '" aria-valuenow="' + st.step + '"><i style="width:' + Math.round(st.step / all.length * 100) + '%"></i></div>' +
       '<p class="quiz-count">Question ' + (st.step + 1) + ' sur ' + all.length + '</p>' +
       '<h2 class="quiz-q" tabindex="-1">' + esc(q.q) + '</h2>' +
-      '<div class="quiz-opts">' + opts.map(function (o, i) { return '<button type="button" class="quiz-opt" data-i="' + i + '">' + esc(o) + '</button>'; }).join('') + '</div>' +
+      '<div class="quiz-opts">' + opts.map(function (o, i) { return '<button type="button" class="quiz-opt" data-i="' + (ord ? ord[i] : i) + '">' + esc(o) + '</button>'; }).join('') + '</div>' +
       (st.step > 0 ? '<button type="button" class="quiz-back">← Question précédente</button>' : '');
     if (st.started) box.querySelector('.quiz-q').focus({ preventScroll: true });
   }
