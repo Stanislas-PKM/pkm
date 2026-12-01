@@ -1497,5 +1497,17 @@
     },
     "revision": "1796022576986512",
     "operation_id": "59bdbf39dee7e29aa95317e1700f8cbdbf5418b33a356492235c591c02c4bc8b"
+  },
+  "a9d906a2-2b99-4482-a0fb-9146b67d7475": {
+    "slug": "les-regles-du-jeu-la-valeur-des-mains-au-poker-debutant",
+    "published_at": "2026-12-01T11:00:39.397Z",
+    "title": "Valeur des mains au poker : règles et classement pour débuter",
+    "meta_description": "La valeur des mains au poker suit un ordre précis : apprenez à reconnaître les combinaisons, départager les égalités et éviter les erreurs.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Personne assise au premier plan d’une salle de poker animée."
+    },
+    "revision": "1796083685999856",
+    "operation_id": "41840c8b62effb51c999408950e4ddbd1028b5be88190339bf3474c4269fb409"
   }
 }

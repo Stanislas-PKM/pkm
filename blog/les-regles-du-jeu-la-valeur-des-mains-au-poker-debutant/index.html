@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Valeur des mains au poker : règles et classement pour débuter · Vincent Coach Poker</title>
+<meta name="description" content="La valeur des mains au poker suit un ordre précis : apprenez à reconnaître les combinaisons, départager les égalités et éviter les erreurs.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/les-regles-du-jeu-la-valeur-des-mains-au-poker-debutant/">
+<meta name="sorank-operation-id" content="41840c8b62effb51c999408950e4ddbd1028b5be88190339bf3474c4269fb409">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/da.css?v=11">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 1 décembre 2026</span>
+      <h1>Valeur des mains au poker&nbsp;: règles et classement pour débuter</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Personne assise au premier plan d’une salle de poker animée." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Au Texas Hold’em, la meilleure main est la meilleure combinaison de cinq cartes choisie parmi vos deux cartes privées et les cinq cartes communes. Le classement va de la carte haute à la quinte flush royale. En cas de combinaison identique, des cartes d’accompagnement départagent les joueurs, ou le pot est partagé si leurs cinq cartes sont identiques.</div>
+<p>Quelle main bat une couleur, et pourquoi une paire d’As peut-elle perdre ? Pour maîtriser la <strong>valeur des mains au poker</strong>, il faut comparer les cinq cartes retenues, pas seulement vos cartes privées. Lorsque vous passerez de la reconnaissance des mains aux décisions avant le flop, notre article sur <a href="https://vincentcoachpoker.com/blog/poker-quelles-mains-jouer/">quelles mains jouer au poker</a> vous aidera à relier ces bases au choix de vos mains de départ.</p>
+<p>Au Texas Hold’em, chaque joueur reçoit deux cartes privées et partage cinq cartes communes. Il forme la meilleure combinaison de cinq cartes parmi les sept disponibles. Un <a href="https://anj.fr/sites/default/files/2020-01/R%C3%A9glement%20PMU.pdf" target="_blank" rel="noopener noreferrer">règlement de jeu publié</a> par l’ANJ en 2020 rappelle que les enseignes ont la même valeur et que l’As peut être bas dans la suite A-2-3-4-5. Maîtriser ces repères évite de confondre un tirage prometteur avec une main déjà constituée.</p>
+
+<h2>Comment former une main de cinq cartes au Hold’em ?</h2>
+<p>Imaginez que vos cartes privées soient un As et un 9. Le tableau affiche ensuite quatre cartes de cœur et un Roi. Votre meilleure main dépend des cinq cartes qui forment la combinaison la plus forte, et non du nombre de cartes privées que vous utilisez.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Personne assise tenant des jetons roses à une table de poker." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Au Hold’em, vous pouvez retenir vos deux cartes privées, une seule ou aucune. Si les cinq cartes communes constituent déjà la meilleure combinaison possible, vous jouez le tableau. Chaque joueur compare alors cette même main, sauf si ses cartes privées lui permettent de l’améliorer.</p>
+<p>La hiérarchie des cartes commence au 2 et monte jusqu’à l’As. Celui-ci compte comme carte la plus basse uniquement dans la suite A-2-3-4-5. Il peut aussi former la suite la plus haute avec 10, Valet, Dame et Roi. Il ne peut pas relier les deux extrémités : Dame, Roi, As, 2, 3 n’est pas une suite.</p>
+<p>Au poker, « couleur » désigne les enseignes, cœurs, carreaux, trèfles et piques, et non les couleurs rouge et noire. Aucune enseigne ne l’emporte sur une autre. Une couleur à l’As ne bat donc pas une couleur à l’As simplement parce qu’elle est composée de piques plutôt que de cœurs.</p>
+
+<h2>Quel est le classement des mains au poker ?</h2>
+<p>Si un joueur montre un brelan et un autre une couleur, la couleur l’emporte. L’<strong>ordre des combinaisons au poker</strong> permet de savoir immédiatement laquelle des deux mains est la plus forte. Voici le <strong>classement des mains au poker</strong>, de la plus puissante à la plus faible :</p>
+<ol>
+<li><strong>Quinte flush royale</strong> : As, Roi, Dame, Valet et 10 de la même enseigne. C’est la quinte flush la plus haute.</li>
+<li><strong>Quinte flush</strong> : cinq cartes consécutives de la même enseigne, par exemple 5, 6, 7, 8 et 9 de cœur.</li>
+<li><strong>Carré</strong> : quatre cartes de même rang et une carte d’accompagnement, appelée kicker.</li>
+<li><strong>Full</strong> : un brelan accompagné d’une paire, comme trois Rois et deux 4.</li>
+<li><strong>Couleur</strong> : cinq cartes de la même enseigne, sans être consécutives.</li>
+<li><strong>Quinte</strong>, aussi appelée suite : cinq cartes consécutives d’enseignes différentes.</li>
+<li><strong>Brelan</strong> : trois cartes de même rang, plus deux cartes différentes.</li>
+<li><strong>Double paire</strong> : deux paires de rangs différents, plus une cinquième carte.</li>
+<li><strong>Paire</strong> : deux cartes de même rang, accompagnées de trois cartes différentes.</li>
+<li><strong>Carte haute</strong> : aucune combinaison ne se forme. La carte la plus haute donne la valeur de la main.</li>
+</ol>
+<p>Retenez surtout les confrontations que l’on confond facilement : une couleur bat une quinte, un full bat une couleur et un carré bat un full. La quinte flush royale est la seule combinaison au sommet de ce classement. Ces <strong>combinaisons de poker</strong> se comparent toujours sur cinq cartes, même si vous en avez sept à disposition au Hold’em.</p>
+
+<h2>Comment départager deux mains de même catégorie ?</h2>
+<p>Deux joueurs ont chacun une paire d’As sur le tableau. L’un détient un Roi et une Dame, l’autre un Roi et un Valet. Les paires sont identiques, mais la première main gagne grâce à sa Dame, qui est la meilleure carte d’accompagnement après le Roi.</p>
+<p>Le <strong>kicker au poker</strong> est une carte qui complète une main sans faire partie de sa combinaison principale. Pour départager deux paires identiques, comparez ces cartes dans l’ordre décroissant. Si le premier kicker est égal, examinez le suivant, puis le dernier si nécessaire. Cette règle s’applique aussi aux brelans, aux paires et aux cartes hautes.</p>
+<p>Pour une double paire, comparez d’abord la paire la plus élevée, puis la seconde paire et enfin le kicker. Pour un full, le brelan décide en premier, puis la paire. Deux quintes se départagent par leur carte la plus haute. Pour deux couleurs, comparez les cartes une à une, en commençant par la plus haute.</p>
+<p>Si les cinq cartes retenues ont exactement les mêmes rangs, les joueurs partagent le pot. Les enseignes ne départagent jamais deux mains égales. Une paire d’As accompagnée des mêmes kickers que celle de votre adversaire ne gagne donc pas de façon particulière grâce à sa couleur.</p>
+
+<h2>Le classement change-t-il selon la variante de poker ?</h2>
+<p>Au Texas Hold’em, la main suit le classement classique. Le poker Omaha utilise également ces catégories, mais impose une règle différente pour composer la main : vous devez retenir exactement deux de vos cartes privées et trois cartes communes. Cette contrainte modifie la manière de former une combinaison, pas l’ordre traditionnel des mains hautes.</p>
+<p>Si vous découvrez le PLO, notre ressource sur <a href="https://vincentcoachpoker.com/blog/la-selection-des-mains-de-depart-au-plo/">la sélection des mains de départ au PLO</a> porte sur les choix préflop propres à cette variante. En Omaha Hi-Lo et dans certains jeux lowball, un classement des mains basses intervient aussi. Comme le résume <a href="https://fr.pokernews.com/regles-poker/" rel="noopener noreferrer" target="_blank">PokerNews sur les règles du poker</a>, la valeur des mains hautes reste distincte des règles particulières qui servent à désigner une main basse.</p>
+
+<h2>Comment mémoriser les combinaisons et les utiliser en jeu ?</h2>
+<p>Pour mémoriser la hiérarchie, récitez-la de la carte haute jusqu’à la quinte flush royale, puis répétez-la en sens inverse. En partie, commencez par identifier votre meilleure combinaison de cinq cartes. Vérifiez ensuite si le tableau offre une main plus forte, ou une combinaison commune à tous les joueurs.</p>
+<p>Le classement indique la catégorie de votre main, mais pas à lui seul la décision à prendre. Une paire peut être forte contre certaines mains et fragile face à un tableau qui permet une couleur, une suite ou un brelan. Pour progresser avant le flop, nous proposons aussi un exercice pour <a href="https://vincentcoachpoker.com/blog/quizz-1-selection-des-mains-preflop/">sélectionner ses mains préflop</a>. Vous pouvez ensuite étudier <a href="https://vincentcoachpoker.com/blog/les-5-raisons-de-relancer-une-main-preflop/">les raisons de relancer une main préflop</a> afin de relier le choix de départ à votre décision.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-a9d906a2-2b99-4482-a0fb-9146b67d7475-img-2.webp" alt="Infographie en quatre étapes pour déterminer et départager une main de poker." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>À chaque carte commune révélée, posez-vous deux questions : quelle est ma meilleure main actuelle, et quelle main le tableau peut-il permettre à mon adversaire ? Cette vérification distingue une combinaison déjà formée d’un simple tirage. Elle vous évite aussi de surestimer une paire lorsque le tableau rend une couleur ou une suite possible.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/vqcYgshGZNg?rel=0&amp;playsinline=1" title="Les Secrets Pour Gagner Gros au Poker : Stratégies Simples qui Rapportent" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Les Secrets Pour Gagner Gros au Poker : Stratégies Simples qui Rapportent</figcaption></figure>
+
+<section class="article-conclusion"><h2>À retenir sur la valeur des mains</h2><p>La <strong>valeur des combinaisons au poker</strong> dépend d’abord de leur catégorie, de la quinte flush royale à la carte haute. Au Texas Hold’em, comparez toujours les meilleures cinq cartes possibles, puis utilisez les cartes d’accompagnement pour départager les mains de même rang. Si les cinq cartes sont identiques, le pot est partagé. Gardez également en tête que l’As ne peut être bas que dans la suite A-2-3-4-5.</p></section>
+
+<section class="brand-cta"><h2>Faites le point sur votre niveau au poker</h2><p>Connaître le classement est une base ; prendre une décision cohérente demande aussi de considérer les probabilités, la situation et les adversaires. Pour structurer ce travail, vous pouvez <a href="https://vincentcoachpoker.com/diagnostic/">faire le point sur votre niveau au poker</a>.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Salle du Temps est un mentorat humain et personnalisé, avec un suivi, du contenu méthodologique et une communauté de joueurs. La méthode s’appuie sur les probabilités et s’adapte au format de jeu et aux problématiques de chaque participant. L’accès se fait sur candidature, après un entretien. Ce cadre s’adresse aux joueurs motivés à travailler leur jeu, sans promettre un résultat identique pour tous.</p></section>
+
+<section class="article-faq"><h2>Questions fréquemment posées</h2>
+<h3>Quelle est la main la plus forte au poker ?</h3><p>La quinte flush royale, composée de l’As, du Roi, de la Dame, du Valet et du 10 de la même enseigne. Aucune main haute classique ne la bat.</p>
+<h3>Une couleur bat-elle une quinte ?</h3><p>Oui, une couleur bat une quinte dans le classement traditionnel des mains hautes. Une quinte flush, qui combine une suite et une couleur, est plus forte que les deux.</p>
+<h3>L’As peut-il être la carte la plus basse ?</h3><p>Oui, dans la suite A-2-3-4-5, où il compte comme carte basse. Il peut aussi être la carte la plus haute, mais une suite ne peut pas commencer au Roi et se poursuivre par l’As puis le 2.</p>
+<h3>Peut-on gagner sans utiliser ses cartes privées au Hold’em ?</h3><p>Oui, si les cartes communes forment déjà votre meilleure main. Dans ce cas, tous les joueurs encore en jeu qui ne peuvent pas l’améliorer ont la même combinaison.</p>
+<h3>Comment progresser après avoir appris le classement ?</h3><p>Entraînez-vous à comparer les mains possibles avec le tableau et à tenir compte des décisions de vos adversaires. Notre mentorat La Salle du Temps associe suivi personnalisé, méthode de décision et préparation mentale.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=4" defer></script>
+
+</body>
+</html>
