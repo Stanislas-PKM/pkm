@@ -1509,5 +1509,17 @@
     },
     "revision": "1796083685999856",
     "operation_id": "41840c8b62effb51c999408950e4ddbd1028b5be88190339bf3474c4269fb409"
+  },
+  "1b1e8186-f54e-4aef-b3a2-5495e8dba577": {
+    "slug": "quiz-poker-cbet-donkbet-et-probe-bet",
+    "published_at": "2026-12-01T19:03:40.685Z",
+    "title": "Quiz poker : c-bet, donkbet et probe bet, guide pratique",
+    "meta_description": "Testez vos repères avec ce quiz poker cbet donkbet et probe bet : distinguez les mises selon l’initiative, la street et l’action précédente.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Plusieurs joueurs autour d’une table de poker dans une salle intérieure animée."
+    },
+    "revision": "1796109202006206",
+    "operation_id": "251032d3e3365e55ee80e863eef3aacd23eca0ec0f732b6aa9342b8f33da4d3a"
   }
 }
