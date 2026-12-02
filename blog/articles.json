@@ -1521,5 +1521,17 @@
     },
     "revision": "1796109202006206",
     "operation_id": "251032d3e3365e55ee80e863eef3aacd23eca0ec0f732b6aa9342b8f33da4d3a"
+  },
+  "92d1bdb0-c92c-49c5-95da-50c5c23d1589": {
+    "slug": "le-fish-ne-fold-jamais-un-full",
+    "published_at": "2026-12-02T11:04:08.581Z",
+    "title": "Full au poker : pourquoi un fish ne fold-il jamais son full ?",
+    "meta_description": "Comprenez le full au poker, son rang et pourquoi un joueur récréatif peut payer jusqu’à l’abattage, sans confondre force de la main et décision.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Salle de poker intérieure bondée, avec une personne assise au premier plan."
+    },
+    "revision": "1796167138003942",
+    "operation_id": "d1b343ccb76bb52a8c480523bb24b63119b1a0af5df5dc15f823c3a527843fb4"
   }
 }
