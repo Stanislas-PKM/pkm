@@ -1557,5 +1557,17 @@
     },
     "revision": "1796253399034675",
     "operation_id": "600ed8aec928d3dab8c390cce5b41ca19c18b871727ecac4b79b0e276d4d451b"
+  },
+  "e33070e9-d3de-48e7-800c-a1f508a3bd0e": {
+    "slug": "comment-gerer-ses-emotions-au-poker",
+    "published_at": "2026-12-03T19:01:29.616Z",
+    "title": "Gestion des émotions au poker : maîtriser le tilt durablement",
+    "meta_description": "La gestion des émotions au poker se travaille avant, pendant et après chaque session : repérez vos signaux, coupez le tilt et décidez à froid.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Joueurs assis autour d’une table de poker dans une salle intérieure animée."
+    },
+    "revision": "1796282280026929",
+    "operation_id": "78ab2d1c976f1cb2ed0b4818b6d0ec9550269f34a82d71d2e79e3e53531222c5"
   }
 }
