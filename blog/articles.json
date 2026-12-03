@@ -1545,5 +1545,17 @@
     },
     "revision": "1796196176210774",
     "operation_id": "b755898492f6d0cc507ce06667596f7191321746045794c36bd4d18821ae938d"
+  },
+  "e886a22e-a707-4059-8a04-f3a64d481b27": {
+    "slug": "comment-jouer-les-petites-paires",
+    "published_at": "2026-12-03T11:01:37.768Z",
+    "title": "Comment jouer les petites paires au poker selon les tapis",
+    "meta_description": "Apprenez comment jouer les petites paires au poker : position, tapis effectifs, set mining et décisions postflop pour éviter les calls mal payés.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Joueur en chemise noire à une table dans une salle de poker fréquentée"
+    },
+    "revision": "1796253399034675",
+    "operation_id": "600ed8aec928d3dab8c390cce5b41ca19c18b871727ecac4b79b0e276d4d451b"
   }
 }
