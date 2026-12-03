@@ -67,8 +67,10 @@ a{color:var(--creme)}
 .da-filet{height:5px;border-top:var(--filet);border-bottom:var(--filet)}
 .da-cannelure{background:repeating-linear-gradient(90deg,#030907 0 7px,#0C2A1E 7px 9px,#123A2A 9px 10px,#030907 10px 16px)}
 /* cadre à gradins doré, sans balise en plus : découpe + contour par ombres */
-.split-media,.member,.proof,.da-fen{filter:drop-shadow(1px 0 0 rgba(232,177,74,.75)) drop-shadow(-1px 0 0 rgba(232,177,74,.75)) drop-shadow(0 1px 0 rgba(232,177,74,.75)) drop-shadow(0 -1px 0 rgba(232,177,74,.75))}
-.split-media img,.proof img,.da-fen img,.da-fen iframe,.da-fen .video{clip-path:var(--cadre);border-radius:0!important}
+.member{filter:drop-shadow(1px 0 0 rgba(232,177,74,.75)) drop-shadow(-1px 0 0 rgba(232,177,74,.75)) drop-shadow(0 1px 0 rgba(232,177,74,.75)) drop-shadow(0 -1px 0 rgba(232,177,74,.75))}
+/* images et vidéos : rectangle simple à filet or (plus de haut en escalier, demande de Vincent 03/12) */
+.split-media img,.proof img,.da-fen img,.da-fen iframe,.da-fen .video{border:1px solid rgba(232,177,74,.6)}
+.split-media img,.proof img,.da-fen img,.da-fen iframe,.da-fen .video{clip-path:none;border-radius:0!important}
 img{border-radius:0}
 
 /* ---------- cartes, listes ---------- */
@@ -100,8 +102,8 @@ img{border-radius:0}
 .video,.video-vert,.tcard,.car-track .video{border-radius:0}
 .tcard{background:transparent;border:0}
 .tcard:hover{transform:none}
-.tcard .video{clip-path:var(--cadre)}
-.tcard{filter:drop-shadow(1px 0 0 rgba(232,177,74,.6)) drop-shadow(-1px 0 0 rgba(232,177,74,.6)) drop-shadow(0 1px 0 rgba(232,177,74,.6)) drop-shadow(0 -1px 0 rgba(232,177,74,.6))}
+.tcard .video{clip-path:none}
+.tcard{border:1px solid rgba(232,177,74,.6)}
 .tcard figcaption{background:#000}
 .tcard strong{font-family:Inter,sans-serif;font-weight:600;letter-spacing:0;text-transform:none;font-size:1.05rem;color:var(--or)}
 .car-btn{border-radius:0;background:#000;border:1px solid rgba(232,177,74,.6);color:var(--or)}
