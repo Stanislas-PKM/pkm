@@ -1581,5 +1581,17 @@
     },
     "revision": "1796341531163016",
     "operation_id": "f8d8b445ec85bcc2937422348aad9decf290978281c3e8cf84ee551f23d06933"
+  },
+  "eeef01c1-f347-4a04-8494-7f471dc004c3": {
+    "slug": "alternative-a-poker-academie",
+    "published_at": "2026-12-04T19:01:14.002Z",
+    "title": "Quelle alternative à Poker Académie choisir pour progresser ?",
+    "meta_description": "Comparez chaque alternative à Poker Académie selon le suivi, les formats, les ressources et le budget pour choisir une formation adaptée.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Une salle de poker animée, avec des joueurs installés autour de tables."
+    },
+    "revision": "1796368657362132",
+    "operation_id": "eaa563f0cea225ff8c4ca359607d4d032f3ecdb27072e70b6f1d8f4510d67750"
   }
 }
