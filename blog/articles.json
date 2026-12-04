@@ -1569,5 +1569,17 @@
     },
     "revision": "1796282280026929",
     "operation_id": "78ab2d1c976f1cb2ed0b4818b6d0ec9550269f34a82d71d2e79e3e53531222c5"
+  },
+  "fd35d5a9-81c0-478b-8112-23dae71685cf": {
+    "slug": "quand-folder-et-pourquoi",
+    "published_at": "2026-12-04T11:02:31.714Z",
+    "title": "Quand se coucher au poker : repères préflop et postflop",
+    "meta_description": "Apprenez quand folder et pourquoi, avec des repères sur la position, les ranges, les mises adverses et les cotes du pot, préflop comme postflop.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/fddcea5d-66ef-465b-8aed-1e720def099c.webp",
+      "alt": "Deux personnes se tiennent sous l’entrée couverte d’un commerce."
+    },
+    "revision": "1796341531163016",
+    "operation_id": "f8d8b445ec85bcc2937422348aad9decf290978281c3e8cf84ee551f23d06933"
   }
 }
