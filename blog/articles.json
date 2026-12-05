@@ -1593,5 +1593,17 @@
     },
     "revision": "1796368657362132",
     "operation_id": "eaa563f0cea225ff8c4ca359607d4d032f3ecdb27072e70b6f1d8f4510d67750"
+  },
+  "5975a760-eebf-4f29-afac-91214e183bd6": {
+    "slug": "tips-pour-le-cash-game-live",
+    "published_at": "2026-12-05T11:00:50.652Z",
+    "title": "Cash game live : conseils pratiques pour mieux décider",
+    "meta_description": "Appliquez ces tips pour le cash game live : bankroll maîtrisée, observation utile, décisions préflop et postflop plus rigoureuses, mental stable.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Des joueurs manipulent cartes et jetons dans une salle de poker animée."
+    },
+    "revision": "1796425893970377",
+    "operation_id": "60d83d201bc891935020d94cf61c2ce309ce11c7494899551b77699a5ce59106"
   }
 }
