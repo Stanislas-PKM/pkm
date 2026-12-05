@@ -1605,5 +1605,17 @@
     },
     "revision": "1796425893970377",
     "operation_id": "60d83d201bc891935020d94cf61c2ce309ce11c7494899551b77699a5ce59106"
+  },
+  "64a05fd1-4bca-4291-9e8d-800e2d29be46": {
+    "slug": "faut-il-toujours-aller-a-tapis-avec-as-roi",
+    "published_at": "2026-12-05T19:03:14.691Z",
+    "title": "Faut-il toujours faire tapis avec As-Roi au poker ?",
+    "meta_description": "« faut il toujours aller a tapis avec as roi » : apprenez quand pousser, payer ou folder selon les tapis, les ranges et l’ICM.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Salle de poker animée avec un joueur assis au premier plan."
+    },
+    "revision": "1796454513371548",
+    "operation_id": "df01d6a24da30f2f84c447cb92485e3f5b45f74fd4a0a4dada461c60f20d50c3"
   }
 }
