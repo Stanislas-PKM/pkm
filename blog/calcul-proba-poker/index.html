@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Calcul des probabilités au poker : outs, équité et cotes · Vincent Coach Poker</title>
+<meta name="description" content="Maîtrisez le calcul proba poker : comptez vos outs, estimez vos chances au turn et à la river, puis comparez votre équité au prix du call.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/calcul-proba-poker/">
+<meta name="sorank-operation-id" content="524e056eeea72bb83a29273f043f518a82af3982d496b7a2a774a765b3228bb5">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/da.css?v=12">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 7 décembre 2026</span>
+      <h1>Calcul des probabilités au poker&nbsp;: outs, équité et cotes</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Une salle de poker animée avec des joueurs autour de plusieurs tables." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Pour calculer vos probabilités au poker, comptez les cartes qui peuvent réellement vous faire gagner, puis estimez la chance de les toucher. Distinguez cette probabilité de votre équité et comparez-la au prix du call. Un calculateur facilite l’analyse, mais la qualité du résultat dépend des cartes, des ranges et du contexte que vous renseignez.</div>
+<p>Un tirage couleur peut-il justifier un call simplement parce qu’il vous reste neuf cartes utiles ? Pas sans considérer le prix à payer, la main adverse et les cartes encore à venir. Pour <a href="https://vincentcoachpoker.com/blog/comment-prendre-des-decisions-grace-aux-probabilites-au-poker/">prendre des décisions grâce aux probabilités au poker</a>, le premier réflexe consiste à séparer les chances de toucher d’une amélioration et les chances de gagner le pot.</p>
+<p>Le <strong>calcul des probabilités au poker</strong> commence par une question concrète : combien de cartes inconnues améliorent réellement votre situation ? Vous pouvez ensuite convertir ce nombre en pourcentage, estimer votre équité et la comparer aux cotes du pot. Ces calculs sont particulièrement utiles au Texas Hold’em, où le flop, le turn et la river révèlent progressivement les cartes communes.</p>
+<h2>Comment compter vos outs sans surestimer votre main ?</h2>
+<p>Imaginez que vous avez quatre cartes de la même couleur entre votre main et le flop. Il reste neuf cartes de cette couleur dans le paquet, soit neuf outs potentiels pour compléter votre tirage. Un <strong>out</strong> est une carte encore inconnue qui peut vous donner une main gagnante, pas seulement une carte qui améliore votre combinaison.</p>
+<p>Au flop, cinq cartes sont visibles : vos deux cartes privées et les trois cartes communes. Il reste donc 47 cartes inconnues. Pour estimer la probabilité de toucher un out sur la carte suivante, divisez le nombre d’outs par 47. Avec neuf outs, le calcul est 9 ÷ 47, soit environ 19,1 % au turn.</p>
+<p>La distinction entre « améliorer » et « gagner » est essentielle. Un cœur peut compléter votre couleur, mais un adversaire peut déjà avoir une couleur supérieure ou trouver un full sur la suite du tableau. Comptez donc les cartes qui vous donnent une chance réaliste de remporter le coup, puis retirez les outs douteux. Le support universitaire de <a href="https://mathweb.ucsd.edu/~trshin/handouts/vSDMC/poker.pdf#page=142" rel="noopener noreferrer" target="_blank">2020 sur les probabilités</a> présente aussi la règle approximative du 4 et son calcul.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-29ab6563-fa9d-4e9f-8551-7bf6cb7bfd77-img-1.webp" alt="Illustrer une situation réelle de jeu pendant l’explication des outs et des cartes communes." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Combien de chances avez-vous de toucher au turn ou à la river ?</h2>
+<p>Avec une seule carte à venir, le calcul reste simple : outs divisés par le nombre de cartes inconnues. Pour estimer vos chances de toucher d’ici la river depuis le flop, il faut tenir compte des deux tirages successifs. Additionner simplement la probabilité du turn et celle de la river surestime le résultat.</p>
+<p>Le tableau donne des repères pour le Texas Hold’em. Les pourcentages supposent que les outs sont propres et qu’en toucher un vous permet de gagner. Les calculs de la World Poker Federation, indiqués comme datant d’octobre 2026, fournissent ces ordres de grandeur pour les tirages courants.</p>
+<table>
+<tbody><tr><th>Tirage</th><th>Outs</th><th>Carte suivante</th><th>D’ici la river</th></tr>
+<tr><td>Quinte ventrale</td><td>4</td><td>8,5 %</td><td>16,5 %</td></tr>
+<tr><td>Quinte par les deux bouts</td><td>8</td><td>17,0 %</td><td>31,5 %</td></tr>
+<tr><td>Couleur</td><td>9</td><td>19,1 %</td><td>35,0 %</td></tr>
+<tr><td>Couleur et quinte</td><td>15</td><td>31,9 %</td><td>54,1 %</td></tr>
+</tbody></table>
+<p>Ces valeurs sont confirmées par les <a href="https://worldpokerfederation.org/fr/poker/comment-jouer-a-poker/strategie/guide-complet-des-cotes-du-pot-dans-poker/" rel="noopener noreferrer" target="_blank">calculs de la WPF</a>, qui détaillent les probabilités selon le nombre d’outs. Pour neuf outs, vous avez environ 35 % de toucher une fois au turn ou à la river. Ce n’est pas une garantie de victoire : la qualité des outs et la main adverse restent déterminantes.</p>
+<h2>Quand utiliser la règle du 2 et du 4 ?</h2>
+<p>À la table, la règle du 2 et du 4 permet d’estimer rapidement vos chances sans faire une division complète. Multipliez vos outs par deux lorsqu’une seule carte reste à venir. Multipliez-les par quatre au flop pour obtenir une estimation jusqu’à la river.</p>
+<p>La règle reste approximative et devient moins précise lorsque le nombre d’outs est élevé. Par exemple, neuf outs donnent environ 36 % avec la règle du 4, contre 35 % selon le calcul exact. Avec quinze outs, le raccourci donne 60 %, alors que la probabilité réelle est d’environ 54,1 %.</p>
+<p>Attention aussi à ce que votre call vous achète réellement. Si votre adversaire n’est pas à tapis, payer au flop ne vous garantit pas de voir gratuitement la river. Vous ne savez pas encore si une nouvelle mise vous obligera à abandonner au turn. Réservez donc le calcul sur deux cartes aux situations où vous verrez effectivement les deux cartes, notamment lorsque les joueurs sont à tapis.</p>
+<h2>Comment comparer vos chances au prix du call ?</h2>
+<p>Supposons que le pot fasse 100 jetons avant la mise adverse et que votre adversaire mise 50. Vous devez payer 50 pour un pot qui atteindra 200 après votre call. Le seuil d’équité nécessaire est donc 50 ÷ 200, soit 25 %, en faisant abstraction des mises futures et du rake.</p>
+<p>Cette comparaison relie les <strong>cotes du pot</strong> à l’<strong>équité de votre main</strong>. Si votre équité estimée dépasse le seuil nécessaire, le call peut être rentable dans des situations répétées et comparables. Si elle est inférieure, il faut examiner les gains possibles aux streets suivantes et les risques de toucher une main qui reste perdante.</p>
+<p>Les cotes implicites désignent les jetons que vous pouvez espérer gagner plus tard si votre tirage rentre. Elles ne sont pas certaines : l’adversaire peut se coucher, ou une carte évidente peut l’empêcher de payer. À l’inverse, les cotes implicites inversées reflètent le risque de perdre davantage lorsque votre amélioration ne suffit pas à battre une main supérieure.</p>
+<h2>Pourquoi l’équité n’est-elle pas la même chose que la probabilité de gagner ?</h2>
+<p>La probabilité de gagner mesure la fréquence à laquelle votre main remporte le pot dans un scénario donné. L’<strong>équité poker</strong> tient également compte des égalités : elle représente la part moyenne du pot qui vous revient, selon les résultats possibles.</p>
+<p>Une main peut donc gagner moins souvent qu’une autre tout en conservant une équité intéressante si elle partage régulièrement le pot. À l’inverse, toucher une paire ne signifie pas nécessairement passer devant. Votre équité dépend des cartes déjà vues, des mains adverses envisagées et des combinaisons encore possibles.</p>
+<p>Lorsque vous ne connaissez pas les cartes adverses, raisonnez contre une range plutôt que contre une main choisie au hasard. Une range rassemble les mains plausibles compte tenu des actions et du profil du joueur. <a href="https://vincentcoachpoker.com/blog/ranges-poker-pdf/">Consulter des ranges de poker en PDF</a> peut vous aider à travailler cette notion hors des tables.</p>
+<h2>Que peut vous apprendre un calculateur poker ?</h2>
+<p>Un <strong>calculateur poker</strong> compare les mains ou les ranges renseignées et estime leur équité sur les cartes restantes. Selon l’outil, vous pouvez ajouter les cartes privées, le board et plusieurs adversaires. Cela permet d’étudier des situations précises après une session ou de vérifier une intuition.</p>
+<p>Le résultat dépend cependant de vos données d’entrée. Si vous saisissez une main précise pour l’adversaire, le calcul concerne cette main, pas toutes celles qu’il aurait pu jouer. Un calculateur ne connaît pas non plus votre lecture des tendances, la taille des tapis ou le contexte stratégique, à moins que l’outil ne vous permette de les intégrer.</p>
+<p>Une page méthodologique mise à jour le 25 septembre 2026 décrit comment des calculs par énumération peuvent être contrôlés par une seconde méthode. La <a href="https://pokermathlab.com/methodology/" rel="noopener noreferrer" target="_blank">méthode de calcul publiée</a> rappelle également une hypothèse importante : un out compté comme propre est supposé vous donner la meilleure main. L’outil facilite l’étude, mais ne remplace pas l’évaluation de vos outs ni celle de la range adverse.</p>
+<h2>Comment transformer les probabilités en décisions cohérentes ?</h2>
+<p>Un pourcentage ne décide pas à votre place. Pour analyser une main, commencez par identifier vos outs, puis vérifiez s’ils sont propres. Estimez ensuite vos chances de toucher et comparez-les au prix du call, sans confondre la probabilité d’amélioration avec votre équité réelle.</p>
+<p>Le calcul aide aussi à prendre du recul sur les résultats à court terme. Vous pouvez <a href="https://vincentcoachpoker.com/blog/comment-gerer-la-variance/">comprendre la variance au poker</a> et distinguer la qualité d’une décision du résultat obtenu sur une main isolée. Pour observer comment le contexte influence une décision à la table, cette vidéo présente une situation de bluff.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/WXpinB8Em0o?rel=0&amp;playsinline=1" title="Bluff 2x pot qui passe ?! #poker #cashgame #stratégiepoker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Bluff 2x pot qui passe ?! #poker #cashgame #stratégiepoker</figcaption></figure>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-29ab6563-fa9d-4e9f-8551-7bf6cb7bfd77-img-2.webp" alt="Infographie en trois étapes : compter les outs, estimer les chances et comparer au pot." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<section class="article-conclusion"><h2>À retenir pour calculer vos probabilités au poker</h2><p>Pour estimer vos chances, comptez les outs qui peuvent réellement vous faire gagner, puis rapportez-les aux cartes inconnues. Utilisez la règle du 2 et du 4 comme raccourci, sans oublier qu’elle reste approximative. Enfin, comparez votre <strong>calcul des probabilités au poker</strong> au prix du call et aux mains plausibles de l’adversaire. C’est cette démarche, plutôt qu’un chiffre isolé, qui rend vos décisions plus cohérentes.</p></section>
+<section class="brand-cta"><h2>Faites progresser vos décisions au poker</h2><p>Compter les outs est une première étape. Pour décider avec méthode, il faut aussi interpréter les ranges, évaluer le contexte et comprendre l’effet de la variance sur vos résultats.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Salle du Temps associe suivi personnalisé, contenu structurant et communauté de joueurs. Sa méthode de prise de décision s’appuie sur les probabilités et s’adapte au format ainsi qu’aux problématiques de chaque participant. L’accès se fait sur candidature, après un entretien. Si vous souhaitez <a href="https://vincentcoachpoker.com/diagnostic/">faire le point sur votre jeu au poker</a>, cet échange permet d’évaluer vos besoins et l’adéquation de l’accompagnement, sans présumer de vos résultats futurs.</p></section>
+<section class="article-faq"><h2>Questions fréquemment posées</h2>
+<h3>Comment calculer la probabilité de toucher un out au turn ?</h3><p>Divisez le nombre d’outs par le nombre de cartes inconnues. Après le flop, il reste 47 cartes inconnues au Texas Hold’em, donc neuf outs correspondent à 9 ÷ 47.</p>
+<h3>La règle du 4 donne-t-elle une probabilité exacte ?</h3><p>Non, c’est un raccourci mental qui fournit une estimation jusqu’à la river depuis le flop. Il peut surestimer les chances, surtout lorsque vous avez beaucoup d’outs.</p>
+<h3>Quelle est la différence entre équité et probabilité de gagner ?</h3><p>La probabilité de gagner indique la fréquence à laquelle vous remportez le pot. L’équité inclut aussi votre part des pots partagés et estime la valeur moyenne qui vous revient.</p>
+<h3>Un calculateur poker peut-il déterminer le meilleur coup ?</h3><p>Il estime les probabilités à partir des cartes et des mains ou ranges que vous saisissez. Il ne connaît pas automatiquement les tendances adverses ni toutes les implications stratégiques du coup.</p>
+<h3>Comment travailler les probabilités avec un accompagnement ?</h3><p>La Salle du Temps intègre une méthode de décision fondée sur les probabilités, avec un suivi personnalisé et une adaptation au format joué. L’accompagnement commence par une candidature et un entretien.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=4" defer></script>
+
+</body>
+</html>

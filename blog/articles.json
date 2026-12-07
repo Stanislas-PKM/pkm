@@ -1641,5 +1641,17 @@
     },
     "revision": "1796541750427605",
     "operation_id": "18577c960a5d536f9e001f40437c4d6ad8cc915cf92d88cf94494828a03dcf7c"
+  },
+  "29ab6563-fa9d-4e9f-8551-7bf6cb7bfd77": {
+    "slug": "calcul-proba-poker",
+    "published_at": "2026-12-07T11:04:07.523Z",
+    "title": "Calcul des probabilités au poker : outs, équité et cotes",
+    "meta_description": "Maîtrisez le calcul proba poker : comptez vos outs, estimez vos chances au turn et à la river, puis comparez votre équité au prix du call.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Une salle de poker animée avec des joueurs autour de plusieurs tables."
+    },
+    "revision": "1796599173297522",
+    "operation_id": "524e056eeea72bb83a29273f043f518a82af3982d496b7a2a774a765b3228bb5"
   }
 }
