@@ -1677,5 +1677,17 @@
     },
     "revision": "1796685648429113",
     "operation_id": "ebc1f2c7c00caf8126a7cb5f6bab357d2e4dacf41839b124bd8f094d8757b171"
+  },
+  "54dcfe8b-fc89-4f41-aead-e772f9d1f71e": {
+    "slug": "pokerpro-fr-ou-pokercoaching-com",
+    "published_at": "2026-12-08T19:04:12.696Z",
+    "title": "PokerPro.fr ou PokerCoaching.com : quel coaching choisir ?",
+    "meta_description": "PokerPro.fr ou PokerCoaching.com : comparez leurs cours, outils, coachings et tarifs pour choisir une formation poker adaptée à votre profil.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Salle de poker animée, avec une personne assise à une table au premier plan."
+    },
+    "revision": "1796714658664255",
+    "operation_id": "8ffa0b2168bc431bef88c7e93dc2ac7bc687248ead10a82fb22dd0c35849098a"
   }
 }
