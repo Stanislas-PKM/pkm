@@ -1665,5 +1665,17 @@
     },
     "revision": "1796627754286101",
     "operation_id": "aca22328871bdfc77a64eb82c257d72ef8c0544fe28240455275c419d97fb1c7"
+  },
+  "ca258f1a-16cf-4093-865f-a39edaa0b972": {
+    "slug": "debuter-poker",
+    "published_at": "2026-12-08T11:04:36.237Z",
+    "title": "Débuter au poker : règles et conseils pour bien commencer",
+    "meta_description": "Pour debuter poker sans confusion, apprenez les règles du Texas Hold’em, le classement des mains et les premiers repères pour décider avec méthode.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Salle de poker animée avec une personne assise au premier plan."
+    },
+    "revision": "1796685648429113",
+    "operation_id": "ebc1f2c7c00caf8126a7cb5f6bab357d2e4dacf41839b124bd8f094d8757b171"
   }
 }
