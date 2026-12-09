@@ -1701,5 +1701,17 @@
     },
     "revision": "1796772197144871",
     "operation_id": "598c5667ac348d12a30312b43bec32a155e56c8db22aac333ab22c4f31b7ec3b"
+  },
+  "7f86f3f4-2977-4c1b-8e26-07b7a892d6b5": {
+    "slug": "comment-evaluer-la-valeur-dun-ko-en-tournoi",
+    "published_at": "2026-12-09T19:02:22.948Z",
+    "title": "Comment évaluer la valeur d’un KO en tournoi de poker",
+    "meta_description": "Pour comment evaluer la valeur dun ko en tournoi, convertissez la prime en jetons et ajustez votre seuil d’équité selon le format et l’ICM.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/28fd99c5-79cd-4bb6-be53-9b0d0b7d738b.webp",
+      "alt": "Personne assise à une table, face à un écran numérique affichant des rangées de valeurs."
+    },
+    "revision": "1796801055169591",
+    "operation_id": "8b617d0e1c3ec3278abc779f476c323fa23cab2b62533d208dd541a26dcbb28f"
   }
 }

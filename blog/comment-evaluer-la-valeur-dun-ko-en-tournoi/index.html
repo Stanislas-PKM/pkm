@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Comment évaluer la valeur d’un KO en tournoi de poker · Vincent Coach Poker</title>
+<meta name="description" content="Pour comment evaluer la valeur dun ko en tournoi, convertissez la prime en jetons et ajustez votre seuil d’équité selon le format et l’ICM.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/comment-evaluer-la-valeur-dun-ko-en-tournoi/">
+<meta name="sorank-operation-id" content="8b617d0e1c3ec3278abc779f476c323fa23cab2b62533d208dd541a26dcbb28f">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/da.css?v=12">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 9 décembre 2026</span>
+      <h1>Comment évaluer la valeur d’un KO en tournoi de poker</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/28fd99c5-79cd-4bb6-be53-9b0d0b7d738b.webp" alt="Personne assise à une table, face à un écran numérique affichant des rangées de valeurs." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> La valeur d’un KO dépend de la somme réellement encaissée, du format de prime et de sa conversion en jetons. Pour estimer son effet sur un call, ajoutez cette valeur au pot que vous pouvez gagner, puis comparez l’équité requise à celle de votre main contre la range adverse. L’ICM et le risque d’élimination nuancent ce calcul simplifié.</div>
+<p>Une prime affichée à 4,50 € vaut-elle vraiment 4,50 € dans votre décision ? Pas nécessairement. Pour <strong>évaluer la valeur d’un KO en tournoi</strong>, vous devez d’abord distinguer la prime totale de la part qui vous revient si vous éliminez l’adversaire. Nous présentons aussi <a href="https://vincentcoachpoker.com/blog/quest-ce-quun-tournoi-ko-progressif/">Comprendre le fonctionnement des tournois KO progressifs</a>, car la répartition de la prime change le calcul dès le départ.</p>
+<p>La méthode consiste à convertir la somme encaissable en jetons, puis à l’intégrer aux cotes du pot. Elle donne un seuil de référence pour un call, pas une décision automatique. Votre position, les tapis, les ranges et la structure des paiements restent déterminants. Un KO standard, un PKO, un Mystery KO et un Space KO n’attribuent pas nécessairement la même valeur à une élimination.</p>
+<h2>Commencez par identifier la part de prime encaissable</h2>
+<p>Que recevez-vous exactement lorsque vous éliminez un adversaire ? En KO fixe, la prime prévue pour sa tête vous revient généralement en entier. En KO progressif, la structure courante partage la prime en deux parts : une part est encaissée immédiatement et l’autre augmente votre propre prime. Vérifiez toutefois le règlement du tournoi, car les répartitions ne sont pas identiques partout.</p>
+<p>Ce détail évite une erreur fréquente : ajouter la totalité de la prime affichée à la valeur du pot, alors que seule une partie est payée immédiatement. Dans un PKO à partage moitié-moitié, si la prime adverse vaut 4,50 €, la somme directement encaissable est de 2,25 €. Le reste devient une prime sur votre tête. Ce montant conservé a une valeur, mais il ne se traite pas automatiquement comme de l’argent immédiatement versé.</p>
+<p>Vous ne touchez la prime que si vous éliminez effectivement le joueur. Si plusieurs adversaires sont impliqués dans un coup, vérifiez qui remporte les derniers jetons du joueur éliminé. Cette distinction compte surtout dans les pots à plusieurs joueurs : être dans le coup ne suffit pas à gagner la prime.</p>
+<h2>Convertissez le bounty en jetons avec une base cohérente</h2>
+<p>Prenons un tournoi à 10 €, réparti entre 4,50 € pour les primes, 4,50 € pour les prix classiques et 1 € de frais, avec un tapis de départ de 20 000 jetons. Pour illustrer une conversion linéaire au début du tournoi, les 9 € affectés aux deux cagnottes correspondent aux 20 000 jetons de départ. Un euro représente donc environ 2 222 jetons.</p>
+<p>En KO fixe, une prime de 4,50 € équivaut alors à environ 10 000 jetons selon cette base. En PKO, si vous encaissez immédiatement 2,25 €, cette part correspond à environ 5 000 jetons. Ce calcul est une approximation : il utilise le rapport entre les cagnottes et les jetons au départ, et non une valorisation complète de votre tournoi.</p>
+<p>À mesure que le tournoi avance, le rapport entre les jetons en jeu et l’argent restant dans les cagnottes évolue. Une conversion plus adaptée tient compte du total des jetons, des prix encore à distribuer et des primes restantes. Le principe de conversion, puis d’ajout de la prime au calcul des cotes, est présenté dans <a href="https://blog.gtowizard.com/the-theory-of-progressive-knockout-tournaments/" rel="noopener noreferrer" target="_blank">l’analyse PKO de GTO Wizard</a>.</p>
+<p>Retenez la base utilisée et appliquez-la de façon constante. Mélanger une conversion fondée sur le buy-in total avec une autre qui exclut les frais peut fausser le résultat. Pour une décision rapide, notez la somme encaissable, le taux de conversion retenu et la valeur obtenue en jetons ou en grosses blindes.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Une personne tient des jetons roses à une table de poker, avec une salle de jeu en arrière-plan." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Calculez l’équité minimale pour payer le tapis</h2>
+<p>Supposons que vous deviez payer 10 000 jetons et que le pot avant votre call en contienne 12 000. Sans prime, l’équité minimale est de 10 000 ÷ (12 000 + 10 000), soit environ 45,5 %. Si la prime encaissable vaut l’équivalent de 5 000 jetons, le seuil simplifié devient 10 000 ÷ (12 000 + 10 000 + 5 000), soit environ 37 %.</p>
+<p>La formule s’écrit ainsi : <strong>équité minimale = montant à payer ÷ (pot avant le call + montant à payer + valeur du bounty en jetons)</strong>. Le pot avant le call comprend les jetons déjà engagés, y compris la mise adverse. Votre call n’y figure pas encore, puisqu’il constitue la somme à payer.</p>
+<p>Ce seuil n’a d’intérêt que si votre main atteint l’équité nécessaire contre la range de shove adverse. Une prime peut rendre profitable un call qui serait trop juste sans elle, mais elle ne transforme pas automatiquement une main faible en bon call. Évaluez d’abord la range probable, puis comparez l’équité de votre main au seuil obtenu.</p>
+<p>Dans cette approximation, la valeur ajoutée est celle de la prime que vous encaissez en éliminant l’adversaire. La moitié réinvestie dans votre propre bounty en PKO demande une estimation distincte. La traiter comme de l’argent immédiatement disponible risque de surestimer le gain du call.</p>
+<h2>Adaptez le calcul au format de primes</h2>
+<p>Le montant affiché ne suffit pas à définir la récompense. En KO fixe, la prime est généralement attribuée à l’éliminateur en entier. En PKO, une part est encaissée et une autre est ajoutée à la tête du vainqueur. Les règles du tournoi déterminent la répartition exacte et doivent primer sur toute formule générique.</p>
+<p>En Mystery KO, la somme obtenue dépend du tirage associé à l’élimination. Tant que la prime n’est pas révélée, une estimation repose sur les récompenses encore disponibles et leurs probabilités, non sur la seule valeur maximale annoncée. Vérifiez également à quel moment les éliminations deviennent éligibles au tirage, car cela dépend des règles de l’événement.</p>
+<p>Dans un tournoi à tokens, comme un Space KO, la valeur affichée peut dépendre du niveau du token ou de l’étape du tournoi. Reprenez la valeur effectivement applicable au moment du coup et suivez les règles du tournoi plutôt que d’utiliser mécaniquement la conversion d’un PKO classique. Les champs de structure KO et PKO sont également distingués dans la documentation d’<a href="https://support.icmpoker.com/en/articles/18573051-how-to-import-a-custom-tournament-into-icmizer-4" rel="noopener noreferrer" target="_blank">ICMIZER sur les tournois KO</a>.</p>
+<p>Ce repérage vous donne le bon montant à convertir : prime entière en KO fixe, part encaissable en PKO, ou valeur attendue d’un tirage en Mystery KO. Pour éviter de mélanger ces mécaniques, notez le format et la règle d’attribution avant d’estimer la <strong>valeur bounty en jetons</strong>.</p>
+<h2>Intégrez les tapis, la couverture et l’ICM</h2>
+<p>Deux joueurs peuvent faire face au même shove et ne pas avoir le même intérêt à payer. La prime ne compte que si vous pouvez éliminer l’adversaire : si son tapis est supérieur au vôtre, vous ne pouvez pas le couvrir avec votre call. Le nombre de jetons à risquer, les positions, les autres joueurs encore dans le coup et l’équité de votre main contre la range adverse modifient également la décision.</p>
+<p>Près d’une bulle ou d’un palier de gains, la valeur des jetons ne se résume pas à leur nombre. L’ICM peut rendre le risque de perdre votre tapis plus coûteux que ne le suggère le calcul de cotes seul. Un guide actualisé le 1er décembre 2026 rappelle lui aussi que l’ICM peut influer sur les calls en tournoi à primes ; vous pouvez consulter <a href="https://outsmind.com/fr/learn/bounty-tournaments" rel="noopener noreferrer" target="_blank">l’analyse des calls KO</a>.</p>
+<p>Pour prendre une décision plus structurée, suivez ces étapes :</p>
+<ol>
+<li><strong>Vérifiez la couverture.</strong> Confirmez que vous pouvez éliminer l’adversaire et toucher sa prime.</li>
+<li><strong>Calculez le montant encaissable.</strong> Appliquez la répartition précise du format.</li>
+<li><strong>Convertissez la prime.</strong> Utilisez une base cohérente avec les cagnottes et les jetons en jeu.</li>
+<li><strong>Comparez les équités.</strong> Calculez votre seuil avec et sans prime, puis estimez votre équité contre la range adverse.</li>
+<li><strong>Réévaluez le risque.</strong> Tenez compte de votre tapis, des paliers et de la pression ICM.</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7f86f3f4-2977-4c1b-8e26-07b7a892d6b5-img-2.webp" alt="Infographie en trois étapes : repérer la prime encaissable, la convertir en jetons, puis évaluer l’équité et l’ICM." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Si l’ICM rend vos décisions difficiles à départager, nous expliquons aussi comment <a href="https://vincentcoachpoker.com/blog/jouer-la-gagne-dans-les-situations-impliquant-licm/">Évaluer les décisions de tournoi avec l’ICM</a>. Pour poursuivre votre travail sur les ranges et les situations de tournoi, vous pouvez également <a href="https://vincentcoachpoker.com/blog/strategie-de-tournoi/">Approfondir les stratégies de tournoi</a>.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/805bo1e4pFQ?rel=0&amp;playsinline=1" title="Il fait TOUT bien… et perd quand même au poker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Il fait TOUT bien… et perd quand même au poker</figcaption></figure>
+<section class="article-conclusion"><h2>À retenir pour votre prochain call</h2><p>Pour estimer un KO, partez de la part réellement encaissable, convertissez-la en jetons avec une base explicite, puis ajoutez-la au pot avant de calculer l’équité minimale. Comparez ce seuil à votre équité contre la range adverse. Enfin, vérifiez la couverture, le format de prime et le contexte ICM : le calcul donne un repère, tandis que ces facteurs déterminent sa portée stratégique.</p></section>
+<section class="brand-cta"><h2>Faire le point sur vos décisions en tournoi</h2><p>Quand les primes, les ranges et l’ICM se croisent, une formule seule ne suffit pas à expliquer vos décisions. Nous travaillons ces situations en tenant compte de votre format, de vos habitudes de jeu et des erreurs à corriger. L’objectif est de structurer votre raisonnement, pas de suivre mécaniquement un chiffre isolé.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Notre mentorat associe un suivi personnalisé, des contenus pour organiser votre méthode et une communauté de joueurs. Il s’appuie sur le diagnostic des leaks, l’analyse des patterns adverses et une matrice de décision du préflop à la river. L’accompagnement est adapté aux tournois et commence par une candidature suivie d’un entretien. Pour discuter de vos spots et de votre progression, <a href="https://vincentcoachpoker.com/diagnostic/">Faire le point sur votre jeu en tournoi</a>.</p></section>
+<section class="article-faq"><h2>Questions fréquemment posées</h2><h3>Comment calculer la valeur d’un bounty en jetons ?</h3><p>Convertissez la somme réellement encaissable avec un taux cohérent entre l’argent des cagnottes et les jetons en jeu. En cours de tournoi, tenez compte de l’évolution des prix et des primes restantes.</p><h3>En PKO, faut-il compter toute la prime adverse ?</h3><p>Non, distinguez la part immédiatement encaissée de celle ajoutée à votre propre prime. Cette seconde part n’est pas automatiquement équivalente à de l’argent disponible au moment du call.</p><h3>Une prime rend-elle toujours un call rentable ?</h3><p>Non, elle réduit le seuil d’équité nécessaire si vous pouvez éliminer l’adversaire. Votre main doit toujours avoir suffisamment d’équité contre sa range, et le risque lié à votre tapis reste à évaluer.</p><h3>Comment évaluer une prime Mystery KO ?</h3><p>Avant le tirage, estimez sa valeur à partir des primes encore disponibles et des règles de l’événement. Après révélation, utilisez le montant obtenu et vérifiez qu’il est bien attribué pour cette élimination.</p><h3>Comment progresser dans l’analyse des KO en tournoi ?</h3><p>Reprenez vos mains en séparant conversion de la prime, équité contre la range et contexte ICM. Dans notre mentorat, nous adaptons le travail de décision au format et aux difficultés du joueur.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=4" defer></script>
+
+</body>
+</html>
