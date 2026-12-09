@@ -1689,5 +1689,17 @@
     },
     "revision": "1796714658664255",
     "operation_id": "8ffa0b2168bc431bef88c7e93dc2ac7bc687248ead10a82fb22dd0c35849098a"
+  },
+  "2b9c7c58-3875-4364-8249-6cd1db00d700": {
+    "slug": "comment-creer-ses-ranges-et-pourquoi",
+    "published_at": "2026-12-09T11:04:28.423Z",
+    "title": "Comment créer ses ranges au poker pour mieux décider",
+    "meta_description": "Guide pratique pour créer ses ranges poker : définissez une base préflop selon la position, le tapis, les actions adverses et vos objectifs.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp",
+      "alt": "Personne assise à une table de poker tenant des jetons roses, dans une salle de jeu intérieure."
+    },
+    "revision": "1796772197144871",
+    "operation_id": "598c5667ac348d12a30312b43bec32a155e56c8db22aac333ab22c4f31b7ec3b"
   }
 }

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Comment créer ses ranges au poker pour mieux décider · Vincent Coach Poker</title>
+<meta name="description" content="Guide pratique pour créer ses ranges poker : définissez une base préflop selon la position, le tapis, les actions adverses et vos objectifs.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/comment-creer-ses-ranges-et-pourquoi/">
+<meta name="sorank-operation-id" content="598c5667ac348d12a30312b43bec32a155e56c8db22aac333ab22c4f31b7ec3b">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/da.css?v=12">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 9 décembre 2026</span>
+      <h1>Comment créer ses ranges au poker pour mieux décider</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Personne assise à une table de poker tenant des jetons roses, dans une salle de jeu intérieure." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Créer vos ranges consiste à définir, pour chaque situation, quelles mains vous ouvrez, suivez, sur-relancez ou abandonnez. Une base cohérente part d’un format précis, de la position et du tapis effectif, puis s’adapte aux actions adverses et à votre analyse, sans confondre un tableau de départ avec une règle universelle.</div>
+<p>Pourquoi jouer une main sans savoir ce que vous ferez face à une relance ? Une <strong>range de poker</strong> transforme ce choix en décision structurée. Pour travailler une table à six joueurs, vous pouvez aussi <a href="https://vincentcoachpoker.com/blog/range-poker-6-max/">construire ses ranges au poker en 6-max</a> à partir d’un scénario précis, plutôt que de mémoriser des mains isolées.</p>
+<p>Pour <strong>créer ses ranges de poker</strong>, partez des situations que vous rencontrez, puis classez les mains selon l’action prévue. La position, la profondeur des tapis et les joueurs encore à parler modifient la décision. Une range utile n’est donc pas une grille à appliquer machinalement : c’est un cadre de départ que vous comprenez et savez ajuster.</p>
+
+<h2>À quoi sert une range au poker ?</h2>
+<p>Deux joueurs peuvent recevoir la même main et prendre des décisions différentes, car le contexte change. Une range rassemble les mains qu’un joueur peut jouer d’une certaine manière dans une situation donnée. Elle peut représenter, par exemple, les mains avec lesquelles vous ouvrez le pot depuis une position précise.</p>
+<p>Raisonner en ranges aide aussi à analyser un adversaire sans prétendre deviner ses deux cartes. Vous partez de ses actions, puis vous retirez progressivement les mains qui deviennent moins plausibles. Une relance en début de parole et un simple call au bouton ne décrivent pas le même ensemble de mains.</p>
+<p>Les ranges donnent enfin une base cohérente à vos décisions répétées. Sans elles, vous risquez d’ouvrir trop large dans certaines positions et de passer trop souvent dans d’autres. Elles vous permettent de repérer ces écarts et d’étudier les situations qui posent problème, au lieu de juger une décision uniquement à partir du résultat du coup.</p>
+
+<h2>Commencez par définir le format et la position</h2>
+<p>Imaginez une partie de cash game en 6-max, avec des tapis de 100 grosses blindes et personne n’ayant encore ouvert le pot. Votre range d’ouverture depuis la première position ne devrait pas être copiée sur celle du bouton : davantage de joueurs doivent encore agir, tandis qu’au bouton, vous jouez généralement avec un avantage de position après le flop.</p>
+<p>Avant de sélectionner les mains, fixez le <strong>contexte de jeu</strong> : cash game ou tournoi, nombre de joueurs, profondeur des tapis, éventuelles antes et action avant vous. Une range établie pour un pot non ouvert ne répond pas à la même question qu’une range pour défendre contre une relance. Modifier ces paramètres sans réviser la grille brouille les repères.</p>
+<p>La position compte aussi quand vous êtes dans les blindes. Vous avez déjà investi des jetons, mais vous jouerez souvent les rues suivantes hors position. Un <a href="https://poker.studentorg.berkeley.edu/public/lecture_slides/Lecture2_F25_Stat198.pdf#page=47" target="_blank" rel="noopener noreferrer">support de cours de Berkeley</a> illustre notamment pourquoi la position de petite blinde, jouée hors position après le flop, appelle une range plus resserrée dans son exemple.</p>
+<p>Pour obtenir un repère visuel avant de créer votre propre grille, vous pouvez <a href="https://vincentcoachpoker.com/blog/tableau-de-range-poker/">consulter un tableau de ranges au poker</a>. Vérifiez toujours les hypothèses associées au tableau. Une grille n’est pertinente que si son format, sa profondeur et la situation décrite ressemblent à ceux que vous jouez.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-2b9c7c58-3875-4364-8249-6cd1db00d700-img-1.webp" alt="Joueur étudiant une grille de mains de poker avant de définir ses ranges." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Construisez séparément vos ranges d’ouverture et de défense</h2>
+<p>Que devez-vous faire de chaque main, selon l’action déjà observée ? Commencez par distinguer les décisions préflop : ouvrir quand personne n’a relancé, suivre une relance, sur-relancer avec un 3-bet ou passer. Cette séparation évite d’utiliser une grille d’ouverture pour répondre à une situation différente.</p>
+<p>Établissez d’abord une <strong>range d’ouverture</strong> pour chaque position. Regroupez les mains par familles : paires, as assortis, broadways et connecteurs assortis. Comparez ensuite les positions et demandez-vous quelles familles s’ajoutent lorsque moins de joueurs restent à parler. Vous obtenez ainsi une progression compréhensible, plutôt qu’une liste de cases coloriées sans raison.</p>
+<p>Pour la défense, précisez la position de l’ouvreur, votre position et le montant à payer. Une main qui se défend au bouton ne se joue pas nécessairement de la même façon en petite blinde. Classez ensuite vos réponses entre call, 3-bet et fold. Cette <strong>range de défense</strong> doit correspondre au prix demandé et au jeu probable après le flop.</p>
+<p>Pour un 3-bet, séparez les mains que vous relancez pour leur valeur de celles choisies comme bluffs. La sélection dépend du contexte et des réponses attendues de l’adversaire. Un article stratégique de <a href="https://www.cardplayer.com/wp-content/uploads/2026/01/39_01_Web-2.pdf#page=53" target="_blank" rel="noopener noreferrer">Card Player</a> présente, dans ses exemples, une combinaison de mains fortes et de certains connecteurs assortis dans les ranges de 3-bet.</p>
+<p>Gardez ces premiers repères faciles à relire : vous pouvez <a href="https://vincentcoachpoker.com/blog/ranges-poker-pdf/">télécharger des ranges de poker en PDF</a>, puis noter les conditions auxquelles ils correspondent. Pour une <strong>range de poker pour débutant</strong>, mieux vaut maîtriser peu de situations clairement définies que multiplier les variantes dès le départ.</p>
+
+<h2>Reliez votre range préflop aux décisions postflop</h2>
+<p>Supposons que vous ouvriez au bouton et que la grosse blinde suive. Au flop, la range de votre adversaire ne se réduit pas à une main supposée : elle comprend les mains compatibles avec son call, les cartes communes et son action. Après chaque nouvelle décision, réévaluez quelles mains restent plausibles.</p>
+<p>Cette <strong>analyse des combos</strong> vous aide à éviter les impressions trompeuses. Une paire, une main assortie et une main dépareillée ne représentent pas le même nombre de combinaisons. Vos cartes et celles du tableau peuvent également rendre certaines combinaisons impossibles. Quand vous hésitez entre une mise et un check, demandez-vous quelles mains de votre range suivent chaque ligne.</p>
+<p>Ne cherchez pas à mémoriser toutes les fréquences mixtes avant de savoir quelles actions sont disponibles. Une analyse publiée par GTO Preflop en 2026 examine 11&nbsp;385 situations et 1&nbsp;924&nbsp;065 décisions de mains issues de sa propre bibliothèque. Selon ses calculs, choisir le mauvais côté d’une décision mixte coûte moins, en médiane, que d’employer une action absente de la stratégie étudiée ; cette mesure concerne leur bibliothèque et leur méthode d’analyse.</p>
+<p>À mesure que vous progressez, étudiez aussi la cohérence entre vos cartes, vos actions et vos mises. Nous présentons cette relation dans notre ressource pour <a href="https://vincentcoachpoker.com/blog/range-et-sizing-etes-vous-un-joueur-equilibre/">comprendre l’équilibre entre ranges et sizing</a>. L’objectif est de mieux expliquer vos décisions, pas de rendre chaque ligne artificiellement équilibrée contre tous les profils.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-2b9c7c58-3875-4364-8249-6cd1db00d700-img-2.webp" alt="Checklist illustrée des étapes pour structurer et réviser une range de poker." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Révisez vos ranges avec une méthode simple</h2>
+<p>Comment savoir si votre construction tient la route ? Utilisez une routine courte et constante, adaptée à vos besoins en <strong>ranges préflop au poker</strong>.</p>
+<ol>
+<li><strong>Choisissez un format</strong> et une profondeur que vous jouez réellement. Commencez par les situations d’ouverture d’une seule variante de jeu.</li>
+<li><strong>Classez les actions</strong> pour chaque position : open, call, 3-bet ou fold, selon le scénario étudié.</li>
+<li><strong>Notez vos choix</strong> et leur raison. Pour une main en limite de range, consignez le facteur décisif, comme la position ou la main derrière vous.</li>
+<li><strong>Analysez quelques coups</strong> après votre session. Vérifiez les actions et les cartes révélées, puis modifiez la grille seulement si vous pouvez expliquer l’ajustement.</li>
+</ol>
+<p>Cette méthode évite de changer de range après chaque pot perdu ou gagné. Elle vous aide aussi à séparer une erreur de décision d’un résultat défavorable. Si vous vous adaptez à un adversaire, notez précisément l’observation qui justifie l’écart, plutôt que de transformer une intuition passagère en nouvelle règle.</p>
+
+<section class="article-conclusion">
+<h2>Retenez une base cohérente, puis ajustez-la</h2>
+<p>Pour <strong>créer des ranges de poker utiles</strong>, définissez d’abord un format, une profondeur et une situation précise. Construisez vos ranges par position et par action, reliez-les à vos décisions postflop, puis révisez les coups qui vous ont laissé dans le doute. Un tableau sert de repère ; comprendre ses hypothèses vous permet de l’adapter sans perdre sa cohérence.</p>
+</section>
+
+<section class="brand-cta">
+<h2>Faire le point sur votre stratégie préflop</h2>
+<p>Une range devient plus difficile à construire lorsque vos décisions préflop restent isolées de vos habitudes postflop et de votre lecture des adversaires. Si vous avez déjà des repères mais ne savez pas lesquels conserver, un regard structuré peut vous aider à examiner vos choix et les questions à travailler.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Dans La Salle du Temps, nous proposons un mentorat humain avec un suivi personnalisé, du contenu de travail et une communauté de joueurs. L’accompagnement porte sur les décisions et s’adapte au format ainsi qu’aux problématiques du joueur. L’accès se fait sur candidature et après un entretien. Pour examiner votre situation, vous pouvez <a href="https://vincentcoachpoker.com/diagnostic/">faire un diagnostic de son jeu au poker</a>.</p>
+</section>
+
+<section class="article-faq">
+<h2>Questions fréquemment posées</h2>
+<h3>Qu’est-ce qu’une range au poker ?</h3>
+<p>Une range est l’ensemble des mains qu’un joueur peut jouer d’une certaine manière dans une situation donnée. Elle dépend notamment de sa position, de l’action et des cartes déjà visibles.</p>
+<h3>Faut-il apprendre toutes ses ranges par cœur ?</h3>
+<p>Commencez par quelques situations fréquentes et comprenez pourquoi chaque groupe de mains y figure. Entraînez-vous ensuite à reconnaître ces décisions sans multiplier les scénarios trop tôt.</p>
+<h3>Pourquoi les ranges changent-elles selon la position ?</h3>
+<p>Le nombre de joueurs encore à parler et l’ordre d’action après le flop influencent les risques et les possibilités de chaque main. C’est pourquoi une range d’ouverture au bouton diffère de celle du début de parole.</p>
+<h3>Une range GTO convient-elle à toutes les parties ?</h3>
+<p>Une stratégie théorique fournit un repère construit selon des hypothèses précises. Pour l’utiliser correctement, vérifiez que le format, les tapis et les actions correspondent à la situation étudiée.</p>
+<h3>Un accompagnement peut-il aider à travailler ses ranges ?</h3>
+<p>Oui, si vous souhaitez relier vos choix préflop à vos décisions dans les rues suivantes et à votre lecture des adversaires. Dans La Salle du Temps, nous abordons le poker avec un mentorat personnalisé, adapté au format et aux besoins du joueur.</p>
+</section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=4" defer></script>
+
+</body>
+</html>
