@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Stratégie agressive au poker : quand miser et relancer · Vincent Coach Poker</title>
+<meta name="description" content="Maîtrisez la strategie de poker agressif : ranges, position, mises postflop et adaptation aux adversaires pour décider avec méthode.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/strategie-de-poker-agressif/">
+<meta name="sorank-operation-id" content="f840b340a866eaf70e7ff1c68581c53d91f450bb5f2bb229efb91f58048318c4">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/da.css?v=12">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 10 décembre 2026</span>
+      <h1>Stratégie agressive au poker&nbsp;: quand miser et relancer</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Dans une salle de poker animée, une personne assise à une table lève une main." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Une stratégie agressive au poker consiste à miser et relancer pour valoriser une main, faire coucher un adversaire ou profiter d’une situation favorable. Elle ne signifie pas jouer toutes les mains ni miser à chaque tour. Pour l’appliquer avec méthode, tenez compte de votre position, des ranges, du tableau, du profil adverse et de la profondeur des tapis.</div>
+<p>Faut-il miser pour garder l’initiative, ou ralentir pour éviter de gonfler un pot difficile à maîtriser ? Un <strong>jeu agressif au poker</strong> repose sur des mises et des relances choisies, pas sur une succession d’attaques. Si vous cherchez des repères pour construire une approche disciplinée, <a href="https://vincentcoachpoker.com/blog/le-jeu-serre-aggressif-en-holdem-nl-shorthanded/">le jeu serré-agressif en Hold’em shorthanded</a> permet d’approfondir ce style de jeu.</p>
+<p>L’agression peut servir plusieurs objectifs : prendre les blinds, obtenir de la value avec une main forte ou faire coucher une main meilleure. Mais chaque mise engage des jetons et expose votre range à une réponse. La décision dépend donc autant de votre main que de la position, des actions précédentes et des tendances observées chez vos adversaires.</p>
+<h2>Agressif ne veut pas dire large : distinguez les styles</h2>
+<p>Imaginez deux joueurs qui relancent aussi souvent l’un que l’autre après le flop. Le premier sélectionne soigneusement ses mains de départ ; le second entre dans de nombreux pots. Ils jouent tous deux de manière agressive, mais pas de manière aussi serrée ou aussi large.</p>
+<p>Le style <strong>serré-agressif</strong>, ou TAG, associe une sélection de mains disciplinée à des mises et relances lorsque la situation s’y prête. La <strong>stratégie serré-agressive au poker</strong> aide à éviter les mains marginales tout en prenant l’initiative avec des mains jouables. Elle constitue un point de départ structuré, mais vos décisions postflop doivent toujours tenir compte du tableau et de l’adversaire.</p>
+<p>À l’inverse, un style large-agressif, ou LAG, engage une range plus étendue et met davantage de pression. Il demande de mieux anticiper les réactions adverses et de choisir avec soin les situations à abandonner. Une étude académique publiée en 2010 sur les stratégies observées au poker en ligne rapporte que les approches serrées-agressives étaient associées à des rémunérations plus élevées et devenaient plus présentes aux limites supérieures. Ce résultat décrit l’échantillon étudié, pas une règle valable pour toutes les parties. (<a href="https://doi.org/10.1007/s10899-009-9168-2" rel="noopener noreferrer" target="_blank">doi.org</a>)</p>
+<p>Pour élargir votre jeu, <a href="https://vincentcoachpoker.com/blog/comment-jouer-tres-lag-en-micro-efficacement/">jouer très LAG en micro-limites</a> demande de comprendre d’abord ce qui rend chaque attaque rentable. Une <strong>stratégie TAG au poker</strong> et une approche LAG diffèrent par la sélection des mains, pas par une opposition entre passivité et agressivité.</p>
+<h2>Préflop, relancez avec un plan cohérent</h2>
+<p>Vous êtes au bouton et tout le monde passe jusqu’à vous. La position vous permet d’agir après les blinds postflop, mais elle ne justifie pas de relancer avec n’importe quelles cartes. Choisissez vos mains selon votre position et les joueurs qui restent à parler.</p>
+<p>Quand vous êtes le premier à entrer dans le pot, une relance peut vous donner l’initiative et gagner les blinds sans voir le flop. Si un joueur a déjà relancé, réfléchissez à la force de sa range et à votre réponse : suivre, surrelancer ou passer. Une surrelance doit avoir un objectif clair, par exemple obtenir de la value avec une main forte ou appliquer une pression crédible à un adversaire susceptible de se coucher.</p>
+<p>Évitez de suivre automatiquement une relance simplement parce que vous avez déjà investi une blind. Considérez le coût restant, la taille des tapis effectifs et la jouabilité de votre main après le flop. Depuis une position précoce, resserrez généralement votre sélection, car davantage de joueurs peuvent encore agir derrière vous. Depuis une position tardive, vous pouvez envisager d’élargir votre range, mais adaptez-vous aux blinds qui défendent souvent.</p>
+<p>Avant d’ouvrir, posez-vous trois questions : qui parle après vous, quelles mains poursuivront contre votre relance et quel sera votre plan si vous êtes suivi ? Si vous ne pouvez pas répondre à la dernière question, une main marginale n’est pas nécessairement une bonne occasion d’attaque.</p>
+<h2>Postflop, faites dépendre l’agression du tableau</h2>
+<p>Un exemple simple : vous relancez préflop, un adversaire suit et le flop arrive. Une mise de continuation n’est pas automatique. Comparez le tableau aux ranges probables, puis demandez-vous si votre mise vise la value, la protection ou un bluff.</p>
+<p>Un tableau sec peut favoriser le relanceur préflop si sa range contient davantage de grosses cartes. Une petite mise peut alors mettre sous pression des mains qui ont manqué le flop. Sur un tableau connecté, où plusieurs tirages et paires sont possibles, un adversaire peut poursuivre plus souvent. Dans ce cas, bluffez moins mécaniquement et privilégiez les mains qui ont de la value ou un potentiel d’amélioration.</p>
+<p>Les données publiées en septembre 2026 dans un <a href="https://gtokiller.com/population-report/gtokiller-population-report-gg-nl10-50-2026.pdf" rel="noopener noreferrer" target="_blank">rapport de données 2026</a> illustrent la diversité des situations. Sur 6,89 millions de flops en pots relancés simples, en tête-à-tête, le joueur ayant relancé préflop a misé au flop 58,2 % du temps dans l’échantillon de réguliers de GG Poker aux limites NL10 à NL50. Ces fréquences concernent un groupe et un contexte précis ; elles ne constituent pas une consigne de mise pour chaque coup.</p>
+<p>La taille de votre mise doit aussi correspondre à votre objectif. Une mise trop petite peut donner un prix intéressant aux tirages ; une mise trop grosse risque d’isoler votre main contre une range forte. Avec une main forte, misez pour construire le pot lorsque des mains moins bonnes peuvent suivre. En bluff, vérifiez que votre ligne raconte une histoire cohérente et que l’adversaire peut réellement passer.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Une personne assise à une table de poker tient des jetons roses pendant une partie en salle." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Le check a aussi sa place dans un jeu agressif. Il peut protéger votre range, contrôler la taille du pot avec une main moyenne ou laisser l’adversaire miser avec des mains moins fortes. L’important est de ne pas confondre initiative et obligation de miser à chaque street.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/29TKtyeYotw?rel=0&amp;playsinline=1" title="Pot à 3500$ contre un Joueur AGGRO ! 🤯 #cashgame #stratégiepoker #poker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Pot à 3500$ contre un Joueur AGGRO ! 🤯 #cashgame #stratégiepoker #poker</figcaption></figure>
+<h2>Face à un joueur agressif, ne répondez pas par réflexe</h2>
+<p>Quand un adversaire relance souvent, séparez ses actions de la force réelle de sa range. Une fréquence d’agression élevée ne signifie pas qu’il bluffe toujours. Observez sa position, le montant de ses mises et la façon dont il poursuit après le flop.</p>
+<p>Contre un joueur qui mise trop souvent, élargissez prudemment votre range de défense avec des mains capables de battre ses bluffs. Avec une main forte, vous pouvez parfois le laisser continuer à miser plutôt que de le faire passer par une surrelance immédiate. Mais si le tableau favorise sa range ou si sa ligne représente beaucoup de force, savoir passer reste une décision solide.</p>
+<p>Ne transformez pas chaque paire en bluff catcher et ne cherchez pas à prouver que l’adversaire bluffe. Évaluez le prix du call, les mains que vous battez et les tirages qui ont abouti. Pour examiner ces décisions selon le profil rencontré, <a href="https://vincentcoachpoker.com/blog/comment-jouer-contre-un-joueur-agressif/">jouer contre un joueur agressif</a> peut compléter votre réflexion.</p>
+<p>Si vous souhaitez aller au-delà des automatismes, <a href="https://vincentcoachpoker.com/blog/strategies-de-poker-avancees/">les stratégies de poker avancées</a> abordent des décisions plus nuancées. L’objectif est de relier votre action à la range adverse et à la texture du tableau, plutôt que de miser uniquement parce que vous avez relancé avant le flop.</p>
+<h2>Adaptez votre plan au format et à la taille des tapis</h2>
+<p>Un même spot ne se joue pas toujours de la même façon en cash game et en tournoi. En cash game, les tapis peuvent rester profonds et laisser place à plusieurs décisions postflop. En tournoi, la profondeur évolue avec les blinds et les antes ; une relance engage parfois une part importante de votre tapis.</p>
+<p>Avant une mise ou une relance, vérifiez votre position, les actions déjà prises, la profondeur effective et votre objectif. Cette courte routine aide à réduire les bluffs sans équité et les mises de value trop faibles. Elle vous rappelle aussi qu’un tapis réduit limite les possibilités de manœuvre après le flop.</p>
+<p><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cbb1dcec-1c30-4767-90d5-1df9f7a1d374-img-2.webp" alt="Checklist illustrée : vérifier la position, la range adverse et l’objectif de la mise avant d’engager des jetons." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" /></p>
+<p>Une enquête en ligne menée en avril 2026 auprès de 1 487 joueurs dans 16 pays associe agressivité et discipline à davantage de réponses autodéclarées comme gagnantes. L’enquête, diffusée dans des communautés de poker et sur les réseaux sociaux, ne démontre pas que l’agressivité cause ces résultats et ne représente pas nécessairement tous les joueurs. Elle souligne néanmoins une distinction utile : <a href="https://lucidpoker.com/2026-poker-survey-results" rel="noopener noreferrer" target="_blank">l’enquête de joueurs 2026</a> porte sur l’association entre agressivité et discipline, pas sur la seule fréquence des mises.</p>
+<p>Pour progresser, notez les mains où vous avez misé sans savoir quelles mains moins bonnes pouvaient suivre, ou bluffé sans identifier les mains qui passeraient. Vincent Bellepaume indique avoir réalisé plus de 100 000 € de profit aux tables en 2025. Ce parcours revendiqué donne un contexte à son expérience, sans constituer une garantie de résultat pour les joueurs accompagnés.</p>
+<p>Dans notre mentorat La Salle du Temps, nous travaillons les ranges, la lecture des adversaires et la prise de décision du préflop à la river. Cette approche s’adresse aux joueurs qui veulent structurer leur méthode et l’adapter à leur format de jeu.</p>
+<section class="article-conclusion"><h2>En résumé, misez pour une raison précise</h2><p>Une <strong>stratégie agressive au poker</strong> efficace associe une sélection de mains adaptée à des mises cohérentes avec votre position, votre range et le tableau. Avant d’engager des jetons, définissez votre objectif et réfléchissez à la réponse probable de l’adversaire. L’agression est un outil de décision, pas une obligation de miser à chaque tour.</p></section>
+<section class="brand-cta"><h2>Structurez votre progression au poker</h2><p>Quand vos mises manquent de cohérence d’une street à l’autre, revoir les mains avec une méthode régulière aide à repérer les décisions à travailler. Notre mentorat La Salle du Temps associe suivi personnel, contenu structurant et communauté, avec un accompagnement adapté au format et aux problématiques du joueur.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Si vous êtes motivé à progresser en cash game, en tournoi ou dans un autre format, vous pouvez <a href="https://vincentcoachpoker.com/diagnostic/">faire le point sur votre stratégie de poker</a>. L’accès à notre accompagnement passe par une candidature et un entretien. Les résultats dépendent de votre engagement et de l’application de la méthode ; ils ne sont pas garantis.</p></section>
+<section class="article-faq"><h2>Questions fréquemment posées</h2><h3>Que signifie jouer agressivement au poker ?</h3><p>Jouer agressivement signifie privilégier les mises et les relances plutôt que les checks et les calls lorsque l’action le justifie. Chaque mise doit servir un objectif identifiable, comme la value, le bluff ou la protection.</p><h3>Quelle différence entre TAG et LAG ?</h3><p>Le style TAG sélectionne un nombre plus restreint de mains et les joue avec initiative. Le style LAG engage une range plus large et exige de mieux gérer les situations postflop.</p><h3>Faut-il toujours miser après avoir relancé préflop ?</h3><p>Non, une mise de continuation dépend du tableau, du nombre d’adversaires et de votre range. Checker peut protéger votre range ou limiter le pot avec une main moyenne.</p><h3>Comment jouer contre un adversaire très agressif ?</h3><p>Observez sa position, ses tailles de mise et les mains qu’il peut représenter avant de décider. Défendez-vous avec des mains capables de battre ses bluffs, mais passez lorsque sa ligne et le tableau indiquent une range forte.</p><h3>Un accompagnement peut-il aider à corriger ses décisions ?</h3><p>Oui, un suivi structuré peut aider à analyser les mains et à repérer les décisions qui se répètent. La Salle du Temps propose un mentorat adapté au format et aux problématiques du joueur, sur candidature et après un entretien.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=4" defer></script>
+
+</body>
+</html>

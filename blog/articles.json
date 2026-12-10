@@ -1713,5 +1713,17 @@
     },
     "revision": "1796801055169591",
     "operation_id": "8b617d0e1c3ec3278abc779f476c323fa23cab2b62533d208dd541a26dcbb28f"
+  },
+  "cbb1dcec-1c30-4767-90d5-1df9f7a1d374": {
+    "slug": "strategie-de-poker-agressif",
+    "published_at": "2026-12-10T11:01:27.953Z",
+    "title": "Stratégie agressive au poker : quand miser et relancer",
+    "meta_description": "Maîtrisez la strategie de poker agressif : ranges, position, mises postflop et adaptation aux adversaires pour décider avec méthode.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Dans une salle de poker animée, une personne assise à une table lève une main."
+    },
+    "revision": "1796858322968031",
+    "operation_id": "f840b340a866eaf70e7ff1c68581c53d91f450bb5f2bb229efb91f58048318c4"
   }
 }
