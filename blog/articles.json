@@ -1725,5 +1725,17 @@
     },
     "revision": "1796858322968031",
     "operation_id": "f840b340a866eaf70e7ff1c68581c53d91f450bb5f2bb229efb91f58048318c4"
+  },
+  "6e3a0dfe-38cd-493a-bf40-cb611d1c064b": {
+    "slug": "pokerpro-fr-ou-pokerskills",
+    "published_at": "2026-12-10T19:02:41.548Z",
+    "title": "PokerPro.fr ou PokerSkills : quelle formation choisir ?",
+    "meta_description": "PokerPro.fr ou PokerSkills : comparez vidéos, outils, coaching et tarifs pour choisir une formation de poker adaptée à votre format et à votre budget.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Des joueurs assis autour de tables dans une salle de poker intérieure."
+    },
+    "revision": "1796887473136727",
+    "operation_id": "d170ece0d00b7aabf8029fa19925d7a1169cb98ab2512cc1ee2099acb6a11a48"
   }
 }
