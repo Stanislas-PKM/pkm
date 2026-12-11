@@ -1749,5 +1749,17 @@
     },
     "revision": "1796944387133440",
     "operation_id": "206ec038b704f3cef25ea8f80a1664fdd6b1a8b23dfc6a663d0462783e75a53e"
+  },
+  "e163f345-111d-41a9-a51b-f72966efdab8": {
+    "slug": "le-limp-est-ce-vraiment-mal",
+    "published_at": "2026-12-11T19:04:33.207Z",
+    "title": "Limp au poker : est-ce vraiment une mauvaise stratégie ?",
+    "meta_description": "Le limp poker est-il toujours une erreur ? Sachez quand limper, quand relancer et adapter votre décision selon la position et les tapis.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Une personne assise à une table de poker lève la main, tandis que d’autres personnes sont visibles en arrière-plan."
+    },
+    "revision": "1796973220073268",
+    "operation_id": "c51301469114df1853e7b3c2a5c51ea0fcb4e3e8117d72264cafae92e27e5e41"
   }
 }
