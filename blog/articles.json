@@ -1737,5 +1737,17 @@
     },
     "revision": "1796887473136727",
     "operation_id": "d170ece0d00b7aabf8029fa19925d7a1169cb98ab2512cc1ee2099acb6a11a48"
+  },
+  "06e107a2-92bc-4afc-81e5-387ff0fbdc98": {
+    "slug": "comment-survivre-a-votre-premier-tournoi-de-poker-live",
+    "published_at": "2026-12-11T11:02:41.316Z",
+    "title": "Comment survivre à votre premier tournoi de poker live",
+    "meta_description": "Préparez votre premier tournoi de poker live : repères à table, gestion du stress, stratégie de tapis et budget fixé avant de jouer.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Une salle de poker intérieure bondée, avec un joueur assis au premier plan et des tables en arrière-plan."
+    },
+    "revision": "1796944387133440",
+    "operation_id": "206ec038b704f3cef25ea8f80a1664fdd6b1a8b23dfc6a663d0462783e75a53e"
   }
 }
