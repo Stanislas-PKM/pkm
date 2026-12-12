@@ -1773,5 +1773,17 @@
     },
     "revision": "1797032302295556",
     "operation_id": "a66f5f5d2587b584767bc61bbbe27730d164960cd147a0963a3818003ca49d6d"
+  },
+  "41e767b1-09e9-49f6-b043-d75030bc75dd": {
+    "slug": "alternative-a-pokerpro-fr",
+    "published_at": "2026-12-12T19:01:14.196Z",
+    "title": "Quelle alternative à PokerPro.fr pour une formation efficace ?",
+    "meta_description": "Choisir une alternative à PokerPro.fr dépend du format, de la langue et du niveau de suivi que vous recherchez, ainsi que de votre budget.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp",
+      "alt": "Un joueur tient des jetons de poker à une table."
+    },
+    "revision": "1797060069041199",
+    "operation_id": "3aafe00d99b30e0f7ae61f2ddd46047351eb8635d6e26bac7f996c5506759109"
   }
 }
