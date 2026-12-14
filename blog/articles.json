@@ -1821,5 +1821,17 @@
     },
     "revision": "1797146378056629",
     "operation_id": "fdbd4908c10134d49aa0cfb10015cbf10a30f19211139473ce70f20f8458c8a3"
+  },
+  "3d919747-c3da-4c7f-8ed0-e2d45a03d28d": {
+    "slug": "les-positions-et-leur-importance-dans-le-poker",
+    "published_at": "2026-12-14T11:01:15.456Z",
+    "title": "Positions au poker : comprendre leur ordre et leur importance",
+    "meta_description": "Comprenez les positions et leur importance dans le poker, l’ordre de parole en 6-max et 9-max et les ajustements utiles à chaque siège.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp",
+      "alt": "Une personne assise à une table de poker tient des jetons roses."
+    },
+    "revision": "1797204001162563",
+    "operation_id": "5a0e5c902f5d86fe9f6e3a3c7150c08859cc7226c71a53e04cee5b0951801343"
   }
 }
