@@ -167,8 +167,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
       "alt": "Des joueurs sont assis autour de tables dans une salle de poker intérieure animée."
     },
-    "revision": "1791620469254579",
-    "operation_id": "861ddd2d19796fe300c66d86727c6afafa40bdc2fb34773e2da05f4bc91a765e"
+    "revision": "1797347757209627",
+    "operation_id": "94f68c8850abbc2cb8631c461cc21552fa13a34e10624c906467a1ac3b157b8b",
+    "updated_at": "2026-12-15T15:15:57.489Z"
   },
   "2e6cf4e4-0835-4f8e-b66a-41cef9b2fa8f": {
     "slug": "offre-decouverte-poker-mtt-gratuite",
@@ -492,8 +493,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
       "alt": "Salle de poker fréquentée, avec une personne au premier plan et des joueurs autour des tables."
     },
-    "revision": "1792469866070784",
-    "operation_id": "69f2b01e19790ffd44f9330545b5119442ec158beb6e3645457e7c6d1cbd0e7d"
+    "revision": "1797347758283775",
+    "operation_id": "3b5bb1f2471140d0a92ddb36c4fc88cbc3c88d5951540ae84bdc6e382cdc2bb5",
+    "updated_at": "2026-12-15T15:15:58.472Z"
   },
   "63cf1c12-5fb3-4e86-915b-a0d83cf41866": {
     "slug": "un-coaching-poker-ou-un-coach-individuel-pour-corriger-ses-leaks-techniques",
@@ -643,9 +645,9 @@
     "published_at": "2026-10-25T15:01:42.166Z",
     "title": "Devenir rentable au poker : méthode, risque et résultats durables",
     "meta_description": "Méthode, discipline et suivi pour devenir rentable au poker : apprenez à mesurer vos résultats, gérer la variance et protéger votre bankroll.",
-    "revision": "1793034127750364",
-    "operation_id": "9b76cae1e5496c94df74d5c0de8978a7e29a88b2bed4ad5c5e3f24654bd7298c",
-    "updated_at": "2026-10-26T17:03:04.270Z"
+    "revision": "1797347762355384",
+    "operation_id": "67c5b2a4b6c09bdc39ba8e3dddfbed0d68d55363ff6b08016bd0a806fca0a0eb",
+    "updated_at": "2026-12-15T15:16:02.486Z"
   },
   "1417458e-27ae-4296-a8be-632dce76e1a9": {
     "slug": "le-bon-sizing-pour-se-faire-caller-highlights-133",
