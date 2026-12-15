@@ -1846,5 +1846,17 @@
     },
     "revision": "1797232985523570",
     "operation_id": "3c3501832e7fd42c2b48349d10522fcb77c10f1c49d88a71fc6f8366431efd64"
+  },
+  "c5c0b4c1-7eed-4849-ba9a-118053674f36": {
+    "slug": "lart-de-rendre-son-adversaire-pot-comitted",
+    "published_at": "2026-12-15T11:01:32.318Z",
+    "title": "Pot committed au poker : miser pour faire payer au bon prix",
+    "meta_description": "Pot committed au poker : calculez les cotes et l’équité, puis construisez des mises de value qui mettent la pression sans payer par réflexe.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Plusieurs joueurs manipulent des cartes et des jetons autour d’une table de poker dans une salle intérieure."
+    },
+    "revision": "1797289744092367",
+    "operation_id": "37eca52a1527bad96401942949db4f01ccff6a471b0d7fa55b4a8fe6cd7e4802"
   }
 }
