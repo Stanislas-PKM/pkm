@@ -18,7 +18,7 @@
 <title>Ranges et sizings au poker : êtes-vous un joueur équilibré ? · Vincent Coach Poker</title>
 <meta name="description" content="Maîtrisez les ranges et sizings au poker : équilibrez value et bluffs, choisissez vos mises selon le board, la position et l’action.">
 <link rel="canonical" href="https://vincentcoachpoker.com/blog/range-et-sizing-etes-vous-un-joueur-equilibre/">
-<meta name="sorank-operation-id" content="ab1374ef06fe191bb7e212c40353f6a99332fe5cd92500c6d0e3d1e433eb7b04">
+<meta name="sorank-operation-id" content="b18471e21d35d715ee8270bcf4f3e0af74521ccab63981d18c42152c64152693">
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=4">
@@ -70,6 +70,12 @@
   .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
   .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
   .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
   .post-header { max-width: 760px; margin-inline: auto; }
   .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
   .post-cover {
@@ -145,7 +151,7 @@
 <main>
   <section class="hero wrap">
     <div class="post-header">
-      <span class="post-date">Publié le 26 novembre 2026</span>
+      <span class="post-date">Publié le 26 novembre 2026 · mis à jour le 15 décembre 2026</span>
       <h1>Ranges et sizings au poker&nbsp;: êtes-vous un joueur équilibré&nbsp;?</h1>
     </div>
     <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Salle de poker intérieure fréquentée, avec un joueur assis à une table au premier plan." loading="lazy"></div>
@@ -158,7 +164,7 @@
 <p>Votre main exacte suffit-elle à décider de miser ? Pas toujours. Une <strong>range équilibrée</strong> regroupe les mains avec lesquelles vous pouvez arriver à une situation donnée, compte tenu des actions précédentes. L’équilibre consiste à répartir ces mains entre les options sans créer de schéma trop facile à lire.</p>
 <p>Une mise doit donc pouvoir contenir des mains fortes pour la <strong>value</strong> et des bluffs capables de représenter ces mains. Les checks peuvent, eux aussi, conserver des mains fortes. Si toutes vos mains fortes misent et que vos checks sont toujours faibles, un adversaire attentif peut attaquer vos checks et se coucher plus facilement face à vos mises.</p>
 <p>Un travail universitaire hébergé par le MIT en 2018 décrit l’équilibrage comme le choix de mains représentées dans une situation afin de rendre la stratégie plus difficile à exploiter. Il souligne ainsi l’intérêt de raisonner sur les mains possibles, plutôt que sur une main isolée, dans <a href="https://math.mit.edu/~apost/courses/18.204_2018/Jingyu_Li_paper.pdf" target="_blank" rel="noopener noreferrer">ce travail universitaire de 2018</a>.</p>
-<p>Les fréquences ne sont pas nécessairement uniformes : une main peut miser souvent, parfois ou rarement selon le spot. Les ranges préflop doivent aussi tenir compte des positions et des actions adverses. Pour structurer ces repères en six-max, consultez <a href="https://vincentcoachpoker.com/blog/range-poker-6-max/">les ranges au poker en 6-max</a>.</p>
+<p>Les fréquences ne sont pas nécessairement uniformes : une main peut miser souvent, parfois ou rarement selon le spot. Les <a href="https://vincentcoachpoker.com/blog/comment-creer-ses-ranges-et-pourquoi/">ranges préflop</a> doivent aussi tenir compte des positions et des actions adverses. Pour structurer ces repères en six-max, consultez <a href="https://vincentcoachpoker.com/blog/range-poker-6-max/">les ranges au poker en 6-max</a>.</p>
 <h2>Le sizing détermine le prix du bluff et de la défense</h2>
 <p>Supposons que le pot soit de 100 et que vous misiez 50 à la river. Un bluff sans équité doit faire coucher votre adversaire plus d’un tiers du temps pour atteindre son seuil de rentabilité : vous risquez 50 pour tenter de gagner 100. Ce calcul concerne le bluff seul, pas la proportion de bluffs à inclure dans toute votre range de mise.</p>
 <p>Dans un modèle simplifié de river à deux joueurs, sans égalité ni rake, une range qui rend l’adversaire indifférent à suivre avec une mise de 50 dans 100 contient 25 % de bluffs et 75 % de mains de value. Ce ratio change avec la taille de mise : une mise plus grosse autorise une part de bluffs plus élevée dans la range théorique, mais expose aussi davantage de jetons lorsque votre adversaire suit.</p>
