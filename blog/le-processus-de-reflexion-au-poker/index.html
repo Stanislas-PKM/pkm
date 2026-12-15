@@ -18,7 +18,7 @@
 <title>Le processus de réflexion au poker pour mieux décider · Vincent Coach Poker</title>
 <meta name="description" content="Comprenez le processus de reflexion au poker : évaluez les ranges, les probabilités et les actions adverses avant chaque décision.">
 <link rel="canonical" href="https://vincentcoachpoker.com/blog/le-processus-de-reflexion-au-poker/">
-<meta name="sorank-operation-id" content="aa7f6b13abdd8192b007b9bbcf6bd2da0d7d5c1ee3851a4aa7703a29bcca15fa">
+<meta name="sorank-operation-id" content="7c60d3b7c9bb15dc92e86bc33f3082f1f7a5b7fcfc7ed757a7ec1d4c13889d51">
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=4">
@@ -70,6 +70,12 @@
   .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
   .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
   .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
   .post-header { max-width: 760px; margin-inline: auto; }
   .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
   .post-cover {
@@ -145,7 +151,7 @@
 <main>
   <section class="hero wrap">
     <div class="post-header">
-      <span class="post-date">Publié le 26 novembre 2026</span>
+      <span class="post-date">Publié le 26 novembre 2026 · mis à jour le 15 décembre 2026</span>
       <h1>Le processus de réflexion au poker pour mieux décider</h1>
     </div>
     <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Plusieurs joueurs sont assis à des tables de poker et manipulent des jetons et des cartes." loading="lazy"></div>
@@ -169,7 +175,7 @@
 <p>Ce calcul ne donne pas toujours une estimation exacte de votre équité, mais il fournit un repère. Évaluez vos chances contre la range adverse, pas seulement contre une main isolée. Si votre équité estimée dépasse le seuil requis, le call peut être justifié ; sinon, passer devient souvent l’option la plus rationnelle.</p>
 <p>Dans les situations postflop, un solveur GTO peut servir à étudier les options et à comprendre pourquoi une ligne change selon le board ou les ranges. Nous abordons cette démarche pour <a href="https://vincentcoachpoker.com/blog/un-coaching-poker-ou-un-solveur-gto-pour-ameliorer-ses-decisions-postflop/">améliorer ses décisions postflop avec un solveur GTO</a>. L’outil complète l’analyse, mais ne remplace pas l’évaluation du contexte réel.</p>
 <h2>4. Intégrer position, tapis et risque</h2>
-<p>Deux mains identiques peuvent appeler des décisions différentes selon la position et la profondeur des tapis. Agir en dernier donne davantage d’informations sur les choix précédents. À l’inverse, agir tôt oblige à construire un plan avec moins d’indices sur les autres joueurs.</p>
+<p>Deux mains identiques peuvent appeler des décisions différentes selon la position et la profondeur des tapis. Agir en dernier donne davantage d’informations sur les choix précédents. À l’inverse, agir tôt oblige à <a href="https://vincentcoachpoker.com/blog/quiz-le-plan-de-jeu-au-poker/">construire un plan de jeu</a> avec moins d’indices sur les autres joueurs.</p>
 <p>Le tapis compte également : une mise qui engage une grande partie de vos jetons modifie les conséquences d’un call ou d’une relance. Une thèse de Princeton publiée en 2025 a étudié plus de 4,9 millions d’observations de mains en ligne provenant de 65 000 joueurs, notamment le lien entre profondeur de tapis et comportements de mise. Consultez la <a href="https://theses-dissertations.princeton.edu/entities/publication/05a3e2b0-ad35-422f-aeff-659b59c08f7f" rel="noopener noreferrer" target="_blank">recherche de Princeton</a> pour le détail de son périmètre.</p>
 <p>Avant d’agir, comparez les options : miser pour faire passer certaines mains, miser pour obtenir de la valeur, suivre ou abandonner. Vérifiez ensuite si votre choix reste cohérent avec les actions possibles à la rue suivante. Pour apprendre à utiliser un solveur comme outil d’étude, gardez des exemples précis de mains et comparez plusieurs lignes plutôt que de mémoriser une réponse isolée.</p>
 <img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-4dfb8136-91ed-4bc9-828f-4d682ad87b6d-img-2.webp" alt="Infographie en quatre étapes : situation, range adverse, probabilités et décision." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
