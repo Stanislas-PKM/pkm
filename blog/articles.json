@@ -1921,8 +1921,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
       "alt": "Plusieurs joueurs manipulent des cartes et des jetons autour d’une table de poker dans une salle intérieure."
     },
-    "revision": "1797289744092367",
-    "operation_id": "37eca52a1527bad96401942949db4f01ccff6a471b0d7fa55b4a8fe6cd7e4802"
+    "revision": "1797361519072119",
+    "operation_id": "e7ca5d63a8eca1fe3fa30301ee3745dc1484e210785b4024be6eb0de1708f676",
+    "updated_at": "2026-12-15T19:05:19.199Z"
   },
   "eac5017f-f010-439a-aa95-c493566a73cd": {
     "slug": "pot-control",
