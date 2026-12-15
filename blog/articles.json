@@ -585,8 +585,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
       "alt": "Une salle de poker fréquentée, avec plusieurs joueurs autour des tables."
     },
-    "revision": "1792707361311325",
-    "operation_id": "8267f9e059bf11d00b53d826720c9009ed51d44503aadabc4e5d21217b0b56da"
+    "revision": "1797347853849310",
+    "operation_id": "a744df76f7f8a515a0cf6d499f195c54f94bbcf5f4685d7d629ac270295790ef",
+    "updated_at": "2026-12-15T15:17:33.973Z"
   },
   "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
     "slug": "comment-gerer-la-variance",
@@ -1052,8 +1053,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp",
       "alt": "Une personne assise à une table de poker tient des jetons roses, avec une salle de jeu en arrière-plan flou."
     },
-    "revision": "1794348238267630",
-    "operation_id": "e632d443dc217b91e392d9329947c5870136a9e5120ce6a55c69753682bd113c"
+    "revision": "1797347843919291",
+    "operation_id": "c77d94b8dba2b48c74b386f74b17772f3a63d8bdf505224420b77e90899f7b2d",
+    "updated_at": "2026-12-15T15:17:24.039Z"
   },
   "8d880f2c-ba41-423a-87c4-bb002674ce05": {
     "slug": "sizings-speciaux-et-stack-sizes-en-cash-game-live-highlights-110",
@@ -1744,8 +1746,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
       "alt": "Dans une salle de poker animée, une personne assise à une table lève une main."
     },
-    "revision": "1796858322968031",
-    "operation_id": "f840b340a866eaf70e7ff1c68581c53d91f450bb5f2bb229efb91f58048318c4"
+    "revision": "1797347846836386",
+    "operation_id": "a701bcc4275e3924014e5ade6c14be8269875cfb76f4c5400b4de762d87917fe",
+    "updated_at": "2026-12-15T15:17:26.982Z"
   },
   "6e3a0dfe-38cd-493a-bf40-cb611d1c064b": {
     "slug": "pokerpro-fr-ou-pokerskills",
