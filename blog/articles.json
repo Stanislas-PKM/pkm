@@ -231,8 +231,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp",
       "alt": "Une personne assise à une table de poker tient des jetons roses, dans une salle de jeu intérieure floue."
     },
-    "revision": "1791785562781268",
-    "operation_id": "1e758e9932cc185b1107028cb61b256708b612aeabd5d4d3616db9a3096f049e"
+    "revision": "1797347873301392",
+    "operation_id": "859225b91b5de7c5dbef1009a2c1fe0adf43a9f390c38bfc8a798e1f8253949d",
+    "updated_at": "2026-12-15T15:17:53.543Z"
   },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
     "slug": "gto-poker",
@@ -1528,8 +1529,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
       "alt": "Personne assise au premier plan d’une salle de poker animée."
     },
-    "revision": "1796083685999856",
-    "operation_id": "41840c8b62effb51c999408950e4ddbd1028b5be88190339bf3474c4269fb409"
+    "revision": "1797347867618023",
+    "operation_id": "2c59dd56e6b39bf7c899228fad9677a6945cb8e769b021fb9336de2bca4f09d5",
+    "updated_at": "2026-12-15T15:17:47.836Z"
   },
   "1b1e8186-f54e-4aef-b3a2-5495e8dba577": {
     "slug": "quiz-poker-cbet-donkbet-et-probe-bet",

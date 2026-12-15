@@ -18,7 +18,7 @@
 <title>Tableau de range au poker : lire et adapter vos mains · Vincent Coach Poker</title>
 <meta name="description" content="Le tableau de range poker vous aide à choisir vos mains préflop. Lisez la grille et adaptez-la à votre position et au format.">
 <link rel="canonical" href="https://vincentcoachpoker.com/blog/tableau-de-range-poker/">
-<meta name="sorank-operation-id" content="1e758e9932cc185b1107028cb61b256708b612aeabd5d4d3616db9a3096f049e">
+<meta name="sorank-operation-id" content="859225b91b5de7c5dbef1009a2c1fe0adf43a9f390c38bfc8a798e1f8253949d">
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=4">
@@ -70,6 +70,12 @@
   .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
   .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
   .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
   .post-header { max-width: 760px; margin-inline: auto; }
   .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
   .post-cover {
@@ -145,7 +151,7 @@
 <main>
   <section class="hero wrap">
     <div class="post-header">
-      <span class="post-date">Publié le 12 octobre 2026</span>
+      <span class="post-date">Publié le 12 octobre 2026 · mis à jour le 15 décembre 2026</span>
       <h1>Tableau de range au poker&nbsp;: lire et adapter vos mains</h1>
     </div>
     <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Une personne assise à une table de poker tient des jetons roses, dans une salle de jeu intérieure floue." loading="lazy"></div>
@@ -160,7 +166,7 @@
 <p>Une grille 13×13 regroupe les 169 catégories de mains de départ du Texas Hold’em. Chaque case indique une action, souvent relancer, suivre ou se coucher. Certaines grilles affichent aussi des fréquences mixtes, lorsqu’une main peut être jouée de plusieurs façons. Le guide de <a href="https://pokergtosolver.com/en/articles/preflop-gto-ranges" rel="noopener noreferrer" target="_blank">PokerGTO Solver</a> présente cette organisation en classes de mains.</p>
 <p>Les couleurs servent de légende, mais leur signification n’est pas universelle. Vérifiez toujours la légende du document avant d’interpréter une case. Une case colorée peut indiquer une relance, un suivi ou une fréquence partagée selon le tableau.</p>
 <!-- [IMAGE_PROMPT] Photographie éditoriale réaliste, lumière naturelle et rendu professionnel. Vue rapprochée en trois quarts d’une personne assise à une table de poker, concentrée sur une grille imprimée de mains de départ près de cartes et de quelques jetons. Moment naturel, sans pose publicitaire, sans écran ni interface numérique. Papier et matériel de jeu aux proportions réalistes. Palette neutre, avec un petit détail doré #C8A55F sur un accessoire de table. Aucun texte lisible, aucune marque, aucun logo. -->
-<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-dc394c1d-b2a7-41e7-9f27-2b1b090b280b-img-1.webp" alt="Une personne étudie une grille imprimée de mains de départ près de cartes et de jetons sur une table de poker." loading="lazy" />
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-dc394c1d-b2a7-41e7-9f27-2b1b090b280b-img-1.webp" alt="Une personne étudie une grille imprimée de mains de départ près de cartes et de jetons sur une table de poker." loading="lazy" />
 
 <h2>Comment choisir la bonne grille pour votre situation ?</h2>
 <p>Avant de consulter une case, vérifiez que le tableau correspond au coup que vous jouez. Une grille d’ouverture ne donne pas automatiquement la bonne réponse face à une relance adverse. Les tableaux publiés par <a href="https://www.preflopwizard.app/blog/preflop-charts" rel="noopener noreferrer" target="_blank">Preflop Wizard</a> distinguent notamment les formats, les positions et les profondeurs de tapis.</p>
@@ -172,12 +178,12 @@
 </ol>
 <p>Ces éléments ne sont pas des détails de présentation : ils définissent la situation stratégique visée. Une grille conçue pour un tapis profond ou une table à six joueurs ne se transpose pas mécaniquement à un autre contexte. Si une hypothèse manque, considérez le tableau comme un repère général plutôt que comme une consigne exacte.</p>
 <!-- [IMAGE_PROMPT] Infographie éditoriale professionnelle, rendu final en illustration vectorielle nette sur fond blanc cassé neutre. Une checklist verticale simple en quatre étapes, avec une icône claire et un grand numéro pour chaque étape : « Format », « Position et action », « Tapis effectif », « Hypothèses ». Utiliser le doré #C8A55F comme accent principal sur les numéros, coches et cadres, avec du texte graphite très lisible. Texte exclusivement en français, aucun microtexte, aucune marque ni logo, généreux espaces blancs. -->
-<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-dc394c1d-b2a7-41e7-9f27-2b1b090b280b-img-2.webp" alt="Checklist illustrée des critères à vérifier : format, position et action, tapis effectif et hypothèses." loading="lazy" />
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-dc394c1d-b2a7-41e7-9f27-2b1b090b280b-img-2.webp" alt="Checklist illustrée des critères à vérifier : format, position et action, tapis effectif et hypothèses." loading="lazy" />
 
 <h2>Pourquoi la position et l’action changent-elles la range ?</h2>
 <p>Prenons une ouverture en début de parole, puis une ouverture au bouton. En début de parole, plusieurs adversaires peuvent encore relancer ou suivre : la sélection des mains est généralement plus prudente. Au bouton, moins de joueurs restent à parler et vous aurez souvent l’avantage de position après le flop. Cela peut justifier une sélection plus large, selon le tableau utilisé.</p>
 <p>La position ne suffit toutefois pas à elle seule. Une main assortie peut avoir davantage de potentiel postflop qu’une main dépareillée, tandis qu’une main apparemment forte peut être dominée si vous jouez face à une range serrée. Il faut distinguer <strong>range d’ouverture</strong> et <strong>range de défense</strong> : elles répondent à des actions différentes.</p>
-<p>Enfin, un tableau de départ ne connaît pas les tendances observées à votre table. Des notes sur les adversaires peuvent aider à contextualiser une décision, sans remplacer les hypothèses stratégiques de base.</p>
+<p>Enfin, un tableau de départ ne connaît pas les tendances observées à votre table. Des notes sur les adversaires peuvent aider à contextualiser une décision, sans remplacer les hypothèses stratégiques de base.</p><p>Les <a href="https://vincentcoachpoker.com/blog/10-statistiques-de-poker-cruciales-a-inclure-dans-votre-hud-et-comment-les-utiliser/">statistiques d’un HUD</a> prennent leur sens lorsqu’on les rapporte au contexte : le VPIP et le PFR décrivent des aspects différents de l’activité préflop, et le nombre de mains observées aide à juger la fiabilité d’une tendance. Elles complètent les notes sans remplacer l’analyse de la situation.</p>
 <figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/68aSOJE7Fhk?rel=0&amp;playsinline=1" title="L’importance des notes à table ! #cashgamepoker #poker #casino" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>L’importance des notes à table ! #cashgamepoker #poker #casino</figcaption></figure>
 
 <h2>Cash game, tournoi et profondeur de tapis</h2>
@@ -192,7 +198,7 @@
 
 <section class="article-conclusion"><h2>À retenir pour utiliser une range</h2><p>Un <strong>tableau de ranges au poker</strong> est utile lorsqu’il correspond à votre position, à l’action en cours, au format et à la profondeur des tapis. Lisez sa légende, vérifiez ses hypothèses et utilisez-le comme une base de travail. La décision reste à adapter au contexte et aux informations disponibles à la table.</p></section>
 
-<section class="brand-cta"><h2>Découvrir la Salle du Temps</h2><p>Si vous connaissez les cases d’un tableau mais hésitez dès que le contexte change, il peut être utile de relier les ranges, la lecture des adversaires et la prise de décision. L’objectif est de dépasser la mémorisation pour construire une méthode adaptée à votre jeu.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1440/810;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Dans notre mentorat La Salle du Temps, nous associons un suivi personnalisé, des contenus structurants et une communauté de joueurs. Nous appliquons l’Équation 3D pour travailler les leaks, les patterns adverses et les décisions du préflop à la river. L’accès se fait sur candidature, après un entretien, et l’accompagnement s’adapte au format et aux problématiques du joueur. <a href="https://vincentcoachpoker.com/la-salle-du-temps">Découvrir la Salle du Temps</a>.</p></section>
+<section class="brand-cta"><h2>Découvrir la Salle du Temps</h2><p>Si vous connaissez les cases d’un tableau mais hésitez dès que le contexte change, il peut être utile de relier les ranges, la lecture des adversaires et la prise de décision. L’objectif est de dépasser la mémorisation pour construire une méthode adaptée à votre jeu.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Dans notre mentorat La Salle du Temps, nous associons un suivi personnalisé, des contenus structurants et une communauté de joueurs. Nous appliquons l’Équation 3D pour travailler les leaks, les patterns adverses et les décisions du préflop à la river. L’accès se fait sur candidature, après un entretien, et l’accompagnement s’adapte au format et aux problématiques du joueur. <a href="https://vincentcoachpoker.com/la-salle-du-temps">Découvrir la Salle du Temps</a>.</p></section>
 
 <section class="article-faq"><h2>Questions fréquemment posées</h2>
 <h3>Quelle différence entre une range et un tableau de range ?</h3><p>Une range est un ensemble de mains associé à une situation et à une action. Le tableau la représente visuellement pour faciliter sa lecture.</p>
