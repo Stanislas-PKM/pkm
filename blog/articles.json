@@ -271,8 +271,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7bda4968-63d5-4a0a-879b-ed928365c2c1-img-0.webp",
       "alt": "Illustration de cartes et de jetons autour d’un bouton de donneur, évoquant l’importance de la position au poker."
     },
-    "revision": "1791878836641402",
-    "operation_id": "72968a1d25504ce16a40935485926807fc7bdd740a90512d85ec35329d75c2a6"
+    "revision": "1797348101317238",
+    "operation_id": "d7d9a8713b0f864725dc76fd90d5d283fc2188d4ace407a7c690fb75ba19331b",
+    "updated_at": "2026-12-15T15:21:41.603Z"
   },
   "02af6fd3-c29c-4858-b561-174c9da87b7e": {
     "slug": "sit-n-go-poker",
@@ -1203,9 +1204,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
       "alt": "Salle de poker animée, une personne au premier plan et plusieurs tables en arrière-plan."
     },
-    "revision": "1797332683375779",
-    "operation_id": "86c5c7e7eed470dfe436d95b628a5f28a2946435ffbe352bb19e6f961a440200",
-    "updated_at": "2026-12-15T11:04:43.548Z"
+    "revision": "1797348105727620",
+    "operation_id": "d51eabe5043d3b37e0cad4ba9c112ae327a54f75fd15fc6d5017efc1c7c21489",
+    "updated_at": "2026-12-15T15:21:45.824Z"
   },
   "889c6435-cb35-494b-aeb7-83228aba8d53": {
     "slug": "un-conseil-sur-les-ranges-dopen-en-nl2-highlights-159",
@@ -1389,8 +1390,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
       "alt": "Plusieurs joueurs sont réunis autour de tables de poker dans une salle intérieure."
     },
-    "revision": "1795464681785195",
-    "operation_id": "c61fe8de661140c857306be3405730dd4796537387193bd1813717d8515347bb"
+    "revision": "1797348104145772",
+    "operation_id": "509312824a5e8295fec5b44ed0b31574591e793d7a6c51c663465cd866e19f23",
+    "updated_at": "2026-12-15T15:21:44.271Z"
   },
   "2d739e56-01f0-46a3-b14c-087edb5f0429": {
     "slug": "joueur-de-poker-gagnant",
