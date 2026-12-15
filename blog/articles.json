@@ -470,8 +470,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-823ca62d-865a-42c5-92b4-f162465a017c-img-0.webp",
       "alt": "Montre, cartes et jeton illustrant le temps à consacrer au mentorat poker."
     },
-    "revision": "1792375975901778",
-    "operation_id": "a55686817af60b5034aafa46b783919d497fad4ebe78f246005f1e9e3b9ee51a"
+    "revision": "1797348049390844",
+    "operation_id": "68f87de7a4dd7211655bd2971cfbc1a3ddd721509fe346ee268aba5333da7690",
+    "updated_at": "2026-12-15T15:20:49.641Z"
   },
   "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
     "slug": "comment-bluffer-au-poker",
@@ -755,8 +756,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7d05ea8d-d784-47d2-bbd8-bc367659bdba-img-0.webp",
       "alt": "Feuille de mains de poker préparée pour évaluer un accompagnement."
     },
-    "revision": "1793230524606036",
-    "operation_id": "4353dbc9de485a2b33c7164ce97e8cd3c1ee69469d9027d7b0bbfc83992411a6"
+    "revision": "1797348048402740",
+    "operation_id": "a7c76b33fd7407ac0c0b4ff441d328df44331d7d4f84358e9433dc22f312ddf5",
+    "updated_at": "2026-12-15T15:20:48.599Z"
   },
   "2399ebf2-25ea-4a32-8ee9-77b61afa38ff": {
     "slug": "temps-coaching-poker-par-semaine",
@@ -1011,8 +1013,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp",
       "alt": "Personne assise tenant des jetons de poker roses à une table, avec d’autres personnes en arrière-plan flou."
     },
-    "revision": "1794174132359947",
-    "operation_id": "37ec6dc5854e92f271f852c0d5404a3564f0f3386be059b07f983a03b3ba4c8c"
+    "revision": "1797348052603473",
+    "operation_id": "00db1cc14c3a7fcbeb600dd5cf45b505d78b3651e7b4df58e8a06a1d00a85848",
+    "updated_at": "2026-12-15T15:20:52.735Z"
   },
   "7be71820-d768-4ba0-aada-ee9333c77c0d": {
     "slug": "le-jeu-en-tournoi-a-moins-de-13bb",
@@ -1148,8 +1151,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
       "alt": "Joueur assis au premier plan dans une salle de poker intérieure animée, avec d’autres tables en arrière-plan."
     },
-    "revision": "1794611377074466",
-    "operation_id": "8326a1ecde7960ecedc209a2402ef37a79ba7d462c13c301473c34231bc67035"
+    "revision": "1797348053618593",
+    "operation_id": "a37620244a9092797786d1255fa2a6075dd0ee2fe53401c85dfafe447c54fc28",
+    "updated_at": "2026-12-15T15:20:53.838Z"
   },
   "14b38a9f-cdaf-4733-8143-95a07dcf79c3": {
     "slug": "optimiser-son-gain-horaire-en-tournoi",
