@@ -1264,8 +1264,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
       "alt": "Salle de poker intérieure animée, avec une personne assise au premier plan et des tables occupées en arrière-plan."
     },
-    "revision": "1795050617329311",
-    "operation_id": "78ef91d8fed893bce49b605356b7fff5b73a198c47bcbb89bd69799e4a891a37"
+    "revision": "1797347898301794",
+    "operation_id": "d50572a6874389dcc93cc0905516427820459e94da6044b4d799c3be49db53a1",
+    "updated_at": "2026-12-15T15:18:18.425Z"
   },
   "62578187-8abb-495c-aabd-0d3b59b2595d": {
     "slug": "gutshot",
@@ -1618,9 +1619,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
       "alt": "Une salle de poker animée, avec des joueurs installés autour de tables."
     },
-    "revision": "1797275224147636",
-    "operation_id": "fd648f754685a9f2458ef66ba2510fec4fb4f4bfdb8bd81eb9f450672baeb897",
-    "updated_at": "2026-12-14T19:07:04.398Z"
+    "revision": "1797347911073013",
+    "operation_id": "4bfc94ee41c8f7873299fb93ed518c56fcc3b24c65c6a7c45c123c32069ef53d",
+    "updated_at": "2026-12-15T15:18:31.354Z"
   },
   "5975a760-eebf-4f29-afac-91214e183bd6": {
     "slug": "tips-pour-le-cash-game-live",
