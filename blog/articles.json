@@ -363,8 +363,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
       "alt": "Des joueurs assis autour d’une table de poker avec des jetons et des cartes."
     },
-    "revision": "1792116548231720",
-    "operation_id": "fc7c8f87c55911c37f977b6f13c4bd77a04eaa39f18b4599132c6d1e191e727d"
+    "revision": "1797347783873025",
+    "operation_id": "02fb69fad7f1d011d63a8377b677a682e4aaca13b8d7c7ce1a36570f493b3e3a",
+    "updated_at": "2026-12-15T15:16:23.996Z"
   },
   "3f2ba256-836b-4a9f-8dca-2305180033f8": {
     "slug": "vincent-coach-poker-ou-poker-academie",
@@ -694,8 +695,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-9ee1bde9-6efd-4d38-a2d3-6b7a04934edc-img-0.webp",
       "alt": "Cartes de poker et carnet réunis dans une illustration évoquant l’étude à distance."
     },
-    "revision": "1793047611670895",
-    "operation_id": "f24e08ec7a018b17e2673a206b8c83f7116fd19cc20b9c5f0e8866e1fd247b3e"
+    "revision": "1797347780045581",
+    "operation_id": "efa33bda10eb41c6c9d9bc6c16ef13d2b50e8130ed357c232e0d3e65105e139f",
+    "updated_at": "2026-12-15T15:16:20.211Z"
   },
   "3533f240-7cc8-4431-8003-ddbd94cc7c08": {
     "slug": "les-avantages-de-la-late-registration-en-mtt",
@@ -1396,8 +1398,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
       "alt": "Joueurs assis à plusieurs tables dans une salle de poker, certains manipulent des jetons et des cartes."
     },
-    "revision": "1795583817302177",
-    "operation_id": "dc6b4586444f6cdd684dac031e45797d706f447389b6851b5e3dbc419d1d6b4d"
+    "revision": "1797347779355809",
+    "operation_id": "bd9045975baead84c24615e16c38fadd5466383c6b819dbb6d2a0773979b19b1",
+    "updated_at": "2026-12-15T15:16:19.515Z"
   },
   "6fbdae96-e818-44d9-ac74-86f5aab9f998": {
     "slug": "range-et-sizing-etes-vous-un-joueur-equilibre",

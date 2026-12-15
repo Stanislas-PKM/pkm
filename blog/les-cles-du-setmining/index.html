@@ -18,7 +18,7 @@
 <title>Set mining au poker : les clés pour jouer les petites paires · Vincent Coach Poker</title>
 <meta name="description" content="Set mining poker : évaluez la chance de flopper un brelan, le coût du call, les tapis effectifs et les cotes implicites avant de suivre préflop.">
 <link rel="canonical" href="https://vincentcoachpoker.com/blog/les-cles-du-setmining/">
-<meta name="sorank-operation-id" content="dc6b4586444f6cdd684dac031e45797d706f447389b6851b5e3dbc419d1d6b4d">
+<meta name="sorank-operation-id" content="bd9045975baead84c24615e16c38fadd5466383c6b819dbb6d2a0773979b19b1">
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=4">
@@ -70,6 +70,12 @@
   .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
   .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
   .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
   .post-header { max-width: 760px; margin-inline: auto; }
   .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
   .post-cover {
@@ -145,7 +151,7 @@
 <main>
   <section class="hero wrap">
     <div class="post-header">
-      <span class="post-date">Publié le 25 novembre 2026</span>
+      <span class="post-date">Publié le 25 novembre 2026 · mis à jour le 15 décembre 2026</span>
       <h1>Set mining au poker&nbsp;: les clés pour jouer les petites paires</h1>
     </div>
     <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Joueurs assis à plusieurs tables dans une salle de poker, certains manipulent des jetons et des cartes." loading="lazy"></div>
@@ -160,7 +166,7 @@
 <p>Il est donc utile de distinguer un call de set mining pur d’un call où votre paire possède aussi une valeur autonome. Cette différence compte particulièrement pour les <strong>petites paires</strong> : leur potentiel de brelan est réel, mais elles ne justifient pas à elles seules un suivi à n’importe quel prix.</p>
 <h2>Quelle est la probabilité de flopper un brelan ?</h2>
 <p>Avec une paire servie, il reste deux cartes de votre rang parmi les cartes inconnues. Vous trouvez un brelan ou mieux au flop dans environ 11,8 % des cas, soit approximativement une fois sur 8,5. La ressource de <a href="https://www.pokernews.com/strategy/10-hold-em-tips-03-25344.htm" target="_blank" rel="noopener noreferrer">PokerNews sur les probabilités</a> rappelle aussi que cette fréquence inclut les mains encore plus fortes, comme un full ou un carré.</p>
-<p>En pratique, cela signifie que vous manquerez le flop dans la grande majorité des tentatives. Si le call préflop coûte cher et que les mises suivantes seront difficiles à éviter, les brelans occasionnels ne suffisent pas forcément à compenser les échecs. Le calcul doit porter sur l’ensemble des tentatives, pas seulement sur les coups où vous touchez.</p>
+<p>En pratique, cela signifie que vous manquerez le flop dans la grande majorité des tentatives. Si le call préflop coûte cher et que les mises suivantes seront difficiles à éviter, les brelans occasionnels ne suffisent pas forcément à compenser les échecs. Le <a href="https://vincentcoachpoker.com/blog/calcul-proba-poker/">calcul des probabilités</a> doit porter sur l’ensemble des tentatives, pas seulement sur les coups où vous touchez.</p>
 <img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-6404ddaf-1f4f-4885-bc88-547c5c377aa5-img-1.webp" alt="Illustration d’une paire servie qui trouve une troisième carte de même rang au flop." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
 
 <h2>Comment les cotes implicites changent-elles le calcul ?</h2>
