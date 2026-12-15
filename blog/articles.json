@@ -321,8 +321,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
       "alt": "Des joueurs assis à une table de poker dans une salle intérieure fréquentée."
     },
-    "revision": "1791562379421712",
-    "operation_id": "bf9996251ecfd1ea84b56b2e4ed2c69023c7862da6bdd17ec61f8ae8a19cb60c"
+    "revision": "1797348072365374",
+    "operation_id": "3959e26de2dd01817fb8ca135d7ef18fa0a6d623dee7214ba022a91b5f149fd4",
+    "updated_at": "2026-12-15T15:21:12.481Z"
   },
   "674606e8-2968-415e-998a-ff19796f7c6a": {
     "slug": "quel-coaching-poker-aide-a-progresser-en-cashgame",
@@ -769,8 +770,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-2399ebf2-25ea-4a32-8ee9-77b61afa38ff-img-0.webp",
       "alt": "Carnet de planning vierge posé près de cartes et d’un jeton de poker"
     },
-    "revision": "1793258335948694",
-    "operation_id": "d76858faf5dd101d3b03201fc2e5497b52463a34fc570b767338e1f859e8a6c4"
+    "revision": "1797348070162237",
+    "operation_id": "dc2a31866593613c258bef12c2d42fc5443c9ea55f67d4f1704c49cc97fbde18",
+    "updated_at": "2026-12-15T15:21:10.288Z"
   },
   "02268084-c433-406a-a6db-bf0b90bfc1c8": {
     "slug": "comment-equilibrer-ses-cbets-au-plo",
@@ -1794,8 +1796,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
       "alt": "Une salle de poker intérieure bondée, avec un joueur assis au premier plan et des tables en arrière-plan."
     },
-    "revision": "1796944387133440",
-    "operation_id": "206ec038b704f3cef25ea8f80a1664fdd6b1a8b23dfc6a663d0462783e75a53e"
+    "revision": "1797348074641245",
+    "operation_id": "129008ff75010ae094724e27e03d4372f46964bcd30c00ff95c42d25f400ee24",
+    "updated_at": "2026-12-15T15:21:14.797Z"
   },
   "e163f345-111d-41a9-a51b-f72966efdab8": {
     "slug": "le-limp-est-ce-vraiment-mal",
