@@ -1949,5 +1949,17 @@
     },
     "revision": "1797376740759638",
     "operation_id": "d44fe14981c332d770e46ce35662229597304212654932ebaf45b01e76c2abba"
+  },
+  "597357b7-3883-4e9b-8c91-bc82e26c5d32": {
+    "slug": "alternative-a-pokercoaching-com",
+    "published_at": "2026-12-16T19:02:30.404Z",
+    "title": "Alternative à PokerCoaching.com : trouver un suivi adapté",
+    "meta_description": "Une alternative à PokerCoaching.com se choisit selon votre besoin : mentorat humain, vidéos structurées, coaching en direct ou outils GTO.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Salle de poker intérieure animée, avec une personne assise au premier plan et plusieurs tables en arrière-plan."
+    },
+    "revision": "1797405785844309",
+    "operation_id": "1385aab9b20647df08ed61c20b9346764627eef175587bbe4de547cf26b54a9f"
   }
 }
