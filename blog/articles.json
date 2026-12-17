@@ -1963,5 +1963,17 @@
     },
     "revision": "1797405785844309",
     "operation_id": "1385aab9b20647df08ed61c20b9346764627eef175587bbe4de547cf26b54a9f"
+  },
+  "39b42722-00dc-4c7f-8d06-cca316f976e5": {
+    "slug": "quand-se-coucher-au-poker",
+    "published_at": "2026-12-17T11:00:41.364Z",
+    "title": "Quand se coucher au poker : les repères pour bien décider",
+    "meta_description": "Quand se coucher au poker : repérez les mains à abandonner, évaluez la cote du pot et l’équité, puis adaptez votre décision à la position.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Salle de poker animée, vue depuis le bord d’une table où plusieurs joueurs manipulent cartes et jetons."
+    },
+    "revision": "1797465373622952",
+    "operation_id": "7be7bfff8b6aea69d92d795c73b783f61e0911378095713514abd80d58982116"
   }
 }

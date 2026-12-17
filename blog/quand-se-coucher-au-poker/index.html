@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Quand se coucher au poker : les repères pour bien décider · Vincent Coach Poker</title>
+<meta name="description" content="Quand se coucher au poker : repérez les mains à abandonner, évaluez la cote du pot et l’équité, puis adaptez votre décision à la position.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/quand-se-coucher-au-poker/">
+<meta name="sorank-operation-id" content="7be7bfff8b6aea69d92d795c73b783f61e0911378095713514abd80d58982116">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/da.css?v=12">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 17 décembre 2026</span>
+      <h1>Quand se coucher au poker&nbsp;: les repères pour bien décider</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Salle de poker animée, vue depuis le bord d’une table où plusieurs joueurs manipulent cartes et jetons." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Couchez-vous lorsque le prix à payer dépasse l’équité de votre main face à la range adverse, ou lorsque l’action rend votre main trop faible pour continuer. Préflop, tenez compte de votre position et des relances. Après le flop, évaluez le tableau, les tapis, la cote du pot et le profil adverse, sans laisser l’ego décider.</div>
+<p>Combien de jetons faut-il encore engager pour défendre une main qui ne bat presque rien ? Pour savoir <strong>quand se coucher au poker</strong>, partez de la situation plutôt que de l’attachement à vos cartes. Une <a href="https://vincentcoachpoker.com/blog/poker-quelles-mains-jouer/">sélection de mains selon la situation</a> vous donne un premier repère, mais votre position et l’action des adversaires comptent tout autant.</p>
+<p>Se coucher signifie abandonner le pot et ne plus investir dans ce coup. Les jetons déjà misés sont perdus, mais ils ne justifient pas un nouveau call. La bonne question porte sur la décision qui reste à prendre : que pouvez-vous gagner, combien devez-vous payer et quelles mains l’adversaire représente-t-il ?</p>
+<h2>Se coucher préflop : tenir compte de la position et de l’action</h2>
+<p>Vous êtes en début de parole avec une main faible et plusieurs joueurs restent à parler. Dans cette configuration, la jouer vous expose à des relances et à des décisions difficiles après le flop. Face à une relance, les mains marginales deviennent encore moins attirantes, surtout hors de position.</p>
+<p>Construisez une <strong>range de départ</strong> en fonction de votre place à la table, du format et de l’action précédente. Une main jouable au bouton ne l’est pas automatiquement en début de parole. Si plusieurs joueurs ont déjà relancé ou payé, demandez-vous aussi si votre main peut se retrouver dominée, même lorsqu’elle touche une paire.</p>
+<p>Pour savoir quelles mains conserver depuis chaque place, <a href="https://vincentcoachpoker.com/blog/les-positions-et-leur-importance-dans-le-poker/">comprendre l’importance des positions au poker</a> aide à relier votre décision au nombre de joueurs qui parleront après vous. Une main faible, dépareillée et difficile à jouer après le flop est généralement une candidate au fold, en particulier face à une relance importante.</p>
+<p>Se coucher préflop ne consiste pas à suivre mécaniquement un tableau. Une ouverture large au bouton, des joueurs passifs dans les blinds ou une main assortie avec un bon potentiel peuvent modifier la décision. À l’inverse, une relance suivie d’une surrelance resserre souvent les éventails possibles. La question « quand folder au poker ? » se pose donc à partir de votre main, mais aussi des actions déjà observées.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Personne assise en tee-shirt noir tenant des jetons roses à une table de poker, avec d’autres personnes en arrière-plan." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Après le flop, réévaluer la force réelle de votre main</h2>
+<p>Vous détenez une paire supérieure, mais le flop complète plusieurs tirages et un adversaire mise fortement. La valeur de votre main ne dépend pas seulement de son nom. Une paire supérieure peut être forte sur un tableau sec, puis devenir fragile si le tableau est connecté, si plusieurs adversaires restent dans le coup ou si la mise adverse correspond à une range solide.</p>
+<p>Observez la texture du tableau, les tirages possibles et les cartes qui peuvent améliorer votre main sans améliorer davantage celle de l’adversaire. Un tirage vers la quinte par le bas peut notamment vous conduire à compléter une combinaison vulnérable. Si votre main s’améliore, vérifiez qu’elle pourra encore gagner contre les mains plausibles en face.</p>
+<p>Reconstituez ensuite l’action depuis le préflop. Une mise suivie d’une relance, puis d’une grosse mise à la turn, raconte une histoire différente d’un simple stab au flop. Pour mieux réfléchir à vos décisions au poker, prenez le temps de comparer cette séquence à la <strong>force relative</strong> de votre main et aux mains que l’adversaire peut miser ainsi.</p>
+<p>Une grosse main n’oblige pas à payer jusqu’à la river. Si les actions successives éliminent presque toutes les mains que vous battez, coucher une overpaire ou une top paire peut être préférable à un call fondé sur l’espoir d’un bluff. Votre lecture reste une estimation, pas une certitude, mais elle doit s’appuyer sur des actions cohérentes.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-39b42722-00dc-4c7f-8d06-cca316f976e5-img-2.webp" alt="Infographie en trois étapes pour évaluer la position, la range adverse et le prix du call avant de se coucher." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Calculer le prix du call avec la cote du pot</h2>
+<p>Vous pouvez cadrer un call en comparant le montant à payer au pot final. Si le pot contient 100 € avant une mise adverse de 50 €, vous devez payer 50 € pour tenter de gagner 200 € au total, votre call compris. Il vous faut alors environ 25 % d’équité pour atteindre le seuil de rentabilité, avant de considérer les mises futures et le rake.</p>
+<p>La <strong>cote du pot</strong> exprime ce rapport entre le prix du call et le pot que vous pouvez remporter. Pour le calculer, divisez le montant à payer par le pot final après votre call. Le guide de la <a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" rel="noopener noreferrer" target="_blank">World Poker Federation</a> aborde également la comparaison entre cette cote et l’équité nécessaire pour suivre.</p>
+<p>Ce seuil ne décide pas tout à lui seul. Sur le flop ou la turn, il reste parfois des mises à venir. Un tirage qui semble rentable au prix immédiat peut coûter davantage si vous devez abandonner face à une nouvelle mise. À l’inverse, des gains supplémentaires possibles lorsque vous améliorez votre main peuvent compter, mais ne les supposez pas sans raison concrète.</p>
+<p>Une règle pratique consiste à estimer vos chances contre une <strong>range adverse</strong>, puis à les comparer au prix proposé. Une ressource de PokerStars consacrée à l’<a href="https://www.pokerstars.fr/poker/learn/strategies/equite-poker/" rel="noopener noreferrer" target="_blank">équité au poker</a> relie ce calcul aux mains possibles chez l’adversaire et aux cartes restant à distribuer. L’équité se raisonne contre un éventail, pas uniquement contre la main précise que vous craignez.</p>
+<h2>Lire l’éventail adverse avant de choisir entre call et fold</h2>
+<p>Un adversaire relance préflop, mise sur un flop sec, puis ralentit sur une carte qui complète un tirage. Un autre suit préflop et accélère brusquement sur un tableau dangereux. Ces séquences ne représentent pas la même chose. Notez les tendances observées, mais évitez de transformer une seule action en certitude sur les cartes détenues.</p>
+<p>Pour estimer l’éventail, demandez-vous quelles mains l’adversaire aurait jouées de cette façon avant le flop, puis lesquelles continueraient à miser sur le tableau actuel. Retirez progressivement les combinaisons peu plausibles. Si votre paire ne bat plus que quelques bluffs possibles, tandis que plusieurs mains de valeur correspondent à la ligne, le fold devient plus intéressant.</p>
+<p>Des notes simples sur les tendances d’un joueur peuvent aider à comparer ses actions d’une main à l’autre. Cette vidéo porte sur l’importance des notes à table.</p><figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/68aSOJE7Fhk?rel=0&amp;playsinline=1" title="L’importance des notes à table ! #cashgamepoker #poker #casino" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>L’importance des notes à table ! #cashgamepoker #poker #casino</figcaption></figure>
+
+<p>À chaque décision, séparez votre lecture de votre préférence. « Je pense qu’il bluffe » ne suffit pas : précisez quels bluffs sont crédibles, à quelle fréquence ils apparaissent et si votre main bloque certaines combinaisons. Une estimation imparfaite, mais structurée, vaut mieux qu’un call motivé uniquement par la peur de se faire bluffer.</p>
+<h2>Garder la tête froide et distinguer call, fold et tapis</h2>
+<p>Vous venez de perdre plusieurs coups et une main moyenne semble enfin vous donner une occasion de vous refaire. C’est précisément le moment de ralentir. L’<strong>ego</strong>, l’ennui ou le <strong>tilt</strong> peuvent transformer une décision stratégique en réaction à la main précédente.</p>
+<p>Avant un gros call, résumez en quelques mots la séquence adverse, les mains de valeur possibles et les bluffs crédibles. Si vous ne trouvez presque aucune main moins bonne que la vôtre, ou si le prix demandé dépasse votre estimation d’équité, passez. Pour <a href="https://vincentcoachpoker.com/blog/comment-gerer-ses-emotions-au-poker/">mieux gérer vos émotions à la table</a>, faites de cette pause une habitude plutôt qu’une réaction tardive.</p>
+<p>Ne confondez pas non plus le fait de payer un tapis avec celui d’envoyer votre propre tapis. En payant, vous comparez votre équité au prix du call. En poussant, vous ajoutez la possibilité que l’adversaire passe, appelée <strong>fold equity</strong>. Un article stratégique de <a href="https://www.cardplayer.com/wp-content/uploads/2026/02/39_04_web.pdf#page=50" rel="noopener noreferrer" target="_blank">Card Player</a> formalise cette différence en distinguant les branches où les adversaires passent et celles où ils paient.</p>
+<p>En tournoi, la taille de votre tapis et les conséquences d’une élimination influencent aussi le choix. Un tapis court ne signifie pas qu’il faut payer n’importe quelle mise, et un fold n’est pas toujours préférable à une action agressive. Évaluez les options disponibles selon la position, les tapis effectifs et la pression des blindes, sans appliquer mécaniquement une règle prévue pour le cash game.</p>
+<section class="article-conclusion"><h2>Retenir une méthode simple avant de passer</h2><p>Pour décider de vous coucher, repartez de votre position, de l’action et des mains que l’adversaire peut représenter. Après le flop, comparez votre équité estimée au prix du call, puis tenez compte des mises qui peuvent encore arriver. Si votre raisonnement repose surtout sur les jetons déjà investis, l’ego ou l’envie de vous refaire, faites une pause et réévaluez la main.</p></section>
+<section class="brand-cta"><h2>Structurez vos décisions à la table</h2><p>Une erreur isolée est rarement le seul enjeu : les pertes répétées viennent souvent d’une range mal évaluée, d’un calcul incomplet ou d’une réaction émotionnelle. Pour travailler ces décisions, notre approche relie stratégie, lecture des adversaires et préparation mentale, en tenant compte du format joué.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Salle du Temps associe mentorat humain, suivi personnel, contenu structuré et communauté de joueurs. L’accès se fait sur candidature, après un entretien, afin d’évaluer l’adéquation avec vos objectifs. Vous pouvez commencer par <a href="https://vincentcoachpoker.com/diagnostic/">faire le point sur votre jeu avec un diagnostic poker</a>, puis voir si un accompagnement personnalisé vous correspond. La progression dépend de votre engagement et de l’application de la méthode, sans garantie de résultat financier.</p></section>
+<section class="article-faq"><h2>Questions fréquemment posées</h2><h3>Quand se coucher préflop ?</h3><p>Couchez-vous les mains faibles lorsque votre position, les relances précédentes ou le risque d’être dominé rendent le coup difficile à jouer. Évaluez aussi le format et les profils présents à la table.</p><h3>Faut-il passer avec une top paire face à une grosse mise ?</h3><p>Pas automatiquement. Relisez le tableau et toute la séquence, puis demandez-vous quelles mains moins bonnes l’adversaire peut miser de cette manière.</p><h3>Comment savoir si un call est rentable ?</h3><p>Comparez l’équité estimée de votre main face à la range adverse avec l’équité minimale exigée par le prix du call. Intégrez les mises à venir lorsqu’elles peuvent encore modifier le coût réel de la décision.</p><h3>Se coucher signifie-t-il que l’adversaire m’a bluffé ?</h3><p>Non, vous ne saurez parfois pas quelles cartes il détenait. Le fold se juge d’après les informations disponibles au moment de votre décision, pas d’après le résultat révélé ensuite.</p><h3>Un accompagnement peut-il aider à mieux décider ?</h3><p>La Salle du Temps propose un mentorat avec suivi personnalisé, contenu structuré et préparation mentale pour différents formats de poker. L’accès se fait après une candidature et un entretien, et les résultats dépendent de votre engagement.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=4" defer></script>
+
+</body>
+</html>
