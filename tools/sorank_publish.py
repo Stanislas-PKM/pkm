@@ -35,6 +35,14 @@ SITEMAP = ROOT / "sitemap.xml"
 
 SITE = "https://vincentcoachpoker.com"
 
+# Pages qui existent dans les deux langues : chemin francais -> chemin
+# anglais. Le sitemap declare les deux URL avec leurs liens hreflang ; les
+# balises <link rel="alternate"> des pages elles-memes doivent dire la meme
+# chose (voir index.html et tools/en_home.py).
+ALTERNATES = {
+    "/": "/en/",
+}
+
 MONTHS_FR = ["janvier", "fevrier", "mars", "avril", "mai", "juin", "juillet",
              "aout", "septembre", "octobre", "novembre", "decembre"]
 MONTHS_FR_ACCENT = ["janvier", "février", "mars", "avril", "mai", "juin",
@@ -431,11 +439,27 @@ def render_sitemap(reg):
             _, lastmod = date_fr(e.get("updated_at") or e.get("published_at"))
             urls.append((f"{SITE}/blog/{e['slug']}/", "0.6", lastmod))
 
-    out = ['<?xml version="1.0" encoding="UTF-8"?>',
-           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    # Version anglaise de chaque page traduite, juste apres la francaise
+    pairs = {}
+    with_en = []
     for loc, prio, lastmod in urls:
+        with_en.append((loc, prio, lastmod))
+        path = loc[len(SITE):]
+        if path in ALTERNATES:
+            en = SITE + ALTERNATES[path]
+            pairs[loc] = pairs[en] = (loc, en)
+            with_en.append((en, prio, lastmod))
+
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+           'xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for loc, prio, lastmod in with_en:
         out.append("  <url>")
         out.append(f"    <loc>{esc(loc)}</loc>")
+        if loc in pairs:
+            fr_url, en_url = pairs[loc]
+            for lang, href in (("fr", fr_url), ("en", en_url), ("x-default", fr_url)):
+                out.append(f'    <xhtml:link rel="alternate" hreflang="{lang}" href="{esc(href)}"/>')
         if lastmod:
             out.append(f"    <lastmod>{lastmod}</lastmod>")
         out.append(f"    <priority>{prio}</priority>")
