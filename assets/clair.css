@@ -371,3 +371,5 @@ body::after{content:none}
  .c-murs-g{grid-template-columns:repeat(3,1fr)!important;overflow:visible!important;margin:1.6rem 0 0!important;padding:0!important}
  .c-murs-g .c-capture{flex:none!important;margin:0!important}
 }
+/* captures recadrées sur l'essentiel (r-tXX.webp, 480x640) */
+.c-capture img{object-position:center!important}
