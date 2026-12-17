@@ -176,7 +176,7 @@ a{color:var(--vert)}
  .c-hero-media{justify-self:center;max-width:420px;margin:1rem auto 2.5rem}
  .c-tracker{left:-4%;width:32%}
  .proof-strip .proof-row{grid-template-columns:repeat(2,1fr)}
- .proof-strip .proof-row li:first-child{grid-column:1/-1}
+ .c-proof .proof-row li:first-child{grid-column:1/-1}
  .tgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:2rem -1.25rem 0;padding:0 1.25rem 10px;scrollbar-width:none}
  .tgrid::-webkit-scrollbar{display:none}
  .tgrid .tcard{flex:0 0 84%;scroll-snap-align:center}
@@ -213,11 +213,76 @@ a{color:var(--vert)}
 }
 @media (max-width:900px){
  .proof-strip .proof-row li:last-child{grid-column:auto}
- .proof-strip .proof-row li:first-child{grid-column:1/-1}
+ .c-proof .proof-row li:first-child{grid-column:1/-1}
  .proof-row li{padding:.9rem .85rem}
  .proof-row strong{font-size:1.2rem}
  .proof-row span{font-size:.82rem}
  .proof-row strong:has(.pf){flex-direction:column;align-items:flex-start;gap:.35rem}
  .proof-row .pf{width:24px;height:24px}
- .proof-row li:first-child strong:has(.pf){flex-direction:row;align-items:center}
+ .c-proof .proof-row li:first-child strong:has(.pf){flex-direction:row;align-items:center}
 }
+
+/* ==========================================================================
+   Autres pages (Mon parcours, La Salle du Temps, Témoignages, diagnostic, guide, blog, légal)
+   ========================================================================== */
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important;transition:none!important}}
+body::after{content:none}
+.section-line{border-top:1px solid var(--line)}
+/* en-têtes : plus d'illustration sombre, fond clair */
+.hero-bleed,.hero-bleed--salle,.hero-bleed--temo{background:var(--bg)!important;border-bottom:1px solid var(--line)}
+.hero-bleed .hero{text-shadow:none}
+.hero h1,.hero-split h1{color:var(--encre)}
+.hero .lead,.hero-split .lead{color:var(--muted)}
+.hero-media img,.hero-split img{border:0;border-radius:18px;box-shadow:var(--ombre)}
+/* images de contenu */
+.split-media img,.proof img,.da-fen img,.da-fen iframe,.da-fen .video{clip-path:none;border:0;border-radius:16px;box-shadow:var(--ombre)}
+.split-media,.member,.proof,.da-fen{filter:none}
+.video{border-radius:12px;overflow:hidden}
+/* cartes génériques */
+.card,.goal,.step,.num-cell,.member{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--ombre)}
+.card h3,.goal h3,.step h3{color:var(--encre)}
+.cards-3 .card::before,.cards .card::before,.cards-3 .card::after{content:none!important}
+.feature-list li{background:#fff;border:1px solid var(--line);border-radius:12px}
+/* bandeau d'appel */
+.cta-band,.cta-band-in{background:var(--vert)!important;border:0;border-radius:18px;color:#F2EEE6}
+.cta-band h2,.cta-band p,.cta-band-in h2,.cta-band-in p{color:#F2EEE6}
+.cta-band .btn,.cta-band-in .btn{background:#fff;color:var(--vert);border-color:#fff}
+.cta-band .btn-outline,.cta-band-in .btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.cta-city{background-image:none!important}
+/* légal */
+.legal h2,.legal h3,.prose h2,.prose h3{color:var(--encre)}
+/* encadré YouTube (optin) */
+.optin{background:var(--vert)!important;background-image:none!important;border:0!important;border-radius:20px;clip-path:none!important;box-shadow:var(--ombre);filter:none!important}
+.optin::before,.optin::after{content:none!important}
+.optin h2,.optin p,.optin .lead{color:#F2EEE6!important}
+.optin .badge{background:rgba(255,255,255,.12);color:#F4E6C8}
+.optin .btn{background:#fff;color:var(--vert);border-color:#fff}
+/* vidéos verticales (Drive) : fond sombre avant chargement */
+.video-vert{background:#1A2420;border-radius:12px;overflow:hidden}
+.t-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--ombre)}
+.t-name{color:var(--encre)}
+/* Mon parcours : photo nette, titre dessous */
+.parcours .page-top::before{content:none!important}
+.parcours .page-top img{-webkit-mask-image:none!important;mask-image:none!important;border-radius:20px!important;box-shadow:var(--ombre);aspect-ratio:21/9;max-height:60vh;object-fit:cover}
+.parcours .page-top h1{margin:2rem 0 0!important;padding:0!important;text-shadow:none!important;max-width:24ch}
+@media (max-width:700px){.parcours .page-top img{aspect-ratio:4/3;max-height:none}.parcours .page-top h1{font-size:1.9rem;margin-top:1.4rem!important}}
+/* guide : plus de bande sombre en tête */
+.lead-hero{display:none}
+.lead-split{padding-top:clamp(2.5rem,5vw,4rem)}
+.lead-box{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--ombre);clip-path:none}
+.lead-box input,.optin input,.quiz-box input{background:#fff;border:1px solid #D6CFC0;border-radius:10px;color:var(--encre)}
+.lead-box input:focus{border-color:var(--vert);outline:2px solid rgba(15,58,42,.15)}
+/* encadrés d'appel du blog */
+.blog-cta,.blog-mid,.brand-cta,.guide-band{background:var(--vert)!important;background-image:none!important;border:0!important;border-radius:16px!important;color:#F2EEE6}
+.blog-cta::before,.blog-mid::before,.brand-cta::before,.guide-band::before{content:none!important}
+.blog-cta p,.blog-cta-title,.blog-mid p,.brand-cta p,.brand-cta h2,.brand-cta h3,.guide-band p,.guide-band h2{color:#F2EEE6!important}
+.blog-cta .btn,.blog-mid .btn,.brand-cta .btn,.guide-band .btn,.prose .blog-mid a.btn{background:#fff!important;color:var(--vert)!important;border-color:#fff!important}
+.blog-cta .btn-outline,.brand-cta .btn-outline{background:transparent!important;color:#fff!important;border-color:rgba(255,255,255,.5)!important}
+.blog-mid strong{color:#fff}
+/* menu : une seule ligne */
+.nav-menu{gap:clamp(.9rem,1.6vw,1.6rem)}
+.nav-menu a{white-space:nowrap}
+.nav-menu a:not(.btn){font-size:.92rem}
+.brand-cta .article-homepage-screenshot{display:none}
+.brand-cta{padding:clamp(1.4rem,4vw,2.4rem)!important}
+.brand-cta a:not(.btn),.blog-mid a:not(.btn),.blog-cta a:not(.btn),.optin a:not(.btn){color:#fff!important;text-decoration:underline}
