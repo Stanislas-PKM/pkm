@@ -286,3 +286,67 @@ body::after{content:none}
 .brand-cta .article-homepage-screenshot{display:none}
 .brand-cta{padding:clamp(1.4rem,4vw,2.4rem)!important}
 .brand-cta a:not(.btn),.blog-mid a:not(.btn),.blog-cta a:not(.btn),.optin a:not(.btn){color:#fff!important;text-decoration:underline}
+
+/* ==========================================================================
+   Lisibilité (17/12) : contrastes plus forts, tracker lisible, diagnostic qui ressort
+   ========================================================================== */
+:root{--body:#27312C;--muted:#4A5550;--line:#DCD4C4}
+.lead,.hero .lead,.hero-split .lead{color:#3A4540}
+.nav-menu a:not(.btn){color:#33403A}
+.footer,.footer a{color:#4A5550}
+/* sur-titres : plus de petites capitales espacées */
+.eyebrow,.quiz-count,.quiz-fix strong,.quiz-tag,.badge{text-transform:none!important;letter-spacing:0!important}
+.eyebrow,.quiz-count{font-size:.95rem;font-weight:600;color:var(--vert)}
+.quiz-fix strong{font-size:.92rem}
+.quiz-tag{font-size:.85rem}
+.parcours .chap h2::before{text-transform:none;letter-spacing:0;font-size:.95rem;color:var(--or)}
+.proof-row span{font-size:.95rem;color:var(--body)}
+.tcard figcaption span{font-size:1rem;color:var(--body)}
+
+/* tracker : droit, grand, chiffres entiers */
+.c-tracker{left:-18%;bottom:-10%;width:58%;transform:none;padding:5px;border-radius:12px;box-shadow:0 18px 44px rgba(19,32,26,.30)}
+.c-tracker img{border-radius:8px}
+
+/* captures de résultats : plus grandes */
+.c-murs-g{grid-template-columns:repeat(3,1fr);gap:16px}
+.c-capture img{aspect-ratio:4/5}
+
+/* question de l'accueil et diagnostic : la carte et les choix ressortent */
+.da-q,.quiz-box,.lead-box{border:1.5px solid #CFC6B4;box-shadow:0 2px 4px rgba(19,32,26,.06),0 18px 40px rgba(19,32,26,.10)}
+.quiz-wrap{position:relative}
+.da-q-top{color:var(--body);font-size:.92rem}
+.da-q-bar,.quiz-bar{height:6px;background:#E4DDCF}
+.quiz-bar i{background:var(--vert)}
+.da-q-opts button,.quiz-opt{background:#fff;border:1.5px solid #BDB39F;color:var(--encre);font-size:1.02rem;font-weight:500;border-radius:12px;padding:1rem 1.1rem;box-shadow:0 1px 2px rgba(19,32,26,.06)}
+.da-q-opts button:hover:not(:disabled),.quiz-opt:hover,.quiz-opt:focus-visible,.da-q-opts button:focus-visible{border-color:var(--vert);background:#EDF4EF;outline:0;box-shadow:0 0 0 3px rgba(15,58,42,.12)}
+.da-q-opts button[aria-pressed="true"]{border-color:var(--vert);background:#E1EEE6}
+.da-q-opts button[aria-pressed="false"]{opacity:.6}
+.quiz-back{color:var(--body);font-size:.95rem}
+.quiz-fix{background:#F1F6F2;border-left-color:var(--vert)}
+.quiz-fix strong{color:var(--vert)}
+.quiz-rank li{background:#fff;border:1.5px solid #D3CAB8}
+.quiz-rank li::before{font-family:var(--serif);color:var(--vert)}
+.quiz-rank .hi{border-color:#B5523F}
+.quiz-rank .hi .quiz-tag{color:#A3402D}
+.quiz-rank .mid .quiz-tag{color:#8A5E10}
+.quiz-rank .ok .quiz-tag{color:#1B5E43}
+.quiz-guide{border:1.5px solid #D3CAB8;background:#FBFAF7}
+.quiz-guide span{color:var(--body)}
+/* champs du formulaire */
+.lead-box label,.quiz-box label{color:var(--encre);font-size:1rem;font-weight:600}
+.lead-box input[type=text],.lead-box input[type=email],.lead-box input[type=tel],
+.quiz-box input[type=text],.quiz-box input[type=email],.quiz-box input[type=tel]{background:#fff;border:1.5px solid #A99F8A;border-radius:10px;color:var(--encre);font-size:1.05rem;padding:.85rem .95rem}
+.lead-box input::placeholder,.quiz-box input::placeholder{color:#7A827D}
+.lead-box input:focus,.quiz-box input:focus{border-color:var(--vert);outline:3px solid rgba(15,58,42,.18);outline-offset:0}
+.lead-box label.check,.quiz-box label.check{font-weight:400;color:var(--body);font-size:.92rem}
+.lead-box label.check input,.quiz-box label.check input{accent-color:var(--vert);width:18px;height:18px}
+.form-error{color:#A3402D;font-weight:600}
+.quiz-how li{border:1.5px solid #D3CAB8}
+.quiz-how li::before{font-family:var(--serif);color:var(--vert)}
+
+@media (max-width:900px){
+ .c-tracker{left:-3%;bottom:-12%;width:56%}
+ .c-hero-media{margin-bottom:4rem}
+ .c-murs-g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:2rem -1.25rem 0;padding:0 1.25rem 10px;scrollbar-width:none}
+ .c-murs-g .c-capture{flex:0 0 68%;scroll-snap-align:center}
+}
