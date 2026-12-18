@@ -1,0 +1,4 @@
+exclude:
+  - sorank-worker
+  - tools
+  - README.md

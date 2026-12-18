@@ -55,7 +55,7 @@ HEAD_COMMON = """<link rel="preload" href="/assets/fonts/inter.woff2" as="font" 
 <link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=4">
 <link rel="stylesheet" href="/assets/blog.css?v=5">
-<link rel="stylesheet" href="/assets/clair.css?v=6">"""
+<link rel="stylesheet" href="/assets/clair.css?v=7">"""
 
 NAV = """<header class="nav" id="nav">
   <div class="wrap nav-inner">
@@ -95,6 +95,7 @@ FOOTER = """<footer class="footer">
           <li><a href="/">Accueil</a></li>
           <li><a href="/mon-parcours/">Mon parcours</a></li>
           <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/la-salle-du-temps/" data-seo="coaching">Coaching poker</a></li>
           <li><a href="/temoignages/">Témoignages</a></li>
           <li><a href="/blog/">Articles</a></li>
           <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
@@ -298,6 +299,16 @@ def page_head(title, description, canonical, operation_id=None):
     ]
     if operation_id:
         parts.append(f'<meta name="sorank-operation-id" content="{esc(operation_id)}">')
+    if canonical.endswith("/blog/"):
+        parts += [
+            '<meta property="og:site_name" content="Vincent Coach Poker">',
+            '<meta property="og:type" content="website">',
+            f'<meta property="og:url" content="{esc(canonical)}">',
+            f'<meta property="og:title" content="{esc(title)} · Vincent Coach Poker">',
+            f'<meta property="og:description" content="{esc(description)}">',
+            f'<meta property="og:image" content="{SITE}/assets/img/og/og-vincent-coach-poker.jpg">',
+            '<meta name="twitter:card" content="summary_large_image">',
+        ]
     parts += [HEAD_COMMON, BLOG_CSS, "</head>", "<body>", "", NAV]
     return "\n".join(parts)
 
@@ -520,6 +531,9 @@ def main():
     BLOG.mkdir(exist_ok=True)
     (BLOG / "index.html").write_text(render_index(reg), encoding="utf-8")
     SITEMAP.write_text(render_sitemap(reg), encoding="utf-8")
+    # SEO : og, JSON-LD, encart coaching et « Lire aussi » sur tous les articles
+    import seo_enrich
+    seo_enrich.run(reg)
     print(f"{len(queue)} livraison(s) traitee(s), "
           f"{len(reg)} article(s) au total.")
     return 0 if (changed or not queue) else 0

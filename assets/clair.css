@@ -436,3 +436,14 @@ body::after{content:none}
 @media (min-width:901px){.p-salle .st-hero{grid-template-areas:". m" "t m" "l m" "c m" ". m";grid-template-rows:1fr auto auto auto 1fr;align-items:start}}
 .c-offre .wrap.c-offre-g{row-gap:2.2rem}
 .blog-head img{object-position:60% 20%!important}
+
+/* ---------- SEO 18/12 : encart coaching et « Lire aussi » des articles ---------- */
+.prose .seo-encart{margin:2.4rem 0 0;background:var(--or-clair);border-left:4px solid var(--or);border-radius:14px;padding:1.1rem 1.3rem}
+.prose .seo-encart p{margin:0;color:var(--encre);font-weight:500}
+.prose .seo-encart a{color:var(--vert);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.prose .seo-lire{margin:2rem 0 0;padding-top:0;border-top:0}
+.prose .seo-lire h2{font-size:1.35rem;margin:0 0 .9rem}
+.prose .seo-lire ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.prose .seo-lire li{margin:0}
+.prose .seo-lire a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;color:var(--encre);font-weight:600;text-decoration:none;box-shadow:var(--ombre)}
+.prose .seo-lire a:hover{border-color:var(--vert);color:var(--vert)}
