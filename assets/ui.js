@@ -22,7 +22,11 @@
   }
   // Barre fixe mobile : visible après le haut de page
   var bar = document.querySelector('.sticky-cta');
-  if (bar) addEventListener('scroll', function () { bar.classList.toggle('on', scrollY > 500); }, { passive: true });
+  var heroBtn = document.querySelector('.c-hero .btn, .hero .btn, .hero-split .btn');
+  if (bar) addEventListener('scroll', function () {
+    var on = heroBtn ? heroBtn.getBoundingClientRect().bottom < 80 : scrollY > 500;
+    bar.classList.toggle('on', on);
+  }, { passive: true });
 })();
 
 // Zoom des captures (page Témoignages)

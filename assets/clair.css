@@ -447,3 +447,26 @@ body::after{content:none}
 .prose .seo-lire li{margin:0}
 .prose .seo-lire a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;color:var(--encre);font-weight:600;text-decoration:none;box-shadow:var(--ombre)}
 .prose .seo-lire a:hover{border-color:var(--vert);color:var(--vert)}
+
+/* ---------- Accueil mobile (18/12) : photo de Vincent en premier écran ---------- */
+@media (max-width:760px){
+ .c-hero{padding:0 0 2.2rem}
+ .c-hero-g{gap:0}
+ .c-hero-media{order:-1;max-width:none;width:auto;margin:0 -1.25rem 1.7rem;justify-self:stretch}
+ .c-portrait{aspect-ratio:16/12;border-radius:0;box-shadow:none;object-position:center 22%}
+ .c-hero-media::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(to top,rgba(10,20,15,.55),transparent);pointer-events:none}
+ .c-tracker{left:auto;right:1rem;bottom:-1.3rem;width:40%;z-index:2;padding:4px;border-radius:10px;box-shadow:0 14px 34px rgba(19,32,26,.35)}
+ .c-tracker img{border-radius:7px}
+ .c-hero-txt h1{font-size:1.86rem;line-height:1.12;letter-spacing:-.015em;margin-bottom:.9rem;padding-right:.2rem}
+ .c-hero-txt .lead{font-size:1.04rem}
+ .hero-cta{margin-top:1.3rem}
+ .c-proof{margin-top:1.4rem}
+ /* chiffres : une seule carte en liste, une ligne par résultat */
+ .proof-strip .proof-row{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--ombre);padding:.3rem 1rem}
+ .proof-strip .proof-row li,.c-proof .proof-row li:first-child,.proof-strip .proof-row li:last-child{display:grid;grid-template-columns:8.8rem 1fr;align-items:center;gap:.8rem;background:none;border:0;border-radius:0;box-shadow:none;padding:.8rem 0;text-align:left}
+ .proof-strip .proof-row li+li{border-top:1px solid var(--line)}
+ .proof-row strong,.proof-row strong:has(.pf),.c-proof .proof-row li:first-child strong:has(.pf){display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:.5rem;font-size:1.14rem;white-space:nowrap}
+ .proof-row .pf{width:28px;height:28px}
+ .proof-row .pf-pile .pf{width:22px;height:22px}
+ .proof-row span{margin:0;font-size:.88rem;line-height:1.35}
+}
