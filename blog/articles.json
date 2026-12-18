@@ -1996,5 +1996,17 @@
     },
     "revision": "1797551743143037",
     "operation_id": "6359f43512d0883acc75d0abcceb3f86afe9f7aa4aeb5ea3f895985b991a5064"
+  },
+  "18d64bcb-64aa-4a20-902f-38538f736f05": {
+    "slug": "pokerpro-fr-ou-run-it-once",
+    "published_at": "2026-12-18T19:05:38.478Z",
+    "title": "PokerPro.fr ou Run It Once : comparer deux formations de poker",
+    "meta_description": "PokerPro.fr ou Run It Once : comparez contenus, coaching et tarifs pour choisir une formation de poker selon votre format et vos objectifs.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Des joueurs réunis autour d’une table de poker dans une salle intérieure bondée."
+    },
+    "revision": "1797578561614789",
+    "operation_id": "71fd66224d932171a2284b662c83c8bf47589eb37f75387599c34dca2d1b79fb"
   }
 }
