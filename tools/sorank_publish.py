@@ -134,7 +134,7 @@ FOOTER = """<footer class="footer">
   });
 </script>
 <div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
-<script src="/assets/blog.js?v=4" defer></script>"""
+<script src="/assets/blog.js?v=5" defer></script>"""
 
 BLOG_CSS = """<style>
   .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
@@ -562,6 +562,11 @@ def main():
     # SEO : og, JSON-LD, encart coaching et « Lire aussi » sur tous les articles
     import seo_enrich
     seo_enrich.run(reg)
+    # Version anglaise : traductions deposees dans en/blog/_queue/, hreflang
+    # sur chaque paire, puis sitemap avec les paires fr/en
+    import en_blog
+    ALTERNATES.update(en_blog.run(reg))
+    SITEMAP.write_text(render_sitemap(reg), encoding="utf-8")
     print(f"{len(queue)} livraison(s) traitee(s), "
           f"{len(reg)} article(s) au total.")
     return 0 if (changed or not queue) else 0
