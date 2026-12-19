@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Aggressive Poker Strategy: When to Bet and Raise · Vincent Coach Poker</title>
+<meta name="description" content="Aggressive poker strategy: ranges, position, postflop bets and adjusting to your opponents, so every bet and raise has a clear purpose.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/aggressive-poker-strategy/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/aggressive-poker-strategy/">
+<meta property="og:title" content="Aggressive Poker Strategy: When to Bet and Raise">
+<meta property="og:description" content="Aggressive poker strategy: ranges, position, postflop bets and adjusting to your opponents, so every bet and raise has a clear purpose.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Aggressive Poker Strategy: When to Bet and Raise", "description": "Aggressive poker strategy: ranges, position, postflop bets and adjusting to your opponents, so every bet and raise has a clear purpose.", "url": "https://vincentcoachpoker.com/en/blog/aggressive-poker-strategy/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/aggressive-poker-strategy/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:06:59Z", "dateModified": "2026-12-19T17:06:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/strategie-de-poker-agressif/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Aggressive Poker Strategy: When to Bet and Raise", "item": "https://vincentcoachpoker.com/en/blog/aggressive-poker-strategy/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/strategie-de-poker-agressif/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/aggressive-poker-strategy/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/strategie-de-poker-agressif/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/strategie-de-poker-agressif/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Aggressive Poker Strategy: When to Bet and Raise</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="A player seated at a table in a busy poker room raises a hand." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> An aggressive poker strategy means betting and raising to get value from a hand, make an opponent fold or take advantage of a favorable spot. It doesn't mean playing every hand or betting every street. To apply it with method, factor in your position, the ranges, the board, your opponent's profile and stack depth.</div>
+<p>Should you bet to keep the initiative, or slow down to avoid building a pot that's hard to control? <strong>Aggressive poker</strong> relies on well-chosen bets and raises, not on one attack after another. To build a disciplined approach, <a href="/blog/le-jeu-serre-aggressif-en-holdem-nl-shorthanded/" hreflang="fr">tight-aggressive play in shorthanded Hold'em</a> goes deeper into this style.</p>
+<p>Aggression can serve several goals: picking up the blinds, getting value with a strong hand or folding out a better hand. But every bet commits chips and exposes your range to a response. So the decision depends as much on your hand as on position, the previous action and the tendencies you've seen from your opponents.</p>
+<h2>Aggressive doesn't mean loose: tell the styles apart</h2>
+<p>Picture two players who raise just as often after the flop. The first picks their starting hands carefully; the second gets into lots of pots. Both play aggressively, but one is much tighter than the other.</p>
+<p>The <strong>tight-aggressive</strong> style, or TAG, combines disciplined hand selection with betting and raising when the spot calls for it. A <strong>tight-aggressive poker strategy</strong> helps you avoid marginal hands while taking the initiative with playable ones. It's a structured starting point, but your postflop decisions always have to account for the board and your opponent.</p>
+<p>A loose-aggressive style, or LAG, plays a wider range and applies more pressure. It requires you to anticipate your opponents' reactions better and to choose carefully which spots to give up. An academic study published in 2010 on strategies observed in online poker reports that tight-aggressive approaches were associated with higher earnings and became more common at higher limits. That finding describes the sample studied, not a rule that holds for every game. (<a href="https://doi.org/10.1007/s10899-009-9168-2" rel="noopener noreferrer" target="_blank">doi.org</a>)</p>
+<p>If you want to open up your game, <a href="/blog/comment-jouer-tres-lag-en-micro-efficacement/" hreflang="fr">playing very LAG at the micro stakes</a> starts with understanding what makes each attack profitable. A <strong>TAG poker strategy</strong> and a LAG approach differ in hand selection, not in passivity versus aggression.</p>
+<h2>Preflop, raise with a consistent plan</h2>
+<p>You're on the button and everyone folds to you. Position lets you act after the blinds postflop, but it doesn't justify raising any two cards. <a href="/en/blog/how-to-build-poker-ranges/">Build your ranges</a> based on your position and the players left to act.</p>
+<p>When you're first into the pot, a raise can give you the initiative and win the blinds without seeing a flop. If a player has already raised, think about the strength of their range and your response: call, 3-bet or fold. A 3-bet should have a clear goal, such as getting value with a strong hand or putting credible pressure on an opponent who's likely to fold.</p>
+<p>Don't automatically call a raise just because you've already put in a blind. Consider the remaining cost, the effective stack size and how playable your hand is after the flop. From early position, you'll generally tighten your selection, since more players can still act behind you. From late position, you can consider widening your range, but adjust to blinds who defend a lot.</p>
+<p>Before you open, ask yourself three questions: who acts after you, which hands will continue against your raise, and what's your plan if you get called? If you can't answer the last one, a marginal hand isn't necessarily a good spot to attack.</p>
+<h2>Postflop, let the board drive your aggression</h2>
+<p>A simple example: you raise preflop, one opponent calls and the flop comes. A continuation bet isn't automatic. Compare the board with the likely ranges, then ask yourself whether your bet is for value, protection or a bluff.</p>
+<p>A dry board can favor the preflop raiser if their range contains more high cards. A small bet can then pressure hands that missed the flop. On a connected board, where several draws and pairs are possible, an opponent may continue more often. In that case, bluff less on autopilot and favor hands with value or the potential to improve.</p>
+<p>Figures published in September 2026 in a <a href="https://gtokiller.com/population-report/gtokiller-population-report-gg-nl10-50-2026.pdf" rel="noopener noreferrer" target="_blank">2026 data report</a> show how varied these spots are. Across 6.89 million flops in heads-up single-raised pots, the preflop raiser bet the flop 58.2% of the time in the sample of GG Poker regulars at NL10 to NL50. These frequencies apply to a specific group and context; they aren't a betting instruction for every hand.</p>
+<p>Your bet size also has to match your goal. A bet that's too small can give draws a good price; a bet that's too big risks isolating your hand against a strong range. With a strong hand, bet to build the pot when worse hands can call. When bluffing, make sure your line tells a consistent story and that your opponent can actually fold.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person seated at a poker table holds pink chips during a live game." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Checking also has its place in an aggressive game. It can protect your range, keep the pot small with a medium hand or let your opponent bet worse hands. Just don't confuse having the initiative with having to bet every street.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/29TKtyeYotw?rel=0&amp;playsinline=1" title="$3,500 pot against an AGGRO player! 🤯 #cashgame #pokerstrategy #poker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>$3,500 pot against an AGGRO player! 🤯 #cashgame #pokerstrategy #poker</figcaption></figure>
+<h2>Against an aggressive player, don't respond on reflex</h2>
+<p>When an opponent raises a lot, separate their actions from the real strength of their range. A high aggression frequency doesn't mean they're always bluffing. Watch their position, their bet sizes and how they follow through after the flop.</p>
+<p>Against a player who bets too often, carefully widen your defending range with hands that can beat their bluffs. With a strong hand, you can sometimes let them keep betting rather than folding them out with an immediate raise. But if the board favors their range or their line represents a lot of strength, folding is still a sound decision.</p>
+<p>Don't turn every pair into a bluff catcher, and don't try to prove that your opponent is bluffing. Weigh the price of the call, the hands you beat and the draws that got there. To look at these decisions by player type, <a href="/en/blog/how-to-play-against-aggressive-players/">playing against an aggressive player</a> can round out your thinking.</p>
+<p>If you want to go beyond autopilot plays, <a href="/blog/strategies-de-poker-avancees/" hreflang="fr">advanced poker strategies</a> cover more nuanced decisions. The goal is to tie your action to your opponent's range and the board texture, rather than betting only because you raised before the flop.</p>
+<h2>Adapt your plan to the format and stack sizes</h2>
+<p>The same spot isn't always played the same way in cash games and tournaments. In cash games, stacks can stay deep and leave room for several postflop decisions. In tournaments, stack depth changes with the blinds and antes; a raise sometimes commits a big part of your stack.</p>
+<p>Before a bet or a raise, check your position, the action so far, the effective stack depth and your goal. This short routine helps cut down on bluffs with no equity and value bets that are too small. It also reminds you that a short stack limits your room to maneuver after the flop.</p>
+<p><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cbb1dcec-1c30-4767-90d5-1df9f7a1d374-img-2.webp" alt="Illustrated checklist: check your position, your opponent's range and the goal of your bet before putting chips in." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" /></p>
+<p>An online survey of 1,487 players in 16 countries, run in April 2026, links aggression and discipline to more players describing themselves as winning players. The survey, shared in poker communities and on social media, doesn't show that aggression causes these results and doesn't necessarily represent all players. It still highlights a useful distinction: <a href="https://lucidpoker.com/2026-poker-survey-results" rel="noopener noreferrer" target="_blank">the 2026 player survey</a> is about the link between aggression and discipline, not betting frequency alone.</p>
+<p>To improve, write down the hands where you bet without knowing which worse hands could call, or bluffed without identifying the hands that would fold. Vincent Bellepaume reports making more than €100,000 in profit at the tables in 2025. That figure gives context to his experience; it's no guarantee of results for the players he mentors.</p>
+<p>In our mentoring program, the Time Chamber, we work on ranges, reading opponents and decision-making from preflop to the river. This approach is for players who want to structure their method and adapt it to their format.</p>
+<section class="article-conclusion"><h2>Key takeaway: bet for a specific reason</h2><p>An effective <strong>aggressive poker strategy</strong> combines suitable hand selection with bets that fit your position, your range and the board. Before putting chips in, define your goal and think about your opponent's likely response. Treat aggression as a decision-making tool: nothing obliges you to bet every street.</p></section>
+<section class="brand-cta"><h2>Structure your poker progress</h2><p>When your bets lack consistency from one street to the next, reviewing hands with a regular method helps you spot the decisions to work on. Our mentoring program, the Time Chamber, combines personal follow-up, structured content and a community, with guidance tailored to each player's format and issues.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>If you're motivated to improve in cash games, tournaments or another format, you can <a href="/en/diagnostic/">assess your poker strategy</a>. Access to our mentoring program is by application, starting with the free diagnostic. Results depend on your commitment and on applying the method; they aren't guaranteed.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>What does playing aggressively mean in poker?</h3><p>Playing aggressively means favoring bets and raises over checks and calls when the action justifies it. Every bet should serve an identifiable goal, like value, a bluff or protection.</p><h3>What's the difference between TAG and LAG?</h3><p>The TAG style picks a smaller number of hands and plays them with the initiative. The LAG style plays a wider range and requires better handling of postflop spots.</p><h3>Should you always bet after raising preflop?</h3><p>No, a continuation bet depends on the board, the number of opponents and your range. Checking can protect your range or keep the pot small with a medium hand.</p><h3>How do you play against a very aggressive opponent?</h3><p>Watch their position, their bet sizes and the hands they can represent before deciding. Defend with hands that can beat their bluffs, but fold when their line and the board point to a strong range.</p><h3>Can a mentoring program help you fix your decisions?</h3><p>Yes, structured follow-up can help you analyze hands and spot recurring decisions. The Time Chamber offers a mentoring program tailored to each player's format and issues, by application, starting with the free diagnostic.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

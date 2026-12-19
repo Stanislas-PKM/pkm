@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Should You Always Go All In With Ace-King? · Vincent Coach Poker</title>
+<meta name="description" content="Should you always go all in with Ace-King? When to shove, call or fold AK based on stack sizes, your opponent&#x27;s range, pot odds and ICM.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/ace-king-all-in/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/ace-king-all-in/">
+<meta property="og:title" content="Should You Always Go All In With Ace-King?">
+<meta property="og:description" content="Should you always go all in with Ace-King? When to shove, call or fold AK based on stack sizes, your opponent&#x27;s range, pot odds and ICM.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Should You Always Go All In With Ace-King?", "description": "Should you always go all in with Ace-King? When to shove, call or fold AK based on stack sizes, your opponent's range, pot odds and ICM.", "url": "https://vincentcoachpoker.com/en/blog/ace-king-all-in/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/ace-king-all-in/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:06:59Z", "dateModified": "2026-12-19T17:06:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/faut-il-toujours-aller-a-tapis-avec-as-roi/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Should You Always Go All In With Ace-King?", "item": "https://vincentcoachpoker.com/en/blog/ace-king-all-in/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/faut-il-toujours-aller-a-tapis-avec-as-roi/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/ace-king-all-in/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/faut-il-toujours-aller-a-tapis-avec-as-roi/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/faut-il-toujours-aller-a-tapis-avec-as-roi/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Should You Always Go All In With Ace-King?</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="A busy poker room with a player seated in the foreground." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> No, Ace-King doesn't automatically justify going all in. Shoving first can be profitable thanks to fold equity, while calling an opponent's shove depends on their range, the effective stacks, the price you're getting and, in tournaments, ICM. Your position and the game format matter too.</div>
+<p>Ace-King is a premium starting hand, but that doesn't mean you should always get your whole stack in. To answer <strong>should you always go all in with Ace-King</strong>, start by separating shoving yourself from calling someone else's shove. The decision changes depending on whether you open shove, 3-bet or face a player who's already all in. Our article on <a href="/en/blog/playing-against-all-in-players/">playing against a player who shoves all the time</a> helps you factor in your opponent's profile.</p>
+<p>The right play depends mostly on the previous action, the stacks and the range you put your opponent on. A hand that's strong in a vacuum can be a bad call if the action points to a very tight range. On the other hand, a shove from an aggressive player can include weaker hands and bluffs. That's why the same hand can justify a shove in one spot and a fold in another.</p>
+<h2>Should you shove Ace-King or call a shove?</h2>
+<p>Say it folds to you and you have Ace-King on the button. If stacks are short, shoving can put pressure on the blinds and win you the pot without a showdown. That's <strong>fold equity</strong>: the chance to win the chips already in the pot when your opponents fold.</p>
+<p>It's a different story if an opponent shoves in front of you. When you call, you can no longer win the pot by making them fold. So you need to compare Ace-King's equity against their <strong>range</strong> with the price the pot is laying you. "I have a premium hand" isn't a good enough reason to call on its own.</p>
+<p>With a very short stack, you have little room to maneuver after the flop, so a preflop shove can make sense. With deep stacks, a raise or a 3-bet leaves you more options after the flop. To go deeper on the first case, see <a href="/en/blog/open-shove-poker/">open shove strategies in poker</a>.</p>
+<h2>What factors change the preflop decision?</h2>
+<p>First, look at the <strong>effective stack</strong>, meaning the smaller of your stack and your opponent's. It's how many chips can actually go in between the two of you. Your opponent can have a huge stack, but if yours is smaller, yours caps the action.</p>
+<p>Next, evaluate position, the previous action and the player's profile. A raise from late position can cover more hands than a raise from early position. A very tight player who 3-bet shoves usually has a different range than an opponent who shoves often.</p>
+<p>Finally, compare the price of the call with the final pot. Put simply, the minimum equity you need is the amount to call divided by the size of the pot after your call. If you have to call 40 chips into a pot that will reach 140 chips, you need about 29% equity, not counting rake and special cases. <strong>Pot odds</strong> give you a threshold to compare with your read on the opponent's range.</p>
+<h2>What's Ace-King's equity against a pair?</h2>
+<p>Ace-King is an unpaired hand, so a pocket pair starts ahead until the board changes things. But the equity varies with the pair, the suits and the possible boards. Against a lower pair, Ace-King is in a very different spot than against pocket Aces or pocket Kings.</p>
+<p>The cards you hold also reduce the combos your opponent can have. With no cards known, there are six combos of pocket Aces. If you hold an Ace, only three are left. The same applies to Kings if you hold one. These <strong>blockers</strong> make certain hands less likely, but you can still run into them.</p>
+<p>So don't treat every showdown against a pair as the same coin flip. Estimate <strong>Ace-King's equity against a specific pair</strong>, then compare it with the price of the call. Pocket Queens, pocket Kings and pocket Aces are three different scenarios, and whether your hand is suited or offsuit also affects the math.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Players handling chips and cards around a poker table." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Why ICM changes calls in tournaments</h2>
+<p>In cash games, the goal is to make decisions that win chips over the long run. In tournaments, chips don't all have the same cash value: pay jumps and the risk of busting affect the decision. This matters most near the bubble or at the final table, where losing a big pot can cost you more than winning the same number of chips would gain you.</p>
+<p>For example, a medium stack near the bubble can choose to fold Ace-King against a big stack's shove, especially if several short stacks are at risk of busting. The same player might take that flip earlier in the tournament, when pay jumps matter less. This payout pressure is <strong>ICM</strong>, and it can tighten your calling ranges without making the hand itself any weaker.</p>
+<p>So the answer depends on your opponent's likely hand, the amount to call and the tournament situation. To think through odds and possible hands in different scenarios, the <a href="https://fr.pokerlistings.com/strategies-du-poker/cas-pratiques-situations-poker" target="_blank" rel="noopener noreferrer">guide to practical poker situations</a> covers the role of outs and likely action. And if the spot says don't call, our article helps you <a href="/blog/quand-folder-et-pourquoi/" hreflang="fr">know when to fold and why</a>.</p>
+<h2>A simple method so you don't play on feel</h2>
+<p>Before you commit your stack, take a few seconds to lay out the facts of the hand. A short routine keeps you from confusing how strong your hand is with how profitable the play is.</p>
+<ol>
+<li><strong>Identify the action.</strong> Are you shoving, or calling an opponent's shove?</li>
+<li><strong>Note the stacks.</strong> Work out the effective stack and estimate what you'll have left if you don't call.</li>
+<li><strong>Assign a range.</strong> Factor in position, the previous action and the habits you've seen from your opponent.</li>
+<li><strong>Compare with the price.</strong> Estimate your equity against that range and, in tournaments, factor in pay jumps and ICM.</li>
+</ol>
+<p>You can also do this work away from the table. A hand review shows whether you're putting players on ranges that are too wide or too tight, and whether your calls take the context into account. Our article on <a href="/en/blog/which-poker-hands-to-play/">which hands to play in poker</a> rounds out this work. In the Time Chamber, our mentoring program combines finding your leaks, reading opponents and working on decisions from preflop to the river.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-64a05fd1-4bca-4291-9e8d-800e2d29be46-img-2.webp" alt="Checklist infographic of the four criteria: action, stacks, range and ICM." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<section class="article-conclusion"><h2>Key takeaways on Ace-King preflop</h2><p><strong>Ace-King in poker</strong> is a premium hand, but you don't have to play for stacks with it. Shoving first and calling a shove are two different decisions: evaluate the effective stack, the opponent's range, the pot odds and, in tournaments, ICM. If the call doesn't pass that test, folding Ace-King can be the disciplined play.</p></section>
+<section class="brand-cta"><h2>Improve your preflop decisions</h2><p>If you often hesitate between raising, calling and folding, working on real hands helps you connect ranges, odds and context. The goal is a decision-making method suited to your format, so you're not relying only on the feeling that a hand is strong.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>The Time Chamber is a personalized mentoring program, available by application. It combines one-on-one coaching, structured content, a community, and work on both strategy and mental game. Results depend on your commitment and how well you apply the method, and they aren't guaranteed. You can <a href="/en/diagnostic/">take stock of your poker game</a> to see what you need and whether this mentoring program is right for you.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2>
+<h3>Should you always go all in with Ace-King in a tournament?</h3><p>No. Stack depth, the previous action and pay jumps can make the shove or the call the wrong play. On the bubble, ICM can push you to fold against a strong range.</p>
+<h3>Does suited Ace-King change the decision?</h3><p>Yes. Suited cards add flush potential and change the equity, but that's not enough to justify a call or a shove against a very strong range.</p>
+<h3>Can you fold Ace-King preflop?</h3><p>Yes. If the amount to call is high and the opponent's action points to a range dominated by big pairs, folding can be better. In tournaments, pay jumps make the fold even stronger.</p>
+<h3>How do you decide whether to call a shove with AK?</h3><p>Put your opponent on a range, estimate AK's equity against that range and compare it with the price of the call. In tournaments, also factor in your stack and the prize money still in play.</p>
+<h3>Does the Time Chamber work on these decisions?</h3><p>Yes. The mentoring program includes work on ranges, reading opponents and decision-making from preflop to the river, personalized to each player's format and leaks.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

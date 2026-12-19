@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Pot Committed in Poker: How to Get Paid at the Right Price · Vincent Coach Poker</title>
+<meta name="description" content="Pot committed in poker: work out the odds and equity, then plan value bets that apply pressure without calling on autopilot.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/pot-committed-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/pot-committed-poker/">
+<meta property="og:title" content="Pot Committed in Poker: How to Get Paid at the Right Price">
+<meta property="og:description" content="Pot committed in poker: work out the odds and equity, then plan value bets that apply pressure without calling on autopilot.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Pot Committed in Poker: How to Get Paid at the Right Price", "description": "Pot committed in poker: work out the odds and equity, then plan value bets that apply pressure without calling on autopilot.", "url": "https://vincentcoachpoker.com/en/blog/pot-committed-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/pot-committed-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:06:59Z", "dateModified": "2026-12-19T17:06:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/lart-de-rendre-son-adversaire-pot-comitted/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Pot Committed in Poker: How to Get Paid at the Right Price", "item": "https://vincentcoachpoker.com/en/blog/pot-committed-poker/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/lart-de-rendre-son-adversaire-pot-comitted/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/pot-committed-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/lart-de-rendre-son-adversaire-pot-comitted/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/lart-de-rendre-son-adversaire-pot-comitted/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Pot Committed in Poker: How to Get Paid at the Right Price</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Several players handle cards and chips around a poker table in an indoor card room." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> Making an opponent pot committed means building a pot where their remaining stack becomes small compared with the bet they face. But the chips they've already put in never force them to continue. To choose your sizings well, compare the price you offer with their equity, factor in their range and adapt your plan to cash games or tournaments.</div>
+<p>Your opponent has already put a big chunk of their stack in. Do they have to call off the rest? No: <strong>being pot committed in poker</strong> doesn't turn invested chips into an obligation. The real goal is to plan your bets so their next decisions get tough, keeping in mind they can still fold. To set up this line, start by <a href="/blog/sizings-speciaux-et-stack-sizes-en-cash-game-live-highlights-110/" hreflang="fr">adjusting your bets to effective stack sizes</a>.</p>
+<p>The decision rests on the amount to call, the size of the pot and their hand's equity against your range. A well-sized value bet can get a call from a dominated hand or make a draw pay too much. On the other hand, betting too big without a plan can lock you into an expensive pot yourself, even when your hand is no longer strong enough.</p>
+<h2>What does being pot committed really mean?</h2>
+<p>A pot becomes committing when the amount left to call is small compared with the potential final pot. The player then compares the price of the call with their chances of winning. That doesn't mean they have to call automatically, or that a fixed percentage of their stack defines the moment they're "committed."</p>
+<p>The confusion often comes from looking backward: "I've already put in a lot, I might as well call." But the chips committed earlier are already in the pot. To decide, look only at the present situation: how much does the call cost, what can your opponent's range contain, and what is your <strong>poker equity</strong> against that range?</p>
+<p>For the player who's betting, making an opponent pot committed comes down to building the hand in a consistent way. You're looking to get value or to offer a bad price to part of their range. You can't take the decision away from them, and you shouldn't count on the sunk cost fallacy to get them to call a losing bet.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c5c0b4c1-7eed-4849-ba9a-118053674f36-img-1.webp" alt="Poker room scene illustrating how to work out the price of a call and compare the pot with the remaining stack." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>How do you calculate pot odds before calling?</h2>
+<p>Say the pot is 100 chips before the bet. Your opponent bets 50 and you have to call 50. After your call, the total pot will be 200. So you're risking 50 to try to win 200, which requires at least 25% equity to break even, before any format-specific factors.</p>
+<p>The formula is: <strong>amount to call ÷ final pot after the call</strong>. In this example, 50 ÷ 200 gives 25%. If your estimated equity is above that threshold, the call is profitable in chip value over the long run. If it's below, folding is still better, even if you've already put in a lot.</p>
+<p>PokerStars' <a href="https://www.pokerstars.com/poker/learn/lesson/pot-odds/" rel="noopener noreferrer" target="_blank">method for calculating pot odds</a> breaks down this comparison between the cost of the call and the total pot after you pay. In practice, you also have to estimate your opponent's betting range. A hand that looks strong against one specific hand can have too little equity against a range made up of several value combos and bluffs.</p>
+<p>Also don't confuse raw equity with how easily you can realize that equity. On the flop or turn, there are cards still to come and sometimes more decisions. A draw can have enough theoretical equity but end up having to give up before showdown when facing another bet. On the river, there are no more cards to come: the analysis is mostly about the hands you beat and the bluffs your opponent can have.</p>
+<h2>Which sizing helps build the pot with a strong hand?</h2>
+<p>Picture a 100-chip pot on the flop with 200 effective behind. You bet 60 and your opponent calls. The pot is now 220, with 140 chips behind for each of you. If you shove those 140 on the turn, your opponent will have to call 140 for a final pot of 500: their equity threshold is 28%.</p>
+<p>This calculation helps you plan the hand from the flop. If their hand has 25% equity against your turn shoving range, the call falls short in chip value. If they have more equity, or if they can beat you, calling can be justified instead. The goal is to choose a betting sequence that gets value from your hand and charges their draws a steep price, knowing you can't force a call.</p>
+<p>Your sizing also depends on what your opponent is willing to pay. Against a medium pair that happily calls small bets, more modest bets over several streets can get more value. Against a range full of draws, a bigger bet can protect your hand and set up a shove on a later street. To take this further, see how to <a href="/en/blog/poker-overbet/">use the overbet in poker</a> when the context allows it.</p>
+<p>Set your plan before you bet: which worse hands can call, which draws continue, and what pot size do you want to create by the river? Thinking this through keeps you from inflating the pot on autopilot. It also lets you choose a sizing that fits the effective stacks, instead of finding out on the next street that you've built a pot where your own hand can no longer handle the pressure.</p><p>If your medium hand still has showdown value but risks getting called only by better hands, checking the turn can <a href="/en/blog/pot-control-poker/">keep the pot small</a>. A river bet from your opponent will then have to be judged on their range and the odds offered.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="YOU'RE PLAYING YOUR 3-BET POTS WRONG! Here's MY SECRET METHOD (in 4 simple steps)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>YOU'RE PLAYING YOUR 3-BET POTS WRONG! Here's MY SECRET METHOD (in 4 simple steps)</figcaption></figure>
+<h2>What does a tough decision for your opponent look like?</h2>
+<p>A player can start the hand with something that calls a flop bet, then end up facing a shove on the turn. At that point, the pot is bigger and the amount left to call can be a small share of the final pot. That progression, combined with their hand's equity against your range, is what creates the tough decision.</p>
+<p>The <a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" rel="noopener noreferrer" target="_blank">pot odds formula</a> lets you compare the call with the final pot. However, a low threshold doesn't mean your opponent should call without thinking. They still have to ask whether their hand beats your range often enough, taking into account draws, made hands and possible bluffs.</p>
+<p>To build this pressure, first read the earlier action: position, raise sizes, board texture and your opponent's tendency to call or fold. A range with lots of dominated pairs doesn't react like a range made of draws and strong hands. <a href="/en/blog/balanced-range-poker/">Balancing your ranges and sizings</a> helps you think about how consistent your bets are, rather than looking for one universal amount.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person seated at a poker table holds pink chips, with the card room blurred behind them." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Keep one simple rule: don't bet just because you think the other player is already "in." An attentive player can find a fold, even after putting in a lot. If you hold a value hand, focus on the worse hands that might call. If your bet doesn't represent enough strong hands, an observant opponent can exploit that inconsistency.</p>
+<h2>Why does being pot committed in a tournament depend on ICM?</h2>
+<p>In cash games, the usual analysis compares the call with chip equity, taking into account the game's rules and any fees. In tournaments, chips aren't always worth the same in prize money. Near the bubble or a big pay jump, losing your stack can cost more in tournament equity than doubling up would gain you.</p>
+<p>ICM estimates the share of the prize pool tied to each stack and to the payout structure. The <a href="https://poker.betmgm.com/en/blog/poker-guides/bubble-factor-poker/" rel="noopener noreferrer" target="_blank">bubble factor in tournaments</a> describes the gap between the cost of busting and the benefit of doubling up in a given spot. It can make a call that's correct in chip value a losing one in prize value, especially when your survival matters a lot.</p>
+<p>So being <strong>pot committed in a tournament</strong> can't be worked out from the ratio between chips invested and chips left alone. Consider how many players are still in, the stacks at the table, the pay jumps and where you stand in the tournament. On the bubble, a big stack can put pressure on players who are risking their survival, while a medium stack can avoid a marginal call against an opponent who covers them.</p>
+<p>Before <strong>calling an all-in in poker</strong> during a tournament, separate the chip odds from the value of the decision in prize money. If you don't have time to calculate ICM precisely, at least figure out who covers whom, which players are shorter and which pay jump is coming. To decide when to let a hand go, you can also <a href="/blog/quand-folder-et-pourquoi/" hreflang="fr">choose when to fold in poker</a> based on the situation rather than on the chips already committed.</p>
+<section class="article-conclusion"><h2>Focus on the price of the call, not the chips already invested</h2><p>To build a committing pot, plan your sizings from the effective stacks, your opponent's range and your value goal. The decision to call then remains a comparison between the odds offered and the hand's real equity. In tournaments, add the effect of ICM: a pot that looks attractive in chips doesn't always justify the risk to your tournament equity.</p></section>
+<section class="brand-cta"><h2>Structure your decisions on every street</h2><p>Choosing a sizing, reading a range and knowing when to let a hand go all take a consistent method from preflop to the river. We work on these decisions by connecting probabilities, opponent patterns and technical or mental leaks, so that your plan doesn't rely on intuition alone.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>The Time Chamber is a personalized mentoring program for motivated players, in cash games, tournaments or other formats. It combines one-on-one follow-up, structured content and a community, with work tailored to your weak spots. To start by spotting the recurring mistakes that cost you chips, <a href="/en/poker-leaks-guide/">get the guide to the 7 leaks that cost you the most in poker</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>At what point are you pot committed?</h3><p>There's no fixed threshold based on the share of your stack already invested. You're in a spot where calling can be profitable if your hand's equity is higher than what the odds require, taking the format into account.</p><h3>Should you call because you've already invested a lot?</h3><p>No, earlier bets are sunk costs and don't make the current call profitable. Compare the price to call with the final pot and with your hand's equity against your opponent's range.</p><h3>How do you make an opponent pot committed?</h3><p>Plan your bets to build the pot when you have a value hand, taking into account the effective stacks and the hands that can continue. You can make their decision tough, but you can't stop them from folding.</p><h3>Are pot odds enough to call an all-in?</h3><p>No, they give you the equity threshold you need, but you also have to estimate your hand's equity against your opponent's shoving range. In tournaments, the payout structure and ICM can also change the decision.</p><h3>How is being pot committed different in a tournament?</h3><p>In cash games, the decision is mostly about chip value. In tournaments, ICM and pay jumps can make a call less attractive, even when the odds look favorable in chips.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

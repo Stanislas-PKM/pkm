@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker Ranges PDF: How to Pick a Reliable Chart (2026) · Vincent Coach Poker</title>
+<meta name="description" content="Poker ranges PDF: how to compare preflop charts, check their assumptions and pick one that fits your cash game or tournament format.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/poker-ranges-pdf/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/poker-ranges-pdf/">
+<meta property="og:title" content="Poker Ranges PDF: How to Pick a Reliable Chart (2026)">
+<meta property="og:description" content="Poker ranges PDF: how to compare preflop charts, check their assumptions and pick one that fits your cash game or tournament format.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-3d9770e3-b24f-4c24-b8ad-de3852f70c44-img-0.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker Ranges PDF: How to Pick a Reliable Chart (2026)", "description": "Poker ranges PDF: how to compare preflop charts, check their assumptions and pick one that fits your cash game or tournament format.", "url": "https://vincentcoachpoker.com/en/blog/poker-ranges-pdf/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/poker-ranges-pdf/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-3d9770e3-b24f-4c24-b8ad-de3852f70c44-img-0.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:06:59Z", "dateModified": "2026-12-19T17:06:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/ranges-poker-pdf/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker Ranges PDF: How to Pick a Reliable Chart (2026)", "item": "https://vincentcoachpoker.com/en/blog/poker-ranges-pdf/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/ranges-poker-pdf/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-ranges-pdf/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/ranges-poker-pdf/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/ranges-poker-pdf/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Poker Ranges PDF: How to Pick a Reliable Chart (2026)</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-3d9770e3-b24f-4c24-b8ad-de3852f70c44-img-0.webp" alt="Preflop range PDF being checked against format and position" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> A good poker ranges PDF should spell out the format, the positions, the stack depth and the actions it recommends. It's a working baseline, but it won't replace understanding the math, adjusting to opponents or postflop analysis. How reliable it is depends mostly on its source and the context it was built for.</div>
+
+<p>Can a range chart really improve your decisions, or does it quickly turn into a cheat sheet you glance at without thinking? To improve, use the document as a map of the strategy instead of a set of orders. Our approach to the <a href="/blog/meilleur-coaching-poker" hreflang="fr">best poker coaching</a> works the same way: understand the decisions before you try to memorize them.</p>
+
+<p>A search for <strong>poker ranges PDF</strong> turns up very different documents. Some only show hand rankings, others detail opens, defenses, 3-bets or short-stack spots. The right choice depends on your variant, your level and how much detail you want.</p>
+
+<h2>What makes a good poker ranges PDF?</h2>
+
+<p>Picture two documents showing an almost identical colored grid. The first only shows the hands to play. The second spells out the position, the number of players, the effective stack depth, the open size and the possible actions facing a raise. The second is far more useful at the table.</p>
+
+<p>A range is the full set of hands a player can have in a given spot. In Texas Hold'em, it's often shown on a 13 × 13 grid. The diagonal holds the pocket pairs, the upper part the suited hands and the lower part the offsuit hands. You can check <a href="https://www.pokerregle.fr/strategie/preflop-charts/" rel="noopener noreferrer" target="_blank">a guide to preflop charts</a> to see this visual layout.</p>
+
+<p>A useful PDF should mainly answer four questions:</p>
+
+<ul>
+<li>Which format was the range built for?</li>
+<li>Which position and which preflop action does it cover?</li>
+<li>What stack depth and open size does it use?</li>
+<li>Does the legend clearly separate raise, call, 3-bet, fold and mixed actions?</li>
+</ul>
+
+<p>Without this information, a chart can look professional and still be wrong for your game. A 100-big-blind cash game range doesn't carry over to a tournament at 20 big blinds. And a 6-max strategy doesn't automatically fit a full ring table.</p>
+
+<table>
+<thead>
+<tr>
+<th>Document type</th>
+<th>Main use</th>
+<th>Limitation to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hand rankings</td>
+<td>Learn the relative value of starting hands</td>
+<td>Doesn't give decisions by position</td>
+</tr>
+<tr>
+<td>Opening chart</td>
+<td>Know which hands to raise when nobody has opened</td>
+<td>Sometimes covers only one format</td>
+</tr>
+<tr>
+<td>Defense chart</td>
+<td>Choose between fold, call and 3-bet facing a raise</td>
+<td>Depends heavily on position and sizing</td>
+</tr>
+<tr>
+<td>Instructional guide</td>
+<td>Understand the reasons behind the frequencies</td>
+<td>Takes more study time</td>
+</tr>
+</tbody>
+</table>
+
+<h2>How to check the quality of a range PDF</h2>
+
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-3d9770e3-b24f-4c24-b8ad-de3852f70c44-img-1.webp" alt="Preflop range PDF checked against format and position" loading="lazy" />
+
+<p>Before downloading a document, look for where it comes from and when it was made. A resource with no identifiable author, no format information or no detailed legend should be treated as a rough guide at best. It can illustrate an idea, but it shouldn't become your main reference.</p>
+
+<p>Next, look at how the file is organized. A serious document usually separates opening ranges, big blind defense, 3-bets and decisions facing a 4-bet. It also explains mixed frequencies, because in a theoretical strategy the same hand can sometimes be raised and sometimes folded.</p>
+
+<p>The PDF format is still handy for offline study. A <a href="https://holdempro.app/tools/cheat-sheet" rel="noopener noreferrer" target="_blank">2026 PDF cheat sheet</a> can be printed, marked up and checked during a review session. A recent date doesn't make it relevant to your game, though. The technical parameters matter more.</p>
+
+<p>Also check whether the document separates a balanced strategy from an exploitative one. A balanced range aims to stay hard to exploit. An exploitative range deliberately moves away from that baseline to punish an opponent's mistakes. Both are useful, for different goals.</p>
+
+<p>Be wary of documents that mix several formats in a single chart. A page that lumps together cash games, tournaments, 6-max and full ring without spelling out the differences makes things look simpler than they are.</p>
+
+<h2>Which PDF should you pick for your format?</h2>
+
+<p>The best document isn't necessarily the longest. It should match the spots you play most often, so figure out your main format before comparing resources.</p>
+
+<h3>6-max cash games</h3>
+
+<p>Go for a document that covers UTG, HJ, CO, button, small blind and big blind. It should also cover opens, defending against a raise and 3-bets. 100 big blinds is the usual stack depth, but check it instead of assuming it.</p>
+
+<h3>Multi-table tournaments</h3>
+
+<p>Look for charts tied to several stack depths, for example 40, 30, 20 or 10 big blinds. Antes, pay jumps and the bubble can change your decisions, so a plain cash game chart can't cover every stage of a tournament.</p>
+
+<h3>Fast formats and short stacks</h3>
+
+<p>In short-stacked formats, <a href="/en/blog/push-fold-chart/">push or fold charts</a> become important. They should spell out the position, the effective stack, the number of players and whether there's any payout pressure. The shorter the stack, the more it costs to misread the context.</p>
+
+<p>Don't download dozens of files right away. Pick one consistent baseline, study it over several sessions, then compare your actual decisions with what it recommends. That way you won't get confused by charts built on different assumptions.</p>
+
+<h2>How do you learn a range without memorizing it by rote?</h2>
+
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-3d9770e3-b24f-4c24-b8ad-de3852f70c44-img-2.webp" alt="Four-step method to memorize and apply a poker range" loading="lazy" />
+
+<p>A common mistake is learning each cell on its own. It's usually more effective to look at the overall shape of the range, then understand why it widens or tightens depending on position.</p>
+
+<p>Start with hand groups. Pocket pairs, suited hands and offsuit hands don't play the same way. Suited connectors can make draws, while some offsuit hands lose more value out of position.</p>
+
+<p>Then tie each decision to its context. A hand like A5s isn't played the same way from UTG, on the button or in the big blind facing an open. Position, the number of players still in the hand and the effective stack depth change its expected value.</p>
+
+<p>Our method connects <strong>preflop ranges</strong> to postflop decisions, opponent profiles and mental mistakes. To see why this kind of mentoring can speed up your progress, read <a href="/blog/7-raisons-pour-lesquelles-le-coaching-de-poker-fonctionne" hreflang="fr">the reasons to get poker coaching</a>. The goal is to make your decisions more stable. A chart shouldn't do your thinking for you.</p>
+
+<p>A simple routine can be enough:</p>
+
+<ol>
+<li>Choose a position and a specific situation.</li>
+<li>Look at the overall shape of the chart.</li>
+<li>Explain out loud why certain hands are included.</li>
+<li>Then review a few hands you actually played.</li>
+</ol>
+
+<p>Don't skip that last step. A range you've memorized but apply badly gives you a false sense of security. You need to check whether your decision really fits the position, the sizing, the opponent's profile and the plan for the next streets.</p>
+
+<h2>Why a PDF doesn't replace hand analysis</h2>
+
+<p>Say your PDF recommends calling with a suited hand from the big blind. That doesn't tell the whole story. Your opponent's sizing, the stack depth, the rake, the raiser's profile and your ability to play postflop can all change the EV of that decision.</p>
+
+<p>Ranges exist to represent uncertainty. They're not about guessing an exact hand. Research on solving Texas Hold'em also models opponents' hole cards as sets of possibilities. An <a href="https://arxiv.org/abs/2201.11580" rel="noopener noreferrer" target="_blank">academic study</a> on imperfect-information games shows how decisions are made against ranges of possible hands.</p>
+
+<p>You also need to tell theory apart from exploits. If an opponent folds too often to 3-bets, a balanced strategy can end up with lower EV than a targeted adjustment. On the other hand, a player who calls too wide usually calls for more value bets and raises.</p>
+
+<p>Reading spots this way sometimes takes a personalized mentoring program. If you want to connect charts, odds, opponent profiles and the mental game, <a href="/blog/quel-mentorat-poker-convient-le-mieux-a-un-joueur-break-even" hreflang="fr">poker mentoring suited to your level</a> can give your progress structure. A beginner, a losing player and a break-even player don't need the same things.</p>
+
+<p>So a PDF is a starting point. It helps you make fewer improvised decisions, but it's no excuse to ignore what's happening at the table.</p>
+
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/lYiQ0t8b1jk?rel=0&amp;playsinline=1" title="Spot of the day: raise the river? #cashgamepoker #poker #pokerstrategy" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot of the day: raise the river? #cashgamepoker #poker #pokerstrategy</figcaption></figure>
+
+<section class="article-conclusion"><h2>The right way to choose your PDF</h2><p>A reliable poker ranges PDF should state its format, positions, stack depths and calculation assumptions. Use it as a working baseline, then test each decision against the real context. To improve over the long haul, spend less time collecting files and more time understanding the logic behind the colors, the frequencies and the adjustments.</p></section>
+
+<section class="brand-cta"><h2>Structure your poker progress</h2><p>If your charts are still hard to apply, the document isn't necessarily the problem. You may be missing a method that connects ranges, opponent profiles and postflop decisions.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>We offer a mentoring program with one-on-one coaching, structured content and mental game work, adapted to your format. To move forward with a clear framework, check out our <a href="/la-salle-du-temps" hreflang="fr">poker and coaching resources</a>.</p></section>
+
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>Is a range PDF enough to become a winning player?</h3><p>No. It's only a baseline for preflop decisions. You also need to understand the context, analyze your mistakes and learn to adjust your strategy to your opponents.</p><h3>What's the difference between a range chart and hand rankings?</h3><p>Hand rankings show which hands are stronger than others. A range chart tells you which hands to play for a given position, action and format.</p><h3>Can a cash game range work in a tournament?</h3><p>It can give you general guidelines, but you shouldn't apply it automatically. Stacks, antes, the payout structure and tournament pressure can all change your decisions.</p><h3>Should you memorize every cell of a chart?</h3><p>No. Start by understanding the structure and the hand groups. Repetition, session reviews and explaining the reasons stick better than rote memorization.</p><h3>When should you look for a personalized mentoring program?</h3><p>A mentoring program makes sense when you know the concepts but struggle to apply them consistently. Our mentoring program can help you connect ranges, decision-making, profile analysis and mental game work.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

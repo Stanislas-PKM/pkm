@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Balanced Range in Poker: How to Pair Ranges and Bet Sizing · Vincent Coach Poker</title>
+<meta name="description" content="Balanced range in poker: how to balance value bets and bluffs, and pick a bet size that fits the board, your position and the action.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/balanced-range-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/balanced-range-poker/">
+<meta property="og:title" content="Balanced Range in Poker: How to Pair Ranges and Bet Sizing">
+<meta property="og:description" content="Balanced range in poker: how to balance value bets and bluffs, and pick a bet size that fits the board, your position and the action.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Balanced Range in Poker: How to Pair Ranges and Bet Sizing", "description": "Balanced range in poker: how to balance value bets and bluffs, and pick a bet size that fits the board, your position and the action.", "url": "https://vincentcoachpoker.com/en/blog/balanced-range-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/balanced-range-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:06:59Z", "dateModified": "2026-12-19T17:06:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/range-et-sizing-etes-vous-un-joueur-equilibre/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Balanced Range in Poker: How to Pair Ranges and Bet Sizing", "item": "https://vincentcoachpoker.com/en/blog/balanced-range-poker/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/range-et-sizing-etes-vous-un-joueur-equilibre/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/balanced-range-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/range-et-sizing-etes-vous-un-joueur-equilibre/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/range-et-sizing-etes-vous-un-joueur-equilibre/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Balanced Range in Poker: How to Pair Ranges and Bet Sizing</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Busy indoor poker room, with a player seated at a table in the foreground." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> A balanced player makes decisions based on their whole range, rather than on how strong their one hand looks. They pick a sizing that fits the board, the position and the value hands and bluffs available, then adjust their frequencies without confusing theoretical balance with exploitative play.</div>
+<p>Does being balanced mean betting as many bluffs as strong hands? No. A sound strategy spreads its combos across the available actions and sometimes mixes frequencies, so your sizing doesn't give away your hand. For the bigger picture, see <a href="/en/blog/gto-poker/">GTO strategy in poker</a>.</p>
+<p><strong>Poker ranges and bet sizing</strong> go hand in hand: the size you choose determines which hands can bet and how often. So to find out whether your strategy holds together, look at your decisions as a whole. Your value hands, your bluffs, your checks and your bets should form a believable line all the way to the river.</p>
+<h2>Balance has no fixed ratio</h2>
+<p>Is your exact hand enough to decide whether to bet? Not always. A <strong>balanced range</strong> is the set of hands you can show up with in a given spot, based on the previous action. Balance means spreading those hands across your options without creating a pattern that's too easy to read.</p>
+<p>So your betting range should include strong hands for <strong>value</strong> and bluffs that can represent them. Your checking range can keep some strong hands too. If you bet every strong hand and your checks are always weak, an observant opponent can attack your checks and fold more easily to your bets.</p>
+<p>A 2018 university paper hosted by MIT describes balancing as choosing which hands you represent in a spot so your strategy is harder to exploit. It stresses thinking about all your possible hands rather than one isolated hand, in <a href="https://math.mit.edu/~apost/courses/18.204_2018/Jingyu_Li_paper.pdf" target="_blank" rel="noopener noreferrer">this 2018 university paper</a>.</p>
+<p>Frequencies aren't all-or-nothing: a hand can bet often, sometimes or rarely depending on the spot. Your <a href="/en/blog/how-to-build-poker-ranges/">preflop ranges</a> also have to account for positions and your opponents' actions. For 6-max reference points, see <a href="/en/blog/6-max-poker-ranges/">poker ranges in 6-max</a>.</p>
+<h2>Sizing sets the price of the bluff and the call</h2>
+<p>Say the pot is 100 and you bet 50 on the river. A bluff with no equity has to make your opponent fold more than a third of the time to break even: you're risking 50 to try to win 100. This math applies to the bluff alone. It's not the share of bluffs your whole betting range should contain.</p>
+<p>In a simplified heads-up river model, with no ties and no rake, a range that makes your opponent indifferent to calling a 50 bet into 100 contains 25% bluffs and 75% value hands. That ratio changes with bet size: a bigger bet allows more bluffs in the theoretical range, but it also puts more chips at risk when you get called.</p>
+<p>The price the caller gets is a different number. Here, they have to put in 50 for a final pot of 200, which is 25% of the final pot. That doesn't mean they should call with 25% of their hands: their decision depends on their hand's equity against your range.</p>
+<p>A 2025 Berkeley course deck points out that mixed strategies are part of equilibrium models. At the table, exact frequencies are hard to reproduce, so simple reference points beat pretending to follow every percentage to the decimal, as this <a href="https://poker.studentorg.berkeley.edu/public/lecture_slides/Lecture2_F25_Stat198.pdf" target="_blank" rel="noopener noreferrer">Berkeley course deck</a> explains.</p>
+<h2>Board, position and previous action guide your sizing</h2>
+<p>On an A♠ 7♦ 2♣ flop, the preflop raiser can hold more big pairs and strong hands than the defender. A small bet can then work with a big part of their range without risking many chips. That's not an automatic rule: the exact ranges, the position and the previous action all change the spot.</p>
+<p>On a connected board like 9♥ 8♥ 6♦, more draws and strong combos are possible. A bigger bet can charge draws and build a pot with strong hands, but you need the right range for it. A big sizing with only strong hands is easy to read, and a big sizing with too many bluffs gets expensive when it's called.</p>
+<p>Position matters too. In position, you act after your opponent on later streets, which makes it easier to realize your equity. Out of position, building the pot too fast can leave you with tough decisions. The <strong>SPR</strong>, or stack-to-pot ratio, helps you predict what your flop sizing means for the turn and the river.</p>
+<p>To check your plan, ask yourself before you bet: which worse hands can call, which draws do I need to charge, and which cards will change my decision? A bet should do more than grow the pot. It should also set up your options on the next streets.</p>
+<h2>A concrete example to test your range</h2>
+<p>Picture a river bet in a pot of 100. Before you choose your amount, identify the value hands that can get called by worse, then the bluffs available in your line. Drop the bluffs that won't get enough folds, or that block the hands your opponent would fold.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Person sitting at a poker table holding pink chips, in a blurred indoor card room." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>Then compare your options. A 50 bet into 100 doesn't call for the same share of bluffs as a pot-sized bet. If you bet 50 and want to make your opponent indifferent to calling, the simplified model points to a range that's one quarter bluffs and three quarters value. Your actual hands, their equity and your blockers can justify a deviation.</p>
+<p>The bet sizes allowed in a model also shape the strategy it produces. A 2012 study from the University of Alberta looks at abstracting betting actions in a simplified version of poker. It shows that a model's results depend on the sizes available in its game tree, as detailed in this <a href="https://poker.cs.ualberta.ca/publications/AAAI12-betsizing.pdf" target="_blank" rel="noopener noreferrer">research on bet sizing</a>.</p>
+<p>To make this a habit, write down after each hand the value combos, the bluffs you picked and the reason for your sizing. If you can't explain why a hand bets or checks, your range needs another look.</p>
+<h2>A practical check before every bet</h2>
+<p>Before you put chips in, run through four things. It won't replace a full analysis, but it quickly flags bets driven only by the strength of your hand.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-6fbdae96-e818-44d9-ac74-86f5aab9f998-img-2.webp" alt="Four-step infographic: opponent's range, board and position, value and bluffs, then a plan for the turn and the river." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<ol>
+<li><strong>Opponent's range:</strong> which strong, medium and weak hands can get here given the previous action?</li>
+<li><strong>Board and position:</strong> who has more very strong hands, and who will act last on the next streets?</li>
+<li><strong>Value and bluffs:</strong> which worse hands can call, and which bluffs have a believable story?</li>
+<li><strong>Betting plan:</strong> if you get called, which turns and rivers will you keep firing on, and which ones will make you slow down?</li>
+</ol>
+<p>Then adjust the plan to your opponents' tendencies. If a player calls too often, lean on value and cut the bluffs that need a fold. If a player folds too often, bluffs become more attractive, as long as your line stays believable.</p>
+<p>For live games, also look at stack depth and unusual bet sizes. Our article on <a href="/blog/sizings-speciaux-et-stack-sizes-en-cash-game-live-highlights-110/" hreflang="fr">special sizings and stack sizes in live cash games</a> cover these situations.</p>
+<section class="article-conclusion"><h2>Judge balance across the whole line</h2><p>A balanced player doesn't look for a universal ratio or a single sizing. They connect their range, the board, the position and the price they give their opponent, then check that their value hands and bluffs tell the same story. To improve, pick a recurring spot, write down your combos and compare your decisions across several streets.</p></section>
+<section class="brand-cta"><h2>Improve your game with a structured mentoring program</h2><p>If you still struggle to connect ranges, frequencies and sizings over a full hand, an outside perspective can help you spot recurring mistakes. The point is to turn concepts into decisions that fit your format and the spots you play.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Our mentoring program, the Time Chamber, combines personal coaching, structured content and a community of players. Vincent Bellepaume reports more than 100 000 € in profit at the tables in 2025, after starting out at the NL2 and NL5 micro stakes. His own result isn't a promise for anyone else. Access is by application, starting with the free diagnostic. To see whether this mentoring program is right for you, <a href="https://vincentcoachpoker.com">learn more about our poker mentoring program</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>What does playing a balanced range mean in poker?</h3><p>It means spreading your hands across your actions so you don't consistently reveal their strength. A range can include value hands and bluffs, as well as strong hands in some checking lines.</p><h3>Should you bluff as often as you bet for value?</h3><p>No. The ratio depends on bet size and the situation, among other things. On the river, a 50 bet into a pot of 100 gives a theoretical reference point of 25% bluffs in a simplified model where your opponent is made indifferent to calling.</p><h3>How do you choose a bet size in poker?</h3><p>Assess the ranges, the board, the position and your plan for the next streets. The amount should serve your overall strategy, not just mirror the strength of your hand.</p><h3>Should a beginner apply GTO frequencies exactly?</h3><p>No. Start by understanding the logic behind frequencies and sizings. A simple, consistent strategy is more useful than percentages memorized without context.</p><h3>How can coaching help you balance your ranges?</h3><p>The Time Chamber pairs personal coaching with a decision-making method that covers preflop ranges, postflop concepts and opponent analysis. The mentoring program is open by application, starting with the free diagnostic.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

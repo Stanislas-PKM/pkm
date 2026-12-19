@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker Variance Simulator: 5 Tools by Format · Vincent Coach Poker</title>
+<meta name="description" content="Poker variance simulator: 5 tools compared for cash games, tournaments and live poker, with the inputs that matter and the limits of each one.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/poker-variance-simulator/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/poker-variance-simulator/">
+<meta property="og:title" content="Poker Variance Simulator: 5 Tools by Format">
+<meta property="og:description" content="Poker variance simulator: 5 tools compared for cash games, tournaments and live poker, with the inputs that matter and the limits of each one.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-3dcbd474-8c80-46b5-9123-70837795d1ec-img-0.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker Variance Simulator: 5 Tools by Format", "description": "Poker variance simulator: 5 tools compared for cash games, tournaments and live poker, with the inputs that matter and the limits of each one.", "url": "https://vincentcoachpoker.com/en/blog/poker-variance-simulator/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/poker-variance-simulator/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-3dcbd474-8c80-46b5-9123-70837795d1ec-img-0.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:06:59Z", "dateModified": "2026-12-19T17:06:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/poker-variance-simulator/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker Variance Simulator: 5 Tools by Format", "item": "https://vincentcoachpoker.com/en/blog/poker-variance-simulator/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/poker-variance-simulator/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-variance-simulator/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/poker-variance-simulator/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/poker-variance-simulator/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Poker Variance Simulator: 5 Tools by Format</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-3dcbd474-8c80-46b5-9123-70837795d1ec-img-0.webp" alt="Illustration of chips, cards and a curve showing the swings in poker." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> Pick a simulator based on your format and the data you track: bb/100 and number of hands in cash games, ROI and payout structure in tournaments, sessions and buy-ins in live poker. These tools estimate possible results from the numbers you give them. They can't tell you whether your strategy has leaks.</div>
+<p>Does a downswing of several buy-ins mean you're playing badly? A <strong>poker variance simulator</strong> estimates plausible swings from a winrate, a standard deviation and a volume. It doesn't look at your decisions or explain why you lost. To put your results in context, also look at your recurring spots and your <a href="/blog/strategies-de-poker-avancees/" hreflang="fr">advanced poker strategies</a>.</p>
+<p>Which one you pick mostly depends on your format: cash games are usually modeled in bb/100 and number of hands, while MTTs rely on ROI, buy-ins and payout structure. For live poker, per-session data is often more practical. An analysis published in <em>Significance</em> describes how both the cards dealt and the decisions made contribute to the outcome <a href="https://rss.onlinelibrary.wiley.com/doi/full/10.1111/j.1740-9713.2018.01212.x" target="_blank" rel="noopener noreferrer">of a poker hand</a>.</p>
+<h2>Which simulator should you pick for your poker format?</h2>
+<p>If you play cash games with a tracker, go for a tool that accepts your winrate and standard deviation. For tournaments, check that it accounts for field size and payouts. If you play live without a detailed hand history, a tool based on sessions and buy-ins will be easier to fill in.</p>
+<p>The five resources below cover these different needs. Their results aren't interchangeable: a probability calculated from hands doesn't rest on the same data as an estimate built from sessions.</p>
+<table>
+<thead>
+<tr><th>Tool</th><th>Format</th><th>Main inputs</th><th>Results shown</th><th>Key limitation</th></tr>
+</thead>
+<tbody>
+<tr><td>Primedope Poker Variance Calculator</td><td>Cash game</td><td>Winrate, standard deviation, number of hands</td><td>Confidence intervals, possible losses, downswings and bankroll</td><td>Relies on the values you enter and on a model of results</td></tr>
+<tr><td>Poker Academy MTT Variance Calculator</td><td>MTTs</td><td>ROI, buy-in, rake, volume, field and payouts</td><td>Simulated results, probability of loss and risk of ruin</td><td>The payout structure and distribution mode change the simulation</td></tr>
+<tr><td>PokerCorner Variance Cash</td><td>Cash game</td><td>Winrate, standard deviation and number of hands</td><td>95% range, probability of finishing down and simulated paths</td><td>Assumes a constant winrate and standard deviation</td></tr>
+<tr><td>Pokercode Variance Calculator</td><td>Tournaments</td><td>ROI, buy-in, volume, field and payout structure</td><td>Trajectories and distribution of results, optional risk of ruin</td><td>An estimated ROI is still an assumption you need to verify</td></tr>
+<tr><td>GrindLab Variance</td><td>Cash game or tournament sessions</td><td>Stakes, sessions, length of the downswing and buy-ins lost</td><td>Percentile of the streak and behavioral check</td><td>Analyzes sessions, not individual hands</td></tr>
+</tbody>
+</table>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-3dcbd474-8c80-46b5-9123-70837795d1ec-img-1.webp" alt="A person reviewing notes from a poker session in a notebook." loading="lazy" />
+<!-- [IMAGE_PROMPT] Illustration éditoriale professionnelle en français, style dessiné et réaliste, scène de travail concrète vue en trois-quarts : une personne adulte concentrée relit les notes d’une session de poker dans un carnet papier, un stylo en main, quelques jetons et deux cartes posées sur la table. Pas d’écran, pas d’interface numérique, pas de pose publicitaire. Lumière naturelle neutre, peau et matériaux aux couleurs réalistes, décor sobre. La couleur #C8A55F apparaît clairement mais reste secondaire sur un détail important, comme le bord du carnet, avec un ou deux petits accents assortis. Composition horizontale aérée. Aucun logo, aucune marque, aucun texte lisible ; si du texte est visible, il doit être exclusivement en français. --> 
+<p>To keep the comparison fair, use the same format and volume when you test different assumptions. A cash game player can, for example, compare two winrates with the same standard deviation and number of hands, and see how the assumed skill level changes the spread of results.</p>
+<h2>Primedope Poker Variance Calculator</h2>
+<p><strong>Best for:</strong> cash game players who have a winrate and a standard deviation, usually from a tracker.</p>
+<p>You enter your winrate in big blinds per 100 hands, your standard deviation and the volume played. You can also enter an observed winrate and a bankroll for the matching analyses. The tool shows result intervals, the probability of finishing down, and downswing and bankroll stats.</p>
+<p>It's a good fit if you want to test several scenarios for volume or skill level. Its results describe what can happen with the numbers you entered. They don't tell you your true winrate. For more on cash games, you can also read our tips to <a href="/blog/progresser-en-cash-game/" hreflang="fr">improve at cash games</a>.</p>
+<p><strong>Pros:</strong></p>
+<ul>
+<li>Puts several useful cash game metrics in a single simulation.</li>
+<li>Lets you compare winrate and volume assumptions.</li>
+</ul>
+<p><strong>Cons:</strong></p>
+<ul>
+<li>You need to know or estimate your standard deviation to fill in the model correctly.</li>
+<li>It's built for cash games and can't directly simulate a tournament schedule or live sessions.</li>
+</ul>
+<h2>Poker Academy MTT Variance Calculator</h2>
+<p><strong>Best for:</strong> tournament players who want to model different types of MTTs.</p>
+<p>The settings include the buy-in, rake, ROI, number of tournaments, field size and percentage of paid places, among others. You can also enter a bankroll. The tool lets you choose between two probability modes for the paid places, which changes the simulated distribution.</p>
+<p>The simulation can cover up to 10,000 tournaments. The results include the simulated ROI or EV, the probability of loss and the risk of ruin. The calculator is listed as free with no sign-up. The page also notes that rerunning a simulation with the same parameters can produce different paths.</p>
+<p><strong>Pros:</strong></p>
+<ul>
+<li>Accounts for several MTT-specific features, including field size and payout structure.</li>
+<li>Lets you set up different tournaments instead of reducing your schedule to a single buy-in.</li>
+<li>Presents its outputs as simulations, not as a prediction of your results.</li>
+</ul>
+<p><strong>Cons:</strong></p>
+<ul>
+<li>Setup requires several tournament parameters, some of which can be hard to estimate precisely.</li>
+<li>The way paid places are distributed affects the results shown.</li>
+</ul>
+<h2>PokerCorner Variance Cash</h2>
+<p><strong>Best for:</strong> cash game players who want to see how winrate and volume affect the range of results.</p>
+<p>You enter a winrate after rake, a standard deviation and a number of hands. The calculator shows a 95% range, a probability of finishing down and sample paths. It also separates the expected result from the size of the swings around that value.</p>
+<p>Its model assumes a constant winrate and standard deviation, as well as independent results. The range doesn't account for the uncertainty around your true winrate. The tool is listed as free. To pair a simulation with a study of your online decisions, also see our article on <a href="/blog/strategie-pour-gagner-au-poker-en-ligne/" hreflang="fr">strategy to win at online poker</a>.</p>
+<p><strong>Pros:</strong></p>
+<ul>
+<li>Explains how to read the range and the probability of finishing down.</li>
+<li>Lets you compare volumes or winrate assumptions without changing the other parameters.</li>
+</ul>
+<p><strong>Cons:</strong></p>
+<ul>
+<li>The results only hold if you accept the model's assumptions of a constant winrate and independent results.</li>
+<li>A range of results isn't enough to confirm your true skill level.</li>
+</ul>
+<h2>Pokercode Variance Calculator</h2>
+<p><strong>Best for:</strong> MTT players who know their ROI or want a questionnaire to estimate it.</p>
+<p>You enter the buy-in, fees, number of tournaments, ROI, field size and payout settings. The bankroll is optional and turns on the risk of ruin calculation. A questionnaire can also suggest an ROI estimate, which you can then adjust.</p>
+<p>The tool shows simulated paths and a distribution of final results. The ROI estimate helps you get started if you don't have a reliable number yet, but a self-assessment is never a precise measure of your edge.</p>
+<p><strong>Pros:</strong></p>
+<ul>
+<li>Includes an ROI questionnaire and lets you edit the result manually.</li>
+<li>Shows several paths and a final distribution based on your tournament parameters.</li>
+<li>The risk of ruin calculation can be turned on once you enter a bankroll.</li>
+</ul>
+<p><strong>Cons:</strong></p>
+<ul>
+<li>Accuracy depends on the ROI and tournament parameters you put in.</li>
+<li>The questionnaire is no substitute for a large enough sample of real results.</li>
+</ul>
+<h2>GrindLab Variance</h2>
+<p><strong>Best for:</strong> live players who track their sessions and buy-ins rather than hand-by-hand results.</p>
+<p>The tool asks for the stakes you play, your own read on your skill level, the number of sessions per month, the length of the bad run and the buy-ins lost. It has cash game and tournament categories and compares your streak to simulated sessions. A behavioral check comes on top of the stats.</p>
+<p>It requires at least five sessions and says you don't need a hand tracker for the main inputs. That makes it handy for reviewing a stretch of live play, though less detailed than an analysis of the hands you played.</p>
+<p><strong>Pros:</strong></p>
+<ul>
+<li>Uses session and buy-in inputs, which suits players without a detailed hand history.</li>
+<li>Adds a behavioral check to the statistical comparison.</li>
+<li>The tool is listed as free, with no email address needed to see the results.</li>
+</ul>
+<p><strong>Cons:</strong></p>
+<ul>
+<li>You need at least five sessions and an honest estimate of the period you're looking at.</li>
+<li>A session-based analysis doesn't pinpoint mistakes in specific hands.</li>
+</ul>
+<h2>A simulation puts your results in context but can't diagnose your game</h2>
+<p>Say you enter a positive winrate and the graph still shows a losing stretch. That doesn't prove your strategy is good or bad. The simulator only describes results consistent with its inputs. To understand your decisions, you need to review hands and tendencies.</p>
+<p>Studies don't all measure skill the same way. A controlled study on 60 hands of Texas Hold'em concluded that the cards dealt determined the final result under the conditions tested, while expert players did a better job of limiting their losses with bad cards <a href="https://pubmed.ncbi.nlm.nih.gov/22892961/" target="_blank" rel="noopener noreferrer">in this controlled experiment</a>.</p>
+<p>A 2015 analysis, on the other hand, studied 456 million player-hand observations from online cash games. It found that performance persisted across periods, consistent with a skill factor in that setting <a href="https://journals.plos.org/plosone/doi?id=10.1371/journal.pone.0115479" target="_blank" rel="noopener noreferrer">in the online data</a>. These studies answer different questions, and neither means a simulator can certify your individual skill level.</p>
+<p>So use the simulation to set your expectations, then compare it with a review of your decisions. To turn your goals into a study routine, you can also read how to <a href="/blog/elaborer-un-plan-de-jeu-au-poker/" hreflang="fr">build a poker game plan</a>.</p>
+<h2>Three checks before you interpret a simulation</h2>
+<p>Before drawing a conclusion, ask yourself three simple questions: does the format match your game, is the input data reliable, and do you understand the model's assumptions? If you're unsure about any of them, treat the result as a scenario, not a diagnosis.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-3dcbd474-8c80-46b5-9123-70837795d1ec-img-2.webp" alt="Three-point checklist: game format, input data and model assumptions." loading="lazy" />
+<!-- [IMAGE_PROMPT] Infographie de checklist professionnelle en français, illustration vectorielle éditoriale claire sur fond neutre uni. Une seule hiérarchie linéaire verticale avec trois cases à cocher, trois badges numérotés et une icône simple par élément. Libellés courts et lisibles exclusivement en français : Format, Entrées, Hypothèses. Utiliser #C8A55F comme accent principal pour les badges, cases, icônes et connecteurs, avec texte sombre à fort contraste et beaucoup d’espace blanc. Pas de microtexte décoratif, pas de tableau de bord, pas d’écran, pas de cartes ni de scène avec personnages. Aucun logo, aucune marque, aucune marque déposée. --> 
+<ul>
+<li><strong>Format:</strong> make sure you're simulating cash games, MTTs or live sessions.</li>
+<li><strong>Inputs:</strong> use your standard deviation and tracked results when you know them. If you're estimating your winrate, also test a more conservative assumption.</li>
+<li><strong>Assumptions:</strong> don't confuse the probability of finishing down, the risk of ruin and a downswing along the way.</li>
+</ul>
+<section class="article-conclusion"><h2>Key takeaways on poker variance simulators</h2><p>The right <strong>poker variance simulator</strong> is the one that fits your format and the data you have. Cash game tools rely on winrate, standard deviation and hand volume. MTT simulators model ROI and payouts, and live tools can work by session. Read their results as scenarios, then review your decisions separately.</p></section>
+<section class="brand-cta"><h2>Improving beyond the numbers</h2><p>A variance curve shows the swings, but not why a decision loses money. After the simulation, the useful next step is to review your recurring spots, how you handle downswings and how well you stick to your plan. A mentoring program can build on this analysis without replacing your data.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1440/810;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>In our mentoring program, the Time Chamber, we work with cash game players, tournament players and players of other formats through one-on-one coaching, structured content and a community. Our 3D Equation ties together finding technical and mental leaks, reading opponents' tendencies and a decision framework from preflop to the river. Access is by application, starting with the free diagnostic, and spots are limited. To get started, <a href="/en/poker-coaching/">learn more about the Time Chamber</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2>
+<h3>Can a simulator prove that I'm a winning player?</h3>
+<p>No. It calculates scenarios from the numbers you provide, but it can't tell you your true winrate. To evaluate your game, compare your results with a review of your hands and the quality of your decisions.</p>
+<h3>Which simulator should I use for online cash games?</h3>
+<p>Pick a tool that accepts winrate, standard deviation and number of hands. Primedope and PokerCorner offer this kind of simulation, with different metrics and assumptions.</p>
+<h3>Which tool works for MTTs?</h3>
+<p>Poker Academy and Pokercode account for parameters like ROI, buy-in, field size and payouts. Also check how each tool distributes the paid places and presents its simulated results.</p>
+<h3>How do you estimate variance in live poker?</h3>
+<p>If you track your sessions and buy-ins rather than every hand, GrindLab offers an analysis based on that data. It puts a run of results in context, but it doesn't replace a review of the decisions made during the hands.</p>
+<h3>Do simulation results predict my next downswing?</h3>
+<p>No. They show a range of possible results under given assumptions, but they can't tell you when a downswing will hit. Use them to set your expectations and manage your bankroll.</p>
+</section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

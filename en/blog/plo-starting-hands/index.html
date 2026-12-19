@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>PLO Starting Hand Selection: A Practical Method · Vincent Coach Poker</title>
+<meta name="description" content="PLO starting hand selection: judge connectedness, suits, nut potential and position to decide which Omaha hands to play.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/plo-starting-hands/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/plo-starting-hands/">
+<meta property="og:title" content="PLO Starting Hand Selection: A Practical Method">
+<meta property="og:description" content="PLO starting hand selection: judge connectedness, suits, nut potential and position to decide which Omaha hands to play.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "PLO Starting Hand Selection: A Practical Method", "description": "PLO starting hand selection: judge connectedness, suits, nut potential and position to decide which Omaha hands to play.", "url": "https://vincentcoachpoker.com/en/blog/plo-starting-hands/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/plo-starting-hands/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:06:59Z", "dateModified": "2026-12-19T17:06:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/la-selection-des-mains-de-depart-au-plo/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "PLO Starting Hand Selection: A Practical Method", "item": "https://vincentcoachpoker.com/en/blog/plo-starting-hands/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/la-selection-des-mains-de-depart-au-plo/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/plo-starting-hands/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/la-selection-des-mains-de-depart-au-plo/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/la-selection-des-mains-de-depart-au-plo/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>PLO Starting Hand Selection: A Practical Method</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="A crowded indoor poker room, with one person seated in the foreground and other players around the tables." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> In PLO, you judge a starting hand by how all four cards work together. Its best pair alone tells you little. Connectedness, flush draws, nut potential, position and the action in front of you give you more useful guidelines than a one-size-fits-all list of hands to play.</div>
+<p>Four cards in your hand: does that make it four times easier to find a good hand? Not really. Aces with weak side cards don't play like a connected hand that can flop several strong draws. <strong>PLO starting hand selection</strong> starts with the whole hand and the situation at the table. To test your general preflop guidelines, try our <a href="/blog/quizz-1-selection-des-mains-preflop/" hreflang="fr">preflop hand selection quiz</a>, then come back to the criteria specific to Omaha.</p>
+<p>In four-card PLO, you have to make your hand using exactly two hole cards and three community cards. Your four cards create six possible two-card combinations, but only the ones that fit the board will count. This rule, laid out in the <a href="https://plo.com/what-is-pot-limit-omaha" target="_blank" rel="noopener noreferrer">guide to PLO rules</a>, explains why a hand's value depends as much on how it plays after the flop as on how it looks preflop.</p>
+<h2>Why does a good hand need all four cards to work together?</h2>
+<p>Picture A♠ K♠ Q♦ J♦ against A♠ A♦ 7♣ 2♥. The second hand has a pair of Aces, but its other cards add very little drawing potential. The first is double-suited, made of high cards, and connected enough to make straights.</p>
+<p>In Omaha, a strong pair isn't enough. Look for a hand that can hit several kinds of good flops: a pair with draws, a strong straight draw or the nut flush. The more your cards work together, the less you depend on a single improvement.</p>
+<p>Think of a starting hand as a set of two-card combinations rather than four separate cards. For example, J♠ T♠ 9♦ 8♦ offers connections between close cards and two suited combinations. A stray card with no link to the others adds little value.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-2cfcf39f-ce3b-4524-9763-2e08614a5523-img-1.webp" alt="Four Omaha hole cards laid out on green felt to evaluate how connected they are." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" /></p>
+<p>This idea of coordinated cards also appears among the criteria in the <a href="https://pokerfuse.com/learn-poker/how-to-play/plo/" target="_blank" rel="noopener noreferrer">Pokerfuse PLO guide</a>, alongside rank, suits and nut potential. In practice, a strong pair on its own is worth less than a hand where several combinations can improve.</p>
+<h2>Evaluate connectedness, suits and nut potential</h2>
+<p>A connected hand has cards whose ranks follow each other or are close together, like Q-J-T-9. A <strong>rundown</strong> like that can flop straight draws, sometimes using several cards on the board. A gap in the sequence cuts down some possibilities: compare Q-J-T-9 to Q-J-9-8, which has a gap.</p>
+<p>Suited cards add flush potential, but suits alone don't make a hand playable. A♠ 8♠ with two unrelated cards gives you a possible flush draw but few ways to make a straight. A double-suited hand, with two cards in each of two suits, gives you two ways to make a flush.</p>
+<p>Also check whether you can draw to the <strong>nuts</strong>, meaning the best possible hand on the board. An Ace-high flush or the nut straight is safer than a draw that might leave you with the second-best hand. High cards help here, while low rundowns tend to make vulnerable straights.</p>
+<p>Don't judge a draw just by counting your outs. Ask yourself whether those cards really give you the best hand, or whether they could also complete a better draw for your opponent. A hand with several paths to the nuts gives you more options than one that relies on a single draw.</p>
+<h2>Avoid hands that look good but lack support</h2>
+<p>A♠ A♦ 7♣ 2♥ looks good because of the Aces. But without connectedness or a useful flush draw, it relies heavily on improving. If you play it, don't treat every flop with an Ace as an automatic reason to put more money in.</p>
+<p>Small pairs on their own have a similar problem. Flopping a set isn't always enough to justify a big pot, especially if the board makes a straight, a flush or a higher set possible. Look for side cards that give you a second way to continue, so you're not relying only on the set.</p>
+<p>Also watch out for <strong>stray cards</strong>, sometimes called danglers. In A♠ K♦ Q♣ 4♥, the 4 barely connects with the other cards and shares no flush draw with them. That doesn't mean you always fold, but it's a sign the hand is weaker than it looks.</p>
+<p>A double-suited hand isn't automatically premium either. If its cards are disconnected or its draws rarely make the nuts, the flush potential doesn't necessarily make up for its weaknesses. Always evaluate the criteria together.</p>
+<h2>Adjust your range to position and action</h2>
+<p>On the button, when it's folded to you, you can open a wider range than in early position. You'll often act after your opponents postflop, which makes your decisions easier. The same hand gets less appealing if several players have already entered the pot.</p>
+<p>From early position, the players acting after you can raise or call. So stick to hands that work well together and hold up on a variety of flops. A marginal hand played out of position exposes you to tough decisions, especially as the pot grows.</p><p>After the flop, a <a href="/blog/le-check-raise-light-en-plo/" hreflang="fr">light check-raise in PLO</a> can work as a bluff, but it has to be based on the board texture and your opponent's range. Blockers and drawing possibilities help you judge whether this raise can make hands fold or still has some equity when it gets called.</p>
+<p>Also keep opening, calling a raise and 3-betting separate. A hand that's fine to open isn't necessarily fine to continue with against a raise, because the raise shows strength and makes it more expensive to get in. Your <strong>preflop ranges</strong> need to account for position, the action and the number of opponents.</p>
+<p>To structure your work by position, check out our <a href="/en/blog/poker-range-chart/">poker range chart</a>. A general chart isn't a PLO decision grid, so always adapt the examples to four hole cards and the actual action.</p>
+<p>Our mentoring program covers decisions and preflop ranges, with coaching tailored to each player's format and leaks. If you're studying PLO, say so, and the work will take its rules and typical spots into account.</p>
+<h2>Tell classic PLO apart from PLO Hi-Lo</h2>
+<p>Two Omaha variants can both deal four hole cards and still give the same hands a different value. In classic PLO, the pot goes to the best high hand. In PLO Hi-Lo, a qualifying low hand can also win part of the pot.</p>
+<p>So don't carry a Hi-Lo hand selection straight over to classic PLO, or the other way around. Low cards, pairs and hands that can scoop both halves of the pot don't play the same role in these two formats.</p>
+<p>To learn hand families without assuming there's one definitive ranking, a <a href="https://www.cardplayer.com/cardplayer-poker-magazines/65711-shannon-elizabeth-21-13/articles/17661-pot-limit-omaha-hand-strength-classifications" target="_blank" rel="noopener noreferrer">PLO hand classification</a> can give you a vocabulary. It won't replace thinking about your seat, the raises already made and the players still to act.</p>
+<p>At every decision, ask yourself four questions: are my cards connected? Do I have useful flush potential? Can I draw to the nuts? Do my position and the action justify continuing? This check gives you a more consistent <strong>PLO hand selection</strong> than any fixed list.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-2cfcf39f-ce3b-4524-9763-2e08614a5523-img-2.webp" alt="Illustrated checklist of PLO criteria: connectedness, flush, nuts, position and action." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" /></p>
+<section class="article-conclusion"><h2>The right habit before you play</h2><p><strong>PLO starting hand selection</strong> comes down to how well the four cards fit together, their ability to make the nuts and the preflop situation. Don't confuse a pretty pair with a well-built hand. Then check your position, the action already in and the variant you're playing before you decide.</p></section>
+<section class="brand-cta"><h2>Improve with a structured decision-making method</h2><p>Knowing the preflop criteria is a first step. To apply them better, you also need to understand how they shape your decisions after the flop and how your habits affect your game.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Our mentoring program, the Time Chamber, combines one-on-one coaching, structured content and a community of players. The method ties together finding your leaks, reading opponents and a decision framework from preflop to the river, tailored to each player's format. Access is by application, starting with the free diagnostic. To find out more, <a href="/en/poker-coaching/">see the poker mentoring program</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>What's the key rule for preflop hands in PLO?</h3><p>Evaluate all four cards together, because their combinations create your hand's drawing potential. A pair alone doesn't tell you how playable the hand is.</p><h3>Are pocket Aces always a premium hand in PLO?</h3><p>No, the two side cards matter too. Connected or suited Aces offer more possibilities than a bare pair with no support.</p><h3>Why are connected hands valuable?</h3><p>They can be part of several straight draws instead of depending on a single pair. They're worth even more if they can also make the nut flush.</p><h3>Does position change which hands to play?</h3><p>Yes. Late position lets you see more action before you decide, while in early position more players are still left to act.</p><h3>Does the Time Chamber help with preflop work?</h3><p>Our mentoring program includes work on preflop ranges and decisions, with coaching tailored to each player's format and leaks. Mention that you want to work on PLO when you apply.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

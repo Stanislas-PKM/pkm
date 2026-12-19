@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Short Stack Tournament Strategy: Playing Under 13 BB · Vincent Coach Poker</title>
+<meta name="description" content="Short stack tournament strategy under 13 BB: adjust to position, effective stack, antes and ICM instead of trusting one push-fold chart.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/short-stack-tournament-strategy/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/short-stack-tournament-strategy/">
+<meta property="og:title" content="Short Stack Tournament Strategy: Playing Under 13 BB">
+<meta property="og:description" content="Short stack tournament strategy under 13 BB: adjust to position, effective stack, antes and ICM instead of trusting one push-fold chart.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7be71820-d768-4ba0-aada-ee9333c77c0d-img-0.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Short Stack Tournament Strategy: Playing Under 13 BB", "description": "Short stack tournament strategy under 13 BB: adjust to position, effective stack, antes and ICM instead of trusting one push-fold chart.", "url": "https://vincentcoachpoker.com/en/blog/short-stack-tournament-strategy/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/short-stack-tournament-strategy/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7be71820-d768-4ba0-aada-ee9333c77c0d-img-0.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:06:59Z", "dateModified": "2026-12-19T17:06:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/le-jeu-en-tournoi-a-moins-de-13bb/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Short Stack Tournament Strategy: Playing Under 13 BB", "item": "https://vincentcoachpoker.com/en/blog/short-stack-tournament-strategy/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/le-jeu-en-tournoi-a-moins-de-13bb/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/short-stack-tournament-strategy/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/le-jeu-en-tournoi-a-moins-de-13bb/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/le-jeu-en-tournoi-a-moins-de-13bb/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Short Stack Tournament Strategy: Playing Under 13 BB</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7be71820-d768-4ba0-aada-ee9333c77c0d-img-0.webp" alt="A few poker chips and two face-down cards, suggesting a short stack." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> With less than 13 BB, every preflop decision commits a big chunk of your stack. Push-fold is a useful reference point, but it isn't an automatic rule: your position, the previous action, the antes and the tournament context all change the ranges. Also separate the spots where you can open from the ones where an opponent has already raised.</div>
+<p>What do you do when your stack barely lets you play after the flop anymore? With less than 13 big blinds, a small open can commit you without giving you an easy decision against an opponent's shove. So you have to think ahead about what you'll do against a raise or a jam. To work on the reflexes these spots require, you can also check out our tips to <a href="/blog/5-conseils-pour-survivre-en-etant-short-stack-petit-tapis/" hreflang="fr">survive with a short stack in poker</a>.</p>
+<p>The 13 BB mark doesn't turn every hand into an automatic decision. A 2022 educational article from <a href="https://www.pokerstars.com/poker/learn/strategies/push-or-fold/" rel="noopener noreferrer" target="_blank">PokerStars Learn</a> suggests considering push-fold at 12 BB or less, especially when a small raise would expose you to an opponent's shove. The decision still depends on position, the players behind you and what's at stake in the tournament.</p>
+<h2>What does playing with less than 13 BB mean?</h2>
+<p>Imagine you have 12 BB in the cutoff and everyone has folded to you. Your stack is twelve times the big blind, but the pot size, the antes and the players still to act matter too. That's a very different decision from holding 12 BB and facing a raise from a deeper stack.</p>
+<p><strong>Push-fold</strong> means choosing between going all-in or folding in certain preflop spots. This framework is useful once raising and playing postflop stop being realistic options. It doesn't mean every playable hand has to go all-in, or that you should always abandon other lines.</p>
+<p>A range chart is only a starting point if its assumptions match your situation. The tournament strategy page from <a href="https://www.pokerstrategy.com/strategy/mtt/middle-late-phases/" rel="noopener noreferrer" target="_blank">PokerStrategy</a>, for example, ties its push-fold guidelines to the players still to act and their stacks. A chart that doesn't specify the same conditions won't necessarily give you the right answer for your hand.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7be71820-d768-4ba0-aada-ee9333c77c0d-img-1.webp" alt="Illustrated scene of a player holding their cards with chips in front of them at a poker table." style="display:block;max-width:100%;height:auto;margin:0 auto" loading="lazy" />
+<h2>Why does position change your shoving range?</h2>
+<p>When everyone folds to you, the number of players behind you directly affects the risk that an opponent has a hand to call with. Early in the action, several players are still to act. On the button, only two are left: the context isn't the same, even if your stack is identical.</p>
+<p>A shove can win the blinds and antes without a showdown, but it commits your whole stack if you get called. A small open sometimes keeps other options open, but it can also leave you facing a tough decision against a shove. To study this exact choice, we break down <a href="/en/blog/open-shove-poker/">open shove strategy in poker</a>.</p>
+<p>Another key point is the action before you. A hand that works as an open when everyone has folded isn't automatically a good reshove against a raise. In the second case, you have to account for the opener's range and the players who might call behind you.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/WDqAdTGVKjk?rel=0&amp;playsinline=1" title="All In vs Aggressive Player - $800 Pot 🤯 #poker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>All In vs Aggressive Player - $800 Pot 🤯 #poker</figcaption></figure>
+<h2>How do you adjust for antes and the effective stack?</h2>
+<p>Antes increase the pot you can pick up by making the other players fold. So they can change how attractive an open shove is. Always compare the blinds and antes with the size of the pot you're going after, rather than relying only on the number of BB in front of you.</p>
+<p>The <strong>effective stack</strong> is the most two players can actually put in against each other. If you have 12 BB and the player likely to call you has 7, you two aren't really playing for 12 BB. The other opponents in the hand and their stacks can also change the risk of the action.</p>
+<p>Before you apply a range, check whether it accounts for antes, the number of players and the previous action. Each of these details changes the spot. We also cover the general framework of <a href="/en/blog/poker-tournament-strategy/">tournament strategy</a> to put short-stack decisions in the bigger picture.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7be71820-d768-4ba0-aada-ee9333c77c0d-img-2.webp" alt="Three-step infographic: check your position, the previous action and the antes along with the ICM context." style="display:block;max-width:100%;height:auto;margin:0 auto" loading="lazy" />
+<h2>Why can ICM change the decision on the bubble?</h2>
+<p>In chip EV terms, you compare the results of your actions without weighting them by finishing position. ICM adds the effect of pay jumps and the risk of busting. On the bubble, a medium stack may be less willing to take a risk than early in the tournament, while a big stack can apply a different kind of pressure.</p>
+<p>Don't confuse the two approaches. Ranges calculated in chip equity don't necessarily answer the same question as ranges that account for payouts. In a simplified heads-up model, <a href="https://pdcpoker.ag/strategy/push-fold-chart/" rel="noopener noreferrer" target="_blank">an equilibrium calculation</a> can spell out its assumptions, like the positions and the absence of antes; those results don't automatically hold for a full table or a bubble situation.</p>
+<p>When pay jumps weigh heavily on your risk, we also explain how to <a href="/blog/jouer-la-gagne-dans-les-situations-impliquant-licm/" hreflang="fr">play to win in ICM spots</a>. This framework helps you tell payout pressure apart from a simple push-fold decision.</p>
+<h2>What routine should you follow before using a range?</h2>
+<p>At every decision, ask yourself the questions in the same order. How many BB is your effective stack? Who has already acted? How many players are still to act? How much do the antes add to the pot? Finally, are you far from the pay jumps or at a stage where ICM carries more weight?</p>
+<p>Then compare your hand with a range that matches those parameters. If your chart doesn't account for position or antes, treat it as a rough guide rather than a precise answer. Write down the borderline hands after the session: they're good examples to review so you understand which assumptions actually swung your decision.</p>
+<p>A tournament-focused mentoring program can help you organize this work around your own decisions. In our approach, each player's format and weak spots shape the follow-up; the recommended study time averages one hour a day, or 7 to 10 hours a week.</p>
+
+<!-- [IMAGE_SLOT: id=img_04] -->
+<section class="article-conclusion"><h2>Key takeaways under 13 BB</h2><p>With a <strong>stack under 13 BB</strong>, start from your position, the effective stack and the action so far. Add the antes and the ICM context, then check that your chart actually matches those conditions. Push-fold sheds light on some decisions, but a range only makes sense in the spot it was built for.</p></section>
+<section class="brand-cta"><h2>A mentoring program built for tournaments</h2><p>To improve with a short stack, memorizing a chart isn't always enough: you also need to understand the variables of the spot and review your decisions. Structured work can help you spot recurring mistakes and build a thought process you can take to the tables.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1440/810;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>We offer the Time Chamber, a mentoring program with personalized follow-up, study content and a community. The mentoring program can be tailored to tournaments and to your specific issues; access is by application, starting with the free diagnostic. To see how it works, <a href="/en/poker-coaching/">check out the poker mentoring program</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>Should you always shove with less than 13 BB?</h3><p>No. Push-fold is a reference point in certain spots, especially when you're the first one into the pot. Position and the previous action can change the decision.</p><h3>Can you still raise without going all-in on a short stack?</h3><p>Sometimes, depending on the spot and the strategy you have in mind. Before you raise, think about how you'll respond to a shove and make sure your line doesn't commit you without a plan.</p><h3>Why do ranges change by position?</h3><p>The number of players still to act depends on your seat. The more players behind you, the more the risk of getting called by a strong hand has to factor into your decision.</p><h3>Do antes always widen a shoving range?</h3><p>They increase the pot you can win without a showdown, but they aren't enough on their own to set a range. The effective stack, the previous action and the players behind you matter too.</p><h3>Does the Time Chamber work for tournament players?</h3><p>Yes, the mentoring program can be tailored to the tournament format and to each player's needs. It includes personalized follow-up, and access is by application, starting with the free diagnostic.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

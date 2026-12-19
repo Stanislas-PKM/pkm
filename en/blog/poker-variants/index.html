@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker Variants: A Complete Guide to the Rules · Vincent Coach Poker</title>
+<meta name="description" content="Poker variants explained: the rules of Hold&#x27;em, Omaha, Stud and draw poker, so you can compare the games and pick the right format for you.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/poker-variants/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/poker-variants/">
+<meta property="og:title" content="Poker Variants: A Complete Guide to the Rules">
+<meta property="og:description" content="Poker variants explained: the rules of Hold&#x27;em, Omaha, Stud and draw poker, so you can compare the games and pick the right format for you.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker Variants: A Complete Guide to the Rules", "description": "Poker variants explained: the rules of Hold'em, Omaha, Stud and draw poker, so you can compare the games and pick the right format for you.", "url": "https://vincentcoachpoker.com/en/blog/poker-variants/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/poker-variants/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:06:59Z", "dateModified": "2026-12-19T17:06:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/les-differentes-variantes-poker-guide-complet/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker Variants: A Complete Guide to the Rules", "item": "https://vincentcoachpoker.com/en/blog/poker-variants/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/les-differentes-variantes-poker-guide-complet/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-variants/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/les-differentes-variantes-poker-guide-complet/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/les-differentes-variantes-poker-guide-complet/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Poker Variants: A Complete Guide to the Rules</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Several players seated around poker tables in an indoor card room." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> The main variants differ in the number of hole cards, whether there are community cards, whether you can draw and how hands are ranked. Texas Hold’em and Omaha share a common board, while Stud and draw poker follow other mechanics. To choose, compare these rules with how comfortable you are with the betting, the pace and the complexity of the decisions.</div>
+<p>A variant changes more than the number of cards: it changes the possible hands, the betting and the information you have access to. This <strong>complete guide to the different poker variants</strong> starts with three questions: which cards are private, which ones are shared, and do you have to draw new ones? To connect these rules to your own habits, also read our guide on <a href="/blog/quel-type-de-poker-est-fait-pour-vous/" hreflang="fr">which type of poker is right for you</a>.</p>
+<p>Two games can use the same deck and the same hand rankings and still force different decisions. Texas Hold’em and Omaha are built on community cards, while Stud deals face-up and face-down cards to each player. Understanding these mechanics keeps you from confusing variants with betting structures or game formats.</p>
+<h2>What sets the poker families apart?</h2>
+<p>The first reference point is how the cards are dealt. In <strong>community card</strong> games like Texas Hold’em and Omaha, players share cards placed in the middle. In Stud, each player gets their own mix of hidden and exposed cards. In draw games, the cards stay private and some can be exchanged.</p>
+<p>This classification tells you how much you know about your opponent's hand as it plays out. Community cards are visible to everyone, while in Stud the upcards show you part of each opponent's hand. The <a href="https://www.worldpokertour.com/learn/how-to-play-poker" rel="noopener noreferrer" target="_blank">World Poker Tour guide</a> covers these differences between Hold’em, Omaha and Stud.</p>
+<p>Mixed games go a step further: several variants rotate within the same session. H.O.R.S.E., for example, cycles through several games, including Hold’em, Omaha Hi-Lo, Razz and Stud. The player has to switch rules and approach from one round to the next.</p>
+<h2>Texas Hold’em and Omaha: which rules change?</h2>
+<p>Picture two players looking at the same five community cards. In Hold’em, each one gets two hole cards and can make their five-card hand using zero, one or two of those cards. The board comes out in three stages: the flop, the turn, then the river.</p>
+<p>In Omaha, each player usually gets four hole cards but has to use exactly two of them with exactly three community cards. That requirement clearly separates the <strong>rules of Omaha</strong> from those of Hold’em. The definition of Texas Hold’em published on <a href="https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033217110/2026-04-03" rel="noopener noreferrer" target="_blank">Légifrance</a> (France's official legal database) specifies the use of two hole cards and five community cards.</p>
+<p>Both variants usually use the standard high hand rankings: a pair beats high card, and a straight flush beats a full house. In Omaha Hi-Lo, the pot can be split between the best high hand and a qualifying low hand. So before you play, check whether the table offers a "high" version or a split-pot version.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A seated person holds pink chips at a poker table." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>How do Stud and draw poker work?</h2>
+<p>When there's no community board, each player builds their hand with their own cards. In Seven Card Stud, some cards are dealt face down and others face up. Players then make the best possible five-card hand with the cards they were dealt.</p>
+<p><strong>Draw poker</strong>, like Five Card Draw, follows a different logic. Each player gets five hidden cards, then can exchange some of them during a draw round. Choosing which cards to keep or replace becomes central, since your opponents don't show their cards.</p>
+<p>Razz uses a Stud-style deal, but the rankings are reversed: the lowest hand wins. These variants require you to check not only the number of cards and whether they're visible, but also which way the hand rankings go.</p>
+<h2>Variant, betting and game format: three separate ideas</h2>
+<p>Don't confuse the type of poker being played with the betting structure or the length of the game. Hold’em can be played as a cash game or a tournament, and with a no-limit, pot-limit or fixed-limit structure. To understand how a cash game works, check out <a href="/en/blog/cash-game-poker/">cash game poker</a>. For tournaments that start once all the seats are filled, see <a href="/en/blog/sit-and-go-poker/">the rules of Sit and Go</a>.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/nuuL6gcLPjs?rel=0&amp;playsinline=1" title="Winning preflop play in live cash games: the full course (free)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Winning preflop play in live cash games: the full course (free)</figcaption></figure>
+<p>The format also matters when you analyze your progress. A university study released in 2020 found a wider spread of skill levels in Omaha than in Texas Hold’em in the datasets it examined. This result depends on the samples and isn't a universal ranking of the variants, but it's a reminder to work on your decisions in the context of the game you've chosen. <a href="https://www.econstor.eu/bitstream/10419/235010/1/1728973589.pdf" rel="noopener noreferrer" target="_blank">This 2020 empirical study</a> also looks at the effect of different competition structures.</p>
+<p>A multi-table tournament and a <strong>Sit and Go</strong> are competition formats, not card variants. In the first one, stack size, the blind structure and the stages of the tournament shape your strategy. You can go deeper into this with <a href="/en/blog/poker-tournament-strategy/">tournament strategy</a>.</p>
+<h2>How do you choose a variant that suits your preferences?</h2>
+<p>To make a first choice, look at the decisions you enjoy making. If you like a setting where the community cards shape the hand, start with Hold’em. If you're ready to evaluate more private combinations and strictly apply the two-card rule, try Omaha.</p>
+<p>Stud suits players who like tracking the upcards and working out which possibilities are still live. Draw poker is more for players who enjoy drawing and the uncertainty of hidden cards. To compare two variants, play a few hands at low stakes and make sure you've mastered the rules before you pick up the pace or the complexity.</p>
+<p>Finally, keep a reference sheet with three items: the number of hole cards, the rule for building the hand and the hand rankings used. This simple check prevents common mistakes, especially using hole cards incorrectly in Omaha or applying high rankings in a lowball game.</p><p>If you play online, the formats offered, mobile access and the option to play for free can also guide your choice, on top of the rules of each variant. Weigh these criteria against the specific conditions of the site you pick, as laid out in the guide from <a href="https://meilleurcasinosenligne.org/actualite/meilleurs-jeux-de-poker-en-ligne/" target="_blank" rel="noopener noreferrer">MeilleurCasinosEnLigne</a> (a French site).</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-8461dcaa-91a1-4aae-99fa-b21da82092d3-img-2.webp" alt="Three-step infographic to compare hole cards, community cards and the betting structure." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<section class="article-conclusion"><h2>Key takeaways on poker variants</h2><p>The key differences are the cards dealt, whether they're visible and how the winning hand is built. Hold’em and Omaha share community cards, while Stud and draw poker rely on other mechanics. To choose, start with a variant whose rules you can explain, then factor in the betting structure and the game format.</p></section>
+<section class="brand-cta"><h2>A mentoring program built around your poker format</h2><p>Once you've chosen your variant, the next step is making decisions that fit its rules and your game format. In the Time Chamber, we work with players on their cash game, tournament or other formats, with individual follow-up, structured content and a community.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Vincent Bellepaume reports more than 100 000 € in profit at the tables in 2025. That's his own result, not an average or a guarantee. Access to the mentoring program is by application, starting with the free diagnostic. To see how it works, <a href="/en/poker-coaching/">check out the poker mentoring program</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>What's the easiest poker variant to learn?</h3><p>Texas Hold’em is often a practical starting point to <a href="/en/blog/poker-for-beginners/">get started in poker</a>, because the dealing rules and betting rounds are easy to follow. You still need to master the hand rankings and the order of action.</p><h3>What's the main difference between Hold’em and Omaha?</h3><p>In Hold’em, each player gets two hole cards and can use zero, one or two of them. In Omaha, you have to use exactly two hole cards and three community cards.</p><h3>Does Stud use community cards?</h3><p>No, each player gets their own cards, some hidden and others exposed. The hand is made with the cards dealt to that player.</p><h3>Is a tournament a poker variant?</h3><p>No, a tournament is a game format, like a cash game or a Sit and Go. It can be played in different variants, depending on the rules offered.</p><h3>Where can I find a mentoring program to improve in my format?</h3><p>The Time Chamber is a mentoring program with individual follow-up, tailored to each player's format and issues. Access is by application, starting with the free diagnostic.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

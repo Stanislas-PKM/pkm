@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>6-Max Poker Ranges: Charts and Preflop Strategy · Vincent Coach Poker</title>
+<meta name="description" content="6-max poker ranges explained: opening ranges by position and how to adjust them for cash games, tournaments and stack depth.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/6-max-poker-ranges/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/6-max-poker-ranges/">
+<meta property="og:title" content="6-Max Poker Ranges: Charts and Preflop Strategy">
+<meta property="og:description" content="6-max poker ranges explained: opening ranges by position and how to adjust them for cash games, tournaments and stack depth.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-b08c8dfa-ecbd-48ca-a100-8d7a55f4ec2a-img-0.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "6-Max Poker Ranges: Charts and Preflop Strategy", "description": "6-max poker ranges explained: opening ranges by position and how to adjust them for cash games, tournaments and stack depth.", "url": "https://vincentcoachpoker.com/en/blog/6-max-poker-ranges/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/6-max-poker-ranges/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-b08c8dfa-ecbd-48ca-a100-8d7a55f4ec2a-img-0.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:06:59Z", "dateModified": "2026-12-19T17:06:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/range-poker-6-max/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "6-Max Poker Ranges: Charts and Preflop Strategy", "item": "https://vincentcoachpoker.com/en/blog/6-max-poker-ranges/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/range-poker-6-max/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/6-max-poker-ranges/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/range-poker-6-max/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/range-poker-6-max/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>6-Max Poker Ranges: Charts and Preflop Strategy</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-b08c8dfa-ecbd-48ca-a100-8d7a55f4ec2a-img-0.webp" alt="Top-down illustration of a six-seat poker table with cards and a few chips." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> In 6-max, a preflop range groups the hands to play based on your position and the action in front of you. Opening ranges usually widen in late position, but a chart has to match the format, stack sizes and bet sizes of the game. Treat it as a reference point rather than a universal rule.</div>
+<p>What's a mediocre hand worth when five players can still act behind you? In 6-max, position and the decisions made before you determine which hands you can open or defend. A <strong>6-max poker range</strong> helps you organize those decisions instead of picking hands at random. To set your preflop reference points, also check out our <a href="/en/blog/poker-range-chart/">poker range chart</a>.</p>
+<p>A chart only makes sense in context, though: cash game or tournament, stack depth, position and the action before your turn. Even two opening charts can differ if they rest on different assumptions. So the right habit is to check which spot the chart covers, then learn why some hands make it into the range and others don't.</p>
+<h2>What is a preflop range in 6-max?</h2>
+<p>Say you've just been dealt your two cards. Your <strong>opening range</strong> is the set of hands you choose to raise when nobody has voluntarily put money in yet. That's different from a calling range against a raise, or a 3-bet range. Each situation calls for its own selection.</p>
+<p>A standard chart lays out the possible combinations in a 13-by-13 grid. Pocket pairs sit on the diagonal, suited hands are on one side and offsuit hands on the other. The letters "s" and "o" stand for suited and offsuit. So AJs means ace-jack suited, while AJo means ace-jack offsuit.</p>
+<!-- [IMAGE_PROMPT: Photographie éditoriale réaliste, ton professionnel. Montrer une personne assise à une table de poker et tenant des jetons roses, avec d’autres personnes et une salle de jeu intérieure doucement floutées en arrière-plan. Cadrage rapproché à hauteur de table, moment naturel et non posé, proportions réalistes, éclairage neutre. Ajouter une petite touche dorée #C8A55F sur un élément qui accepte naturellement cette couleur, sans teinte globale. Aucun texte lisible, logo ou marque. Composition distincte, directement liée à l’observation d’une main de poker.] -->
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person seated at a poker table holding pink chips, in a blurred indoor card room." loading="lazy" />
+<p>The grid shows you which hands are in a range, but it doesn't always say whether a hand is played every time or only at a certain frequency. It doesn't explain how to respond to a raise either. So read the chart's title, legend and assumptions before applying it to a real game.</p>
+<h2>How do opening ranges change by position?</h2>
+<p>Take the same hand from two different seats. Early in the action, several players are still to act: they can call or raise. On the button, only the blinds act after you preflop, and you have <a href="/en/blog/poker-positions/">position</a> postflop if they call. So your hand selection often widens as you get closer to the button.</p>
+<p>A chart published by GrindLab in April 2026 gives the following <a href="https://www.grindlab.gg/fr/blog/open-ranges-poker-positions" rel="noopener noreferrer" target="_blank">opening benchmarks</a> for 6-max cash games. These percentages describe the ranges in that chart, not a rule that holds at every table.</p>
+<table><tbody>
+<tr><th>Position</th><th>Suggested opening range</th><th>What to watch</th></tr>
+<tr><td>UTG</td><td>12 to 15%</td><td>Five players are still to act.</td></tr>
+<tr><td>HJ or MP</td><td>16 to 19%</td><td>The selection widens slightly.</td></tr>
+<tr><td>Cutoff</td><td>24 to 28%</td><td>Three players are still to act.</td></tr>
+<tr><td>Button</td><td>42 to 50%</td><td>Only the blinds are left to defend.</td></tr>
+<tr><td>Small blind</td><td>30 to 40%</td><td>You'll be out of position after the flop.</td></tr>
+</tbody></table>
+<p>The general trend is more useful than memorizing a single percentage: your <strong>position at the table</strong> changes how many opponents are left to act and the conditions you'll play under after the flop. Even on the button, don't automatically open the same range against very aggressive blinds as against players who rarely defend. Use the chart as a starting point, and keep paying attention to the table.</p>
+<h2>What should you check before using a chart?</h2>
+<p>Before you pick a cell, identify the exact scenario. Does the chart cover an unopened pot, defending against a raise or responding to a 3-bet? An opening range doesn't answer the question "what do I do facing a raise?" In that second case, you have to consider the opener's seat, your position and the players still to act.</p>
+<p>Next, check the stack depth, the forced bets and the raise size used. A chart built for deep stacks doesn't carry over as is to a short stack. Likewise, a bigger raise increases the cost of calling and changes which hands can continue. Charts are only comparable if their assumptions are close.</p>
+<p>An analysis of the <a href="https://www.rangesharp.com/blog/complete-preflop-range-chart-6max" rel="noopener noreferrer" target="_blank">factors that shift ranges</a> points out that stack depth, rake and opponent profiles all matter when reading a cash game range. In practice, write these parameters down before studying the percentages. This simple check keeps you from mixing up two charts that actually deal with different situations.</p>
+<h2>Cash games vs. tournaments: why keep separate benchmarks?</h2>
+<p>A cash game chart describes a setting where chips are worth real money and players can usually reload. In a tournament, your stack is measured in blinds, which go up as the event goes on. The stage of the tournament, the other players' stacks and pay jump pressure can all weigh on your decisions.</p>
+<p>So a cash game chart doesn't automatically become a tournament chart, even if the table has six players. For an MTT, pick benchmarks built for that format and stack depth. As your stack shrinks, your preflop strategy may need to include pot-commitment and shove decisions, which can't be boiled down to a simple opening chart.</p>
+<!-- [IMAGE_PROMPT: Infographie éditoriale professionnelle en illustration plane, sur fond clair et neutre. Créer une checklist verticale en trois étapes, avec numéros larges, icônes simples, libellés courts exclusivement en français et beaucoup d’espace blanc : « 1. Position », « 2. Action avant vous », « 3. Format et tapis ». Utiliser #C8A55F comme accent principal pour les badges, contours et repères, avec du gris foncé pour le texte et une palette sobre. Lisibilité immédiate, aucun microtexte, aucun logo, aucune marque, aucun élément décoratif superflu.] -->
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-b08c8dfa-ecbd-48ca-a100-8d7a55f4ec2a-img-2.webp" alt="Three-step checklist: check your position, the action in front of you, then the format and stacks." loading="lazy" />
+<p>Before moving a chart over to another format, check at least three things: position, the action already taken and stack depth. For tournaments, add the stage of the event and what's at stake with pay jumps. These criteria help you spot when a chart works as a baseline and when it no longer fits the spot.</p>
+<h2>How do you go from a chart to a sound decision?</h2>
+<p>Say you're in the cutoff and everyone before you has folded. You then look at an opening range built for that position. If a player has already raised, the scenario changes: you now have to choose between folding, calling or 3-betting based on your cards, the opener's position and the players behind you.</p>
+<p>To study these situations, work through hand families instead of trying to memorize every cell. First identify the strong hands, then the suited hands that play well after the flop, and finally the marginal hands whose value depends more on position. A <strong>preflop chart</strong> in <a href="/en/blog/poker-ranges-pdf/">poker range PDF</a> form makes review easier, as long as you keep the spot's assumptions with it.</p>
+<p>Preflop doesn't settle the whole hand. Once the flop is dealt, the board texture and your opponents' actions shape what comes next. The short river spot below is a reminder that hand analysis doesn't stop after the preflop open.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/lYiQ0t8b1jk?rel=0&amp;playsinline=1" title="Spot of the day: raise the river? #cashgamepoker #poker #pokerstrategy" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot of the day: raise the river? #cashgamepoker #poker #pokerstrategy</figcaption></figure>
+<p>If you want to connect preflop ranges to the decisions that follow, our article on <a href="/en/blog/gto-poker/">GTO poker</a> offers another framework. Whatever model you study, write down the reasons you deviate: a range that's too wide, an automatic defend or an adjustment based on too small a sample aren't equivalent decisions.</p>
+<section class="article-conclusion"><h2>Key takeaways on 6-max ranges</h2><p>A <strong>6-max preflop range</strong> depends on position, the action in front of you, the format and stack depth. Opening ranges tend to widen in late position, but a chart's percentages are tied to its assumptions. Check the spot, keep cash games and tournaments separate, then use the chart as a baseline to build sound decisions.</p></section>
+<section class="brand-cta"><h2>Structure your preflop and postflop decisions</h2><p>If you know the charts but not when to deviate from them, the real work is connecting ranges to the context and to opponent profiles. A clear method helps you review your decisions instead of applying cells mechanically.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>In our mentoring program, the Time Chamber, we work on ranges with a method that ties together the diagnosis of leaks, reading opponents and a decision matrix from preflop to the river. The mentoring program is personalized and access is by application, starting with the free diagnostic. To find out more about <a href="https://vincentcoachpoker.com">our poker mentoring program</a>, read the details and see whether this approach fits the way you play.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2>
+<h3>What is a range in 6-max poker?</h3><p>It's the full set of hands a player can play in a given situation at a table with six seats at most. It depends mainly on position and the action already taken.</p>
+<h3>Why open more hands on the button?</h3><p>Because only the blinds are left to act before the flop, and the button usually has position after the flop. The exact range still depends on how the blinds defend.</p>
+<h3>Does an opening range work against a raise?</h3><p>No, it usually describes a situation where nobody has raised yet. Facing a raise, you need a defending range built for the positions involved.</p>
+<h3>Can you use the same range in cash games and tournaments?</h3><p>Not automatically. Stacks, blinds and tournament-specific pressure change the conditions of your decisions, so pick a chart built for your format.</p>
+<h3>How do you improve beyond memorizing charts?</h3><p>Analyze why a hand is opened, called or raised in a specific spot, then review the decisions you made. Our mentoring program, the Time Chamber, works on these choices in a personalized setting, by application, starting with the free diagnostic.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

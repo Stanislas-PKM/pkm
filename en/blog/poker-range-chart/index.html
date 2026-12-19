@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker Range Chart: How to Read and Adjust It · Vincent Coach Poker</title>
+<meta name="description" content="Poker range chart explained: how to read the preflop grid and adjust it to your position, the action, your format and stack depth.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/poker-range-chart/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/poker-range-chart/">
+<meta property="og:title" content="Poker Range Chart: How to Read and Adjust It">
+<meta property="og:description" content="Poker range chart explained: how to read the preflop grid and adjust it to your position, the action, your format and stack depth.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker Range Chart: How to Read and Adjust It", "description": "Poker range chart explained: how to read the preflop grid and adjust it to your position, the action, your format and stack depth.", "url": "https://vincentcoachpoker.com/en/blog/poker-range-chart/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/poker-range-chart/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:06:59Z", "dateModified": "2026-12-19T17:06:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/tableau-de-range-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker Range Chart: How to Read and Adjust It", "item": "https://vincentcoachpoker.com/en/blog/poker-range-chart/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/tableau-de-range-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-range-chart/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/tableau-de-range-poker/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/tableau-de-range-poker/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Poker Range Chart: How to Read and Adjust It</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person seated at a poker table holding pink chips, in a blurred indoor card room." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> A poker range chart shows the hands to play in a specific preflop situation. To use it correctly, check the position, the previous action, the format and the stack depth, then treat the grid as a decision baseline to adjust rather than an automatic rule.</div>
+<p>The same hand can be worth a raise on the button and a fold under the gun. Why? Because a <strong>poker range chart</strong> only makes sense when it's tied to a specific situation. To set your reference points, you can <a href="/blog/ranges-poker-pdf" hreflang="fr">download poker ranges in PDF</a>, then look at what each cell tells you before you act.</p>
+<p>In Texas Hold'em, your hole cards aren't played in isolation: your seat, the action already taken and the stack depth all change the decision. A preflop chart is a cheat sheet for specific conditions, and it won't play the same way at every table. Reading one means checking its assumptions, then learning to adjust it without swapping reasoning for memorization. This distinction keeps you from making misleading comparisons between charts.</p>
+
+<h2>What does a poker range chart show?</h2>
+<p>A range chart sums up the starting hands tied to an action in a given situation. In a standard grid, pocket pairs sit on the diagonal, suited hands are on one side and offsuit hands on the other. The notation separates, for example, AKs (suited) from AKo (offsuit).</p>
+<p>A 13×13 grid covers the 169 starting hand categories in Texas Hold'em. Each cell shows an action, usually raise, call or fold. Some charts also show mixed frequencies, when a hand can be played more than one way. The <a href="https://pokergtosolver.com/en/articles/preflop-gto-ranges" rel="noopener noreferrer" target="_blank">PokerGTO Solver</a> guide lays out this organization by hand class.</p>
+<p>Colors make the grid easy to read, but their meaning isn't universal. Always check the document's legend before interpreting a cell. Depending on the chart, a colored cell can mean a raise, a call or a split frequency.</p>
+<!-- [IMAGE_PROMPT] Photographie éditoriale réaliste, lumière naturelle et rendu professionnel. Vue rapprochée en trois quarts d’une personne assise à une table de poker, concentrée sur une grille imprimée de mains de départ près de cartes et de quelques jetons. Moment naturel, sans pose publicitaire, sans écran ni interface numérique. Papier et matériel de jeu aux proportions réalistes. Palette neutre, avec un petit détail doré #C8A55F sur un accessoire de table. Aucun texte lisible, aucune marque, aucun logo. -->
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-dc394c1d-b2a7-41e7-9f27-2b1b090b280b-img-1.webp" alt="A person studying a printed grid of starting hands next to cards and chips on a poker table." loading="lazy" />
+
+<h2>How do you pick the right chart for your situation?</h2>
+<p>Before you look up a cell, make sure the chart matches the hand you're playing. An opening chart doesn't automatically give you the right answer facing an opponent's raise. The charts published by <a href="https://www.preflopwizard.app/blog/preflop-charts" rel="noopener noreferrer" target="_blank">Preflop Wizard</a> separate formats, positions and stack depths, among other things.</p>
+<ol>
+<li><strong>Format:</strong> check the number of players and whether you're playing a cash game or a tournament.</li>
+<li><strong>Position:</strong> note your seat and the seats of the players still to act.</li>
+<li><strong>Previous action:</strong> distinguish an unopened pot from defending against a raise or a 3-bet.</li>
+<li><strong>Effective stack:</strong> take into account the smaller stack between you and your opponent, as well as the chart's assumptions.</li>
+</ol>
+<p>These details define the strategic situation the chart is built for. A chart designed for deep stacks or a six-handed table doesn't carry over mechanically to another context. If an assumption is missing, treat the chart as a general reference point rather than an exact instruction.</p>
+<!-- [IMAGE_PROMPT] Infographie éditoriale professionnelle, rendu final en illustration vectorielle nette sur fond blanc cassé neutre. Une checklist verticale simple en quatre étapes, avec une icône claire et un grand numéro pour chaque étape : « Format », « Position et action », « Tapis effectif », « Hypothèses ». Utiliser le doré #C8A55F comme accent principal sur les numéros, coches et cadres, avec du texte graphite très lisible. Texte exclusivement en français, aucun microtexte, aucune marque ni logo, généreux espaces blancs. -->
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-dc394c1d-b2a7-41e7-9f27-2b1b090b280b-img-2.webp" alt="Illustrated checklist of the criteria to check: format, position and action, effective stack and assumptions." loading="lazy" />
+
+<h2>Why do position and action change the range?</h2>
+<p>Take an open from early position, then an open from the button. In early position, several opponents can still raise or call: hand selection is usually tighter. On the button, fewer players are left to act and you'll often have position after the flop. That can justify a wider selection, depending on the chart you're using.</p>
+<p>Position alone isn't enough, though. A suited hand can have more postflop potential than an offsuit one, while a hand that looks strong can be dominated if you're up against a tight range. You need to tell an <strong>opening range</strong> apart from a <strong>defending range</strong>: they respond to different actions.</p>
+<p>Finally, a starting chart knows nothing about the tendencies you've seen at your table. Notes on your opponents can help put a decision in context, without replacing the basic strategic assumptions.</p><p><a href="/en/blog/poker-hud-stats/">HUD stats</a> make sense when you relate them to the context: VPIP and PFR describe different aspects of preflop activity, and the number of hands observed helps you judge how reliable a tendency is. They add to your notes without replacing an analysis of the situation.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/68aSOJE7Fhk?rel=0&amp;playsinline=1" title="Why notes at the table matter! #cashgamepoker #poker #casino" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Why notes at the table matter! #cashgamepoker #poker #casino</figcaption></figure>
+
+<h2>Cash games, tournaments and stack depth</h2>
+<p>Imagine using the same chart in a cash game and in a tournament. In a cash game, the blinds normally stay the same. In a tournament, they go up level after level, and the strategic value of chips also depends on the stage and the payout structure. <strong>Stack depth</strong> and format can therefore call for different adjustments.</p>
+<p>The sample charts published by <a href="https://www.pokerskill.com/fr/charts/preflop/" rel="noopener noreferrer" target="_blank">Poker Skill</a> spell out assumptions like format, depth and raise size. That's a good reading habit: look at these parameters before comparing two ranges or memorizing one.</p>
+<p>To dig deeper into what's specific to this format, read our guide to <a href="/blog/cash-game-poker" hreflang="fr">cash game poker strategy</a>. In every case, avoid moving a chart from one context to another without checking the conditions it was built for.</p>
+
+<h2>From a chart to a complete decision method</h2>
+<p>A static document can work as a quick reference. A visualization or editing tool can help you organize ranges. But neither a chart nor an app tells you, on its own, why a decision fits your situation or how to play on after the flop.</p>
+<p>When you want to go beyond memorization, we connect <strong>preflop ranges</strong> to the analysis of technical and mental mistakes, to opponents' tendencies and to decisions all the way to the river. In our mentoring program, the Time Chamber, this approach is built on the 3D Equation, a structured method organized around these three areas. To review the basics, you can also <a href="/blog/comment-gagner-au-poker" hreflang="fr">learn how to win at poker</a>.</p>
+<p>So the right choice depends on what you need: a quick baseline to look up, a way to organize game scenarios or a mentoring program suited to your struggles. A generic chart can be a good starting point. To improve, you also have to understand its assumptions and know when they no longer match the hand you're playing.</p>
+
+<section class="article-conclusion"><h2>Key takeaways for using a range</h2><p>A <strong>poker range chart</strong> is useful when it matches your position, the current action, the format and the stack depth. Read its legend, check its assumptions and use it as a working baseline. You still have to adjust the decision to the context and the information available at the table.</p></section>
+
+<section class="brand-cta"><h2>Go further with the Time Chamber</h2><p>If you know the cells of a chart but hesitate as soon as the context changes, it can help to connect ranges, reading opponents and decision-making. The goal is to move past memorization and build a method that fits your game.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>In our mentoring program, the Time Chamber, we combine one-on-one follow-up, structured content and a community of players. We apply the 3D Equation to work on leaks, opponents' patterns and decisions from preflop to the river. Access is by application, starting with the free diagnostic, and the mentoring program adapts to each player's format and issues. <a href="/la-salle-du-temps" hreflang="fr">Learn more about the Time Chamber</a>.</p></section>
+
+<section class="article-faq"><h2>Frequently asked questions</h2>
+<h3>What's the difference between a range and a range chart?</h3><p>A range is a set of hands tied to a situation and an action. The chart shows it visually so it's easier to read.</p>
+<h3>Does a preflop chart apply to every table?</h3><p>No, it depends on its assumptions, like position, previous action, format and stack depth. Check these parameters before using it.</p>
+<h3>How do you read the colors on a range chart?</h3><p>Check the legend first, because colors don't always mean the same thing from one chart to another. They can stand for an action or a play frequency.</p>
+<h3>Should you follow the chart to the letter?</h3><p>No, a chart is a reference point and knows nothing about your opponents' particular tendencies. Use it to structure your decision, then factor in the context.</p>
+<h3>Can a mentoring program help you use ranges better?</h3><p>Yes, if what you need goes beyond looking up a chart and also covers analyzing your decisions or your opponents. In our mentoring program, the Time Chamber, we work on these areas with a personalized method.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>
