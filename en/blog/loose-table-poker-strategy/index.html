@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Loose Table Poker Strategy: Key Adjustments That Work · Vincent Coach Poker</title>
+<meta name="description" content="Loose table poker strategy: adjust your ranges, bet sizing, and bluffs to exploit passive and aggressive players at loose tables.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/">
+<meta property="og:title" content="Loose Table Poker Strategy: Key Adjustments That Work">
+<meta property="og:description" content="Loose table poker strategy: adjust your ranges, bet sizing, and bluffs to exploit passive and aggressive players at loose tables.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Loose Table Poker Strategy: Key Adjustments That Work", "description": "Loose table poker strategy: adjust your ranges, bet sizing, and bluffs to exploit passive and aggressive players at loose tables.", "url": "https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T16:52:59Z", "dateModified": "2026-12-19T16:52:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Loose Table Poker Strategy: Key Adjustments That Work", "item": "https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Loose Table Poker Strategy: Key Adjustments That Work</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Crowded poker room with several tables and a player in the foreground" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> At a loose table, cut back on marginal hands, adjust your raise sizes, and favor value bets over bluffs. Against passive players, make dominated hands pay and use your implied odds in position. Against aggressive players, pick your calls more carefully and let their bets build your big pots.</div>
+<p>Why do your usual raises stop working when almost everyone calls? At a loose table, the problem usually comes from a <strong>loose table poker strategy</strong> that ignores who you're actually playing against. To structure your adjustments, see our method to <a href="/blog/comment-exploiter-les-fish/" hreflang="fr" title="How to exploit a fish in poker with method and composure">exploit loose players methodically</a>.</p>
+<p>Playing at a loose table means separating how many hands people play from how aggressive they really are. A player who limps and calls a lot doesn't create the same problems as an opponent who raises nonstop. Your position, the number of players in the pot, and stack depth then decide how much each decision is worth.</p>
+<h2>Tell loose passive players apart from loose aggressive players</h2>
+<p>Start with what each player does most often, not a general label. Loose passive players get into lots of pots, then limp, check, or call. Loose aggressive players also play wide, but they raise and bet much more often.</p>
+<p>This split between passive and aggressive tables, laid out by <a href="https://www.thepokerbank.com/strategy/general/loose-table/" rel="noopener noreferrer" target="_blank">The Poker Bank</a>, keeps you from applying the same fix to two opposite dynamics. At a passive table, pots are rarely raised but often multiway. At an aggressive table, they grow faster and reraises are common.</p>
+<table>
+<tbody><tr><th>Profile</th><th>What you see</th><th>Main adjustment</th></tr>
+<tr><td>Loose passive</td><td>Frequent limps and calls, few raises</td><td>Value bets, fewer bluffs</td></tr>
+<tr><td>Loose aggressive</td><td>Raises, 3-bets, and repeated bets</td><td>Selective calls, traps with strong hands</td></tr>
+</tbody></table>
+<p>To sharpen this read, our guide helps you <a href="/blog/comment-detecter-rapidement-un-recreatif-dun-reg-highlights-128/" hreflang="fr" title="How to quickly spot a recreational player in poker">quickly spot recreational players</a> from their visible habits. Above all, note the hands shown at showdown, because they confirm or correct your first impressions.</p>
+<h2>Adjust your preflop ranges and raise sizing</h2>
+<p>You raise with pocket aces and four opponents call. Your hand is still strong, but the flop gets more dangerous and your raise didn't isolate anyone. Your <strong>sizing</strong> has to serve a specific goal.</p>
+<p>Against passive players, a bigger raise can get more value from your strong hands, as long as you're not counting on it to fold everyone out. With easily dominated hands, like an ace with a weak kicker, just tighten up.</p>
+<p>Against an aggressive player, favor hands that hold up well against a reraise. Keep your 4-bets selective, based on their 3-bet frequency, your positions, and effective stacks. A speculative hand often loses value when several raises are still possible behind you.</p>
+<p>In both spots, we recommend that you <a href="/blog/le-jeu-serre-aggressif-en-holdem-nl-shorthanded/" hreflang="fr" title="Tight-aggressive play in shorthanded NL Hold'em: the method">take a tight-aggressive approach</a>, without letting selectivity turn into passivity. Track how each sizing works instead of applying an automatic rule.</p>
+<h2>Understand multiway pots and speculative hands</h2>
+<p>A multiway pot has at least three players. Small pairs and suited connectors can gain value there, because a set or a strong draw sometimes gets paid off better. That boost still doesn't make any call automatic.</p>
+<p>On the button with 6♥ 5♥, you can consider calling after two limps if the price is low. That option gets less attractive if a raise is still likely behind you. From early position, the same hand also puts you out of position against several opponents.</p>
+<p>Also weigh <strong>reverse implied odds</strong>. A draw can complete into a hand that's still dominated, and a set can lose to a higher set. Postflop playability matters as much as the name of your starting hand.</p>
+<h2>Use position, pot odds, and implied odds</h2>
+<p>The math starts with the immediate price. If the pot holds 12 bb and you have to call 4 bb, your call is 25% of the final 16 bb pot. So you need at least 25% equity to break even, not counting future winnings or position effects.</p>
+<p>The analysis from <a href="https://combinaisonpoker.fr/strategie/multiway/" rel="noopener noreferrer" target="_blank">Combinaison Poker</a> points out that multiway pots change pot odds, implied odds, and <strong>fold equity</strong>. So implied odds aren't just about picturing a big win. You have to estimate who will pay you, with what hand, and how much of their stack you can really win.</p>
+<p>In late <strong>position</strong>, you get more information before you decide. You can also control the price by checking behind. In cash games, deep stacks make some speculative hands more attractive. In tournaments, blind pressure and chip value call for more caution.</p>
+<h2>Favor value bets and cut down on bluffs</h2>
+<p>Against a calling station, your bluff has to fold out a player who calls too much. So your fold equity is low. Your best hands and slightly thinner <strong>value bets</strong> become your main source of profit.</p>
+<p>Pick a size that worse hands can actually call. There's no point betting big just to "protect" when your opponent won't fold anyway. That said, give credit to an unexpected raise from a usually passive player.</p>
+<p>Against loose aggressive players, the adjustment is different. Your bluff-catchers can call more often if their bluffing ranges really are wide. With a very strong hand, sometimes let them bet before you raise.</p>
+<p>Our article on this profile explains how to <a href="/blog/pourquoi-vous-perdez-trop-souvent-contre-les-fishs-calling-stations/" hreflang="fr" title="Why do you lose against calling stations in poker?">adjust your game against a calling station</a>. That way, you can tie each bet to an observed tendency instead of an automatic habit.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/vqcYgshGZNg?rel=0&amp;playsinline=1" title="Secrets to Winning Big at Poker: Simple Strategies That Pay" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Secrets to Winning Big at Poker: Simple Strategies That Pay</figcaption></figure>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Player holding pink chips at a poker table in a dimly lit room" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Manage variance and your bankroll at a loose table</h2>
+<p>Multiway pots increase how often you take bad beats and how big the swings get. So one bad result on a hand doesn't prove your adjustment was wrong. Judge the quality of the decision first, based on the information you had.</p>
+<p>Keep your poker <strong>bankroll</strong> separate from your personal spending. Decide ahead of time on the stakes and the number of buy-ins you're willing to risk. If a session is wrecking your focus, leave the table instead of trying to get even.</p>
+<p>After the session, tag three kinds of hands: missed value, bluffs that didn't make sense, and calls that were too loose. This short review keeps you from drawing conclusions from the amount won or lost alone. It also gives you concrete examples to work on.</p>
+<h2>Apply your adjustment plan during the session</h2>
+<p>A simple plan keeps you from changing styles after every bad beat. It should stay flexible enough to take in new observations. Four checks are enough to structure your next session.</p>
+<ol>
+<li>Watch who limps, who calls, and who raises, then note the hands shown.</li>
+<li>Adjust your ranges and sizings based on position and the number of opponents.</li>
+<li>Go for value against passive players and choose your bluff-catchers carefully against aggressive players.</li>
+<li>Review a few decisions after the session, without changing your whole plan over one result.</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-6713b0ae-3b5a-45b8-8dd4-fb3dff83133f-img-2.webp" alt="Four-step checklist for adjusting your strategy at a loose poker table" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<section class="article-conclusion"><h2>Build an adjustment that lasts</h2><p>An effective <strong>loose table poker strategy</strong> starts with an accurate read of the players. From there, you adjust your ranges, give every sizing a purpose, and use the odds, without turning every multiway pot into an invitation to bluff. Your best benchmark is still the decision itself: if you can explain why you bet, call, or fold, you're on the right track.</p></section>
+<section class="brand-cta"><h2>Find the leak that costs your game the most</h2><p>If your adjustments still come down to playing tighter without real analysis, the problem may be your hand selection, your player reads, or how you handle multiway pots. A diagnostic connects these symptoms to your real decisions, in live cash games and online.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Our free diagnostic has 9 questions and shows your #1 leak right away, no email required. You also get your ranking of the 7 leaks and a PDF guide. For one-on-one work, our mentoring program, the Time Chamber, combines personal follow-up, a community, and the 3D Equation method, by application only. You can <a href="/en/diagnostic/">take the free diagnostic of your poker strategy</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2>
+<h3>Should you always play tighter at a loose table?</h3>
+<p>No, what you mainly need to cut are the marginal hands that become hard to play against several opponents. Some speculative hands keep their value in position, at a low price, and with enough implied odds.</p>
+<h3>How do you recognize a loose passive player?</h3>
+<p>They get into lots of pots, but they limp, check, or call more often than they raise. Confirm the read with the hands they show and, if you use a tracker, with the gap between their VPIP and PFR.</p>
+<h3>Are bluffs off-limits against calling stations?</h3>
+<p>They aren't off-limits, but their fold equity is usually too low to be your main plan. Favor value bets and reassess your hand when this kind of player shows unusual aggression.</p>
+<h3>Are small pairs worth playing in multiway pots?</h3>
+<p>They can be when the call is cheap, stacks are deep, and your opponents pay off your sets. Still, avoid spots where a raise behind you or dominated draws seriously hurt your expected value.</p>
+<h3>How should you structure your progress at these tables?</h3>
+<p>Work on one adjustment at a time using hands you actually played, then check whether your hypothesis holds up. Our mentoring program, the Time Chamber, ties together leak diagnosis, opponent reads, and a decision matrix with personal follow-up. Access is by application only, with support adapted to your format.</p>
+</section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker Overbet: Definition, Math, and When to Use It · Vincent Coach Poker</title>
+<meta name="description" content="Poker overbet: the math, when to bet more than the pot for value or as a bluff, and the mistakes to avoid with this sizing.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/poker-overbet/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/poker-overbet/">
+<meta property="og:title" content="Poker Overbet: Definition, Math, and When to Use It">
+<meta property="og:description" content="Poker overbet: the math, when to bet more than the pot for value or as a bluff, and the mistakes to avoid with this sizing.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker Overbet: Definition, Math, and When to Use It", "description": "Poker overbet: the math, when to bet more than the pot for value or as a bluff, and the mistakes to avoid with this sizing.", "url": "https://vincentcoachpoker.com/en/blog/poker-overbet/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/poker-overbet/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T16:52:59Z", "dateModified": "2026-12-19T16:52:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/overbet/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker Overbet: Definition, Math, and When to Use It", "item": "https://vincentcoachpoker.com/en/blog/poker-overbet/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/overbet/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-overbet/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/overbet/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/overbet/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Poker Overbet: Definition, Math, and When to Use It</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Busy poker room, a person in the foreground and several tables in the background." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> An overbet is a bet bigger than the pot before the action. It gives your opponent a higher price and is used mainly to bet for value or to bluff, when the spot is right. Whether it makes sense depends on the ranges, the community cards, and the response you expect.</div>
+<p>Why put in more chips than the pot when a normal bet could do the job? The <strong>poker overbet</strong> is a sizing choice, not a flashy move: it changes the price you offer your opponent and the pressure you put on their range. To make it work, tie the amount to the relative strength of the ranges, the community cards, and the action you want to get. Thinking about your bet in a structured way also helps you <a href="/blog/le-bon-sizing-pour-se-faire-caller-highlights-133/" hreflang="fr">adjust your sizing to get paid</a>, instead of picking an amount that has nothing to do with the hand.</p>
+<p>The principle is simple, but applying it means telling a very big bet apart from a bet that's actually justified. A big bet can fold out strong hands, while also scaring off the hands you were beating. It can also get expensive as a bluff if your opponent doesn't fold often enough. So look at the pot, each player's plausible hands, and the goal of your bet.</p>
+<h2>What exactly is an overbet in poker?</h2>
+<p>An overbet is a <strong>bet bigger than the pot</strong>: the amount is larger than the size of the pot when you bet. If the pot holds 100 chips and you bet 120, your bet is 120% of the pot. Betting 100 is a pot-sized bet, while betting 50 is a half-pot bet.</p>
+<p>The <a href="https://worldpokerfederation.org/fr/poker/comment-jouer-a-poker/termes-dargot-poker/" target="_blank" rel="noopener noreferrer">WPF definition</a> illustrates the term with a bet of 150 into a pot of 100. What counts is the amount you bet compared with the pot before the bet, not the pot after your opponent calls. This applies to postflop bets in No Limit Hold'em.</p><p>The order of action matters too: betting out of position into the previous street's aggressor can be a <a href="/en/blog/donk-bet-poker/">donk bet</a>. What makes it a donk bet is the order of action, not the size.</p>
+<p>A bet bigger than the pot doesn't automatically mean "all-in." If your remaining stack is bigger than the pot, you can choose an amount in between. If you put in all your chips, it's an all-in, which can also be bigger than the pot.</p>
+<h2>How do you calculate the size and the pressure it creates?</h2>
+<p>Say there are 100 chips in the pot and you bet 150. Your bet is 1.5 times the pot, or 150%. If your opponent calls, they also put in 150. The final pot then reaches 400, leaving aside earlier bets.</p>
+<p>To call, your opponent invests 150 to play for a final pot of 400. So they need about 37.5% equity to break even on the call in this simplified math. A bigger amount raises the price of calling, but it doesn't guarantee a fold: it all depends on which hands and draws your opponent continues with.</p><p>Whether you're <a href="/blog/lart-de-rendre-son-adversaire-pot-comitted/" hreflang="fr">pot committed</a> depends on the price of the call and the equity required, not just by the chips already invested. Even after putting in a lot of chips, you have to compare your hand's equity to the price of the call to decide whether the call still holds up.</p>
+<p>As a pure bluff, with no equity when you get called, a bet of 150 into a pot of 100 has to make your opponent fold more than 60% of the time to show an immediate profit. The math divides your 150 at risk by 250, the 100 in the pot plus your own 150 bet. If your hand still has a chance to win after a call, its equity improves the result. So this threshold doesn't replace reading the situation.</p>
+<h2>When can an overbet make sense?</h2>
+<p>Picture a river where your range has very strong hands, while your opponent often gets there with medium hands. A bet bigger than the pot can then force those hands into an expensive decision. To be consistent, your betting range has to include strong value hands and well-chosen bluffs, rather than a string of big bets made at random.</p>
+<p>In its article published in 2025, <a href="https://www.pokerstars.fr/poker/learn/strategies/overbet-poker-strategie/" target="_blank" rel="noopener noreferrer">PokerStars analyzes the overbet</a> as a bet tied to a polarized strategy: very strong hands and bluffs, with fewer medium hands. This helps explain the sizing, but it isn't enough on its own. You also have to check that the board texture and the earlier action make that story believable.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7f832c2e-a890-44e2-87b2-cbb28645db73-img-1.webp" alt="A decision moment at a poker table, while sizing up a big bet." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>On some turn or river cards, the runout can favor the strong hands in your range. On the other hand, if it completes draws your opponent can have, a big bet risks running into solid hands. Before you act, ask yourself which weaker hands can call for value and which bluffs can fold out better hands.</p>
+<p>If your goal is to fold out a better hand, the overbet is a <a href="/en/blog/how-to-bluff-in-poker/">poker bluff</a> and has to tell a consistent story. If you're betting a strong hand to get paid, look at which worse hands can call that amount. Either way, the size has to match the goal, not just the urge to apply pressure.</p>
+<h2>What should you check before betting more than the pot?</h2>
+<p>Before you push your chips in, run through a few concrete checks:</p>
+<ul>
+<li><strong>Your goal</strong>: are you trying to get called by weaker hands or to fold out better hands?</li>
+<li><strong>Your range</strong>: can you represent strong hands with the line you've taken since preflop?</li>
+<li><strong>Your opponent's response</strong>: which hands does your opponent call, raise, or fold against this size?</li>
+<li><strong>The cost of the bluff</strong>: is the number of folds you need realistic in this spot?</li>
+</ul>
+<p>A GTO strategy gives you a theoretical framework for studying decisions in terms of ranges, instead of thinking only about your own hand. A PokerNews article published in 2026 lays out these game theory basics for poker. In practice, test this framework against the tendencies you actually see in your opponent, instead of assuming every player reacts like a theoretical model.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person seated at a poker table holding pink chips." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Against a player who calls a lot, a very expensive bluff loses its appeal. Against a player who gives up too easily, some bluffs become more reasonable, as long as your line represents a strong hand. To go deeper into reading these reactions, you can also study how to <a href="/blog/comment-jouer-contre-un-joueur-agressif/" hreflang="fr">play against an aggressive player</a>.</p>
+<section class="article-conclusion"><h2>Key points before you choose this sizing</h2><p>An overbet is a bet bigger than the pot before the action. Its size raises the cost of calling and the pressure on your opponent's range, but it needs a clear reason: getting value or folding out specific hands. Before you bet, make sure your line represents strong hands, that your bluff can reach the number of folds it needs, and that your opponent's tendencies make your plan believable. A <strong>bet bigger than the pot</strong> is a tool for specific spots, not something to do on autopilot.</p></section>
+<section class="brand-cta"><h2>Structure your postflop decisions</h2><p>Choosing an overbet means tying together the odds, the ranges, and your opponent's profile, then reviewing the decision after the hand. If you want to stop playing on feel, a structured mentoring program can help you analyze these factors within your game format.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>The Time Chamber is our mentoring program, with personal follow-up, content to structure your method, and a community of players. It's for motivated players, determined beginners included, and access is by application only. The program works on decision-making, leaks, and opponent reads. <a href="/en/poker-coaching/">Discover the poker mentoring program</a> to learn more about how it works and how to join.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>Is an overbet always bigger than a pot-sized bet?</h3><p>Yes. The amount you bet has to be larger than the pot before your action. A bet equal to the pot isn't an overbet.</p><h3>Can you overbet as a bluff?</h3><p>Yes, if your line represents a strong hand and your opponent can fold enough hands. Also weigh the cost of the bluff and its equity when it gets called.</p><h3>Should you save the overbet for the river?</h3><p>No. You can consider it on different postflop streets, depending on the ranges, the board, and the remaining stacks. The amount has to stay consistent with how the hand can play out.</p><h3>Why bet more than the pot with a strong hand?</h3><p>A big bet can win more chips when weaker hands are willing to call. If they all fold, a smaller bet would sometimes have won more.</p><h3>How do you get better at choosing an overbet?</h3><p>Note the ranges, the pot size, your goal, and the response you expect before you bet. After the session, compare your reasoning with your opponent's possible actions and correct your assumptions.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

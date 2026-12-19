@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Spin and Go Tips From a Pro to Improve Your Game · Vincent Coach Poker</title>
+<meta name="description" content="Spin and Go tips from a pro: learn to choose your hands, adjust your decisions to stack sizes and handle variance without playing on feel.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/spin-and-go-tips/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/spin-and-go-tips/">
+<meta property="og:title" content="Spin and Go Tips From a Pro to Improve Your Game">
+<meta property="og:description" content="Spin and Go tips from a pro: learn to choose your hands, adjust your decisions to stack sizes and handle variance without playing on feel.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Spin and Go Tips From a Pro to Improve Your Game", "description": "Spin and Go tips from a pro: learn to choose your hands, adjust your decisions to stack sizes and handle variance without playing on feel.", "url": "https://vincentcoachpoker.com/en/blog/spin-and-go-tips/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/spin-and-go-tips/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T16:52:59Z", "dateModified": "2026-12-19T16:52:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/spin-and-go-les-conseils-dun-pro/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Spin and Go Tips From a Pro to Improve Your Game", "item": "https://vincentcoachpoker.com/en/blog/spin-and-go-tips/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/spin-and-go-les-conseils-dun-pro/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/spin-and-go-tips/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/spin-and-go-les-conseils-dun-pro/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/spin-and-go-les-conseils-dun-pro/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Spin and Go Tips From a Pro to Improve Your Game</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Several players handling cards and chips around tables in a brightly lit poker room." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> You play a Spin &amp; Go by adapting your decisions to three-handed play, your position and the effective stacks. Build preflop ranges, use push-fold charts as benchmarks, then watch how your opponents react after the flop. To improve, evaluate your decisions over a sample of games, without confusing results with quality of play.</div>
+<p>Should you shove as soon as your stack gets short, or does every decision depend on the spot? In this fast format, a preflop mistake can cost you a lot, but a reflex learned without context can cost you chips too. For a refresher on the format, check out <a href="/blog/sit-n-go-poker/" hreflang="fr">the basics of sit and go</a>.</p>
+<p><strong>Pro tips</strong> for Spin and Go start with a simple idea: choose your action based on position, stacks and the player types at the table. A useful plan goes beyond a hand chart. It connects preflop decisions to postflop play, then separates strategic mistakes from the normal swings of the format.</p>
+<h2>Why is a Spin &amp; Go played differently three-handed?</h2>
+<p>Say you're on the button with a smaller stack than both of your opponents. Your options then depend on your position, the blinds and the effective stack size, not just your cards.</p>
+<p>Three-handed, the button acts before the blinds preflop, then after them on the later streets. This position changes the value of hands and how you apply pressure. When a player busts, the game goes heads-up, with different positions and ranges to adjust.</p>
+<p>Nash charts give you a starting point for short-stack spots. The <a href="https://www.pokerstars.com/poker/learn/strategies/spin-go-nash-push-fold/" rel="noopener noreferrer" target="_blank">PokerStars Learn</a> guide presents them as a baseline for push-fold at 6 big blinds or less, and as a possible benchmark up to 13 big blinds. They're theoretical references, not an instruction to automatically shove every hand in that range.</p>
+<h2>Preflop: adapt your actions to the effective stack</h2>
+<p>At 12 big blinds, two spots that look alike can call for different decisions. Your position, the previous action and the profile of the player in the blinds change the value of a shove or a smaller raise.</p>
+<p>Start by defining a <strong>shoving range</strong> for each position and stack depth you run into often. Also study the hands you can raise or complete with instead of committing your whole stack. As you go from a comfortable depth to a short stack, your options shrink, but there's no single threshold that works everywhere.</p>
+<p>Before you shove, ask yourself what you win if your opponents fold and what happens when they call. A shove can pick up the blinds without a showdown, but once you get called, your equity is all that counts. Facing a raise that's already in, you're no longer making a first-in decision.</p>
+<p>To review your decisions in context, <a href="/en/blog/poker-tournament-strategy/">tournament strategy</a> can round out your preflop benchmarks. The goal is to connect theory to position and the actions you actually see, instead of applying a chart without adjusting it.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person sitting at a poker table holds pink chips, with a blurred card room in the background." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Postflop: read player types before you bet</h2>
+<p>You raised preflop and your opponent calls. Before you bet the flop, look at the board texture, your position and the previous action. An automatic bet gives your opponent a chance to continue with a range that's sometimes stronger than yours.</p>
+<p><strong>Reading player types</strong> starts with concrete observations: does a player often call raises, give up against bets, or mostly raise with strong hands? A few reliable tendencies guide your choices, but a single hand isn't enough to establish a consistent pattern.</p>
+<p>Choose a bet because it serves a specific goal, for example getting value from a weaker hand or folding out hands that still have equity. If you don't know which worse hands will call, consider whether checking protects your hand's value better and keeps the pot small.</p>
+<p>After you play, write down the hands where your decision depended on an uncertain read. A hand review lets you compare your reasoning with the information you had, instead of judging only the final result. The video below covers general poker mistakes; it isn't specific to Spin &amp; Go.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/y5KChAltCgw?rel=0&amp;playsinline=1" title="The Mistakes THAT RUIN YOU at Poker (A Pro Explains Everything)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>The Mistakes THAT RUIN YOU at Poker (A Pro Explains Everything)</figcaption></figure>
+<h2>Multipliers and variance: separate your play from your results</h2>
+<p>Two stretches of play of similar quality can end with very different results. Multipliers change the possible payouts, while the cards and the all-ins create their own swings.</p>
+<p>An analysis updated on October 27, 2026 estimates that, in the $15 Spin model it studied, the 120x, 240x and 3,600x multipliers together come up 0.016% of the time, or about once every 6,250 games, according to <a href="https://www.pokerlistings.com/poker-strategies/sit-and-go/how-to-make-a-profit-playing-spin-and-gos-a-statistical-deep-dive" rel="noopener noreferrer" target="_blank">PokerListings' statistical analysis</a>. These numbers describe that particular model, not necessarily the structure of every site.</p>
+<p>To evaluate your game, separate the <strong>quality of your decisions</strong> from the financial result of a handful of games. Save the important hands and note recurring spots: position, depth, preflop action and your opponent's response. Also check out our tips on <a href="/en/blog/how-to-manage-poker-variance/">handling variance in poker</a> to stick to a method through rough patches.</p>
+<p>Avoid changing your ranges after a single losing streak. First check whether your decisions have changed, then compare a larger sample. Tracking chip EV can complement your results, without replacing hand analysis or studying spots.</p>
+<h2>Bankroll and improvement: pick benchmarks that last</h2>
+<p>If a losing streak pushes you to move up or down in stakes without a plan, set your rules before you play. Decide the maximum buy-in you're willing to risk, the conditions that trigger a move down and the budget you set aside for poker.</p>
+<p>A 2016 university thesis on bankroll management in sit and gos highlights the importance of factors like rake, the number of opponents and the payout structure when analyzing risk. The exact features of a Spin &amp; Go vary depending on the game offered, but it shows why bankroll management doesn't come down to a universal number of buy-ins.</p>
+<p>Choose a level where your losses stay within your budget and where you can keep making thoughtful decisions. To structure that choice, read <a href="/en/blog/poker-bankroll-management/">the right bankroll for each format</a>. Also set a rule for regular reviews, for example after a set block of games, rather than reacting to each isolated result.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="A person sitting at a poker table raises one hand, while other players are visible in the room." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>To improve, turn every repeated mistake into a study question. Write down the spot, your reasoning and an alternative to test, then come back to that hand after you play. This routine gives you a concrete benchmark without crediting every win to your skill or blaming every loss on variance.</p>
+<section class="article-conclusion"><h2>Key benchmarks for playing Spin &amp; Gos</h2><p>A solid strategy combines preflop ranges, adjusting to stack sizes, watching your opponents and keeping your bankroll under control. Use charts as starting points, then factor in position and the actions already taken. Finally, evaluate your decisions over time: the result of one game isn't enough to measure the quality of your play.</p></section>
+<section class="brand-cta"><h2>Mentoring to structure your game</h2><p>When stacks get shorter, it helps to review your decisions and separate your mistakes from the swings. In the Time Chamber, we work on spotting your leaks, reading player types and a decision method based on probabilities, with personal follow-up tailored to each player's needs.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Our mentoring program covers cash games, tournaments and other formats, but its description doesn't explicitly mention Spin &amp; Go: start with the free diagnostic to see whether it fits your game. Vincent Bellepaume reports generating more than €100,000 in profit at the tables in 2025; that's his own result and it doesn't guarantee yours. To see whether this mentoring program fits your needs, you can <a href="/en/poker-coaching/">discover the poker mentoring program</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>What's the priority at the start of a Spin &amp; Go?</h3><p>Start by noting your position and comparing the effective stacks. These two benchmarks let you choose a sound preflop action before you evaluate your hand on its own.</p><h3>Should you always go all-in with a short stack?</h3><p>No, push-fold is a useful benchmark in some short-stack spots, not an automatic rule. Position, previous action and your opponents can change the decision.</p><h3>How do you improve your postflop game?</h3><p>Watch your opponents' concrete tendencies and think about the goal of each bet. After you play, review the hands where your decision relied on an uncertain read.</p><h3>How do I know if I'm improving despite variance?</h3><p>Track your decisions and your results over a large enough sample, then spot the mistakes that keep coming back. Avoid drawing conclusions from a single game or a short streak.</p><h3>Does the Time Chamber work with Spin &amp; Go players?</h3><p>Our mentoring program tailors its approach to your format and covers cash games, tournaments and other formats. Spin &amp; Go isn't named explicitly in its description, so start with the free diagnostic to see whether it fits your game.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

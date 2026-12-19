@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Pot Control in Poker: When and How to Keep the Pot Small · Vincent Coach Poker</title>
+<meta name="description" content="Pot control in poker helps you manage the size of the pot based on your hand, without giving up value or handing out free cards.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/pot-control-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/pot-control-poker/">
+<meta property="og:title" content="Pot Control in Poker: When and How to Keep the Pot Small">
+<meta property="og:description" content="Pot control in poker helps you manage the size of the pot based on your hand, without giving up value or handing out free cards.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Pot Control in Poker: When and How to Keep the Pot Small", "description": "Pot control in poker helps you manage the size of the pot based on your hand, without giving up value or handing out free cards.", "url": "https://vincentcoachpoker.com/en/blog/pot-control-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/pot-control-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T16:52:59Z", "dateModified": "2026-12-19T16:52:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/pot-control/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Pot Control in Poker: When and How to Keep the Pot Small", "item": "https://vincentcoachpoker.com/en/blog/pot-control-poker/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/pot-control/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/pot-control-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/pot-control/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/pot-control/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Pot Control in Poker: When and How to Keep the Pot Small</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="A person seated at a table in a busy poker room, surrounded by other players." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> Pot control means keeping the pot small when your hand has decent value but can't easily handle a lot of action. Checking is an option, not an automatic rule. Your opponent's range, the board, position, stack depth and the risk of giving a free card determine whether you should slow down or bet.</div>
+<p>You have top pair with a medium kicker, and your opponent called the flop. Should you keep betting or slow down? <strong>Pot control in poker</strong> matches the size of the pot to your hand's relative strength, without automatically giving up value. To work on your preflop bet sizing too, learn to <a href="/blog/range-et-sizing-etes-vous-un-joueur-equilibre/" hreflang="fr">adapt your ranges and sizings</a>.</p>
+<p>The answer depends on your <strong>opponent's range</strong>, the <strong>board texture</strong>, your position and the effective stacks. A medium-strength hand on a dry board can check one street. That same hand on a connected board sometimes needs to bet to protect its equity. The right habit is to plan how you'll react to a raise before you put more chips in.</p>
+<h2>What is pot control in poker?</h2>
+<p>Pot control means not building the pot with a hand that can win at showdown but doesn't want to commit a big stack. With middle pair or top pair with a weak kicker, you may prefer to check or call rather than bet and risk a raise.</p>
+<p>The <a href="https://nlh.poker/articles/pot-control-guide-en" target="_blank" rel="noopener noreferrer">NLH Poker guide</a> describes controlling the pot with a medium-strength hand, by checking or using a smaller bet size. The goal isn't to check every street. It's to choose a line that fits the hands your opponent can keep playing.</p>
+<p>This is different from <strong>slowplaying</strong>. You control the pot with a decent hand that's vulnerable to a lot of action. Slowplaying means underplaying a very strong hand to get your opponent to bet. We also explain <a href="/en/blog/slow-play-poker/">when to slowplay a strong hand</a>, because these two lines serve different goals.</p>
+<h2>Example: keeping a medium hand in a reasonable pot</h2>
+<p>You raise on the button with KQ and the big blind calls. The flop comes Q-7-2 rainbow. You bet, and your opponent calls. On a blank turn, checking behind can keep you from building a big pot with just one pair.</p>
+<p>That check doesn't mean you're giving up on the hand. It keeps weaker hands and possible bluffs in your opponent's range. If your opponent bets the river, weigh the amount, the card and their tendencies before you decide. A small bet doesn't always deserve a call, any more than a big bet always means you're beat.</p>
+<p>In this line, the decision mainly depends on the worse hands that could call another bet. If there are plenty of them, a value bet can still be the better play. If they fold often and the hands that raise you have you dominated, slowing down becomes more attractive.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person seated at a poker table holds pink chips, with a blurred card room in the background." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Why doesn't checking guarantee a small pot?</h2>
+<p>Say you're out of position with middle pair. You check the turn to limit the action, but your opponent can bet big. You then have to choose between calling, raising and folding, sometimes with a river still to come.</p>
+<p>So checking doesn't put a cap on the pot. It hands the initiative to your opponent, who can bet now and keep up the pressure on the next street. Pot control in poker isn't just about checking: a small bet can also reduce the amount you put in compared to a big bet, while protecting your hand against certain draws.</p>
+<p>Before you check, ask yourself what you'll do against a bet. If you'll happily call a modest amount, your plan is clear. If you don't know what to do against a raise, compare the benefits of betting, especially value and protection, with those of checking, such as keeping bluffs in your opponent's range.</p>
+<h2>How do position and stacks change the decision?</h2>
+<p>On the button, you act after your opponent and can check behind. That gives you more options to control the pace of the hand. Out of position, you act first and can't stop your opponent from betting after you check.</p>
+<p>A GTOkiller population report published in 2026, based on 6,889,103 flops in single-raised pots, shows continuation bets on 64% of flops when the aggressor is in position, versus 47% out of position. These figures apply to the pool studied on GG Poker at NL10 to NL50 and aren't a rule that holds for every game. (<a href="https://gtokiller.com/population-report/gtokiller-population-report-gg-nl10-50-2026.pdf#page=2" target="_blank" rel="noopener noreferrer">gtokiller.com</a>)</p>
+<p>Effective stack depth matters too. With deep stacks, several bets can still put a lot of chips in after the flop. A single pair then needs careful planning if the hands that keep the action going often beat you. With few chips behind, the stack-to-pot ratio can make a value bet or a commitment decision more natural.</p>
+<h2>A decision plan to avoid pot control out of fear</h2>
+<p>What should you do before checking or betting? Go through these four questions in order:</p>
+<ol>
+<li><strong>Relative strength</strong>: which of your opponent's hands do you beat at showdown?</li>
+<li><strong>Opponent's range</strong>: which worse hands will call another bet?</li>
+<li><strong>Board and position</strong>: which draws are still possible, and who acts next?</li>
+<li><strong>Plan against action</strong>: what will you do if your opponent bets or raises?</li>
+</ol>
+<p>This thinking keeps you from checking just because you're afraid of a better hand. It also keeps you from betting on autopilot with a hand that won't get called by anything worse. To go further, learn how to <a href="/blog/le-processus-de-reflexion-au-poker/" hreflang="fr">improve your poker thought process</a>.</p>
+<p>Bet sizes also need to be tied to the context. A <a href="https://poker.academy/blog/post/poker-bet-sizing-and-spr" target="_blank" rel="noopener noreferrer">Poker Academy analysis</a> looks at the links between sizing, stack-to-pot ratio and postflop spots. This approach helps you study a decision within the whole hand, instead of applying a standard bet to every hand.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-eac5017f-f010-439a-aa95-c493566a73cd-img-2.webp" alt="Four-step checklist for evaluating your hand, your opponent's range, the board and your plan against a raise." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<section class="article-conclusion"><h2>Key takeaways on pot control</h2><p><strong>Pot control</strong> is a choice of line, not a defensive reflex. Checking a medium hand makes sense when few worse hands will call a bet and you have a plan against action. On a dangerous board or against a range full of draws, betting for value or to protect your equity can be the better play.</p></section>
+<section class="brand-cta"><h2>Structure your decisions on every street</h2><p>Choosing between betting, checking and calling means connecting your hand strength to your opponent's range, the board and your position. A single decision on its own isn't enough: you also need to anticipate possible reactions and know how to play the following streets.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>We built the Time Chamber as a poker mentoring program with personalized follow-up, structured content and a community of players. The method works on diagnosing your technical and mental leaks, reading your opponents and a decision matrix from preflop to the river. The program adapts to your format and your weak spots. Access is by application, starting with the free diagnostic. To learn more, <a href="/en/poker-coaching/">discover the mentoring program</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>Does pot control always mean checking?</h3><p>No. Checking is a common option, especially in position, but a smaller bet can also limit the amount you invest. The right choice depends on your opponent's range, the board and how much protection you need.</p><h3>Which hands should you use pot control with?</h3><p>It's mostly useful with medium-strength hands, like a pair that can win at showdown but can't easily handle several big bets. A very strong hand usually wants to extract value instead.</p><h3>Should you pot control top pair?</h3><p>Not automatically. With a weak kicker and few worse hands that call, checking can work, while a board full of draws can justify a protection bet.</p><h3>Is pot control easier in position?</h3><p>Yes, because acting last lets you check behind and see the next street without facing a bet right away. Out of position, your opponent can still bet after you check.</p><h3>How can you improve at these decisions?</h3><p>Review your hands, noting your opponent's range, the worse hands that could call and your plan against a raise. The Time Chamber offers personalized mentoring to structure this work.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

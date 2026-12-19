@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Push or Fold Chart: How to Read Tournament Shove Ranges · Vincent Coach Poker</title>
+<meta name="description" content="A push or fold chart helps you decide whether to jam or fold based on position, blinds, antes and ICM pressure in tournaments.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/push-fold-chart/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/push-fold-chart/">
+<meta property="og:title" content="Push or Fold Chart: How to Read Tournament Shove Ranges">
+<meta property="og:description" content="A push or fold chart helps you decide whether to jam or fold based on position, blinds, antes and ICM pressure in tournaments.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Push or Fold Chart: How to Read Tournament Shove Ranges", "description": "A push or fold chart helps you decide whether to jam or fold based on position, blinds, antes and ICM pressure in tournaments.", "url": "https://vincentcoachpoker.com/en/blog/push-fold-chart/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/push-fold-chart/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T16:52:59Z", "dateModified": "2026-12-19T16:52:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/tableau-push-or-fold/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Push or Fold Chart: How to Read Tournament Shove Ranges", "item": "https://vincentcoachpoker.com/en/blog/push-fold-chart/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/tableau-push-or-fold/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/push-fold-chart/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/tableau-push-or-fold/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/tableau-push-or-fold/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Push or Fold Chart: How to Read Tournament Shove Ranges</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Players seated around tables in a busy poker room." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> A push or fold chart tells you which hands to jam or fold based on your position and your stack depth. It's a preflop benchmark, as long as you check its assumptions: action already in front of you, antes, number of players and ICM pressure. A range is a starting point you adapt to the spot, not a universal rule.</div>
+<p>At 10 BB, a hand you can play on the button can become a fold in early position. Position changes how many opponents can call you, and so how much sense it makes to get your stack in. To work on these preflop decisions, our <a href="/en/blog/open-shove-poker/">open shove poker chart</a> walks through open-shove spots alongside the push or fold benchmarks.</p>
+<p>A <strong>push or fold chart</strong> is useful when a short stack makes standard raises hard to play. But a chart doesn't automatically account for the bubble, your opponents' profiles or every possible action. So you need to know what it models before you apply a range. The right habit is to identify the exact spot, then use the matching chart, instead of memorizing an isolated list of hands.</p>
+<h2>What is a push or fold chart for?</h2>
+<p>You're first to act and your stack is short: sometimes the decision comes down to jamming or folding. <strong>Push or fold</strong> refers to that preflop choice. By going all in, you can win the blinds and antes right away, or get called and play the pot out to showdown. By folding, you keep your remaining chips, but you give up the pot that's already there.</p>
+<p>The chart matches a situation to a <strong>shoving range</strong>, meaning the hands you should jam with. Its main job is to keep you from improvising when your stack leaves little room after a raise. To understand how these choices change with a short stack, you can also read our article on <a href="/blog/le-jeu-en-tournoi-a-moins-de-13bb/" hreflang="fr">tournament play with less than 13 BB</a>.</p>
+<p>A "<a href="https://upswingpoker.com/push-fold-tournament-strategy-charts/" target="_blank" rel="noopener noreferrer">push fold poker chart</a>" usually means a grid of hands by position and stack depth. The cells correspond to the possible combinations: pairs, suited hands and offsuit hands. Depending on the chart, a cell means jam or fold, while another chart may show the hands you can call a jam with. Always check which action is being studied: pushing and calling aren't the same decision.</p>
+<h2>How do you read ranges based on your position and stack?</h2>
+<p>Start by counting your stack in <strong>big blinds</strong>, then note your position and the action in front of you. An open shove chart only applies if no one has raised before you. Facing an open or a jam, you need a range built for that sequence, because the number of opponents and the price to pay change.</p>
+<p>Position matters because more players are left to act in early position than on the button. The more there are, the more likely you are to run into a strong hand after you jam. At the same stack size, a <a href="https://fr.pokernews.com/strategie/statistiques-poker-evaluer-ranges-preflop-pfr-position-12031.htm" target="_blank" rel="noopener noreferrer">shoving range</a> is therefore usually tighter in early position and widens toward the late positions. In the small blind, the decision also depends on who's in the big blind and how they play.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person holds pink chips at a poker table in an indoor card room." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>At 10 BB, the "10 BB push fold range" can't be copied from one spot to another without checking the position and the previous action. At the same depth, a hand can be a shove on the button and a fold earlier in the orbit. To place these decisions within all your preflop hands, also check out our <a href="/blog/tableau-de-range-poker/" hreflang="fr">poker range chart</a>.</p>
+<p>A tournament push fold chart also has to match the table format. A chart calculated for nine players doesn't carry over as is to a six-handed game, where the positions and the number of players behind you are different. Also check the exact depth: a 5 BB range isn't interchangeable with a 10 BB or 15 BB range.</p>
+<h2>Which assumptions should you check before using a chart?</h2>
+<p>Before choosing a hand, check four things: your stack size, your position, the action already in front of you and the antes. Antes increase the pot you can win without getting called. So a chart calculated with antes can give a different range than one built without them.</p>
+<p>Also check whether the chart is built on chips alone or factors in the payouts. A <strong>chip EV</strong> range evaluates the decision based on chips won or lost. As you approach the bubble or a big pay jump, <strong>ICM in poker</strong> factors in what busting costs you in real money. The same jam can then be less attractive, especially if you risk busting while other players are shorter.</p>
+<p>Finally, tell shoving ranges apart from calling ranges. The player who jams can win if everyone folds, while the player who calls has to win at showdown. So a hand that's in an all-in range isn't automatically strong enough to call an opponent's jam. When in doubt, reread the assumptions before comparing the two charts.</p>
+<h2>When should you step outside the jam-or-fold framework?</h2>
+<p>A binary chart simplifies the choice between jamming and folding, but not every stack depth comes down to those two options. As your stack grows, a smaller raise or a limp can become part of the plan, depending on your position and the situation. Treating a shove chart as a complete strategy at a depth where those options matter can make you miss important decisions.</p>
+<p>Table dynamics matter too. If the players behind you call a lot, your jam is less likely to pick up the pot without a fight. Against opponents who fold a lot, though, the pressure of a shove is worth more. These adjustments don't replace the baseline range: they help fit it to the real conditions of the hand.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-b2eb9702-d707-419d-a538-3ac4fb4ee9f0-img-2.webp" alt="Four-step infographic for checking position, stack, previous action and antes or ICM." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>To pick the right <strong>range chart</strong>, make sure it specifies positions, stack depths and its starting assumptions. Our <a href="/blog/ranges-poker-pdf/" hreflang="fr">poker ranges in PDF</a> can work as a review tool, but a printed chart is still just a baseline: it doesn't replace analyzing the action and the tournament context.</p>
+<h2>How do you turn ranges into reliable decisions?</h2>
+<p>Instead of learning a long list all at once, work on the spots that come up again and again. Choose a position and a stack depth, find the hands close to the line between shove and fold, then check whether the action in front of you really matches the chart's scenario. That way, misreads are easier to spot.</p>
+<p>If you regularly hesitate between several options, guidance tailored to your format can help you analyze your decisions instead of reciting cells. The Time Chamber is a mentoring program with personal follow-up, structured content and a decision-making method built on probabilities. Vincent Bellepaume reports more than €100,000 in profit at the tables in 2025; that's his own result, not a promise for the players he works with.</p>
+<section class="article-conclusion"><h2>Key takeaways on push or fold charts</h2><p>A <strong>push or fold chart</strong> gives you a preflop benchmark, as long as you pick the chart that matches your position, your stack and the current action. Check the antes and whether the chart assumes chip EV or ICM. When limping, raising or your opponents' profiles change the spot, adapt your decision instead of blindly applying a cell.</p></section>
+<section class="brand-cta"><h2>Structure your poker progress</h2><p>Knowing a range isn't always enough to play a tournament well. You also need to recognize the spots where it applies, gauge the effect of ICM pressure and understand the habits of the players at your table.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>The Time Chamber combines coach-led mentoring, personal follow-up and a method tailored to each player's format and weak spots. Access is by application, starting with the free diagnostic. To see whether this mentoring program fits your goals, <a href="/en/poker-coaching/">discover the Time Chamber</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>At what stack size should you use a push or fold chart?</h3><p>It becomes useful when your stack is short enough to make standard raises hard to play after the flop. The exact threshold depends on position, antes and the other options your strategy uses.</p><h3>Is the shoving range the same from every position?</h3><p>No. In early position, more players are left behind you; on the button, there are fewer. So position changes which hands make a good shove.</p><h3>Can you use the same chart for 6-max and 9-max?</h3><p>Not without checking its assumptions. The number of seats changes the positions and the number of opponents who can still act.</p><h3>Why is a calling range different from a shoving range?</h3><p>A shove can win the pot if everyone folds, while a call has to win at showdown. So a hand good enough to jam isn't necessarily strong enough to call an opponent's jam.</p><h3>How can you work on push or fold ranges with a mentor?</h3><p>The Time Chamber offers personal follow-up tailored to each player's format and weak spots. You work on your decisions and how you apply them at the table, beyond memorizing a chart.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

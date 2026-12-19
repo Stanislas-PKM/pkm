@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>When to Raise in Poker: From Preflop to the River · Vincent Coach Poker</title>
+<meta name="description" content="Learn when to raise in poker, from preflop to the river: weigh your position, your opponent&#x27;s action, the pot and the stacks before betting more.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/when-to-raise-in-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/when-to-raise-in-poker/">
+<meta property="og:title" content="When to Raise in Poker: From Preflop to the River">
+<meta property="og:description" content="Learn when to raise in poker, from preflop to the river: weigh your position, your opponent&#x27;s action, the pot and the stacks before betting more.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "When to Raise in Poker: From Preflop to the River", "description": "Learn when to raise in poker, from preflop to the river: weigh your position, your opponent's action, the pot and the stacks before betting more.", "url": "https://vincentcoachpoker.com/en/blog/when-to-raise-in-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/when-to-raise-in-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T16:52:59Z", "dateModified": "2026-12-19T16:52:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/quand-relancer-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "When to Raise in Poker: From Preflop to the River", "item": "https://vincentcoachpoker.com/en/blog/when-to-raise-in-poker/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/when-to-raise-in-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/quand-relancer-au-poker/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>When to Raise in Poker: From Preflop to the River</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Several players seated or standing around tables in a busy poker room." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> Raise when your hand, your position and the previous action justify increasing the bet. Preflop, factor in the players already in the hand and the stacks. After the flop, raise to get value, fold out certain hands or protect your equity. After a check, you can only raise if an opponent bets after you.</div>
+<p>Should you raise every time your hand looks strong? Not necessarily. Knowing <strong>when to raise in poker</strong> means looking at the whole situation, not just your cards. To build solid preflop foundations, you can check out <a href="/blog/les-5-raisons-de-relancer-une-main-preflop/" hreflang="fr">the reasons to raise preflop</a>. The goal is to choose an action that fits your position, the bets already in and where you want to take the hand next.</p>
+<p>A raise increases the price to continue and can grow the pot. It can also isolate an opponent or get them to give up the pot. But if you raise too often or with the wrong sizing, you risk putting chips in without a clear <a href="/blog/quiz-le-plan-de-jeu-au-poker/" hreflang="fr">game plan</a>. The guidelines below mostly apply to No Limit Texas Hold'em, where the amount depends on the bets and the stacks available.</p>
+<h2>When is a raise legally allowed?</h2>
+<p>At the start of a betting round, if no one has bet, you can check or open the pot with a bet. After an opponent bets, you can <a href="/blog/quand-se-coucher-au-poker/" hreflang="fr">fold</a>, call or raise. A raise increases the current bet, while a call matches it. The <strong>check-raise</strong> is allowed in most games, though house rules can vary.</p>
+<p>A check doesn't let you raise right away: you pass the action, and you can only raise if someone bets behind you. If a player then bets, the action comes back to you and you can call, fold or raise. The <a href="https://www.wsoponline.com/pa/learn-to-play-poker/poker-rules/" rel="noopener noreferrer" target="_blank">WSOP rules</a> describe this option and note that every bet has to meet the game's minimum.</p>
+<h2>Preflop, position and action dictate the raise</h2>
+<p>Say everyone folds to you. A hand that fits your position can justify a <strong>preflop raise</strong> to take the initiative and try to win the blinds. The closer you are to the button, the later you act after the flop. In early position, more players are left to act, which usually calls for tighter hand selection.</p>
+<p>If an opponent has already raised, your decision changes: you can call, fold or 3-bet. 3-bet with a hand that can handle the pressure that follows, or as a planned bluff. Avoid calling just because you've already put in a blind. Check out our advice on <a href="/blog/un-conseil-sur-les-ranges-dopen-en-nl2-highlights-159/" hreflang="fr">NL2 opening ranges</a> to connect hand selection to position.</p>
+<p>Your sizing also has to fit the action. In No Limit, a minimum raise adds at least the size of the previous bet or raise. For example, facing a bet of 10, the minimum is a raise to 20 total. The <a href="https://www.pokerstars.fr/exit/" rel="noopener noreferrer" target="_blank">Texas Hold'em rules</a> include worked examples that help you tell the amount you add from the total you announce.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person seated at a poker table holds pink chips, with a blurred card room in the background." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>After the flop, raise for a clear reason</h2>
+<p>On the flop, a <strong>value</strong> raise aims to get chips from weaker hands that can call. It makes the most sense when your hand is strong enough and your opponent can continue with dominated hands or draws. On the other hand, raising a medium-strength hand against several players can bloat a pot you won't know how to play if you face another bet.</p>
+<p>A bluff raise tries to fold out part of your opponent's range. Before using one, ask yourself which stronger hands could really fold, and whether your line is believable. Raising "to see where you're at" isn't a good enough reason: better hands can call it, and it doesn't guarantee clear information.</p>
+<h2>The check-raise only works after an opponent bets</h2>
+<p>You're out of position with a strong hand: you check, then your opponent bets. You can then raise when the action comes back to you. This line, called a <strong>check-raise</strong>, can build the pot with a value hand or apply pressure with a well-chosen bluff. It makes less sense if your opponent rarely bets after a check or if your raise can't make any useful hand fold.</p>
+<p>Before you use it, think about the hands your opponent can have, the board texture and the amount already in the pot. A big raise tends to fold out weak hands and leave you up against only very strong ones. A smaller raise costs less, but it often gives a draw better odds.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/t8wLLDA3SSM?rel=0&amp;playsinline=1" title="Spot of the day: inducing bluffs from our opponents! 🙌 #cashgamepoker #poker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot of the day: inducing bluffs from our opponents! 🙌 #cashgamepoker #poker</figcaption></figure>
+<h2>Before putting chips in, check five things</h2>
+<p>Before you raise, run a quick check: what action are you facing, what's your position, what's your goal, what size pot are you playing and what stacks are left behind? This <strong>read of the situation</strong> helps you avoid autopilot raises and plan your response if you get called or 3-bet.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-21587c0f-3262-4394-a811-61ae9be00d60-img-2.webp" alt="Vertical five-step infographic for checking the action, position, goal, pot and stacks before a raise." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<ol>
+<li><strong>Action</strong>: has no one bet, or are you facing a bet or a raise?</li>
+<li><strong>Position</strong>: how many players will act after you?</li>
+<li><strong>Goal</strong>: are you looking for value, folds or protection for your hand?</li>
+<li><strong>Pot</strong>: is your raise in proportion to the bets already in?</li>
+<li><strong>Stacks</strong>: what will you do if an opponent calls or 3-bets?</li>
+</ol>
+<p>In tournaments, the order of action and verbal declarations matter too. The <a href="https://wsop.gg-global-cdn.com/wsop/pdfs/2026-WSOP-Tournament-Rules.pdf" rel="noopener noreferrer" target="_blank">2026 WSOP rules</a> state that players must act in turn and set rules for declarations like "raise." In a live game, announce your action clearly and check the rules specific to the table.</p>
+<p>If your remaining stack makes a standard raise awkward, you also need to consider going all in. Our article on <a href="/en/blog/open-shove-poker/">the open shove in poker</a> covers that decision in the spots where it applies.</p>
+<section class="article-conclusion"><h2>Know your goal before you raise</h2><p>A good raise has a specific reason behind it: taking the initiative, getting value, making hands fold or protecting your equity. Before you act, connect that goal to your position, the previous action, the pot and the stacks. After a check, wait for an opponent to bet before considering a raise.</p></section>
+<section class="brand-cta"><h2>Structure your decisions at the table</h2><p>If you often hesitate between calling, raising and folding, working on your decisions with a method can help you spot what's missing from your thinking. The Time Chamber is our personalized, one-on-one mentoring program, built for players who want to structure their game in cash games, tournaments or other formats.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Our method, the 3D Equation, combines diagnosing your technical and mental leaks, observing your opponents' profiles and a decision matrix from preflop to the river. The program includes personal follow-up and a community of players. Access is by application, starting with the free diagnostic. To see whether this framework fits your situation, you can <a href="/en/poker-coaching/">discover the mentoring program</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>Can you raise after checking?</h3><p>Yes, if a player bets after your check and the action comes back to you. You can then call, fold or raise.</p><h3>What's the difference between a bet and a raise?</h3><p>A bet opens the action when no one has bet yet in the round. A raise increases a bet that's already been made.</p><h3>When should you raise preflop?</h3><p>Consider your hand, your position and the actions of the players before you. A raise should match your plan for the rest of the hand.</p><h3>Why check-raise?</h3><p>This play can build the pot with a strong hand or apply calculated pressure. It's only possible if an opponent bets after your check.</p><h3>How can you learn to choose your raises better?</h3><p>Note the previous action, your position, your goal and the stacks before every decision. The Time Chamber, our mentoring program, helps players who want to structure their poker decision-making.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

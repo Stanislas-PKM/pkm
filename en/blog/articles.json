@@ -6,5 +6,197 @@
     "slug": "gto-poker",
     "source_revision": "1791837535255173",
     "title": "GTO Poker Explained: Equilibrium, Solvers and Better Decisions"
+  },
+  "21587c0f-3262-4394-a811-61ae9be00d60": {
+    "image_alt": "Several players seated or standing around tables in a busy poker room.",
+    "meta_description": "Learn when to raise in poker, from preflop to the river: weigh your position, your opponent's action, the pot and the stacks before betting more.",
+    "published_at": "2026-12-19T16:52:59.235856Z",
+    "slug": "when-to-raise-in-poker",
+    "source_revision": "1797505391812191",
+    "title": "When to Raise in Poker: From Preflop to the River"
+  },
+  "29ab6563-fa9d-4e9f-8551-7bf6cb7bfd77": {
+    "image_alt": "A busy poker room with players around several tables.",
+    "meta_description": "Learn how to calculate poker odds: count your outs, estimate your chances on the turn and river, then compare your equity to the price of the call.",
+    "published_at": "2026-12-19T16:52:59.236528Z",
+    "slug": "poker-odds-calculation",
+    "source_revision": "1796599173297522",
+    "title": "Poker Odds Calculation: Outs, Equity and Pot Odds"
+  },
+  "302b1c57-b301-4324-b23b-9e24a9fb137f": {
+    "image_alt": "Several players handle cards and chips around poker tables in an indoor card room.",
+    "meta_description": "Master the open shove in tournament poker: weigh your stack, position, fold equity and ICM to choose between jamming, min-raising or folding.",
+    "published_at": "2026-12-19T16:52:59.236869Z",
+    "slug": "open-shove-poker",
+    "source_revision": "1797419115182500",
+    "title": "Open Shove in Poker: When to Jam Preflop in Tournaments"
+  },
+  "3d919747-c3da-4c7f-8ed0-e2d45a03d28d": {
+    "image_alt": "A person seated at a poker table holding pink chips.",
+    "meta_description": "Learn poker positions and why they matter: the order of action in 6-max and 9-max, and the adjustments that make sense from each seat.",
+    "published_at": "2026-12-19T16:52:59.237332Z",
+    "slug": "poker-positions",
+    "source_revision": "1797204001162563",
+    "title": "Poker Positions: Seat Order and Why Position Matters"
+  },
+  "5882a763-5b58-47f6-b14d-da12b6b37d0f": {
+    "image_alt": "Busy poker room with players around the tables.",
+    "meta_description": "How to read poker HUD stats: VPIP, PFR, 3-bet and postflop tendencies, then adjust your decisions based on the quality of the sample.",
+    "published_at": "2026-12-19T16:52:59.237699Z",
+    "slug": "poker-hud-stats",
+    "source_revision": "1797534583054907",
+    "title": "Poker HUD Stats: 10 Key Stats and How to Read Them"
+  },
+  "62578187-8abb-495c-aabd-0d3b59b2595d": {
+    "image_alt": "A busy poker room, with a player seated in the foreground and other tables in the background.",
+    "meta_description": "What a gutshot is in poker, its outs and odds, and how to tell whether calling an inside straight draw on the flop is profitable.",
+    "published_at": "2026-12-19T16:52:59.238031Z",
+    "slug": "gutshot-poker",
+    "source_revision": "1795079378370458",
+    "title": "Gutshot in Poker: Odds, Outs and When to Call"
+  },
+  "6404ddaf-1f4f-4885-bc88-547c5c377aa5": {
+    "image_alt": "Players seated at several tables in a poker room, some handling chips and cards.",
+    "meta_description": "Set mining in poker: weigh your odds of flopping a set, the price of the call, effective stacks and implied odds before you call preflop.",
+    "published_at": "2026-12-19T16:52:59.238471Z",
+    "slug": "set-mining-poker",
+    "source_revision": "1797347779355809",
+    "title": "Set Mining in Poker: How to Play Small Pocket Pairs"
+  },
+  "6713b0ae-3b5a-45b8-8dd4-fb3dff83133f": {
+    "image_alt": "Crowded poker room with several tables and a player in the foreground",
+    "meta_description": "Loose table poker strategy: adjust your ranges, bet sizing, and bluffs to exploit passive and aggressive players at loose tables.",
+    "published_at": "2026-12-19T16:52:59.239023Z",
+    "slug": "loose-table-poker-strategy",
+    "source_revision": "1797636220279712",
+    "title": "Loose Table Poker Strategy: Key Adjustments That Work"
+  },
+  "7f832c2e-a890-44e2-87b2-cbb28645db73": {
+    "image_alt": "Busy poker room, a person in the foreground and several tables in the background.",
+    "meta_description": "Poker overbet: the math, when to bet more than the pot for value or as a bluff, and the mistakes to avoid with this sizing.",
+    "published_at": "2026-12-19T16:52:59.239902Z",
+    "slug": "poker-overbet",
+    "source_revision": "1797348105727620",
+    "title": "Poker Overbet: Definition, Math, and When to Use It"
+  },
+  "88a2b89f-b799-4d51-9992-966af96378ff": {
+    "image_alt": "A person raises their hand at a table in the foreground of a busy poker room.",
+    "meta_description": "Which poker hands should you play? Factor in your position, the effective stack and the action in front of you before the flop.",
+    "published_at": "2026-12-19T16:52:59.240373Z",
+    "slug": "which-poker-hands-to-play",
+    "source_revision": "1797348153409328",
+    "title": "Which Poker Hands to Play by Position and Format"
+  },
+  "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
+    "image_alt": "",
+    "meta_description": "How to bluff in poker: read your opponent, the board, and your equity to choose a consistent line and cut down on costly bluffs.",
+    "published_at": "2026-12-19T16:52:59.240871Z",
+    "slug": "how-to-bluff-in-poker",
+    "source_revision": "1797348177614728",
+    "title": "How to Bluff in Poker: Pick the Right Spot and Line"
+  },
+  "8eb52c05-58f1-4f5a-9190-a77bfd1b2621": {
+    "image_alt": "A busy poker room, with a player in the foreground and full tables in the background.",
+    "meta_description": "How many buy-ins your poker bankroll needs for cash games, tournaments and sit and gos, with clear benchmarks to keep your risk under control.",
+    "published_at": "2026-12-19T16:52:59.241623Z",
+    "slug": "poker-bankroll-management",
+    "source_revision": "1797347822076837",
+    "title": "Poker Bankroll: How Many Buy-Ins for Each Format?"
+  },
+  "a0962e69-7a2e-46f3-b05c-203180b7e596": {
+    "image_alt": "A person seated at a poker table raises a hand in a busy card room.",
+    "meta_description": "Learn the essential poker terms: actions, positions, community cards, hand rankings and strategy jargon, explained with simple examples.",
+    "published_at": "2026-12-19T16:52:59.242196Z",
+    "slug": "poker-terms",
+    "source_revision": "1797146378056629",
+    "title": "Poker Terms: The Essential Vocabulary Explained"
+  },
+  "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
+    "image_alt": "Crowded indoor poker room, with a person in the foreground seated at a table.",
+    "meta_description": "Learn how to manage poker variance: protect your bankroll, review your decisions, and stay on track through the downswings.",
+    "published_at": "2026-12-19T16:52:59.242755Z",
+    "slug": "how-to-manage-poker-variance",
+    "source_revision": "1797347826755876",
+    "title": "How to Manage Poker Variance and Protect Your Bankroll"
+  },
+  "a9d906a2-2b99-4482-a0fb-9146b67d7475": {
+    "image_alt": "Person sitting in the foreground of a busy poker room.",
+    "meta_description": "Poker hand rankings follow a strict order: learn to recognize every hand, break ties with kickers and avoid the most common beginner mistakes.",
+    "published_at": "2026-12-19T16:52:59.243547Z",
+    "slug": "poker-hand-rankings",
+    "source_revision": "1797347867618023",
+    "title": "Poker Hand Rankings: Rules and Order for Beginners"
+  },
+  "b2eb9702-d707-419d-a538-3ac4fb4ee9f0": {
+    "image_alt": "Players seated around tables in a busy poker room.",
+    "meta_description": "A push or fold chart helps you decide whether to jam or fold based on position, blinds, antes and ICM pressure in tournaments.",
+    "published_at": "2026-12-19T16:52:59.243900Z",
+    "slug": "push-fold-chart",
+    "source_revision": "1797376740759638",
+    "title": "Push or Fold Chart: How to Read Tournament Shove Ranges"
+  },
+  "c09d4e0e-548a-419c-9d59-fc3cbdbe27e9": {
+    "image_alt": "Several players handling cards and chips around tables in a brightly lit poker room.",
+    "meta_description": "Spin and Go tips from a pro: learn to choose your hands, adjust your decisions to stack sizes and handle variance without playing on feel.",
+    "published_at": "2026-12-19T16:52:59.244292Z",
+    "slug": "spin-and-go-tips",
+    "source_revision": "1795560459395417",
+    "title": "Spin and Go Tips From a Pro to Improve Your Game"
+  },
+  "c4576c25-ed2d-49c0-97f2-46118bd3ccac": {
+    "image_alt": "Crowded indoor poker room, a player in the foreground raising a hand while other people gather around the tables.",
+    "meta_description": "Poker tournament strategy: adjust your game to the blinds, your stack depth, opponent profiles, and the pressure of the pay jumps.",
+    "published_at": "2026-12-19T16:52:59.244713Z",
+    "slug": "poker-tournament-strategy",
+    "source_revision": "1797419142339433",
+    "title": "Poker Tournament Strategy: Adjust Your Game to Each Stage"
+  },
+  "d65ab0e1-e483-4464-a174-0ca73406e828": {
+    "image_alt": "Busy poker room, with a player seated in the foreground and other tables in the background.",
+    "meta_description": "Poker tilt: learn to spot your triggers and build a routine that keeps you calm and stops impulsive decisions at the table.",
+    "published_at": "2026-12-19T16:52:59.245139Z",
+    "slug": "poker-tilt",
+    "source_revision": "1797348129002365",
+    "title": "Poker Tilt: How to Keep Your Cool at the Table"
+  },
+  "daa90560-1269-4bb1-bad6-aa55858f5eaa": {
+    "image_alt": "Donk bet in poker: definition, strategy and key decisions",
+    "meta_description": "What a donk bet is in poker, the spots where it works, how to build your range and how to respond when an opponent leads into you postflop.",
+    "published_at": "2026-12-19T16:52:59.245850Z",
+    "slug": "donk-bet-poker",
+    "source_revision": "1797117442941497",
+    "title": "Donk Bet in Poker: Definition, Strategy and Key Decisions"
+  },
+  "e163f345-111d-41a9-a51b-f72966efdab8": {
+    "image_alt": "A person seated at a poker table raises a hand, with other people visible in the background.",
+    "meta_description": "Is limping in poker always a mistake? Learn when to limp, when to raise, and how to adjust your decision to your position and the stack sizes.",
+    "published_at": "2026-12-19T16:52:59.246411Z",
+    "slug": "limping-in-poker",
+    "source_revision": "1796973220073268",
+    "title": "Limping in Poker: Is It Really a Bad Strategy?"
+  },
+  "e886a22e-a707-4059-8a04-f3a64d481b27": {
+    "image_alt": "Player in a black shirt at a table in a busy poker room",
+    "meta_description": "Learn how to play small pairs in poker: position, effective stacks, set mining and postflop decisions so you stop making calls that don't pay off.",
+    "published_at": "2026-12-19T16:52:59.246989Z",
+    "slug": "how-to-play-small-pairs",
+    "source_revision": "1796253399034675",
+    "title": "How to Play Small Pairs in Poker Based on Stack Sizes"
+  },
+  "eac5017f-f010-439a-aa95-c493566a73cd": {
+    "image_alt": "A person seated at a table in a busy poker room, surrounded by other players.",
+    "meta_description": "Pot control in poker helps you manage the size of the pot based on your hand, without giving up value or handing out free cards.",
+    "published_at": "2026-12-19T16:52:59.247214Z",
+    "slug": "pot-control-poker",
+    "source_revision": "1797318876053279",
+    "title": "Pot Control in Poker: When and How to Keep the Pot Small"
+  },
+  "f9bae86f-13d3-469c-a3e0-b9f91a06ae35": {
+    "image_alt": "A busy poker room with several players around the tables.",
+    "meta_description": "Slow playing in poker hides a strong hand to get your opponent to bet, but the board and the risk of draws decide when it's the right move.",
+    "published_at": "2026-12-19T16:52:59.247582Z",
+    "slug": "slow-play-poker",
+    "source_revision": "1797332661723319",
+    "title": "Slow Play in Poker: When to Underplay a Strong Hand"
   }
 }

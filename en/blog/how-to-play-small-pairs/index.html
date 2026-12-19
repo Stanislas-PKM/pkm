@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>How to Play Small Pairs in Poker Based on Stack Sizes · Vincent Coach Poker</title>
+<meta name="description" content="Learn how to play small pairs in poker: position, effective stacks, set mining and postflop decisions so you stop making calls that don&#x27;t pay off.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/how-to-play-small-pairs/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/how-to-play-small-pairs/">
+<meta property="og:title" content="How to Play Small Pairs in Poker Based on Stack Sizes">
+<meta property="og:description" content="Learn how to play small pairs in poker: position, effective stacks, set mining and postflop decisions so you stop making calls that don&#x27;t pay off.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "How to Play Small Pairs in Poker Based on Stack Sizes", "description": "Learn how to play small pairs in poker: position, effective stacks, set mining and postflop decisions so you stop making calls that don't pay off.", "url": "https://vincentcoachpoker.com/en/blog/how-to-play-small-pairs/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/how-to-play-small-pairs/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T16:52:59Z", "dateModified": "2026-12-19T16:52:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-jouer-les-petites-paires/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "How to Play Small Pairs in Poker Based on Stack Sizes", "item": "https://vincentcoachpoker.com/en/blog/how-to-play-small-pairs/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-jouer-les-petites-paires/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/how-to-play-small-pairs/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-jouer-les-petites-paires/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/comment-jouer-les-petites-paires/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>How to Play Small Pairs in Poker Based on Stack Sizes</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Player in a black shirt at a table in a busy poker room" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> Play a small pair based on the price, your position, the effective stacks and the action already in. Set mining is mostly justified when a set can win enough to make up for the flops you miss. If you don't hit, fold often against heavy pressure, unless you have a specific reason to continue.</div>
+<p>Knowing <strong>how to play small pairs</strong> starts with evaluating the price of the flop, your position and the effective stacks. An automatic call just because you have a pair costs a lot in the long run. To tell disciplined set mining apart from wishful thinking, we also cover <a href="/en/blog/set-mining-poker/">the keys to set mining</a>.</p>
+<p>Small pairs, usually 22 through 66, mostly gain value when they hit a disguised set. But that improvement is rare: the <a href="https://worldpokerfederation.org/fr/poker/comment-jouer-a-poker/termes-dargot-poker/" rel="noopener noreferrer" target="_blank">World Poker Federation</a> puts it at around 12% on the flop, or roughly one time in eight. So your plan has to account for the times you miss the board, not just the big pot you're hoping for.</p>
+<h2>What is a small pair really worth?</h2>
+<p>A pair of threes or sixes already has value before the flop, but it often loses strength when higher cards show up. So its value depends less on its rank alone than on how the hand plays out and what hands your opponents can hold.</p>
+<p><strong>Set mining</strong> means calling before the flop mainly to hit a third card of the same rank. A set is well disguised, which can let you win a lot of chips from an overpair. However, hitting the flop about one time in eight doesn't automatically make the call a winning play.</p>
+<p>Say calling costs 2 big blinds and you fold every time you miss the set. In a simplified model, you need to win about 15 big blinds net when you hit to make up for the calls you lose. This math doesn't account for the times your set loses, or the hands you win some other way. What it does show is why the price of the call and the money your opponent can still lose matter as much as the probability of hitting.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-e886a22e-a707-4059-8a04-f3a64d481b27-img-1.webp" alt="A pair of fours next to chips on a poker table" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Before the flop, decide based on position and price</h2>
+<p>You're on the button, nobody has raised, and you're dealt pocket fives: opening with a raise can fit your hand selection. You have the advantage of acting after most opponents and can sometimes win the blinds without seeing a flop. Early in the action, several players are still left to act behind you, which makes a small pair trickier to play.</p>
+<p>Facing a raise, don't call on reflex. Evaluate how much you have to put in, the stack depth and whether the raiser can pay you off if you hit. <strong>Implied odds</strong> are better when there are lots of chips left to win and your opponent gets attached to his top pair. They shrink if the raiser plays tight and folds easily.</p>
+<p>Position matters after the flop too. In position, you can more easily control the size of the pot if you miss, then bet for value when you hit. Out of position, you risk having to act without knowing whether your opponent wants to bet. Before you call, ask yourself whether you'll really be able to cash in on a set in this setup.</p>
+<p>Facing a 3-bet, calling isn't mandatory. The price goes up, the remaining stacks shrink and a low pair is often still hard to play after the flop. Folding is usually the simplest decision if the price no longer fits your plan. To work on your starting decisions, we also offer a guide on <a href="/en/blog/which-poker-hands-to-play/">which hands to play in poker</a> and an exercise on <a href="/blog/quizz-1-selection-des-mains-preflop/" hreflang="fr">preflop hand selection</a>.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="YOU'RE PLAYING YOUR 3-BET POTS WRONG! Here's MY SECRET METHOD (in 4 simple steps)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>YOU'RE PLAYING YOUR 3-BET POTS WRONG! Here's MY SECRET METHOD (in 4 simple steps)</figcaption></figure>
+<h2>Adjust your plan to cash games or tournaments</h2>
+<p>A deep stack in a cash game leaves more room to win chips after the flop. In a tournament, your stack is measured against the blinds, which go up level after level. A small pair then loses some of its appeal as a set-mining hand when the price of the call leaves too few chips behind.</p>
+<p>Formats aren't interchangeable. In 2024, the report on online poker from the ANJ (France's gaming regulator) split the market's gross revenue into about two thirds Sit&amp;Go, one fifth cash game and one tenth multi-table tournaments. These figures describe the market that year, not a strategy to apply. Still, they're a reminder that you need to adapt your decisions to the rules of each format.</p>
+<p>In a tournament, take into account your stack in big blinds, your position and the action before you. A pair can be used to raise or shove in some short-stack spots, but that decision depends on the players left to act and how often they call. Without a specific reason, don't just carry a deep-stacked cash game approach over to a tournament.</p>
+<h2>After the flop, know what to do with or without a set</h2>
+<p>You call with pocket fours and the flop comes king, 9, 3: you didn't hit your set, and two cards are higher than your pair. If an opponent bets big, folding is often better. Don't keep going just because there's still a turn and a river to come.</p>
+<p>A flop with no card higher than your pair can sometimes leave you ahead, especially against a single opponent. But the pair stays vulnerable to the next cards and to aggression. Take into account position, the number of players and the bet size. Don't turn a medium hand into a big pot without a clear reason to think worse hands can continue.</p>
+<p>If you hit a set, build the pot based on the board and your opponent's profile. On a draw-heavy flop, betting charges the hands that can improve. On a very dry board, slowing down can keep your opponent in the hand, especially if he bets a lot. So <strong>pot control</strong> doesn't always mean playing passively: choose an action that protects your hand while giving weaker hands a chance to pay you.</p>
+<p><strong>Variance in poker</strong> is part of the game: even a well-thought-out decision can lose a hand. Joueurs Info Service, a French problem-gambling helpline, points out that strategy and psychology don't erase <a href="https://www.joueurs-info-service.fr/Tout-savoir-sur-le-jeu/Presentation-des-jeux-d-argent-et-de-hasard/Poker-avez-vous-toutes-les-cartes-en-main" target="_blank" rel="noopener noreferrer">the role of chance</a>. So judge a decision on the information you had at the time, not on how that one hand turned out.</p>
+<h2>A simple routine to decide without getting stubborn</h2>
+<p>Before you put chips in with a pocket pair, ask yourself four questions: how much does the call cost, how much is left behind, who can still act, and what will you do if the flop doesn't help you? If you don't have a clear answer to that last question, avoid calling just in the hope of hitting a set.</p>
+<ul>
+<li><strong>Good position</strong>: you act late and have more information.</li>
+<li><strong>Deep enough stacks</strong>: there are enough chips left for a set to pay off.</li>
+<li><strong>An opponent who can pay</strong>: the player can continue with a weaker hand.</li>
+<li><strong>A plan if you miss</strong>: you're ready to fold against a big bet.</li>
+</ul>
+<p>After the session, write down the hands where you called before the flop and then kept going without improving. Go back over the price of the call, the position and the remaining stacks. In our mentoring program, the Time Chamber, we work on these decisions using each player's own hands, with personal follow-up, a structured method and discussions within a community of players.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-e886a22e-a707-4059-8a04-f3a64d481b27-img-2.webp" alt="Illustrated checklist of the criteria for playing a small pair" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<section class="article-conclusion"><h2>Key takeaways for playing small pairs</h2><p>To <strong>play small pairs in poker</strong>, don't confuse having a pair with an automatic reason to call. Check the price, the position, the effective stacks and whether your opponent can pay you off. If you miss the flop, fold often against heavy pressure. If you hit, size your bets to the board and the hands your opponent can still have.</p></section>
+<section class="brand-cta"><h2>Structure your decisions at the table</h2><p>When the same hesitations keep coming back preflop and after the flop, reviewing your hands with a method helps you understand where the costly decisions happen. We work with cash game players, tournament players and others, tailoring the work to the spots they face.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Our mentoring program combines personal follow-up, structured content, a community and work on your decisions from preflop to the river. We address technical leaks, opponent habits and mental preparation based on each player's needs. Access to the Time Chamber is by application. To learn how this program works, <a href="https://vincentcoachpoker.com">discover our poker mentoring program</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>Which hands count as small pairs?</h3><p>The term usually refers to pocket pairs from 22 to 66. Some players also include pocket sevens depending on their strategy or the context.</p><h3>Should you always call a raise with a small pair?</h3><p>No, calling depends on the price, the effective stacks and your position. Fold if the conditions don't let a set pay off or if the preflop action gets too expensive.</p><h3>What does set mining mean in poker?</h3><p>Set mining means calling with a pocket pair mainly in the hope of hitting a set on the flop. You also need to plan what to do when the flop doesn't help you.</p><h3>What should I do if I don't hit my set?</h3><p>Evaluate the board, the action and the number of opponents before investing more. Facing a big bet and several overcards, folding is often the safest decision.</p><h3>Can the Time Chamber help you work on these decisions?</h3><p>The Time Chamber is our poker mentoring program with personal follow-up, a structured method and a community of players. Access is by application.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

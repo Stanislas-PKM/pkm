@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker Positions: Seat Order and Why Position Matters · Vincent Coach Poker</title>
+<meta name="description" content="Learn poker positions and why they matter: the order of action in 6-max and 9-max, and the adjustments that make sense from each seat.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/poker-positions/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/poker-positions/">
+<meta property="og:title" content="Poker Positions: Seat Order and Why Position Matters">
+<meta property="og:description" content="Learn poker positions and why they matter: the order of action in 6-max and 9-max, and the adjustments that make sense from each seat.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker Positions: Seat Order and Why Position Matters", "description": "Learn poker positions and why they matter: the order of action in 6-max and 9-max, and the adjustments that make sense from each seat.", "url": "https://vincentcoachpoker.com/en/blog/poker-positions/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/poker-positions/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T16:52:59Z", "dateModified": "2026-12-19T16:52:59Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/les-positions-et-leur-importance-dans-le-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker Positions: Seat Order and Why Position Matters", "item": "https://vincentcoachpoker.com/en/blog/poker-positions/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/les-positions-et-leur-importance-dans-le-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-positions/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/les-positions-et-leur-importance-dans-le-poker/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/les-positions-et-leur-importance-dans-le-poker/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Poker Positions: Seat Order and Why Position Matters</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person seated at a poker table holding pink chips." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> In poker, acting after your opponents gives you useful information and makes postflop decisions easier. Your seat at the table shapes which hands you play, how you raise and how you defend your blinds. Seat names sometimes differ between 6-max and 9-max, but the number of players left to act is still the practical reference point.</div>
+<p>Is a pair of tens always worth a raise? No, because its value also depends on how many players are still left to act and where you'll be postflop. From the button, you can sometimes play this hand to take the initiative. From early position, it faces more players who can respond. That difference matters especially when you need to <a href="/blog/se-defendre-face-a-un-3bet-construction-dune-range-inexploitable-bouton-vs-bb/" hreflang="fr">defend your button range against a 3-bet</a>.</p>
+<p>Understanding <strong>poker positions and why they matter</strong> starts with the order of action. The player who acts after the others sees what they do before making his own decision. That affects hand selection, pot control and how you react to bets. Understanding this logic keeps you from playing every hand the same way no matter which seat you're in.</p>
+<h2>What does being in position mean in poker?</h2>
+<p>Picture a Texas Hold'em table with the button in front of one player. The button marks the dealer position and moves one seat after every hand. So the positions around the table change from one hand to the next instead of being fixed seats.</p>
+<p>Before the flop, the action starts with the player to the left of the big blind, usually called UTG, then moves around the table. The blinds act last preflop, since they've already posted their forced bets. After the flop, the action starts to the left of the button. The button then acts last if the hand gets to him.</p>
+<p>Being <strong>in position</strong> means acting after an opponent on the postflop streets. Being <strong>out of position</strong> means acting before him. These terms describe a relationship between players, not just the name of your seat. In a multiway pot, you can be in position on some opponents and out of position on others.</p>
+<h2>Why does position change the value of a hand?</h2>
+<p>Take the same hand, say king-jack offsuit. From early position, several players are still behind you and can raise. So you're making your decision with little information, and you risk playing out of position after the flop.</p>
+<p>On the button, fewer players can still act before the flop. If you get called, you'll be able to watch your opponent's action before you decide. That extra information helps you choose between checking, betting or calling. It also makes it easier to control the size of the pot and to bluff when your opponent shows weakness.</p>
+<p>Research on winnings by seat also looks at this gap between early and late positions. A <a href="https://files.core.ac.uk/download/pdf/74207463.pdf#page=41" rel="noopener noreferrer" target="_blank">university analysis of cash games</a> compares returns and contributions by seat. It's a reminder that position is a measurable strategic variable, not just a label for where you sit.</p>
+<p>Position doesn't turn a hand into a winner. It improves the decisions available to you. A medium-strength hand can be easier to play on the button than early in the action, while a strong hand can be hard to get value with out of position if your opponent controls the action.</p>
+<h2>How should you adjust your game to early position, late position and the blinds?</h2>
+<p>Say everyone folds to the button. Only the blinds are left to act before the flop. A hand that would be too weak to raise early in the action can then become a reasonable open, depending on the players and the stacks involved.</p>
+<p>In early position, tighten up: several players can still raise or call. In late position, fewer opponents are left to act. So you can consider a wider opening range, but that doesn't mean you have to raise every hand.</p>
+<p>The blinds are a different story. The small blind posts a forced bet, then usually acts before the other players after the flop. The big blind has already put in the most and acts last preflop, but acts early postflop. The price to defend can be attractive, but that doesn't make every call profitable.</p>
+<p>To work on decisions when the button opens and the big blind defends, our <a href="/blog/quiz-special-big-blind-vs-bouton-debutant/" hreflang="fr">big blind vs button quiz</a> lets you focus on this positional battle. After the session, also look at what your opponents actually did instead of assuming a seat always tells you how strong they are. An <a href="https://www.axios.com/local/san-diego/2026/05/08/san-diego-poker-tips-tim-acker-strategy-seven-mile-card-room-how-to-play" rel="noopener noreferrer" target="_blank">Axios article from May 2026</a> reports a pro's advice: acting later gives you more information.</p>
+<p>To avoid opening the same hands from every seat, see how to <a href="/blog/un-conseil-sur-les-ranges-dopen-en-nl2-highlights-159/" hreflang="fr">choose your opening ranges by position</a>. Your decision then has to account for how many players are behind you, how often they raise and how deep the stacks are.</p>
+<h2>Poker positions in 6-max and 9-max: what's the difference?</h2>
+<p>At a six-handed table, there are fewer seats between the first player to act and the button. So opens happen in a different context than at a nine-handed table. Seat names vary depending on the convention, especially for the first positions.</p>
+<table><tbody><tr><th>Format</th><th>Seat order before the flop</th><th>Strategic takeaway</th></tr><tr><td>6-max</td><td>UTG, HJ, CO, BTN, SB, BB. Some charts call the first seat LJ.</td><td>Fewer players behind each open.</td></tr><tr><td>9-max</td><td>UTG, UTG+1, UTG+2, LJ, HJ, CO, BTN, SB, BB.</td><td>More seats in early and middle position.</td></tr></tbody></table>
+<p>Don't stop at the seat label if your chart uses a different convention. Check how many players can still act and who's likely to have position postflop. Those are the things that shape your decision. To go deeper on <strong>6-max poker positions</strong>, see how to <a href="/blog/range-poker-6-max/" hreflang="fr">adjust your ranges to 6-max positions</a>.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-3d919747-c3da-4c7f-8ed0-e2d45a03d28d-img-1.webp" alt="Setting the explanation of positions in a poker room, with players gathered around a table." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>In 6-max, the button comes around to each player more often than in 9-max, since there are fewer seats at the table. That doesn't mean you should play every hand wider in every situation. Table dynamics, stack sizes and the players left to act still matter.</p>
+<h2>How do you turn the positional advantage into concrete decisions?</h2>
+<p>Before you raise or call, take a moment to check three things. This short routine ties your seat to the actual decision instead of relying only on the name of a position.</p>
+<ol><li>How many players can still act behind you?</li><li>If you get called, who acts after you on the flop?</li><li>What will you do if an opponent raises or bets on the next street?</li></ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-3d919747-c3da-4c7f-8ed0-e2d45a03d28d-img-2.webp" alt="Infographic with three questions to evaluate a poker decision based on position." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" /> 
+<p>A population report published in 2026 by GTOkiller shows the postflop gap in a specific context. Among GG Poker regulars at NL10 to NL50, the preflop aggressor bets 64% of flops in position, versus 47% out of position, in heads-up single-raised pots. The <a href="https://gtokiller.com/population-report/gtokiller-population-report-gg-nl10-50-2026.pdf#page=2" rel="noopener noreferrer" target="_blank">2026 data report</a> covers 6,889,103 flops in its sample. These frequencies describe that population and that format, not a rule to apply to every opponent.</p>
+<p>After a session, write down which seats your opponents open from, then how they react to raises. Compare those observations instead of concluding that a bet always means the same thing. </p><figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/68aSOJE7Fhk?rel=0&amp;playsinline=1" title="Why taking notes at the table matters! #cashgamepoker #poker #casino" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Why taking notes at the table matters! #cashgamepoker #poker #casino</figcaption></figure><p></p>
+<p>To structure this analysis over time, our mentoring program, the Time Chamber, connects diagnosing your technical and mental leaks with reading opponents and a decision matrix from preflop to the river. The program adapts to each player's format and weak spots.</p>
+<section class="article-conclusion"><h2>Key takeaways on poker positions</h2><p>Position matters in poker because of the information you have when it's your turn to act. Play more selectively when several players are still behind you, and judge every blind defense by the price and the postflop disadvantage. In 6-max and 9-max alike, count the players still in the hand instead of relying only on the name of the seat.</p></section>
+<section class="brand-cta"><h2>Improve your decisions from every position</h2><p>If you know the seat names but still hesitate when facing a raise or after the flop, the work is about connecting position, range and your opponent's action. A decision method helps you check the same reference points every hand, without reducing your strategy to a hand chart.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>In our mentoring program, the Time Chamber, we work on diagnosing your leaks, reading opponent tendencies and a decision matrix you can apply from preflop to the river. The follow-up is tailored to your format and your weak spots. The recommended workload averages one hour a day, or 7 to 10 hours a week. To get started, you can <a href="/en/diagnostic/">take the free diagnostic of your poker game</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>What's the best position in poker?</h3><p>The button is generally the most valuable seat after the flop, because it acts last when the hand continues. You get to see the other players act before choosing how to respond.</p><h3>Is the big blind in position preflop?</h3><p>The big blind acts last preflop if no one raises, because of the forced bet. After the flop, it acts early and is often out of position against the other players.</p><h3>Are positions the same in 6-max and 9-max?</h3><p>The button and the blinds exist in both formats, but 9-max has more seats before the button. The names of the first positions can also vary depending on the convention.</p><h3>Should you play more hands on the button?</h3><p>The button generally lets you open wider than early position, because fewer players can still act and you'll have position after the flop. Still, adjust your selection to the players in the blinds and the stack depth.</p><h3>How can a mentoring program help you play better by position?</h3><p>Our mentoring program, the Time Chamber, ties together your technical errors, your opponents' tendencies and a decision matrix adapted to your format. That way you can work on your decisions by position with personalized follow-up.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>
