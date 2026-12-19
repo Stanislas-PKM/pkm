@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Tight-Aggressive Poker in Short-Handed NLHE: A Method · Vincent Coach Poker</title>
+<meta name="description" content="Tight-aggressive poker in short-handed No-Limit Hold&#x27;em: position guidelines, 3-bets and postflop decisions to size your bets better.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/tight-aggressive-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/tight-aggressive-poker/">
+<meta property="og:title" content="Tight-Aggressive Poker in Short-Handed NLHE: A Method">
+<meta property="og:description" content="Tight-aggressive poker in short-handed No-Limit Hold&#x27;em: position guidelines, 3-bets and postflop decisions to size your bets better.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Tight-Aggressive Poker in Short-Handed NLHE: A Method", "description": "Tight-aggressive poker in short-handed No-Limit Hold'em: position guidelines, 3-bets and postflop decisions to size your bets better.", "url": "https://vincentcoachpoker.com/en/blog/tight-aggressive-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/tight-aggressive-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:17:38Z", "dateModified": "2026-12-19T17:17:38Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/le-jeu-serre-aggressif-en-holdem-nl-shorthanded/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Tight-Aggressive Poker in Short-Handed NLHE: A Method", "item": "https://vincentcoachpoker.com/en/blog/tight-aggressive-poker/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/le-jeu-serre-aggressif-en-holdem-nl-shorthanded/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/tight-aggressive-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/le-jeu-serre-aggressif-en-holdem-nl-shorthanded/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/le-jeu-serre-aggressif-en-holdem-nl-shorthanded/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Tight-Aggressive Poker in Short-Handed NLHE: A Method</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Players seated around a poker table with cards and chips." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> In short-handed No-Limit Hold'em, a tight-aggressive game relies on wider ranges in late position, well-chosen raises and postflop pressure that fits the board and the opponent. The key is to anticipate how you'll respond to 3-bets, effective stack depth and the player types at the table, instead of cranking up every frequency.</div>
+<p>Six-handed, you play the blinds and the late positions more often. So your edge comes less from constant aggression than from picking the right moments to take the initiative. To go deeper on this approach at the low stakes, we explain how to <a href="/blog/comment-jouer-tres-lag-en-micro-efficacement/" hreflang="fr">play very LAG at the micro stakes</a> without confusing pressure with playing too loose.</p>
+<p><strong>Tight-aggressive play in short-handed No-Limit Hold'em</strong> combines thoughtful hand selection with <a href="/en/blog/aggressive-poker-strategy/">consistent bets and raises</a>. An effective strategy accounts for your position, the effective stacks, your opponents' ranges and the flop texture. Without those guidelines, aggression bloats pots with hands that are hard to defend.</p>
+<h2>What does playing tight-aggressive mean in 6-max?</h2>
+<p>Picture yourself opening on the button after several folds. You're last to act preflop and you'll play in position if one of the blinds defends. That spot justifies opening more hands than in early position, but it doesn't mean you should keep betting without paying attention to the flop.</p>
+<p>The tight-aggressive style means picking playable hands, then favoring raises when the action allows it. A raise can win the blinds right away or let you keep going with the initiative. Still, a weak hand doesn't become profitable just because you play it aggressively.</p>
+<p>Fewer players also means less time between decisions, but it doesn't turn every hand into an opening hand. Play tighter under the gun, widen your selection gradually in late position and keep in mind the players still left to act.</p>
+<h2>How do you build your ranges by position?</h2>
+<p>Six-handed, the player who opens under the gun still has several opponents behind him. On the button, only two are left, so you can consider more opens. Marginal hands are still vulnerable to 3-bets, to calls from the blinds and to how well they play postflop.</p>
+<p>A starting chart helps keep your selection consistent. This <a href="https://nlh.poker/en/articles/six-max-rfi-range-guide" rel="noopener noreferrer" target="_blank">guide to opening ranges</a> breaks things down by position and shows why the same hand can be played differently depending on how many opponents are still to act. Use a chart as a reference point, then adapt it to stack depth and table tendencies.</p>
+<p>To prepare, read our guide to <a href="/en/blog/6-max-poker-ranges/">6-max poker ranges</a>. Sort your hands by position and note which ones can handle a raise from an opponent, which ones prefer a call and which ones are better folded. That distinction keeps a promising open from turning into a tough decision against a 3-bet.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person seated at a poker table holds pink chips, with a blurred card room in the background." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>When should you 3-bet instead of calling?</h2>
+<p>When you face an open, start by identifying the raiser's position and your own. You can 3-bet for value with strong hands, or as a bluff with hands that have reasonable equity and block some of your opponent's combos. A call keeps the pot smaller but leaves the initiative with the raiser.</p>
+<p>Effective stack depth matters too. With deeper stacks, some suited hands keep their value postflop but can get tricky out of position. When stacks are shorter, a 3-bet commits a bigger share of your stack. So you need to set your plan before you raise, not improvise it after a c-bet.</p>
+<p>A report on <a href="https://help.freebetrange.com/guides/Smart_Preflop_Ranges_For_6-max_Holdem.pdf" rel="noopener noreferrer" target="_blank">6-max preflop ranges</a> separates the frequencies observed in a population of regulars from equilibrium frequencies. That distinction is a reminder that a theoretical chart and the real tendencies at a table are two different things. Use ranges as a basis for your decisions, then look for opponent deviations that are clear enough to justify adjusting your game.</p>
+<h2>How do you keep up the aggression after the flop?</h2>
+<p>Say you raised on the button and the big blind called. On the flop, ask yourself which range has the advantage, which worse hands can continue and which draws could beat you. A small bet can work on some boards, but betting automatically after every raise makes your game predictable and expensive.</p>
+<p>A continuation bet makes more sense when the board favors your range and your weak hands have a reason to bet, like folding out part of your opponent's range. On a connected board that favors the big blind's defending range more, slowing down with hands that have no equity can save chips and keep you out of a big pot with no plan.</p>
+<p>Your bet size should also match your goal. To charge draws or extract value, pick an amount that suits the texture and the hands likely to call. If you're facing a big raise, our article on <a href="/en/blog/how-to-play-against-aggressive-players/">playing against an aggressive player</a> helps you tell believable pressure apart from a spot where you're better off controlling the pot.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/HwNAJ_EV9p0?rel=0&amp;playsinline=1" title="Spot of the day: playing against an aggro player! 🤯 #cashgamepoker #poker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot of the day: playing against an aggro player! 🤯 #cashgamepoker #poker</figcaption></figure>
+<h2>How do you adapt to player types without playing too loose?</h2>
+<p>Against a player who often folds to raises, you can turn up the pressure in favorable positions. Against an opponent who calls a lot, cut back on bluffs and favor hands that can bet for value. Watch for repeated tendencies instead of changing your strategy after a single hand.</p>
+<p>In a button versus cutoff example, a chart published by PokerSkill and updated on November 2, 2026 gives a 3-bet frequency of 5.7% and a call frequency of 14%. Those numbers describe one specific setup, not a universal frequency to use against every player. The position, the stack depth and the chart's assumptions matter as much as the percentages.</p>
+<p>After a session, write down three things for the big pots: your position, the preflop action and the reason for your postflop bet. That review makes it easier to see whether you picked a sensible bluff, defended a hand too much or kept going on autopilot. To get the fundamentals of <a href="/en/blog/cash-game-poker/">cash game poker</a> right, judge decisions in their context rather than by the outcome of a hand.</p>
+<h2>How do you keep the cost of aggression under control?</h2>
+<p>An aggressive game can make pots grow faster, including when your range is behind. Before you raise or bet, check what you'll do against a call or a raise. If you don't know which worse hands can call or which bluffs to keep firing, your bet often lacks a clear purpose.</p>
+<p>So the work doesn't stop at preflop ranges. In our mentoring program, the Time Chamber, the 3D Equation ties together the diagnosis of technical and mental leaks, reading opponents' profiles and a decision matrix from preflop to the river. The program adapts to each player's format and weak spots, and access is by application, starting with the free diagnostic.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c563859b-e878-4546-84bb-759c3c1b4351-img-2.webp" alt="Three-step infographic for checking your position, your range and your postflop plan." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<section class="article-conclusion"><h2>Key takeaways for playing tight-aggressive</h2><p>A <strong>tight-aggressive game in 6-max</strong> starts with ranges that fit your position and a clear plan against 3-bets. After the flop, choose your bets based on the board, your equity and your opponent's profile. Review the big decisions to spot aggression with no purpose and adjust your strategy without widening all your ranges.</p></section>
+<section class="brand-cta"><h2>Give your poker decisions some structure</h2><p>When you know the principles but your decisions are still inconsistent, a personalized framework can help you find the spots that cost you the most. Our mentoring program, the Time Chamber, combines one-on-one coaching, method-driven content and a community of players, with work tailored to each player's format and weak spots.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Access is by application, starting with the free diagnostic, and spots are limited. The method connects leak diagnosis, reading opponents and decisions from preflop to the river. Your progress depends on your commitment and on how you apply the work at the tables. <a href="https://vincentcoachpoker.com">Learn about our mentoring program</a> to see whether it fits your goals.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>Does playing tight-aggressive mean raising every hand you play?</h3><p>No. This style combines hand selection that fits your position with aggressive actions when the situation calls for them. In some spots, calling or folding is the better play.</p><h3>Should you 3-bet every suited ace in 6-max?</h3><p>No. Your decision depends on the opener's position, your position, the stacks and the reaction you expect. No hand is automatically a profitable 3-bet.</p><h3>How should you react to a player who 3-bets a lot?</h3><p>Check his position and tendencies, then tighten up or adjust your defense based on the hands and spots you've seen. Avoid answering an aggressive frequency with improvised 4-bets.</p><h3>Should you always c-bet after raising preflop?</h3><p>No. Evaluate the board texture, the ranges involved and your hand's equity. Checking can protect your stack when the flop favors your opponent's range or your hand has little potential.</p><h3>How should you structure your cash game study?</h3><p>Review the big hands by writing down the position, the preflop action and the postflop plan. The Time Chamber offers a personalized mentoring program that works on leaks, reading opponents and decision-making, among other things.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

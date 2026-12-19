@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ICM Poker: How to Play to Win in Tournament Spots · Vincent Coach Poker</title>
+<meta name="description" content="ICM poker: learn to play to win in tournaments by factoring in stacks, pay jumps and the risk of busting before you call or shove.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/icm-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/icm-poker/">
+<meta property="og:title" content="ICM Poker: How to Play to Win in Tournament Spots">
+<meta property="og:description" content="ICM poker: learn to play to win in tournaments by factoring in stacks, pay jumps and the risk of busting before you call or shove.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ICM Poker: How to Play to Win in Tournament Spots", "description": "ICM poker: learn to play to win in tournaments by factoring in stacks, pay jumps and the risk of busting before you call or shove.", "url": "https://vincentcoachpoker.com/en/blog/icm-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/icm-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:17:38Z", "dateModified": "2026-12-19T17:17:38Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/jouer-la-gagne-dans-les-situations-impliquant-licm/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "ICM Poker: How to Play to Win in Tournament Spots", "item": "https://vincentcoachpoker.com/en/blog/icm-poker/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/jouer-la-gagne-dans-les-situations-impliquant-licm/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/icm-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/jouer-la-gagne-dans-les-situations-impliquant-licm/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/jouer-la-gagne-dans-les-situations-impliquant-licm/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>ICM Poker: How to Play to Win in Tournament Spots</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Players seated at a poker table handle chips and cards in a lively card room." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> To play to win in ICM spots, think in terms of prize equity rather than chips alone: the model combines the remaining stacks with the payout structure. Adjust your calls, your risk-taking and the pressure you apply based on your stack, your opponents' stacks and the pay jumps, then check your decisions after the session.</div>
+<p>On the bubble, winning a hand isn't always enough to make the best tournament decision. A call that wins chips can still be a mistake if busting costs you more than the potential gain is worth. To build a solid foundation, start with our guide on <a href="/en/blog/poker-tournament-strategy/">poker tournament strategy</a>, then bring ICM into your analysis of the stacks, the payouts and your opponents.</p>
+<p><strong>Playing to win in ICM spots</strong> doesn't mean risking everything to pile up chips, and it doesn't mean sitting back waiting for others to bust. The goal is to pick the action that maximizes your tournament equity, taking into account how the stacks and the remaining prizes are distributed. The model is a reference point; your position, the table dynamics and skill gaps round out the analysis.</p>
+
+<h2>What does ICM measure in a poker tournament?</h2>
+<p>ICM, or the Independent Chip Model, estimates the money value of a stack based on the chips still in play and the payout structure. It estimates the probability of finishing in each paid spot, then ties those probabilities to the matching prizes. So the value of your chips also depends on your opponents' stacks and the remaining pay jumps.</p>
+<p>Say you hold 40% of the chips in a tournament. That doesn't mean your stack is worth 40% of the remaining prize pool. The payout distribution and each player's chances of finishing in a given spot change that equity. ICM helps you compare a decision in chips with its potential consequences for your winnings.</p>
+<p>A <a href="https://arxiv.org/abs/2506.00180" rel="noopener noreferrer" target="_blank">2025 empirical study</a>, based on the results of more than 10,000 tournaments, compared ICM with a baseline model. It found better overall accuracy for ICM than for that baseline, but also that ICM underestimated how big stacks perform and overestimated how short stacks perform. It's a useful reference point, but it can't predict any single hand or result.</p>
+
+<h2>When does ICM pressure change a decision?</h2>
+<p>Imagine you have an average stack near the bubble, with a short stack still at the table. Calling an all-in can win you chips, but losing can knock you out before the other player is in trouble. That's why survival has extra value here, and why a risky call costs more.</p>
+<p><strong>ICM pressure</strong> varies with your stack, your opponent's stack and the prizes still to come. A big stack can put pressure on players who risk more by calling. A short stack can't afford to get blinded down, but it shouldn't jam a marginal hand either. At a final table, the gaps between places can also shift the balance between survival and chip accumulation.</p>
+<p>A PokerNews article published in 2010 presents ICM as an aid for tournament decisions, especially in phases where the choices often come down to calling or folding. Its practical value lies in comparing the cost of busting with the potential gain, rather than judging the hand only by its chip value.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person sitting at a poker table holds pink chips, with a blurred indoor card room in the background." loading="lazy" />
+
+<h2>How do you play to win without getting too cautious?</h2>
+<p>Before calling a shove, look at your opponent's likely hand, your equity against their range and what happens if you win or lose. Being the favorite isn't always enough to justify a call if losing ends your tournament and the other stacks give you a better way to move up.</p>
+<p>Still, caution shouldn't become an automatic waiting game. If you have a big stack and the players you cover tighten up, a raise can make them fold hands that were profitable to play. On the flip side, a player with an average stack often shouldn't risk their tournament against an opponent who covers them unless they have a big enough edge. <strong>The risk of busting</strong> matters, but so does the value of the chips you give up while waiting.</p>
+<p>To avoid confusing patience with passivity, decide ahead of time which spots you're willing to play for your stack. Our article on <a href="/en/blog/advanced-poker-strategy/">advanced poker strategies</a> builds on this by connecting your decisions to opponent reads and the context of the hand.</p>
+
+<h2>How do you work on your ICM decisions after a session?</h2>
+<p>After a session, go back over the hands where an all-in, a big stack or a pay jump influenced your choice. Note the stacks, the remaining paid places, your position and the possible actions. Then compare calling, raising and folding, instead of drawing conclusions only from how the hand turned out.</p>
+<p>A useful routine is to separate your decision from the cards that came after. Ask yourself whether your range read made sense, whether you were covered and whether the gap in payouts justified the risk. To structure this review, you can follow our method to <a href="/blog/elaborer-un-plan-de-jeu-au-poker/" hreflang="fr">build a poker game plan</a>.</p>
+<p>To find the leaks in your tournament game, <a href="/en/diagnostic/">take the free diagnostic</a>. The point is still to turn repeated decisions into principles that fit your game instead of applying one rule to every spot.</p>
+<p>A preprint dated August 10, 2026 looks at another way to evaluate tournament decisions based on computed future situations. In the simplified setting it examines, it notes that ICM doesn't account for the order of action, upcoming blinds or seat rotation. Those factors can change the right decision, which is one more reason to study hands rather than follow a number without context.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-8de383bf-6be2-4088-a582-6a8af887d1b2-img-2.webp" alt="Three-step infographic to review the stack, the pay jumps and the ICM risk." loading="lazy" />
+<!-- [IMAGE_PROMPT] Créer une infographie éditoriale en français, professionnelle et épurée, sur fond clair neutre. Montrer une checklist verticale à trois étapes, avec de grands numéros, une icône simple par étape et beaucoup d’espace blanc. Libellés français courts et lisibles : « Tapis », « Paliers », « Risque ». Utiliser #C8A55F comme couleur d’accent principale pour les numéros, les cases et quelques détails ; garder un contraste élevé et les autres couleurs sobres. Illustration graphique propre, hiérarchie visuelle unique, sans tableau de bord ni microtexte. Aucun logo, aucune marque, aucun autre texte. -->
+<p>A useful review separates <strong>chip value</strong> from prize equity, then checks the possible consequences of the hand. To go further on probabilities and tournament strategy, you can also read the <a href="https://projecteuclid.org/journals/statistical-science/volume-37/issue-3/Gamblers-Ruin-and-the-ICM/10.1214/21-STS826.pdf" rel="noopener noreferrer" target="_blank">research on ICM</a> published in the journal Statistical Science in 2022, which looks at the links between the model and the gambler's ruin problem.</p>
+
+<h2>What are the limits of ICM?</h2>
+<p>ICM alone doesn't capture every dimension of a hand. It doesn't measure your skill or your opponents', and it doesn't replace analyzing position, ranges or future actions. In a preprint dated August 10, 2026, the authors compare ICM with an approach that factors in how play continues, in a simplified three-player setup. Their analysis stresses that the model's limits can matter when building a strategy.</p>
+<p>So use ICM to frame equity and spot the cost of a risk. It won't make your decisions for you. Keep in view what the model doesn't sum up: your position, the blinds, the table dynamics and the quality of your reads. The video below also covers the limits of applying strategy models mechanically.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/5xJd36kjIvk?rel=0&amp;playsinline=1" title="I LOST €50,000 playing GTO! (don&#39;t make the same mistake)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>I LOST €50,000 playing GTO! (don&#39;t make the same mistake)</figcaption></figure>
+
+<section class="article-conclusion"><h2>Make ICM work for you at the table</h2><p>To <strong>play to win in tournaments</strong>, compare the potential gain with the cost of busting, then fit your decision to the stacks and the pay jumps. ICM gives you a framework for thinking about prize equity; reading your opponents and studying your hands let you apply it without falling into passivity.</p></section>
+
+<section class="brand-cta"><h2>Discover the Time Chamber</h2><p>Decisions under ICM pressure are easier to work on with a guided method than alone in front of charts. Our mentoring program, the Time Chamber, combines one-on-one coaching, structured content, mental preparation and a community of players. The coaching adapts to each participant's format and struggles.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1440/810;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Vincent Bellepaume reports more than €100,000 in profit at the tables in 2025. That's his own track record. It isn't an average, and it doesn't promise any winnings to the players he coaches. Access to the Time Chamber is by application, starting with the free diagnostic. To learn more about the program, <a href="/en/poker-coaching/">discover the Time Chamber</a>.</p></section>
+
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>Does ICM mean you should always play tight?</h3><p>No, ICM doesn't tell you to fold every marginal hand. It asks you to measure the cost of a risk, while still accounting for chances to attack and the pressure you can apply.</p><h3>Does ICM apply to cash games?</h3><p>No, ICM is about tournaments and their payout structure. In cash games, chips correspond directly to a fixed money value.</p><h3>Should you calculate ICM during every hand?</h3><p>No, focus on the deciding factors at the table, like the stacks and the pay jumps. You can then review the hands and compare the scenarios more precisely.</p><h3>Should an average stack always fold on the bubble?</h3><p>No, the right decision depends on the hand, the opponent, the stacks and the remaining prizes. Folding every time can cost you important opportunities or let the blinds eat away at your stack.</p><h3>How do you improve your tournament decisions?</h3><p>Go back over the hands where you risked busting and note the stacks, the payouts and the possible actions. Our mentoring program, the Time Chamber, tailors the coaching to each participant's format and weak spots, by application, starting with the free diagnostic.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

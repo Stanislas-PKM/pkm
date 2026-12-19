@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker Thought Process: How to Make Better Decisions · Vincent Coach Poker</title>
+<meta name="description" content="The poker thought process explained: weigh ranges, probabilities and your opponents&#x27; actions before every decision at the table.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/poker-thought-process/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/poker-thought-process/">
+<meta property="og:title" content="Poker Thought Process: How to Make Better Decisions">
+<meta property="og:description" content="The poker thought process explained: weigh ranges, probabilities and your opponents&#x27; actions before every decision at the table.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker Thought Process: How to Make Better Decisions", "description": "The poker thought process explained: weigh ranges, probabilities and your opponents' actions before every decision at the table.", "url": "https://vincentcoachpoker.com/en/blog/poker-thought-process/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/poker-thought-process/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:17:38Z", "dateModified": "2026-12-19T17:17:38Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/le-processus-de-reflexion-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker Thought Process: How to Make Better Decisions", "item": "https://vincentcoachpoker.com/en/blog/poker-thought-process/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/le-processus-de-reflexion-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-thought-process/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/le-processus-de-reflexion-au-poker/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/le-processus-de-reflexion-au-poker/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Poker Thought Process: How to Make Better Decisions</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Several players seated at poker tables handling chips and cards." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> Good thinking at the poker table follows a clear process: describe the situation, estimate your opponents' hands, compare your options and choose an action based on probabilities. This method helps you tell a sound decision apart from a good or bad result, and it makes reviewing a hand after the session more useful.</div>
+<p>When you face a big bet, "do I have a good hand?" is only part of the question. You also need to ask, "Which action makes the most money in this spot?" For concrete criteria, we also explain how to <a href="/blog/comment-prendre-des-decisions-grace-aux-probabilites-au-poker/" hreflang="fr">make better decisions using probabilities</a>.</p>
+<p>The <strong>poker thought process</strong> means reasoning with incomplete information, without mixing up intuition, assumptions and certainty. Position, stacks, pot size, the sequence of actions and your opponent's profile shape each of your decisions. A simple routine lets you weigh these factors without slowing the game down unnecessarily.</p>
+<h2>1. Describe the situation before you choose</h2>
+<p>Picture yourself on the flop after raising preflop. Before you bet or call, sum up the facts: your position, the number of players, the stacks, the pot size and the action so far. This description cuts down on decisions based only on how strong your cards look.</p>
+<p>A study published in 2011 compared 45 novice, intermediate and expert players. Experts and intermediate players paid more attention to relevant cues, especially in the later stages of a hand, according to this <a href="https://eric.ed.gov/?id=EJ933990" rel="noopener noreferrer" target="_blank">study on poker decision-making</a>.</p>
+<p>In practice, write down what you can observe first, then what you infer from it. "My opponent raised the turn" is a fact. "He must have a flush" is an interpretation, and you need to test it against the other possible hands.</p>
+<h2>2. Estimate a range instead of a single hand</h2>
+<p>Which hands could explain your opponent's actions? An <strong>opponent's range</strong> groups those possibilities together instead of putting them on one specific combo. Go back to their starting position, the previous bets and the profile you've observed, then remove the hands that don't fit that line.</p>
+<p>This estimate keeps changing: a flop bet can represent a lot of hands, while a big river raise often narrows down the believable scenarios. Don't try to guess the hidden cards perfectly. Ask yourself instead which weak, medium or strong hands your opponent can still have.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="A person seated at a poker table raises a hand, with other players in the room." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>To structure this read from street to street, we connect observing opponents to a process for <a href="/blog/elaborer-un-plan-de-jeu-au-poker/" hreflang="fr">building a poker game plan</a>. Our mentoring method, the 3D Equation, combines diagnosing leaks with spotting profiles and patterns, then a decision matrix from preflop to the river.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="YOU'RE PLAYING YOUR 3-BET POTS WRONG! Here's MY SECRET METHOD (in 4 simple steps)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>YOU'RE PLAYING YOUR 3-BET POTS WRONG! Here's MY SECRET METHOD (in 4 simple steps)</figcaption></figure>
+<h2>3. Compare your options using probabilities</h2>
+<p>When you're torn between calling and folding, compare the price of the call with the final pot. For example, if the pot holds 100 and your opponent bets 50, you have to pay 50 for a pot that will reach 200 after your call. The equity you need is then 25%, leaving aside special cases like a split pot or future bets.</p>
+<p>This calculation doesn't tell you your equity, but it gives you a benchmark. Estimate your chances against your opponent's range, not just against one isolated hand. If your estimated equity is above the required threshold, the call can be justified; if not, folding is often the most rational option.</p>
+<p>In postflop spots, a GTO solver can help you study your options and understand why a line changes depending on the board or the ranges. We cover how to <a href="/blog/un-coaching-poker-ou-un-solveur-gto-pour-ameliorer-ses-decisions-postflop/" hreflang="fr">improve your postflop decisions with a GTO solver</a>. The tool adds to your analysis, but it doesn't replace reading the actual context.</p>
+<h2>4. Factor in position, stacks and risk</h2>
+<p>Two identical hands can call for different decisions depending on position and stack depth. Acting last gives you more information about the choices made before you. Acting early, on the other hand, forces you to <a href="/blog/quiz-le-plan-de-jeu-au-poker/" hreflang="fr">build a game plan</a> with fewer clues about the other players.</p>
+<p>Your stack matters too: a bet that commits a big chunk of your chips changes the consequences of a call or a raise. A Princeton thesis published in 2025 studied more than 4.9 million observations of online hands from 65,000 players, including the link between stack depth and betting behavior. See the <a href="https://theses-dissertations.princeton.edu/entities/publication/05a3e2b0-ad35-422f-aeff-659b59c08f7f" rel="noopener noreferrer" target="_blank">Princeton research</a> for details on its scope.</p>
+<p>Before you act, compare your options: betting to fold out certain hands, betting for value, calling or giving up. Then check whether your choice still makes sense with the possible actions on the next street. To learn to use a solver as a study tool, keep specific hand examples and compare several lines instead of memorizing a single answer.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-4dfb8136-91ed-4bc9-828f-4d682ad87b6d-img-2.webp" alt="Four-step infographic: situation, opponent's range, probabilities and decision." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>5. Separate decision quality from the result</h2>
+<p>A good call can lose and a bad call can win. To improve, judge the information you had at the time of the action, not just the cards that showed up afterward. This distinction keeps you from changing a sound strategy because of one isolated result.</p>
+<p>After the session, go back over the hands you weren't sure about and write down your reasoning: estimated range, probabilities, options you compared and the deciding factor. A study published in 2013 on 354 online players found that experienced players showed more self-reflection and made better mathematical decisions in two hypothetical scenarios. The results are summarized in this PubMed abstract on <a href="https://pubmed.ncbi.nlm.nih.gov/22581243/" rel="noopener noreferrer" target="_blank">poker decisions</a>.</p>
+<p>If frustration or the urge to win back a loss starts changing your choices, take a break before you continue. In our mentoring program, mental preparation complements the technical work to help with <a href="/blog/le-coaching-poker-aide-t-il-a-mieux-gerer-le-tilt-et-les-decisions-difficiles/" hreflang="fr">tough decisions and tilt management</a>.</p>
+<section class="article-conclusion"><h2>A routine for deciding methodically</h2><p>To improve your <strong>poker reasoning</strong>, describe the situation first, build your opponent's range, then compare your options using probabilities and context. After the hand, review the decision based on the information you had, without letting the result alone dictate your judgment. Repeated regularly, this process makes your analysis clearer and your adjustments more precise.</p></section>
+<section class="brand-cta"><h2>Structure your decisions with the right mentoring program</h2><p>If you often play by feel or struggle to analyze your hands, a consistent method can help you organize your work. Our mentoring program is for motivated players, beginners included, and combines one-on-one coaching, structured content and a community.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>The Time Chamber adapts the coaching to your format and your weak spots, with work on probabilities, opponents and mental preparation. Access is by application, starting with the free diagnostic, which looks at your goals and your situation. To learn more, you can <a href="/en/poker-coaching/">explore the poker mentoring program</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>How can you think faster during a hand?</h3><p>Always use the same order: situation, opponent's range, options and decision. With practice, this routine helps you spot the useful information without starting from scratch.</p><h3>Do you need to know your opponent's exact hand?</h3><p>No. Instead, estimate the plausible hands based on their position and actions. A range lets you reason despite the uncertainty.</p><h3>How do you use probabilities in a decision?</h3><p>Compare the equity you need to call with your estimate of your chances of winning against your opponent's range. Also factor in your position and the bets that could follow.</p><h3>How do you analyze a hand after the session?</h3><p>Rebuild the actions and the information you had at each step, then compare your options. Judge the reasoning at the moment of the decision rather than the final result alone.</p><h3>Can a mentoring program help structure your thinking?</h3><p>Yes, a mentoring program can give you a method, coaching and an outside perspective on your hands. The Time Chamber by Vincent Coach Poker includes one-on-one coaching and a decision-making method built on probabilities.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

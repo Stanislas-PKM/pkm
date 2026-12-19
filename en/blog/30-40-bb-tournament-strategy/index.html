@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>30 to 40 BB Tournament Strategy: How to Play Your Stack · Vincent Coach Poker</title>
+<meta name="description" content="30 to 40 BB tournament strategy: adapt your decisions to position, opponents&#x27; stacks and ICM instead of following an automatic plan.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/30-40-bb-tournament-strategy/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/30-40-bb-tournament-strategy/">
+<meta property="og:title" content="30 to 40 BB Tournament Strategy: How to Play Your Stack">
+<meta property="og:description" content="30 to 40 BB tournament strategy: adapt your decisions to position, opponents&#x27; stacks and ICM instead of following an automatic plan.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c9cd0df7-7e9a-44be-923f-470d6bea2944-img-0.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "30 to 40 BB Tournament Strategy: How to Play Your Stack", "description": "30 to 40 BB tournament strategy: adapt your decisions to position, opponents' stacks and ICM instead of following an automatic plan.", "url": "https://vincentcoachpoker.com/en/blog/30-40-bb-tournament-strategy/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/30-40-bb-tournament-strategy/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c9cd0df7-7e9a-44be-923f-470d6bea2944-img-0.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:17:38Z", "dateModified": "2026-12-19T17:17:38Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/le-jeu-en-tournoi-avec-un-tapis-de-30-40bb/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "30 to 40 BB Tournament Strategy: How to Play Your Stack", "item": "https://vincentcoachpoker.com/en/blog/30-40-bb-tournament-strategy/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/le-jeu-en-tournoi-avec-un-tapis-de-30-40bb/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/30-40-bb-tournament-strategy/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/le-jeu-en-tournoi-avec-un-tapis-de-30-40bb/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/le-jeu-en-tournoi-avec-un-tapis-de-30-40bb/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>30 to 40 BB Tournament Strategy: How to Play Your Stack</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c9cd0df7-7e9a-44be-923f-470d6bea2944-img-0.webp" alt="A stack of chips and two face-down cards on a tournament poker table." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> With 30 to 40 big blinds, you still have postflop options, but the effective stack, your position, the antes and the tournament structure decide how much risk to take. Choose between raising, calling, 3-betting or jamming based on the spot, then adjust your strategy when ICM changes the value of your chips.</div>
+<p>With 30 to 40 BB, can you still play a hand postflop without committing almost your whole stack? Yes, but the gap between those depths changes your preflop options and your decisions after a 3-bet. To build a useful <a href="/en/blog/poker-tournament-strategy/">poker tournament strategy</a>, start from the effective stack, your position and your plan for the later streets.</p>
+<p><strong>Playing a 30 to 40 BB stack in a tournament</strong> doesn't come down to a single plan. An open in position, a multiway pot or being close to the bubble can all change what a mistake costs you. Treat the guidelines below as a decision framework, not as universal ranges to apply without looking at the table.</p>
+<h2>At 30 to 40 BB, start with the effective stack</h2>
+<p>Say you have 38 BB in front of you, but the opponent in the hand has 27. For this hand, the effective stack is 27 BB, because that's the most either of you can put in against the other. In a multiway pot, check the stacks of the players likely to continue: the shortest one can change which bets are possible.</p>
+<p>Count the antes and the blinds already in the pot too. They make the pot bigger before the flop even comes and affect how attractive an open or a resteal is. A guide updated in September 2026 puts stacks of 40 BB and up in the deep category. That threshold comes from that guide and isn't a universal strategic line.</p>
+<p>At 30 BB, you have less room to maneuver than at 40 BB, especially after a raise and a reraise. So don't treat that whole range of stack sizes as one block. Before you act, note the effective stack, the opener's position and the players still to act.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="A person sitting at a poker table holds pink chips in a dimly lit indoor room." loading="lazy" />
+<h2>Preflop, pick a line before you pick a hand</h2>
+<p>When the action gets to you, compare your options first: raise, call, reraise or fold. Your stack size doesn't force a shove at 30 or 40 BB. Jamming risks a lot of chips to win the blinds and antes, so it needs a solid reason tied to your opponents' ranges, your fold equity and the table dynamics.</p>
+<p>In position, flatting an open keeps hands that play well postflop in your range and avoids building the pot for no reason. Out of position, calling sets you up for tougher decisions after the flop. A non-all-in 3-bet can apply pressure while still letting you fold to a 4-bet. Its size has to make sense given the effective stack and the size of the open.</p>
+<p>A Card Player example breaks down a spot at 40 BB effective, with a full ante and no ICM. It uses different 3-bet sizes depending on position, which shows why a sizing doesn't carry over mechanically to every setup. <a href="https://media.cardplayer.com/assets/magazines/000/066/527/pdf/36_23_web.pdf" rel="noopener noreferrer" target="_blank">The Card Player example</a> works as a case study here, not as a range chart you can use in every tournament.</p>
+<p>As you get closer to 30 BB, check whether raising and getting called would leave you with an awkward stack. Also think about how your opponent is likely to respond: some players fold to a 3-bet, others defend wide or 4-bet. Your choice depends on what you'll do against each of those responses, not just on how strong your hand looks.</p>
+<h2>After the flop, keep a plan for the chips that are left</h2>
+<p>Picture this: you raised preflop and one player called. On the flop, ask yourself which hands the board favors and which part of your opponent's range can continue. A small bet can be enough on some dry boards. On a coordinated board, betting without a plan against a raise can land you in an expensive pot with a medium-strength hand.</p>
+<p>The <strong>SPR</strong>, or stack-to-pot ratio (the remaining stack compared to the pot), helps you see that commitment coming. The bigger the pot is relative to the remaining stack, the more a strong pair can be worth playing for stacks. If the SPR stays high, you usually have more ways to control the pot or let go of a hand that's become vulnerable.</p>
+<p>Don't c-bet automatically just because you were the preflop aggressor. With a medium-strength hand, checking can keep the pot manageable and let you reassess on the turn. With a strong draw, a bet can fold out hands and still keep good equity if it gets called. To go deeper on these decision trees, read <a href="/en/blog/advanced-poker-strategy/">our advanced poker strategies</a>.</p>
+<p>On every street, connect your action to the next bet. Ask yourself which cards change the relative strength of the ranges, and which bets you could call without ending up committed by default. A strong hand doesn't always justify playing for your whole stack: the board, your opponent's profile and the amount left all matter together.</p>
+<h2>On the bubble, separate chip value from tournament value</h2>
+<p>On the bubble or near a pay jump, winning chips and protecting your tournament equity aren't always the same goal. <strong>ICM</strong> estimates the money value of each stack based on the payout structure. That means it can make a risky call less attractive, even if the call looks profitable in chips.</p>
+<p>A research paper published in August 2026 also points out a limit of classic ICM: the model doesn't directly account for the order of action, blind obligations or seat rotation. Those factors matter when you're trying to understand a real spot. <a href="https://arxiv.org/abs/2608.09586" rel="noopener noreferrer" target="_blank">The paper published in 2026</a> looks at these limits when building tournament strategies.</p>
+<p>If several similar stacks are left at the table and a short stack is at risk of busting, don't treat a big pot as just a chance to win chips. On the other hand, a stack that covers its opponents can apply pressure they can't always accept. How much you adjust depends on the payouts, the remaining stacks and your position. On the bubble, don't confuse caution with folding every profitable spot.</p>
+<p>To work on these spots, our guide to <a href="/en/blog/icm-poker/">ICM situations</a> builds on these guidelines. Use it to analyze what changes as the tournament nears the money or a big pay jump.</p>
+<h2>Before every decision, run through these four checkpoints</h2>
+<p>Before putting a big part of your stack in, check four things: the effective stack, your position, the action and your opponents' profiles, and then the pressure from the tournament structure. This short routine helps you avoid a common mistake: choosing a hand or a sizing without knowing what you'll do against a raise, a call or a shove.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c9cd0df7-7e9a-44be-923f-470d6bea2944-img-2.webp" alt="Four-step infographic: effective stack, position, opponent action and ICM pressure." loading="lazy" />
+<p>After the tournament, write down the hand and the options you considered. Compare your reasoning with how the hand played out, without judging the decision only by the result. To find out which MTT spots cost you the most, <a href="/en/diagnostic/">take the free diagnostic</a>.</p>
+<p>A video with a flashy title is neither a decision model nor proof that someone is a winning player. Keep your focus on the decisions and their context rather than on the result it shows off.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/xPkjrXZpBGQ?rel=0&amp;playsinline=1" title="In DEBT to +€20K IN 30 DAYS (thanks to poker)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>In DEBT to +€20K IN 30 DAYS (thanks to poker)</figcaption></figure>
+<section class="article-conclusion"><h2>Key takeaways for this stack depth</h2><p>With 30 to 40 BB, keep your options open preflop and postflop, then think in terms of the effective stack, your position and the likely responses. When ICM comes into play, factor in the payout structure without giving up good opportunities. A checking routine and reviewing hands after the session make your decisions more consistent at this stack depth.</p></section>
+<section class="brand-cta"><h2>Sharpen your tournament decisions</h2><p>Between 30 and 40 BB, differences in position, stack sizes and structure can quickly turn a playable hand into a tough decision. We offer a poker mentoring program with one-on-one coaching, structured content and a community of players. The coaching can be tailored to tournaments and to each player's specific weak spots.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1440/810;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>The Time Chamber brings together technical work, reading your opponents and mental preparation in one-on-one coaching. The recommended time commitment averages one hour a day, or 7 to 10 hours a week. Access is by application, starting with the free diagnostic. Results depend on your commitment and on applying the method. To learn more, you can <a href="/en/poker-coaching/">learn about the mentoring program</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>Is 30 to 40 BB already a short stack?</h3><p>At this depth you still have several preflop options and some room to play postflop, but less margin than with a deep stack. The label also depends on the tournament, the antes and your opponents' stacks.</p><h3>Should you shove with 30 to 40 BB?</h3><p>Not automatically. A preflop jam puts a lot of chips at risk, so only consider it when the spot, your opponents' ranges and your fold equity justify it.</p><h3>Is the effective stack the same as the stack I see in front of me?</h3><p>No, it's the amount the players involved can actually put into the hand. If you have 38 BB and your opponent has 27 BB, the effective stack between you is 27 BB.</p><h3>How does ICM change my decisions?</h3><p>ICM links the remaining stacks to the payout structure. Near the bubble or a pay jump, it can make some risks less attractive in tournament value than in chip value.</p><h3>Can the Time Chamber work for a tournament player?</h3><p>Yes, our mentoring program can work with tournament players and tailor the coaching to their format and weak spots. To work on a specific spot, prepare the hand with the stacks, positions, action and stage of the tournament.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

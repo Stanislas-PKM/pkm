@@ -1,4 +1,12 @@
 {
+  "02268084-c433-406a-a6db-bf0b90bfc1c8": {
+    "image_alt": "A busy poker room, with a person seated in the foreground and other players around the tables.",
+    "meta_description": "PLO c-bet strategy: balance your c-bets by matching frequency and sizing to flop texture, your opponents' ranges and your position.",
+    "published_at": "2026-12-19T17:17:38.053687Z",
+    "slug": "plo-c-bet-strategy",
+    "source_revision": "1793315619695713",
+    "title": "PLO C-Bet Strategy: How to Balance Your C-Bets by Flop"
+  },
   "02af6fd3-c29c-4858-b561-174c9da87b7e": {
     "image_alt": "A busy card room, with one person in the foreground and several full tables in the background.",
     "meta_description": "Learn how sit and go poker works, its formats and blind structures, and the strategy benchmarks that help you pick a game that fits your pace.",
@@ -6,6 +14,38 @@
     "slug": "sit-and-go-poker",
     "source_revision": "1793032875127689",
     "title": "Sit and Go Poker: Rules, Formats and Practical Strategy"
+  },
+  "06e107a2-92bc-4afc-81e5-387ff0fbdc98": {
+    "image_alt": "A crowded indoor poker room, with a player seated in the foreground and tables in the background.",
+    "meta_description": "Your first live poker tournament: table basics, handling nerves, stack strategy in big blinds and a budget set before you play.",
+    "published_at": "2026-12-19T17:17:38.054282Z",
+    "slug": "first-live-poker-tournament",
+    "source_revision": "1797348074641245",
+    "title": "First Live Poker Tournament: How to Survive Your First One"
+  },
+  "09cb3274-2517-4e41-93c4-3ec426ebfef4": {
+    "image_alt": "A packed indoor poker room, with a person in a black shirt in the foreground and several people around the tables.",
+    "meta_description": "Reasons to raise preflop in poker: value, fold equity, isolating limpers, protection and initiative, plus how position shapes the right raise.",
+    "published_at": "2026-12-19T17:17:38.054589Z",
+    "slug": "reasons-to-raise-preflop",
+    "source_revision": "1794460332042601",
+    "title": "5 Reasons to Raise Preflop in Poker"
+  },
+  "0d8c6a0a-efea-4e5d-afbc-61657934c982": {
+    "image_alt": "A crowded indoor poker room, with a person in the foreground and several tables in the background.",
+    "meta_description": "Becoming a professional poker player takes method, solid bankroll management and tracked results. Weigh the risks before trying to make a living at poker.",
+    "published_at": "2026-12-19T17:17:38.054944Z",
+    "slug": "professional-poker-player",
+    "source_revision": "1797347712185739",
+    "title": "How to Become a Professional Poker Player, Step by Step"
+  },
+  "1b448f56-a04f-464d-b175-5fe0a2b86c6b": {
+    "image_alt": "A busy indoor card room, with players seated at the tables and a person in the foreground.",
+    "meta_description": "Live cash game mistakes to avoid: stakes that strain your budget, too many hands out of position, misreads and tilt. Here's how to fix them.",
+    "published_at": "2026-12-19T17:17:38.055273Z",
+    "slug": "live-cash-game-mistakes",
+    "source_revision": "1792563064755010",
+    "title": "Live Cash Game Mistakes: 7 Costly Traps to Avoid"
   },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
     "image_alt": "Cards and chips on a poker table",
@@ -47,6 +87,14 @@
     "source_revision": "1797347972541047",
     "title": "PLO Starting Hand Selection: A Practical Method"
   },
+  "2d739e56-01f0-46a3-b14c-087edb5f0429": {
+    "image_alt": "A crowded indoor poker room, with a person seated at a table in the foreground.",
+    "meta_description": "What makes a winning poker player: solid decisions, tracking your results and handling variance so you keep improving over the long run.",
+    "published_at": "2026-12-19T17:17:38.055605Z",
+    "slug": "winning-poker-player",
+    "source_revision": "1795497118631896",
+    "title": "Winning Poker Player: Keys to Winning Over the Long Run"
+  },
   "302b1c57-b301-4324-b23b-9e24a9fb137f": {
     "image_alt": "Several players handle cards and chips around poker tables in an indoor card room.",
     "meta_description": "Master the open shove in tournament poker: weigh your stack, position, fold equity and ICM to choose between jamming, min-raising or folding.",
@@ -62,6 +110,22 @@
     "slug": "how-to-win-at-poker",
     "source_revision": "1797348033951692",
     "title": "How to Win at Poker: Method, Strategy and Discipline"
+  },
+  "3533f240-7cc8-4431-8003-ddbd94cc7c08": {
+    "image_alt": "A crowded poker room, with a person seated in the foreground and players around the tables",
+    "meta_description": "Late registration in MTTs: understand the benefits, the risks for your stack and the tournament structure, and pick the right time to enter.",
+    "published_at": "2026-12-19T17:17:38.055959Z",
+    "slug": "late-registration-poker",
+    "source_revision": "1793063720849900",
+    "title": "Late Registration in MTTs: Pros, Cons and Strategy"
+  },
+  "3762e87c-a3b3-48e4-96e1-7b8b2df6ceea": {
+    "image_alt": "Players handle cards and chips around several tables in a poker room.",
+    "meta_description": "How to stop losing at poker: analyze your hands, fix your mistakes, manage your limits and know when to take a break.",
+    "published_at": "2026-12-19T17:17:38.056310Z",
+    "slug": "how-to-stop-losing-at-poker",
+    "source_revision": "1797348021811998",
+    "title": "How to Stop Losing at Poker: A Step-by-Step Method"
   },
   "39b42722-00dc-4c7f-8d06-cca316f976e5": {
     "image_alt": "Busy poker room seen from the edge of a table where several players handle cards and chips.",
@@ -103,6 +167,14 @@
     "source_revision": "1792282859158557",
     "title": "Poker Variance Simulator: 5 Tools by Format"
   },
+  "4563fbb2-01ac-4cb7-9680-90a380df7611": {
+    "image_alt": "A person holding poker chips at a table in an indoor card room.",
+    "meta_description": "How to handle a poker downswing: tell variance apart from mistakes, protect your bankroll and keep making solid decisions during a bad run.",
+    "published_at": "2026-12-19T17:17:38.056791Z",
+    "slug": "poker-downswing",
+    "source_revision": "1793908021389427",
+    "title": "Poker Downswing: How to Handle a Bad Run Without Tilting"
+  },
   "4a466079-0b48-47f5-8d93-5441ade602cc": {
     "image_alt": "Busy poker room with a person seated in the foreground near a table.",
     "meta_description": "How to defend the button against a big blind 3-bet: split your range into folds, calls and 4-bets based on sizing, stacks and opponent type.",
@@ -110,6 +182,22 @@
     "slug": "defending-against-3-bet",
     "source_revision": "1796512481384703",
     "title": "How to Defend a 3-Bet: Unexploitable Button vs BB Range"
+  },
+  "4dfb8136-91ed-4bc9-828f-4d682ad87b6d": {
+    "image_alt": "Several players seated at poker tables handling chips and cards.",
+    "meta_description": "The poker thought process explained: weigh ranges, probabilities and your opponents' actions before every decision at the table.",
+    "published_at": "2026-12-19T17:17:38.057280Z",
+    "slug": "poker-thought-process",
+    "source_revision": "1797347893765001",
+    "title": "Poker Thought Process: How to Make Better Decisions"
+  },
+  "4f0ac8a5-aecc-413f-9994-ab45a4d7ec33": {
+    "image_alt": "Players seated around a poker table with chips and cards.",
+    "meta_description": "Advanced poker strategy: combine GTO, range reading and exploitative adjustments to make better decisions on every street.",
+    "published_at": "2026-12-19T17:17:38.057877Z",
+    "slug": "advanced-poker-strategy",
+    "source_revision": "1797347783873025",
+    "title": "Advanced Poker Strategy: How to Make Better Decisions"
   },
   "5882a763-5b58-47f6-b14d-da12b6b37d0f": {
     "image_alt": "Busy poker room with players around the tables.",
@@ -159,6 +247,14 @@
     "source_revision": "1797636220279712",
     "title": "Loose Table Poker Strategy: Key Adjustments That Work"
   },
+  "6f111d2b-f2c1-4ded-834f-5896116943ca": {
+    "image_alt": "Several players gathered around a poker table with cards and chips.",
+    "meta_description": "How to beat online cash games: adjust your ranges, read player profiles and size your bets based on position and the board.",
+    "published_at": "2026-12-19T17:17:38.058205Z",
+    "slug": "beat-online-cash-games",
+    "source_revision": "1797347931266897",
+    "title": "How to Beat Your Opponents in Online Cash Games"
+  },
   "6fbdae96-e818-44d9-ac74-86f5aab9f998": {
     "image_alt": "Busy indoor poker room, with a player seated at a table in the foreground.",
     "meta_description": "Balanced range in poker: how to balance value bets and bluffs, and pick a bet size that fits the board, your position and the action.",
@@ -182,6 +278,14 @@
     "slug": "poker-overbet",
     "source_revision": "1797348105727620",
     "title": "Poker Overbet: Definition, Math, and When to Use It"
+  },
+  "7f86f3f4-2977-4c1b-8e26-07b7a892d6b5": {
+    "image_alt": "A person seated at a table, facing a digital screen showing rows of values.",
+    "meta_description": "Poker bounty value: convert the bounty you actually collect into chips, then adjust your equity threshold for the format and ICM.",
+    "published_at": "2026-12-19T17:17:38.058769Z",
+    "slug": "poker-bounty-value",
+    "source_revision": "1796801055169591",
+    "title": "Poker Bounty Value: How to Value a KO in Tournaments"
   },
   "83227217-b250-4867-9396-91ff38c20298": {
     "image_alt": "",
@@ -215,6 +319,22 @@
     "source_revision": "1797348177614728",
     "title": "How to Bluff in Poker: Pick the Right Spot and Line"
   },
+  "8de383bf-6be2-4088-a582-6a8af887d1b2": {
+    "image_alt": "Players seated at a poker table handle chips and cards in a lively card room.",
+    "meta_description": "ICM poker: learn to play to win in tournaments by factoring in stacks, pay jumps and the risk of busting before you call or shove.",
+    "published_at": "2026-12-19T17:17:38.059143Z",
+    "slug": "icm-poker",
+    "source_revision": "1792449079141463",
+    "title": "ICM Poker: How to Play to Win in Tournament Spots"
+  },
+  "8e81a7bb-d6bc-4bfb-801d-2f45a6b99080": {
+    "image_alt": "A packed poker room with a player seated in the foreground.",
+    "meta_description": "A light check-raise in PLO depends on the flop, your blockers and your opponent's profile. Learn when to raise and when to give up.",
+    "published_at": "2026-12-19T17:17:38.059620Z",
+    "slug": "plo-check-raise",
+    "source_revision": "1797348169007158",
+    "title": "Light Check-Raising in PLO: How to Bluff With a Plan"
+  },
   "8eb52c05-58f1-4f5a-9190-a77bfd1b2621": {
     "image_alt": "A busy poker room, with a player in the foreground and full tables in the background.",
     "meta_description": "How many buy-ins your poker bankroll needs for cash games, tournaments and sit and gos, with clear benchmarks to keep your risk under control.",
@@ -222,6 +342,14 @@
     "slug": "poker-bankroll-management",
     "source_revision": "1797347822076837",
     "title": "Poker Bankroll: How Many Buy-Ins for Each Format?"
+  },
+  "93cc7767-0892-47b3-b21b-6d76b85c1322": {
+    "image_alt": "A person seated at a poker table holds pink chips, with a blurred card room in the background.",
+    "meta_description": "Poker buy-in levels: understand the difference between cash games and tournaments and pick a buy-in that fits your budget.",
+    "published_at": "2026-12-19T17:17:38.060007Z",
+    "slug": "poker-buy-in-levels",
+    "source_revision": "1797347843919291",
+    "title": "Poker Buy-In Levels: Cash Games and Tournaments"
   },
   "97ee4cb1-ecc2-4626-a81d-94cbd0ea78bd": {
     "image_alt": "A busy indoor card room, seen from the edge of a table with players, chips and cards.",
@@ -238,6 +366,14 @@
     "slug": "poker-terms",
     "source_revision": "1797146378056629",
     "title": "Poker Terms: The Essential Vocabulary Explained"
+  },
+  "a78687c6-ca42-4738-a8fb-7ce45c620e4e": {
+    "image_alt": "Several players seated around a poker table handling chips and cards in an indoor card room.",
+    "meta_description": "Poker satellites explained: how they work, why they matter for tournament players and the strategy adjustments you need to qualify.",
+    "published_at": "2026-12-19T17:17:38.060330Z",
+    "slug": "poker-satellites",
+    "source_revision": "1795144007426575",
+    "title": "Poker Satellites: Why They Matter for Tournament Players"
   },
   "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
     "image_alt": "Crowded indoor poker room, with a person in the foreground seated at a table.",
@@ -287,6 +423,22 @@
     "source_revision": "1797419142339433",
     "title": "Poker Tournament Strategy: Adjust Your Game to Each Stage"
   },
+  "c55d9d11-eee7-4466-b660-0c8098d9086a": {
+    "image_alt": "A busy indoor poker room, with a person seated in the foreground and full tables in the background.",
+    "meta_description": "1/2 live cash game strategy: adjust your ranges, bet for value and adapt to player types, the rake and effective stacks.",
+    "published_at": "2026-12-19T17:17:38.060815Z",
+    "slug": "1-2-live-cash-game-strategy",
+    "source_revision": "1797347898301794",
+    "title": "1/2 Live Cash Game Strategy: How to Beat the Tables"
+  },
+  "c563859b-e878-4546-84bb-759c3c1b4351": {
+    "image_alt": "Players seated around a poker table with cards and chips.",
+    "meta_description": "Tight-aggressive poker in short-handed No-Limit Hold'em: position guidelines, 3-bets and postflop decisions to size your bets better.",
+    "published_at": "2026-12-19T17:17:38.061172Z",
+    "slug": "tight-aggressive-poker",
+    "source_revision": "1797348152768342",
+    "title": "Tight-Aggressive Poker in Short-Handed NLHE: A Method"
+  },
   "c5c0b4c1-7eed-4849-ba9a-118053674f36": {
     "image_alt": "Several players handle cards and chips around a poker table in an indoor card room.",
     "meta_description": "Pot committed in poker: work out the odds and equity, then plan value bets that apply pressure without calling on autopilot.",
@@ -294,6 +446,14 @@
     "slug": "pot-committed-poker",
     "source_revision": "1797361519072119",
     "title": "Pot Committed in Poker: How to Get Paid at the Right Price"
+  },
+  "c9cd0df7-7e9a-44be-923f-470d6bea2944": {
+    "image_alt": "A stack of chips and two face-down cards on a tournament poker table.",
+    "meta_description": "30 to 40 BB tournament strategy: adapt your decisions to position, opponents' stacks and ICM instead of following an automatic plan.",
+    "published_at": "2026-12-19T17:17:38.061809Z",
+    "slug": "30-40-bb-tournament-strategy",
+    "source_revision": "1792616134321226",
+    "title": "30 to 40 BB Tournament Strategy: How to Play Your Stack"
   },
   "ca258f1a-16cf-4093-865f-a39edaa0b972": {
     "image_alt": "A busy poker room with a person seated in the foreground.",
@@ -310,6 +470,22 @@
     "slug": "aggressive-poker-strategy",
     "source_revision": "1797347846836386",
     "title": "Aggressive Poker Strategy: When to Bet and Raise"
+  },
+  "ce2719e1-e01e-4e34-a835-4e9d85f773ef": {
+    "image_alt": "Poker books shown as a hands-on study tool, with a simple focal point that suggests strategy and reading.",
+    "meta_description": "Best poker books: compare six titles by skill level, format and goal to pick the right read and turn it into real progress at the tables.",
+    "published_at": "2026-12-19T17:17:38.062451Z",
+    "slug": "best-poker-books",
+    "source_revision": "1797347982642418",
+    "title": "Best Poker Books: What to Read to Learn and Improve"
+  },
+  "d33326e6-d4ab-4f20-ac47-0db1a5e719b7": {
+    "image_alt": "A busy indoor poker room, with players sitting or standing around the tables.",
+    "meta_description": "How to beat micro stakes poker: solid ranges, value betting, a controlled bankroll and regular hand reviews. A clear method for NL2 and NL5.",
+    "published_at": "2026-12-19T17:17:38.062968Z",
+    "slug": "beat-micro-stakes",
+    "source_revision": "1793715122522145",
+    "title": "How to Beat Micro Stakes Poker With a Method"
   },
   "d65ab0e1-e483-4464-a174-0ca73406e828": {
     "image_alt": "Busy poker room, with a player seated in the foreground and other tables in the background.",
@@ -350,6 +526,14 @@
     "slug": "limping-in-poker",
     "source_revision": "1796973220073268",
     "title": "Limping in Poker: Is It Really a Bad Strategy?"
+  },
+  "e33070e9-d3de-48e7-800c-a1f508a3bd0e": {
+    "image_alt": "Players seated around a poker table in a lively indoor card room.",
+    "meta_description": "Managing emotions in poker happens before, during and after every session: spot your warning signs, stop tilt early and make decisions with a cool head.",
+    "published_at": "2026-12-19T17:17:38.063624Z",
+    "slug": "managing-emotions-poker",
+    "source_revision": "1796282280026929",
+    "title": "Managing Emotions in Poker: How to Control Tilt for Good"
   },
   "e886a22e-a707-4059-8a04-f3a64d481b27": {
     "image_alt": "Player in a black shirt at a table in a busy poker room",
