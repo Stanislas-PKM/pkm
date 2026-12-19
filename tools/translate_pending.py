@@ -38,7 +38,14 @@ def load(p):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
 
+# Articles hors sujet ou sans interet pour le blog anglais (decision du 19/12).
+SKIP = {"play-deep-tables-or-not": "hors sujet (jeu de role)",
+        "offre-decouverte-poker-mtt-gratuite": "offre francaise avec audit"}
+
+
 def excluded(e):
+    if e["slug"] in SKIP:
+        return SKIP[e["slug"]]
     text = e["slug"] + " " + e.get("title", "")
     if COACHING.search(text):
         return "coaching/mentorat"
