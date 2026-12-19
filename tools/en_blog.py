@@ -48,6 +48,7 @@ CHROME = [
     ('>Accueil</a>', '>Home</a>', 2),
     ('>Mon parcours</a>', '>My story</a>', 2),
     ('>Témoignages</a>', '>Testimonials</a>', 2),
+    ('>La Salle du Temps</a>', '>The Hyperbolic Time Chamber</a>', 2),
     ('>Articles</a>', '>Blog</a>', 2),
     ('>Diagnostic offert</a>', '>Free diagnostic</a>'),
     ('>Découvrir la chaîne YouTube</a>', '>Visit the YouTube channel (in French)</a>', None),
