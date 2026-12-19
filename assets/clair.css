@@ -476,3 +476,8 @@ html[lang="en"] .parcours .chap h2::before{content:"Chapter 0" counter(chap)}
 @media (max-width:760px){
  .proof-row strong,.proof-row strong:has(.pf),.c-proof .proof-row li:first-child strong:has(.pf){white-space:normal}
 }
+
+/* Drapeaux du lien de langue (19/12) */
+a[hreflang="en"][lang="en"]::before,a[hreflang="fr"][lang="fr"]::before{content:"";display:inline-block;width:1.2em;height:.8em;margin-right:.45em;vertical-align:-.06em;border-radius:2px;background:center/cover no-repeat;box-shadow:0 0 0 1px rgba(0,0,0,.14)}
+a[hreflang="fr"][lang="fr"]::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'%3E%3Cpath fill='%23002395' d='M0 0h1v2H0z'/%3E%3Cpath fill='%23fff' d='M1 0h1v2H1z'/%3E%3Cpath fill='%23ED2939' d='M2 0h1v2H2z'/%3E%3C/svg%3E")}
+a[hreflang="en"][lang="en"]::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30'%3E%3CclipPath id='t'%3E%3Cpath d='M30 15h30v15zv15H0zH0V0zV0h30z'/%3E%3C/clipPath%3E%3Cpath fill='%23012169' d='M0 0v30h60V0z'/%3E%3Cpath stroke='%23fff' stroke-width='6' d='M0 0l60 30m0-30L0 30'/%3E%3Cpath stroke='%23C8102E' stroke-width='4' clip-path='url(%23t)' d='M0 0l60 30m0-30L0 30'/%3E%3Cpath stroke='%23fff' stroke-width='10' d='M30 0v30M0 15h60'/%3E%3Cpath stroke='%23C8102E' stroke-width='6' d='M30 0v30M0 15h60'/%3E%3C/svg%3E")}

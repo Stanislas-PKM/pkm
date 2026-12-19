@@ -38,6 +38,7 @@ PAGES = {
     "/temoignages/": "/en/testimonials/",
     "/guide-7-fuites/": "/en/poker-leaks-guide/",
     "/diagnostic/": "/en/diagnostic/",
+    "/la-salle-du-temps/": "/en/poker-coaching/",
 }
 EN_PATHS = {"/": "/en/", **PAGES}
 

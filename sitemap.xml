@@ -16,6 +16,16 @@
   </url>
   <url>
     <loc>https://vincentcoachpoker.com/la-salle-du-temps/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/la-salle-du-temps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/poker-coaching/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/la-salle-du-temps/"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/en/poker-coaching/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/la-salle-du-temps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/poker-coaching/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/la-salle-du-temps/"/>
     <priority>0.9</priority>
   </url>
   <url>
