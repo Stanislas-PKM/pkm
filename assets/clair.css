@@ -470,3 +470,9 @@ body::after{content:none}
  .proof-row .pf-pile .pf{width:22px;height:22px}
  .proof-row span{margin:0;font-size:.88rem;line-height:1.35}
 }
+
+/* ---------- Version anglaise (19/12) ---------- */
+html[lang="en"] .parcours .chap h2::before{content:"Chapter 0" counter(chap)}
+@media (max-width:760px){
+ .proof-row strong,.proof-row strong:has(.pf),.c-proof .proof-row li:first-child strong:has(.pf){white-space:normal}
+}

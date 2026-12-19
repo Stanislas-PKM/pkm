@@ -41,6 +41,10 @@ SITE = "https://vincentcoachpoker.com"
 # chose (voir index.html et tools/en_home.py).
 ALTERNATES = {
     "/": "/en/",
+    "/mon-parcours/": "/en/my-story/",
+    "/temoignages/": "/en/testimonials/",
+    "/guide-7-fuites/": "/en/poker-leaks-guide/",
+    "/diagnostic/": "/en/diagnostic/",
 }
 
 MONTHS_FR = ["janvier", "fevrier", "mars", "avril", "mai", "juin", "juillet",
@@ -63,7 +67,7 @@ HEAD_COMMON = """<link rel="preload" href="/assets/fonts/inter.woff2" as="font" 
 <link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=4">
 <link rel="stylesheet" href="/assets/blog.css?v=5">
-<link rel="stylesheet" href="/assets/clair.css?v=8">"""
+<link rel="stylesheet" href="/assets/clair.css?v=9">"""
 
 NAV = """<header class="nav" id="nav">
   <div class="wrap nav-inner">

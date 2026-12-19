@@ -30,7 +30,8 @@ OG_DESC = "Find out how to make up to €5,000 a month playing poker, without be
 # Pages qui n'ont pas encore de version anglaise : le lien reste vers la page
 # francaise, annonce comme telle (hreflang="fr"). A retirer page par page
 # quand /en/<page>/ existe (voir EN_PAGES).
-EN_PAGES = {"/": "/en/"}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from en_pages import EN_PATHS as EN_PAGES  # noqa: E402
 
 # (francais, anglais[, nombre d'occurrences attendu])
 TEXT = [
@@ -39,7 +40,7 @@ TEXT = [
      '<li><a href="/en/" aria-current="page">Home</a></li>'),
     ('<li><a href="/en/">Accueil</a></li>', '<li><a href="/en/">Home</a></li>'),
     ('>Mon parcours</a>', '>My story</a>', 2),
-    ('>Témoignages</a>', '>Results</a>', 2),
+    ('>Témoignages</a>', '>Testimonials</a>', 2),
     ('>Articles</a>', '>Blog</a>', 2),
     ('>Diagnostic offert</a>', '>Free diagnostic</a>'),
     ('<li><a href="/en/" hreflang="en" lang="en">English</a></li>',
@@ -54,10 +55,10 @@ TEXT = [
     ('>Mentions légales</a>', '>Legal notice</a>'),
 
     # Hero
-    ('alt="Main gantée qui retourne la river sur un tapis de poker vert"',
-     'alt="Gloved hand turning over the river card on a green poker table"'),
-    ("<h1>On aide les joueurs de poker à devenir rentables et à générer un revenu régulier aux tables</h1>",
-     "<h1>We help poker players become profitable and earn a steady income at the tables</h1>"),
+    ('alt="Vincent à une table de poker en tournoi"',
+     'alt="Vincent at a poker table during a tournament"'),
+    ("<h1>Coach poker&nbsp;: on aide les joueurs de poker à devenir rentables et à générer un revenu régulier aux tables</h1>",
+     "<h1>Poker coach: we help poker players become profitable and earn a steady income at the tables</h1>"),
     ("Découvrez comment générer jusqu'à 5000&nbsp;€ par mois grâce au poker, sans subir la variance.",
      "Find out how to make up to €5,000 a month playing poker, without being at the mercy of variance."),
     ('>Faire le diagnostic offert</a>', '>Take the free diagnostic</a>', 4),
@@ -67,8 +68,8 @@ TEXT = [
     ('<span>élèves accompagnés en 2 ans</span>', '<span>players coached in 2 years</span>'),
     ('+20&nbsp;000&nbsp;€</strong><span>en 30 jours pour Adrien, élève</span>',
      '+€20,000</strong><span>in 30 days for Adrien, a student</span>'),
-    ('100&nbsp;000&nbsp;€+</strong><span>de profits aux tables en 2025</span>',
-     '€100,000+</strong><span>in profit at the tables in 2025</span>'),
+    ('100&nbsp;000&nbsp;€+</strong><span>de profits aux tables en 2025, autant en 2026</span>',
+     '€100,000+</strong><span>in profit at the tables in 2025, and as much in 2026</span>'),
     ('+11&nbsp;000&nbsp;€</strong><span>en 3 mois pour Mohamed, élève</span>',
      '+€11,000</strong><span>in 3 months for Mohamed, a student</span>'),
     ('7 à 10&nbsp;000&nbsp;€</strong><span>par mois pour Guillaume, à Marrakech</span>',
@@ -78,7 +79,7 @@ TEXT = [
     ('<span class="da-lab">Diagnostic offert</span>', '<span class="da-lab">Free diagnostic</span>'),
     ('Trouve la fuite qui te coûte le plus cher.', "Find the leak that's costing you the most."),
     ("Neuf questions sur ta façon de jouer, en live comme en ligne. Ta fuite n°1 s'affiche tout de suite, sans e-mail.",
-     "Nine questions about how you play, live and online. Your number one leak shows up right away, no email needed. The diagnostic and the guide are in French for now."),
+     "Nine questions about how you play, live and online. Your number one leak shows up right away, no email needed. The PDF guide is in French."),
     ('<strong>Tu réponds à 9 questions</strong> sur tes sessions.',
      '<strong>You answer 9 questions</strong> about your sessions.'),
     ('<strong>Tu vois ta fuite n°1</strong> et ce que tu peux corriger dès ta prochaine session.',
@@ -153,7 +154,7 @@ TEXT = [
     ('title="Témoignage 5"', 'title="Testimonial 5"'),
 
     # Qui suis-je
-    ('alt="Vincent en tournoi de poker"', 'alt="Vincent playing a poker tournament"'),
+    ('alt="Vincent Bellepaume, coach poker, à une table de cash game"', 'alt="Vincent Bellepaume, poker coach, at a cash game table"'),
     ('<span class="da-lab">Le patron</span>', '<span class="da-lab">Your coach</span>'),
     ('<h2>Qui suis-je&nbsp;?</h2>', '<h2>Who am I?</h2>'),
     ('« Chaque gros pot, je le joue avec les mêmes 4&nbsp;questions. »',
@@ -206,6 +207,19 @@ TEXT = [
      "Can't I get there on my own with the free content online?"),
     ("Oui, tu peux essayer seul. Mais l'objectif du mentorat, c'est d'accélérer ta progression, de t'éviter de perdre des mois à tester des choses qui ne marchent pas, et de ne pas griller ta bankroll en chemin.",
      "Yes, you can try on your own. But the point of mentoring is to speed up your progress, save you months of testing things that don't work, and keep you from burning through your bankroll along the way."),
+
+    # Ajouts de l'accueil depuis le 17/12 (version claire, SEO)
+    ('alt="Tracker de Vincent : 108,7 k€ de profit net"', 'alt="Vincent\'s tracker: €108.7k net profit"'),
+    ('alt="Résultats de Théo depuis le début du coaching"', 'alt="Théo\'s results since starting coaching"'),
+    ('alt="Résultats de Didier Eugène"', 'alt="Didier Eugène\'s results"', 2),
+    ('alt="Message d\'un élève de Vincent"', 'alt="Message from one of Vincent\'s students"', 5),
+    ('alt="Résultats de Mohamed"', 'alt="Mohamed\'s results"'),
+    ('alt="Résultats de Hugo"', 'alt="Hugo\'s results"'),
+    ('alt="Résultat de Mohamed en live 750 €"', 'alt="Mohamed\'s result in a €750 live game"'),
+    ('alt="Résultats de Théo"', 'alt="Théo\'s results"'),
+    ('>Voir tous les témoignages</a>', '>See all testimonials</a>'),
+    ('alt="Vincent à une table du Playground Poker, à Montréal"', 'alt="Vincent at a table at Playground Poker, in Montreal"'),
+    ('>Coaching poker</a>', '>Poker coaching</a>'),
 
     # YouTube
     ('<h2>Progresse gratuitement sur YouTube</h2>', '<h2>Keep improving for free on YouTube</h2>'),
@@ -273,24 +287,23 @@ def build():
     # En-tete : langue, title, descriptions, canonical (les hreflang viennent
     # de l'accueil francais, identiques sur les deux versions)
     head_swaps = [
-        ('<html lang="fr">', '<html lang="en">'),
-        (re.search(r"<title>.*?</title>", page).group(0), f"<title>{html.escape(TITLE)}</title>"),
-        (re.search(r'<meta name="description" content="[^"]*">', page).group(0),
-         f'<meta name="description" content="{html.escape(DESC)}">'),
-        (re.search(r'<meta property="og:title" content="[^"]*">', page).group(0),
-         f'<meta property="og:title" content="{html.escape(TITLE)}">'),
-        (re.search(r'<meta property="og:description" content="[^"]*">', page).group(0),
-         f'<meta property="og:description" content="{html.escape(OG_DESC)}">\n'
-         f'<meta property="og:url" content="{SITE}/en/">\n'
-         '<meta property="og:locale" content="en_US">'),
-        ('<meta property="og:image" content="assets/img/poker-table.jpg">',
-         f'<meta property="og:image" content="{SITE}/assets/img/poker-table.jpg">'),
-        (f'<link rel="canonical" href="{SITE}/">', f'<link rel="canonical" href="{SITE}/en/">'),
+        (r'<html lang="fr">', '<html lang="en">'),
+        (r"<title>.*?</title>", f"<title>{html.escape(TITLE)}</title>"),
+        (r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{html.escape(DESC)}">'),
+        (r'<meta property="og:locale" content="fr_FR">',
+         '<meta property="og:locale" content="en_US">\n<meta property="og:locale:alternate" content="fr_FR">'),
+        (r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{SITE}/en/">'),
+        (r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{html.escape(TITLE)}">'),
+        (r'<meta property="og:description" content="[^"]*">',
+         f'<meta property="og:description" content="{html.escape(OG_DESC)}">'),
+        (r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{SITE}/en/">'),
+        # donnees structurees francaises de l'accueil : remplacees par la FAQ anglaise
+        (r'(<!-- seo:head -->.*?)<script type="application/ld\+json">.*?</script>\n?', r'\1'),
     ]
-    for old, new in head_swaps:
-        if page.count(old) != 1:
-            sys.exit(f"En-tete : element introuvable ou en double : {old[:80]}")
-        page = page.replace(old, new)
+    for pat, new in head_swaps:
+        page, n = re.subn(pat, lambda m, new=new: m.expand(new) if "\\1" in new else new, page, count=1, flags=re.S)
+        if n != 1:
+            sys.exit(f"En-tete : element introuvable : {pat[:80]}")
 
     page = page.replace("</head>", faq_jsonld(page) + "\n</head>", 1)
     return page

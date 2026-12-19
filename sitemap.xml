@@ -20,18 +20,58 @@
   </url>
   <url>
     <loc>https://vincentcoachpoker.com/mon-parcours/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/mon-parcours/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/my-story/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/mon-parcours/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/en/my-story/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/mon-parcours/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/my-story/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/mon-parcours/"/>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vincentcoachpoker.com/temoignages/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/temoignages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/testimonials/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/temoignages/"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/en/testimonials/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/temoignages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/testimonials/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/temoignages/"/>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://vincentcoachpoker.com/diagnostic/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/diagnostic/"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/en/diagnostic/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/diagnostic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/diagnostic/"/>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://vincentcoachpoker.com/guide-7-fuites/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/guide-7-fuites/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/poker-leaks-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/guide-7-fuites/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/en/poker-leaks-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/guide-7-fuites/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/poker-leaks-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/guide-7-fuites/"/>
     <priority>0.6</priority>
   </url>
   <url>

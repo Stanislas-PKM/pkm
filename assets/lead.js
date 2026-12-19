@@ -7,21 +7,26 @@
   var err = document.getElementById('form-error');
   var btn = document.getElementById('submit-btn');
 
+  var EN = document.documentElement.lang === 'en';
+  var T = EN
+    ? { first: 'Enter your first name.', email: 'Enter a valid email address.', phone: 'Enter a valid phone number.', consent: 'Tick the box to continue.', sending: 'Sending…', btn: 'Download the free guide', fail: 'Something went wrong. Try again in a moment.' }
+    : { first: 'Indique ton prénom.', email: 'Indique une adresse e-mail valide.', phone: 'Indique un numéro de téléphone valide.', consent: 'Coche la case pour continuer.', sending: 'Envoi…', btn: 'Télécharger le guide offert', fail: 'Un problème est survenu. Réessaie dans un instant.' };
+
   function fail(msg) { err.textContent = msg; err.hidden = false; }
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     err.hidden = true;
     var d = Object.fromEntries(new FormData(form));
-    if (!d.first_name.trim()) return fail('Indique ton prénom.');
-    if (!/^\S+@\S+\.\S+$/.test(d.email)) return fail('Indique une adresse e-mail valide.');
-    if (d.phone.replace(/\D/g, '').length < 8) return fail('Indique un numéro de téléphone valide.');
-    if (!form.consent.checked) return fail('Coche la case pour continuer.');
+    if (!d.first_name.trim()) return fail(T.first);
+    if (!/^\S+@\S+\.\S+$/.test(d.email)) return fail(T.email);
+    if (d.phone.replace(/\D/g, '').length < 8) return fail(T.phone);
+    if (!form.consent.checked) return fail(T.consent);
 
-    btn.disabled = true; btn.textContent = 'Envoi…';
+    btn.disabled = true; btn.textContent = T.sending;
     var payload = JSON.stringify({
       first_name: d.first_name.trim(), email: d.email.trim(), phone: d.phone.trim(),
-      website: d.website || ''
+      website: d.website || '', lang: EN ? 'en' : 'fr'
     });
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: payload })
       .then(function (r) {
@@ -36,8 +41,8 @@
         if (j.url) document.getElementById('dl-btn').click();
       })
       .catch(function () {
-        btn.disabled = false; btn.textContent = 'Télécharger le guide offert';
-        fail('Un problème est survenu. Réessaie dans un instant.');
+        btn.disabled = false; btn.textContent = T.btn;
+        fail(T.fail);
       });
   });
 })();
