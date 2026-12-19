@@ -40,7 +40,15 @@ def load(p):
 
 # Articles hors sujet ou sans interet pour le blog anglais (decision du 19/12).
 SKIP = {"play-deep-tables-or-not": "hors sujet (jeu de role)",
-        "offre-decouverte-poker-mtt-gratuite": "offre francaise avec audit"}
+        "offre-decouverte-poker-mtt-gratuite": "offre francaise avec audit",
+        # doublons d'un sujet deja traduit : en anglais ils se feraient concurrence
+        "quand-folder-et-pourquoi": "doublon de when-to-fold-in-poker",
+        "slowplay-nash-poker": "doublon de slow-play-poker",
+        "joueur-poker-pro": "doublon de professional-poker-player",
+        "comment-devenir-joueur-pro": "doublon de professional-poker-player",
+        "devenir-rentable-au-poker": "doublon de winning-poker-player",
+        "gerer-les-swings-au-poker": "doublon de poker-downswing",
+        "comment-prendre-des-decisions-grace-aux-probabilites-au-poker": "doublon de poker-odds-calculation"}
 
 
 def excluded(e):
