@@ -2020,5 +2020,17 @@
     },
     "revision": "1797636220279712",
     "operation_id": "b2bf7ef909a885cab15e9e3efc4c167b8e99b2e91848062bb2149fab7f2b953b"
+  },
+  "cdeef3a1-1101-4ea7-abf9-d95ff3b836aa": {
+    "slug": "bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm",
+    "published_at": "2026-12-19T19:02:38.286Z",
+    "title": "Bankroll au poker : existe-t-il un bon ou mauvais BRM ?",
+    "meta_description": "Le sujet « bankroll il ny a pas de bon ou de mauvais brm » invite à adapter vos seuils au format, à la variance et au risque accepté.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Plusieurs joueurs manipulent des jetons et des cartes autour d’une table dans une salle de poker."
+    },
+    "revision": "1797664828037816",
+    "operation_id": "fd7ddb7c7a4efdc5b2afd66fd7d7c33071cb57bb57bdc8b77b2ba8d20093bf2a"
   }
 }
