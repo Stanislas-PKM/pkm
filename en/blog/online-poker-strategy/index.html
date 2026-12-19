@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Online Poker Strategy: A Step-by-Step Method to Win · Vincent Coach Poker</title>
+<meta name="description" content="Online poker strategy that wins: position, pot odds, opponent reads and strict risk management, explained step by step with examples.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/online-poker-strategy/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/online-poker-strategy/">
+<meta property="og:title" content="Online Poker Strategy: A Step-by-Step Method to Win">
+<meta property="og:description" content="Online poker strategy that wins: position, pot odds, opponent reads and strict risk management, explained step by step with examples.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7bda4968-63d5-4a0a-879b-ed928365c2c1-img-0.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Online Poker Strategy: A Step-by-Step Method to Win", "description": "Online poker strategy that wins: position, pot odds, opponent reads and strict risk management, explained step by step with examples.", "url": "https://vincentcoachpoker.com/en/blog/online-poker-strategy/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/online-poker-strategy/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7bda4968-63d5-4a0a-879b-ed928365c2c1-img-0.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:26:33Z", "dateModified": "2026-12-19T17:26:33Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/strategie-pour-gagner-au-poker-en-ligne/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Online Poker Strategy: A Step-by-Step Method to Win", "item": "https://vincentcoachpoker.com/en/blog/online-poker-strategy/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/strategie-pour-gagner-au-poker-en-ligne/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/online-poker-strategy/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/strategie-pour-gagner-au-poker-en-ligne/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/strategie-pour-gagner-au-poker-en-ligne/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Online Poker Strategy: A Step-by-Step Method to Win</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7bda4968-63d5-4a0a-879b-ed928365c2c1-img-0.webp" alt="Illustration of cards and chips around a dealer button, showing why position matters in poker." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> To improve your online poker results, play fewer hands out of position, figure out the price of your draws and adjust your bets to your opponent. Analyze your decisions over many hands instead of judging a single session. A separate bankroll and strict limits help you handle the swings.</div>
+<p>Why can a good decision lose a hand, while a bad choice sometimes wins a pot? In poker, the immediate result isn't enough to judge the quality of your play. To get a better handle on <a href="/en/blog/how-to-win-at-poker/">how to win at poker</a>, start by separating the decision from its result and tracking consistent benchmarks.</p>
+<p>An <strong>online poker strategy that wins</strong> is built on repeated choices, not on a string of spectacular hands. Position, starting hands, the price of a call and reading your opponents shape those choices. You won't win every session. Your goal is to cut down on avoidable mistakes while protecting your poker budget.</p>
+
+<h2>Position determines which hands to play</h2>
+<p>Picture getting a decent hand while several opponents haven't acted yet. You're making your decision with little information, and the risk that someone raises behind you stays high. On the button, after seeing what everyone else did, that same hand can become more appealing.</p>
+<p><strong>Table position</strong> is the order in which you act. The later you act, the more of your opponents' actions you see before you decide. You can usually open more hands from the button or the cutoff than from early position. Out of position, on the other hand, marginal hands become hard to play profitably after the flop.</p>
+<p>Build your <strong>hand selection</strong> around your position, stack depth and the action already in. A pocket pair or strong suited cards can often <a href="/en/blog/aggressive-poker-strategy/">justify a raise</a>, but no hand is automatically playable in every spot. To prepare that selection, <a href="/en/blog/poker-range-chart/">poker range charts</a> give you a study tool to adapt to your format and your opponents.</p>
+<p>A range is the full set of hands a player can have in a given spot. Yours should account for your position and how the hand has played out. Your opponent's range narrows with each of his actions, and you shouldn't assume his line has to mean one specific hand.</p>
+
+<h2>Work out the odds before you call a bet</h2>
+<p>You have 50 chips to call, and the pot already holds 150 chips before your decision. Calling will cost you 50 to play for a final pot of 200. In this simplified example, your hand needs to win at least 25% of the time for the call to be profitable in the long run, not counting future bets or rake.</p>
+<p><strong>Pot odds</strong> compare the amount you have to pay to the size of the pot you can win. To calculate them, divide the cost of the call by the final pot after your call. Then compare that threshold to your hand's estimated equity, meaning its chance of winning against your opponent's range.</p>
+<p>Don't confuse your outs, the cards that can improve your hand, with a sure win. Some of those cards can also improve your opponent's hand. Making a flush doesn't always win if the board allows a higher flush or a better hand.</p>
+<p>A scientific paper published in 2015 describes using machine learning to study betting and drawing decisions in poker. For your own analysis, the takeaway is simple: look at the information available and the context of the decision instead of judging a call by its result alone. <a href="https://arxiv.org/abs/1509.06731" rel="noopener noreferrer" target="_blank">The Poker-CNN study</a> covers decision strategies in poker games.</p>
+
+<h2>Adjust your game to your opponents' actions</h2>
+<p>A player calls your bets preflop and on the flop, then raises the river. That tells you something about his range, but it doesn't reveal a specific hand. Ask yourself which strong hands take this line, which draws missed and which weaker hands might bet this way.</p>
+<p>Watch for repeated tendencies: an opponent who calls a lot, a player who rarely raises or someone who often bets after a check. Then adjust your game without treating a one-off observation as a rule. Against a passive player who raises big on the river, a medium-strength hand often calls for more caution than a very strong one.</p>
+<p>A bluff works better when your actions tell a consistent story and your opponent is capable of folding. If your opponent often calls with weak hands, lean toward value bets instead of elaborate bluffs. To spot recurring mistakes in your sessions, our <a href="/en/blog/how-to-stop-losing-at-poker/">strategies to stop losing at poker</a> are also a good starting point.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/vqcYgshGZNg?rel=0&amp;playsinline=1" title="The Secrets to Winning Big at Poker: Simple Strategies That Pay" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>The Secrets to Winning Big at Poker: Simple Strategies That Pay</figcaption></figure>
+<!-- [IMAGE_PROMPT] Créez une illustration éditoriale professionnelle, dessinée en illustration vectorielle sobre, montrant une personne adulte étudiant une main de poker en ligne à un ordinateur portable dans un intérieur calme. Vue légèrement de trois quarts par-dessus l’épaule. L’écran présente seulement une table de poker générique, quelques cartes et jetons réalistes, sans texte lisible, sans données superposées et sans interface de marque. La personne prend des notes sur papier pour comparer les actions observées, dans une posture concentrée et naturelle. Palette neutre et réaliste, avec #C8A55F clairement visible mais secondaire sur un petit détail de papeterie et un élément de jeton. Fond aéré, composition distincte, proportions conventionnelles, sans logo ni marque déposée. Tout texte visible, s’il y en a, doit être exclusivement en français. Support final : illustration éditoriale vectorielle. -->
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7bda4968-63d5-4a0a-879b-ed928365c2c1-img-1.webp" alt="A person studies an online poker hand and takes notes in front of a computer." loading="lazy" />
+
+<h2>Choose a format that fits your goals</h2>
+<p>Cash games and tournaments call for different adjustments. In a cash game, your chips are real money, and you can usually leave the table and come back with a new stack. In a tournament, your strategy shifts with the blinds, your stack size and the pay jumps.</p>
+<p>Choose a format that matches the time you can put into the game and the swings you're willing to accept. <strong>Cash game poker</strong> lets you work on spots that come up again and again at different stack depths. Tournaments can run long, and their results are more heavily shaped by variance. Our page on <a href="/en/blog/cash-game-poker/">cash game poker</a> covers this format in more detail.</p>
+<p>In France, the economic report from the ANJ (France's gaming regulator) published in 2026 shows that online poker gross gaming revenue reached €525 million in 2025. That same year, tournament activity drove the segment's growth, while cash games fell 6.5%. These figures describe the market, not your individual chances of winning. <a href="https://anj.fr/sites/default/files/2026-04/Bilan%20%C3%A9conomique%202025.pdf" rel="noopener noreferrer" target="_blank">The ANJ report</a> breaks this data down by format.</p>
+
+<h2>Protect your budget and review your sessions</h2>
+<p>No strategy makes up for a bankroll that's the wrong size. Keep your poker budget separate from the money you need for everyday expenses, pick stakes that fit that budget and stop playing when you hit the limit you set. Don't move up in stakes to win back a loss quickly.</p>
+<p>After a session, pick a few tough hands and write down your position, your range, the bets made and the options you had. Ask yourself whether your decision was justified with the information you had at the time. This kind of <strong>hand analysis</strong> helps you tell a strategic mistake from a bad result caused by variance.</p>
+<p>A self-selected survey published in 2026, of 1,487 players from several countries, finds that 56.8% of respondents say they regularly make plays they know are bad. The sample is mostly American and doesn't necessarily represent all players. Still, it's a good reason to track your habits instead of relying only on how you feel. <a href="https://lucidpoker.com/2026-poker-survey-results" rel="noopener noreferrer" target="_blank">The 2026 survey results</a> lay out the method and the limits of the sample.</p>
+<p>Also set rules for your <strong>mental discipline</strong>: take a break if you lose focus, if you're playing angry or if you're trying to get even. Cutting a session short beats impulsive decisions that push you past your limits.</p>
+<!-- [IMAGE_PROMPT] Réalisez une infographie checklist simple et professionnelle en illustration vectorielle, sur fond uni clair et neutre. Utilisez une seule hiérarchie verticale, quatre étapes numérotées avec cases à cocher bien visibles, beaucoup d’espace blanc et une icône simple par étape. Affichez uniquement les libellés français suivants, orthographe exacte et grands caractères lisibles : « Position », « Range », « Cotes », « Bilan ». Ajoutez un titre court en français : « Avant de décider ». Utilisez #C8A55F comme accent visuel principal pour les numéros, les cases et quelques icônes, avec du texte sombre à fort contraste. Pas de petits caractères, pas de graphiques denses, pas de branches, pas d’écran, pas de logo, pas de marque déposée. Support final : infographie checklist en illustration vectorielle. -->
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7bda4968-63d5-4a0a-879b-ed928365c2c1-img-2.webp" alt="Four-step checklist: position, range, odds and review." loading="lazy" />
+
+<section class="article-conclusion"><h2>Method matters more than the result of one hand</h2><p>To improve, start with position and hand selection, then compare your odds to your estimated equity before you call. Adjust your strategy to your opponents and your format, review your big decisions and respect your bankroll. A solid <strong>online poker strategy</strong> aims for consistent choices over time, without promising wins or removing variance.</p></section>
+
+<section class="brand-cta"><h2>Structure your poker progress</h2><p>Once you know the basics, the challenge is applying them in your own spots and fixing the same mistakes session after session. A personalized mentoring program can help you organize that work around your format, your technical problems and your mental approach.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>The Time Chamber is a mentoring program with one-on-one coaching, study content and a community. The 3D Equation combines diagnosing your leaks, reading opponent profiles and a decision matrix from preflop to the river. Vincent Bellepaume reports making more than €100,000 in profit at the tables in 2025. That's his individual result, not a promise of results for participants. The mentoring program recommends about an hour of work a day on average. Access is by application, starting with the free diagnostic. <a href="/en/poker-coaching/">Discover the Time Chamber</a>.</p></section>
+
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>Is there a strategy that guarantees winning at online poker?</h3><p>No. No strategy guarantees winning a hand or a session. The goal is to make consistent decisions and limit your mistakes over time.</p><h3>Which hands should you play in Texas Hold'em?</h3><p>Your selection depends on your position, the previous action and stack depth. Play tighter in early position and widen your range when you act late, if the spot allows it.</p><h3>How do you know whether a call is profitable?</h3><p>Compare the cost of the call to the final pot and estimate your hand's equity against your opponent's range. Factor in the cards that can also improve your opponent and the bets that might come on later streets.</p><h3>Are cash games and tournaments played the same way?</h3><p>No. The betting structure and the value of the chips change your decisions. In a tournament, you especially need to adjust your game to the blinds and your stack size.</p><h3>Can a mentoring program help you improve?</h3><p>A personalized mentoring program can structure your hand analysis and the work on your specific problems. The Time Chamber offers this kind of mentoring, with a method tailored to each player's format and no guarantee of results.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

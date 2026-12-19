@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker Stakes Explained: Limits, Blinds and Buy-Ins · Vincent Coach Poker</title>
+<meta name="description" content="Poker stakes explained: understand limits, blinds and buy-ins so you can pick stakes that fit your bankroll and your experience.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/poker-stakes/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/poker-stakes/">
+<meta property="og:title" content="Poker Stakes Explained: Limits, Blinds and Buy-Ins">
+<meta property="og:description" content="Poker stakes explained: understand limits, blinds and buy-ins so you can pick stakes that fit your bankroll and your experience.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker Stakes Explained: Limits, Blinds and Buy-Ins", "description": "Poker stakes explained: understand limits, blinds and buy-ins so you can pick stakes that fit your bankroll and your experience.", "url": "https://vincentcoachpoker.com/en/blog/poker-stakes/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/poker-stakes/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:26:33Z", "dateModified": "2026-12-19T17:26:33Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/stake-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker Stakes Explained: Limits, Blinds and Buy-Ins", "item": "https://vincentcoachpoker.com/en/blog/poker-stakes/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/stake-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-stakes/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/stake-poker/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/stake-poker/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Poker Stakes Explained: Limits, Blinds and Buy-Ins</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Busy poker room with a person sitting in the foreground and several full tables in the background." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> In poker, the stakes are the money level of a game, usually identified by its limits or its blinds. The stakes aren't the same thing as the blinds themselves or the buy-in, which is the amount you put up to sit down or enter a tournament. Keeping these terms apart helps you pick a game that fits your budget and your experience.</div>
+<p>Does a €1/€2 game cost €2 to sit down? Not necessarily. Those numbers usually tell you the blinds, while the buy-in is your starting stack. To compare how much you need before you take a seat, also check out <a href="/en/blog/poker-buy-in-levels/">the different poker buy-in levels</a>. Once you get this straight, you won't confuse the size of the bets with the money you bring to the table.</p>
+<p>In English, the word stakes refers to the money level of a game. Don't mix it up with staking, which usually means one person funding another player's action. French players often say "limites" or "enjeux" (limits, stakes), which tends to be clearer. How much you actually risk also depends on the bets allowed and on your stack, not just on the first blind.</p>
+<h2>What do stakes mean in poker?</h2>
+<p><strong>Poker stakes</strong> are the level a game is played at, meaning the scale of the money involved. In cash games, that scale is usually shown by the blinds, for example €0.50/€1. A table with bigger blinds allows bigger bets and, as a rule, exposes players to bigger financial swings.</p>
+<p>The word can mean something else in the term staking, though. In that case, someone funds all or part of a player's buy-in and gets a share of the winnings, depending on their deal. That's a financial arrangement between people, not the limit a table plays at.</p>
+<p>So when you read a game listing, look at the context. Amounts like €0.50/€1 most likely refer to the blinds, while a tournament buy-in tells you the entry fee. This lets you read the <strong>stakes level</strong> without confusing the game structure with a backing deal.</p>
+<h2>How do you tell stakes, blinds and buy-ins apart?</h2>
+<p>Picture a €1/€2 cash game. If you sit down with a €200 stack, you've brought the equivalent of 100 big blinds. <a href="https://www.ffpoker.org/vos-outils/telechargements/4-general?download=19%3Areglement-officiel-du-poker-de-tournoi-en-association-ropta" target="_blank" rel="noopener noreferrer">The blinds are the forced bets</a> that get the action going. Your stack is the money you have in front of you at the table. The limits describe the range of bets that are allowed or typical.</p>
+<p>The <strong>buy-in</strong> is the amount you pay or bring to join a game. In cash games, you can usually leave the table with whatever's left of your stack. In tournaments, the buy-in gets you into the event and you receive a starting stack set by its structure. A <a href="https://www.somuchpoker.com/online-poker/review/stake-poker" rel="noopener noreferrer" target="_blank">SomuchPoker</a> review lists blind levels and a minimum buy-in separately for one particular poker room. That information describes that room, not a universal definition of stakes.</p>
+<p>Here's a practical rule to remember: the blinds are the mandatory bets, the buy-in is the price of entry, and the stakes place the game on a money scale. The same buy-in can lead to very different experiences depending on the format, the blinds and how deep the stacks are.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Several players sitting at a poker table handling chips and cards in an indoor card room." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Do stakes work differently in cash games and tournaments?</h2>
+<p>Yes, because the betting scale doesn't look the same in the two formats. In cash games, the blinds usually stay fixed at the table. You choose a buy-in within the allowed range, and you can leave the game with your remaining chips.</p>
+<p>In tournaments, the buy-in is set at entry and the blinds go up according to the structure. Your starting stack isn't money you can cash out whenever you want during the event. To compare two tournaments, look at their buy-in, their starting stack and how fast the blinds go up. A PokerPro review also separates buy-ins from cash game stakes in its writeup of a poker room.</p>
+<p>So the word stakes can point to different things depending on the conversation. Before you join a table or a tournament, check the rules of the variant, the size of the blinds, the buy-in and the stack you get. To work on your decisions at cash game tables, you can also read our tips to <a href="/en/blog/improve-at-cash-games/">improve at cash games</a>.</p>
+<h2>How do you pick stakes that fit your bankroll?</h2>
+<p>Pick a level where you can play without every pot putting your budget at risk. Start by checking the required buy-in or starting stack, then compare it to your <strong>bankroll</strong>, meaning the money you've set aside for poker. Factor in your experience too: a level you can afford can still be tough if the decisions are beyond what you're used to.</p>
+<p>If you're starting out at low stakes, move up in a structured way instead of jumping after a single winning session. Our <a href="/en/blog/beat-micro-stakes/">tips to beat the micro stakes</a> can help with that. Set a poker budget, track your results over several sessions and move back down if your losses start affecting your ability to make calm decisions.</p>
+<p>Moving up the smart way means accounting for the format, the stack required and your financial comfort. To sharpen your <strong>bankroll management</strong>, ask yourself these questions before you register: can you handle losing the buy-in? Do you know the blinds and the table rules? Are you playing at a level where you can still think clearly?</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-2f02ec26-2056-453c-ba20-74b516c96886-img-2.webp" alt="Three-step infographic for choosing a poker level based on format, stack and bankroll." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>These guidelines help you choose a game, but they don't replace thinking through your decisions once you're at the table. In a cash game hand, for example, the right amount to put in also depends on <a href="/en/blog/poker-positions/">your position</a>, the action before you and the strength of your hand.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/lYiQ0t8b1jk?rel=0&amp;playsinline=1" title="Spot of the day: raise the river? #cashgamepoker #poker #pokerstrategy" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot of the day: raise the river? #cashgamepoker #poker #pokerstrategy</figcaption></figure>
+<section class="article-conclusion"><h2>Key takeaways on poker stakes</h2><p>The stakes place a game on a money scale, while the blinds are the mandatory bets and the buy-in is the entry amount. Before you play, check the format, the limits and the stack required, then pick a level that fits your bankroll and your experience. Moving up steadily beats rushing up after one good session.</p></section>
+<section class="brand-cta"><h2>Give your poker progress some structure</h2><p>Understanding limits is a first step. Making better decisions also takes a method suited to your game. If you want to work on your habits, spot your mistakes and improve with a real person guiding you, our mentoring program is built for determined beginners, losing players and players who have hit a plateau.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>The Time Chamber combines one-on-one coaching, structured content and a community of players. The mentoring program adapts to each player's format and struggles, with work on decisions, opponents and the mental side of the game. Access is by application, starting with the free diagnostic. To learn more about <a href="https://vincentcoachpoker.com">our poker mentoring program</a>, visit our site.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>What does stakes mean in poker?</h3><p>The stakes are the money level of a game. In cash games, players usually identify them by the blinds and the limits.</p><h3>Are stakes and blinds the same thing?</h3><p>No. The blinds are forced bets, while the stakes describe the overall money level of the game.</p><h3>Does the buy-in tell you the blind level?</h3><p>No. The buy-in is the amount you need to enter a game or a tournament. The blinds are the mandatory bets, and the two amounts aren't necessarily the same.</p><h3>What does staking mean in poker?</h3><p>Staking is a deal where one person funds a player's buy-ins in exchange for an agreed share of the winnings. That's a different thing from choosing which limits to play.</p><h3>How do you choose your poker limits?</h3><p>Check the buy-in, the blinds, the format and your bankroll before you register. If you want to give your progress some structure, the Time Chamber mentoring program offers personalized one-on-one coaching built around each player's format and struggles.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>

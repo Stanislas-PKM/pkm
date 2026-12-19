@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker Game Plan: How to Build One, With Examples · Vincent Coach Poker</title>
+<meta name="description" content="Poker game plan: learn to structure your decisions around position, opponent profiles and the board, from preflop to the river.">
+<link rel="canonical" href="https://vincentcoachpoker.com/en/blog/poker-game-plan/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=10">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/en/blog/poker-game-plan/">
+<meta property="og:title" content="Poker Game Plan: How to Build One, With Examples">
+<meta property="og:description" content="Poker game plan: learn to structure your decisions around position, opponent profiles and the board, from preflop to the river.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker Game Plan: How to Build One, With Examples", "description": "Poker game plan: learn to structure your decisions around position, opponent profiles and the board, from preflop to the river.", "url": "https://vincentcoachpoker.com/en/blog/poker-game-plan/", "mainEntityOfPage": "https://vincentcoachpoker.com/en/blog/poker-game-plan/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "en-US", "datePublished": "2026-12-19T17:26:33Z", "dateModified": "2026-12-19T17:26:33Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/en/my-story/", "jobTitle": "Poker coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/elaborer-un-plan-de-jeu-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker Game Plan: How to Build One, With Examples", "item": "https://vincentcoachpoker.com/en/blog/poker-game-plan/"}]}]}</script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/elaborer-un-plan-de-jeu-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-game-plan/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/elaborer-un-plan-de-jeu-au-poker/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/en/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open the menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/my-story/">My story</a></li>
+      <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+      <li><a href="/en/testimonials/">Testimonials</a></li>
+      <li><a href="/en/blog/">Blog</a></li>
+      <li><a class="btn" href="/en/diagnostic/">Free diagnostic</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a></li>
+      <li data-lang><a href="/blog/elaborer-un-plan-de-jeu-au-poker/" hreflang="fr" lang="fr">Français</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Published December 19, 2026</span>
+      <h1>Poker Game Plan: How to Build One, With Examples</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Busy poker room, with a player seated in the foreground and other people around the tables." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Summary:</strong> To build a poker game plan, start from a baseline strategy suited to your format and position, then adjust it to your opponents' profiles and to the action on each street. Plan ahead for how you'll respond to raises and to cards that change the board. After the session, review the key decisions with a cool head to fix your method.</div>
+<p>Why does the same hand sometimes call for a fold, and other times a call or a raise? The answer depends on your position, your opponents and the previous action. To connect your decisions at the table to broader strategy work, check out our guide to <a href="/en/blog/online-poker-strategy/">building a winning online poker strategy</a>.</p>
+<p>To <strong>build a <a href="/blog/quiz-le-plan-de-jeu-au-poker/" hreflang="fr">poker game plan</a></strong>, steer clear of rigid autopilot habits. A line that works against a passive player can lose value against an aggressive opponent. Your plan is a framework rather than a fixed script. It helps you make consistent decisions based on the information you have, then revise them as the hand or the table dynamic changes.</p>
+<h2>What is a poker game plan?</h2>
+<p>A game plan is an overall strategy for the spots you run into at the table. It ties your preflop choices to your postflop decisions, taking into account position, stack sizes, the action and your opponents' profiles. You're not trying to predict every card. You're deciding ahead of time how you'll react to several likely scenarios.</p>
+<p>Start with a framework that fits your format: cash game, tournament or short-handed play. Set your goals for the session, the positions you play and the recurring spots you want to get better at. For example, you might work on pots where you raise preflop from the button and get called by the big blind.</p>
+<p>Next, build a baseline strategy before you add adjustments. A structured <strong>starting range</strong> keeps you from picking hands based on your mood. It should account for your position and the action in front of you. A chart can serve as a study reference, but it doesn't replace reading the stacks, the players and how the hand plays out.</p>
+<h2>Watch the table before you pick your strategy</h2>
+<p>When you sit down at a table, maybe two players limp often, another rarely raises and a fourth bets a lot after the flop. These patterns don't justify firm conclusions yet, but they give you things to check. First note the actions you can see, then build a working <strong>opponent profile</strong> for each player.</p>
+<p>A player who calls a lot might push you to value bet more often with strong hands instead of piling up bluffs. Against an opponent who bets frequently, plan which hands can keep going against that pressure. Keep a clear line between a pattern you've seen repeatedly and an impression based on a single hand.</p>
+<p>Your <strong>position</strong> changes the plan too. Acting after your opponents lets you see what they do before you decide. In early position, more players are left to act behind you, which makes committing chips with a marginal hand more expensive. To build a baseline for six-handed games, you can <a href="/en/blog/6-max-poker-ranges/">choose your 6-max poker ranges</a>.</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Person seated at a poker table holding pink chips, with a blurred card room in the background." loading="lazy" />
+<h2>Build a preflop plan that fits the context</h2>
+<p>You're on the button facing an early-position raise. Which hands do you call, which do you 3-bet and which do you fold? The answer depends first on the baseline strategy you've chosen for that spot, then on what you actually know about the raiser and the players still to act.</p>
+<p>Write down recurring spots instead of every combo on its own. For example, prepare one plan against a raise from a tight player in early position, then another against a wider open on the button. That way your hand selection stays tied to the action, the positions and the number of opponents. To structure that baseline, <a href="/en/blog/poker-range-chart/">check out a poker range chart</a>.</p>
+<p>A chart gives you a starting point to study, not a universal rule. Before you play a hand the way you planned for a standard spot, check the stack sizes, the raises already in and the players left to act. If the context is clearly different from the spot you studied, adapt your decision instead of following the chart mechanically.</p>
+<h2>Plan each street without locking yourself into one line</h2>
+<p>On the flop, middle pair can feel comfortable, but its value depends on the board and on your opponent's range. Ask yourself which worse hands can call, which better hands are plausible and which turn cards would change your decision. Comparing your hand to the hands your opponent can have is more useful than the absolute strength of your cards.</p>
+<p>A practical way to prepare your action is to look at three things: your <strong>range</strong>, the <strong>board texture</strong> and your opponent's possible responses. Before you bet, be clear on whether you want value, a fold with a bluff or protection against certain hands. If none of those reasons clearly applies, think about whether a check makes more sense.</p>
+<p>Poker is a game of <a href="https://www.assemblee-nationale.fr/14/rap-off/i4594-tI.asp" target="_blank" rel="noopener noreferrer">incomplete information</a>: you don't know your opponents' cards, and any of their actions might be a bluff. A 2017 French parliamentary report on artificial intelligence describes this challenge in poker, where you have to reason without knowing the other players' hidden resources. That's why your plan has to stay flexible when new actions give you new information.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="YOU'RE PLAYING YOUR 3-BET POTS WRONG! Here's MY SECRET METHOD (in 4 simple steps)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>YOU'RE PLAYING YOUR 3-BET POTS WRONG! Here's MY SECRET METHOD (in 4 simple steps)</figcaption></figure>
+<p>On the turn, sort cards by their effect: some complete draws, some barely change the situation, and others favor your range more. Connect that read to the size of the pot and the bet you're facing. <strong>Pot odds</strong> and <strong>equity</strong> help you judge whether continuing makes sense, without forgetting the action you might face on the river.</p>
+<p>Theory can then serve as a benchmark to compare your decisions to a more balanced strategy. It doesn't replace adjusting to your opponents or understanding real spots. To go deeper, our guide to <a href="/en/blog/gto-poker/">understanding GTO poker</a> covers game theory principles applied to your decisions.</p>
+<h2>Review your decisions after the session</h2>
+<p>After a tough hand, write down the information you had at the moment of the decision instead of just the final result. A losing call can be sound if what you knew justified it, and winning a pot doesn't prove on its own that your line was good. Keeping the two apart lets you work on the quality of your reasoning instead of the immediate result.</p>
+<p>Pick a few hands to review and ask yourself the same questions each time. What was my range from this position? Which hands in my opponent's range matched his actions? Which cards changed my plan? This kind of <strong>hand review</strong> turns recurring doubts into study topics, like 3-bet pots, out-of-position decisions or river bluffs.</p>
+<p>If you often get stuck at the same point, write a targeted study rule and test it in your next sessions. For example, before firing a second barrel, assess your opponent's range and the cards that strengthen your story. If you want to stop playing by feel, we can also help with a structured decision-making method tailored to your format and the problems you face.</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-721472e6-58a4-4ab0-af39-e794e572493e-img-2.webp" alt="Illustrated four-step checklist: observe, estimate the range, decide and review." loading="lazy" />
+<!-- [IMAGE_PROMPT] Infographie éditoriale en illustration vectorielle propre et professionnelle, fond clair neutre. Une checklist verticale en quatre étapes avec grands numéros, une icône simple par étape, beaucoup d’espace blanc et un seul accent doré #C8A55F, sans dominante globale. Texte visible court, parfaitement lisible et exclusivement en français : « Observer », « Estimer la range », « Décider », « Réviser ». Composition linéaire, contrastes nets, sans logo, marque, interface, écran, microtexte ni éléments décoratifs superflus. -->
+<section class="article-conclusion"><h2>A useful plan stays flexible</h2><p>To build a poker game plan, start from a clear baseline, watch your opponents' tendencies and prepare responses for common spots. On every street, reassess your opponent's range, the board and the price you have to pay. Then review your hands with a cool head to fix one specific decision at a time, without confusing quality of play with the result of a single session.</p></section>
+<section class="brand-cta"><h2>Discover the poker mentoring program</h2><p>If you struggle to turn what you know into consistent decisions, an outside perspective can help you spot the habits holding back your progress. The Time Chamber is a personalized mentoring program that tailors the work to each player's format and specific problems.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Our method, the 3D Equation, combines a diagnosis of technical and mental leaks, opponent reads and a decision matrix from preflop to the river. The mentoring program includes one-on-one coaching, structured content and a community of players. Access is by application, starting with the free diagnostic. <a href="/en/poker-coaching/">Discover the poker mentoring program</a>.</p></section>
+<section class="article-faq"><h2>Frequently asked questions</h2><h3>What is a poker game plan?</h3><p>It's an overall strategy that ties your decisions to positions, actions and opponent profiles. It works as a flexible framework, not a fixed script for every hand.</p><h3>When should you build your game plan?</h3><p>Prepare your baseline strategy before the session, then adjust it as you watch the table. During a hand, revise it on every street when the action or the board gives you new information.</p><h3>How do you profile an opponent?</h3><p>Start by noting the actions you can see, like how often he raises or how much he tends to call after the flop. Confirm that tendency several times before you turn it into a rule.</p><h3>Is a range chart enough to make decisions?</h3><p>No. It gives you a starting point for defined spots. Positions, stack sizes, previous action and the opponents at the table can all lead you to adjust the decision.</p><h3>How can a mentoring program help you improve?</h3><p>A personalized mentoring program can structure how you analyze leaks, read opponents and make decisions from preflop to the river. The Time Chamber is built on one-on-one coaching, with access by application, starting with the free diagnostic.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Which leak is costing you the most?</p>
+        <p>The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/en/diagnostic/">Take the free diagnostic</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Visit the YouTube channel (in French)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/en/">Vincent Coach Poker</a>
+        <p>My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/my-story/">My story</a></li>
+          <li><a href="/en/poker-coaching/">The Time Chamber</a></li>
+          <li><a href="/en/poker-coaching/" data-seo="coaching">Poker coaching</a></li>
+          <li><a href="/en/testimonials/">Testimonials</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/poker-leaks-guide/">The 7 leaks guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Terms of sale (French)</a> · <a href="/mentions-legales/" hreflang="fr">Legal notice (French)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/en/diagnostic/">Take the free diagnostic</a></div>
+<script src="/assets/blog.js?v=5" defer></script>
+
+</body>
+</html>
