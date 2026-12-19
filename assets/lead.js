@@ -9,7 +9,7 @@
 
   var EN = document.documentElement.lang === 'en';
   var T = EN
-    ? { first: 'Enter your first name.', email: 'Enter a valid email address.', phone: 'Enter a valid phone number.', consent: 'Tick the box to continue.', sending: 'Sending…', btn: 'Download the free guide', fail: 'Something went wrong. Try again in a moment.' }
+    ? { first: 'Enter your first name.', email: 'Enter a valid email address.', phone: 'Enter a valid phone number.', consent: 'Check the box to continue.', sending: 'Sending…', btn: 'Download the free guide', fail: 'Something went wrong. Try again in a moment.' }
     : { first: 'Indique ton prénom.', email: 'Indique une adresse e-mail valide.', phone: 'Indique un numéro de téléphone valide.', consent: 'Coche la case pour continuer.', sending: 'Envoi…', btn: 'Télécharger le guide offert', fail: 'Un problème est survenu. Réessaie dans un instant.' };
 
   function fail(msg) { err.textContent = msg; err.hidden = false; }

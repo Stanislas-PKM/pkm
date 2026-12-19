@@ -52,7 +52,7 @@ CHROME = [
     ('>Diagnostic offert</a>', '>Free diagnostic</a>'),
     ('>Découvrir la chaîne YouTube</a>', '>Visit the YouTube channel (in French)</a>', None),
     ("Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.",
-     "My mission: helping poker players build a steady, lasting income at the tables with the Équation 3D method."),
+     "My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method."),
     ('<h3>Réseaux</h3>', '<h3>Social</h3>'),
     ('<h3>Liens</h3>', '<h3>Links</h3>'),
     ('data-seo="coaching">Coaching poker</a>', 'data-seo="coaching">Poker coaching</a>'),
@@ -62,7 +62,7 @@ CHROME = [
     ('>Faire le diagnostic offert</a>', '>Take the free diagnostic</a>', None),
     ('Quelle fuite te coûte le plus cher&nbsp;?', 'Which leak is costing you the most?'),
     ("Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.",
-     "The free 9-question diagnostic: your #1 leak right away, then your full ranking and the 7 leaks guide."),
+     "The free 9-question diagnostic: see your #1 leak right away, then get your full ranking and the 7 leaks guide."),
 ]
 INDEX_CHROME = [
     ('alt="Vincent, coach poker, souriant à une table de poker"', 'alt="Vincent, poker coach, smiling at a poker table"'),
@@ -239,7 +239,7 @@ def run(fr_reg):
         content = (EN_BLOG / e["slug"] / "content.html").read_text(encoding="utf-8")
         page = render(sp.render_article, like, content)
         page = apply(page, CHROME, en_path)
-        line = f"Published on {date_en(e['published_at'])}"
+        line = f"Published {date_en(e['published_at'])}"
         if e.get("updated_at") and e["updated_at"][:10] != e["published_at"][:10]:
             line += f" · updated on {date_en(e['updated_at'])}"
         page = re.sub(r'<span class="post-date">[^<]*</span>', f'<span class="post-date">{esc(line)}</span>', page, count=1)
