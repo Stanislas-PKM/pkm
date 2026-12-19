@@ -62,7 +62,7 @@ CHROME = [
     ('>Faire le diagnostic offert</a>', '>Take the free diagnostic</a>', None),
     ('Quelle fuite te coûte le plus cher&nbsp;?', 'Which leak is costing you the most?'),
     ("Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.",
-     "The free 9-question diagnostic: your #1 leak right away, then the 7 leaks guide and an audit with Vincent."),
+     "The free 9-question diagnostic: your #1 leak right away, then your full ranking and the 7 leaks guide."),
 ]
 INDEX_CHROME = [
     ('alt="Vincent, coach poker, souriant à une table de poker"', 'alt="Vincent, poker coach, smiling at a poker table"'),

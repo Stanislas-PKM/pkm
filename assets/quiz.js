@@ -98,16 +98,16 @@
     qof: 'Question {n} of {t}', back: '← Previous question', res: 'Your result', none: 'Solid base: no obvious leak',
     noneP: 'Your answers are those of a player who already has a framework. Your next step is about precision: reading player profiles and a reasoning method, always the same one, for every decision.',
     todo: 'To do in your next session', top: 'Your #1 leak', gateH: 'Get your full ranking of the 7 leaks',
-    gateP: 'Your 7 leaks ranked by priority, the 12-page PDF guide (in French), and a slot for your free audit with Vincent.',
+    gateP: 'Your 7 leaks ranked by priority and the free 12-page PDF guide.',
     first: 'First name', email: 'Email', phone: 'Phone', phoneOpt: '(to reach you if you book your call)',
-    consent: 'I agree that Vincent Coach Poker may contact me by email and phone about poker. I can unsubscribe at any time (<a href="/mentions-legales/" hreflang="fr">legal notice</a>).',
+    consent: 'I agree that Vincent Coach Poker may contact me by email about poker. I can unsubscribe at any time (<a href="/mentions-legales/" hreflang="fr">legal notice</a>).',
     submit: 'See my full ranking', restart: 'Restart the diagnostic',
-    hi: 'Priority', mid: 'Watch out', ok: 'Solid', skipped: 'To review during the audit', liveOnly: 'Live only, not assessed', leak: 'Leak',
+    hi: 'Priority', mid: 'Watch out', ok: 'Solid', skipped: 'Not covered by this quiz', liveOnly: 'Live only, not assessed', leak: 'Leak',
     g: { cash: ['The 7 leaks in cash games', 'Download the cash game guide'], mtt: ['The 7 leaks in tournaments', 'Download the tournament guide'] },
-    ready: 'Your guide is ready', detailN: 'The details and a session checklist.', detail1: ' in detail and a session checklist.', valid: ' Link valid for 24 hours (guide in French).',
-    last: 'Last step', book: 'Book your free audit',
-    bookNone: 'No clear leak in your answers. During the call, we check that on your real hands and I tell you what I would change first.',
-    bookTop: 'During the call, we start from your #1 leak ({l}) and I tell you what I would change first in your game.',
+    ready: 'Your PDF guide', detailN: 'The details and a session checklist.', detail1: ' in detail and a session checklist.', valid: ' Link valid for 24 hours.',
+    last: 'Your results', book: 'Your guide is ready',
+    bookNone: 'No clear leak in your answers. The guide and its session checklist will help you keep it that way.',
+    bookTop: 'Start with your #1 leak ({l}): the guide covers it in detail, with a checklist for your next session.',
     bookTitle: 'Book your free audit', agenda: 'Calendar not showing? <a href="{u}" target="_blank" rel="noopener">Open it in a new tab</a>.',
     rankNone: 'The 7 leaks reviewed', rankTop: 'Your 7 leaks, in order of priority', rankP: 'Work on them one at a time, in this order: one leak to watch per session.',
     eFirst: 'Enter your first name.', eEmail: 'Enter a valid email address.', ePhone: 'Enter a valid phone number.', eConsent: 'Tick the box to continue.',
@@ -198,7 +198,7 @@
       '<form id="quiz-form" novalidate>' +
       '<label>' + T.first + '<input type="text" name="first_name" autocomplete="given-name" required></label>' +
       '<label>' + T.email + '<input type="email" name="email" autocomplete="email" required></label>' +
-      '<label>' + T.phone + ' <span class="opt">' + T.phoneOpt + '</span><input type="tel" name="phone" autocomplete="tel" required></label>' +
+      (EN ? '' : '<label>' + T.phone + ' <span class="opt">' + T.phoneOpt + '</span><input type="tel" name="phone" autocomplete="tel" required></label>') + // pas de téléphone sur /en/ (aucun appel)
       '<label class="check"><input type="checkbox" name="consent" required><span>' + T.consent + '</span></label>' +
       '<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">' +
       '<p class="form-error" id="quiz-error" role="alert" hidden></p>' +
@@ -239,11 +239,11 @@
         ? T.bookNone
         : T.bookTop.replace('{l}', esc(LEAKS[st.top].t.toLowerCase()))) + '</p>' +
       guide +
-      '<div class="quiz-book"><iframe src="' + BOOK + q + '" id="r1-vincent_booking" title="' + T.bookTitle + '"></iframe></div>' +
-      '<p class="muted-s quiz-book-alt">' + T.agenda.replace('{u}', BOOK + q) + '</p>' +
+      (EN ? '' : '<div class="quiz-book"><iframe src="' + BOOK + q + '" id="r1-vincent_booking" title="' + T.bookTitle + '"></iframe></div>' +
+      '<p class="muted-s quiz-book-alt">' + T.agenda.replace('{u}', BOOK + q) + '</p>') + // sur /en/ : résultats et guide, sans rendez-vous
       '<hr class="sep"><h3>' + (st.top < 0 ? T.rankNone : T.rankTop) + '</h3>' +
       '<p class="muted-s">' + T.rankP + '</p>' + ranking();
-    if (!document.querySelector('script[src*="form_embed.js"]')) {
+    if (!EN && !document.querySelector('script[src*="form_embed.js"]')) {
       var sc = document.createElement('script'); sc.src = 'https://link.msgsndr.com/js/form_embed.js'; document.body.appendChild(sc);
     }
     box.querySelector('.quiz-q').focus({ preventScroll: true });
@@ -257,11 +257,11 @@
     var d = Object.fromEntries(new FormData(form));
     if (!d.first_name.trim()) return fail(T.eFirst);
     if (!/^\S+@\S+\.\S+$/.test(d.email.trim())) return fail(T.eEmail);
-    if (d.phone.replace(/\D/g, '').length < 8) return fail(T.ePhone);
+    if (!EN && d.phone.replace(/\D/g, '').length < 8) return fail(T.ePhone);
     if (!form.consent.checked) return fail(T.eConsent);
     btn.disabled = true; btn.textContent = T.sending;
     var payload = JSON.stringify({
-      first_name: d.first_name.trim(), email: d.email.trim(), phone: d.phone.trim(), website: d.website || '',
+      first_name: d.first_name.trim(), email: d.email.trim(), phone: (d.phone || '').trim(), website: d.website || '',
       source: 'diagnostic', play: st.profile.play, format: st.profile.format, goal: st.profile.goal,
       leak: st.top + 1, scores: st.scores, lang: EN ? 'en' : 'fr'
     });
@@ -269,7 +269,7 @@
       .then(function (r) { if (!r.ok) throw new Error('relay'); return r.json(); })
       .then(function (j) {
         ga('generate_lead', { method: 'diagnostic', fuite: st.top < 0 ? 'aucune' : num(st.top) });
-        showDone(j.url, { first_name: d.first_name.trim(), email: d.email.trim(), phone: d.phone.trim() }, j.guides);
+        showDone(j.url, { first_name: d.first_name.trim(), email: d.email.trim(), phone: (d.phone || '').trim() }, j.guides);
       })
       .catch(function () {
         btn.disabled = false; btn.textContent = T.submit;

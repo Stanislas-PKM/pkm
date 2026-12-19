@@ -42,6 +42,18 @@ PAGES = {
 }
 EN_PATHS = {"/": "/en/", **PAGES}
 
+# Retouches propres a la version anglaise (decision de Vincent du 19/12 : aucun appel
+# avec les inscrits anglais). Chaque motif doit etre trouve, sinon le script s'arrete.
+EN_PATCHES = {
+    "/guide-7-fuites/": [
+        # pas de telephone : il ne servait qu'a la reservation de l'appel
+        (r'\n\s*<label>Phone <span class="opt">[^<]*</span><input type="tel"[^>]*></label>', ""),
+        # fin du formulaire : le diagnostic a la place de la reservation
+        (r'<a class="btn" id="book-btn" href="[^"]*" target="_blank" rel="noopener">',
+         '<a class="btn" id="book-btn" href="/en/diagnostic/">'),
+    ],
+}
+
 TOKEN = re.compile(r"(<!--.*?-->|<script\b[^>]*>.*?</script>|<style\b.*?</style>|<[^>]+>)", re.S)
 ATTRS = re.compile(r'\b(alt|title|aria-label|placeholder)="([^"]*)"')
 META = re.compile(r'(<meta (?:name|property)="(?:description|og:title|og:description|twitter:title|twitter:description)" content=")([^"]*)(")')
@@ -214,6 +226,10 @@ def english_page(fr_path, en_path):
                   lambda m: m.group(1) + SITE + fr_path + m.group(2), page)
     page = re.sub(r'(<link rel="alternate" hreflang="en" href=")[^"]*(">)',
                   lambda m: m.group(1) + SITE + en_path + m.group(2), page)
+    for pat, rep in EN_PATCHES.get(fr_path, []):
+        page, n = re.subn(pat, rep, page, count=1)
+        if not n:
+            sys.exit(f"{en_path} : retouche anglaise introuvable ({pat[:60]}) : la page francaise a change")
     return page
 
 

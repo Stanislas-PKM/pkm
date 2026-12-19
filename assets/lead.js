@@ -20,12 +20,12 @@
     var d = Object.fromEntries(new FormData(form));
     if (!d.first_name.trim()) return fail(T.first);
     if (!/^\S+@\S+\.\S+$/.test(d.email)) return fail(T.email);
-    if (d.phone.replace(/\D/g, '').length < 8) return fail(T.phone);
+    if (!EN && d.phone.replace(/\D/g, '').length < 8) return fail(T.phone); // pas de téléphone sur /en/ (aucun appel)
     if (!form.consent.checked) return fail(T.consent);
 
     btn.disabled = true; btn.textContent = T.sending;
     var payload = JSON.stringify({
-      first_name: d.first_name.trim(), email: d.email.trim(), phone: d.phone.trim(),
+      first_name: d.first_name.trim(), email: d.email.trim(), phone: (d.phone || '').trim(),
       website: d.website || '', lang: EN ? 'en' : 'fr'
     });
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: payload })
