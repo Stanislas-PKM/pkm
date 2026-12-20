@@ -2044,5 +2044,17 @@
     },
     "revision": "1797722084787409",
     "operation_id": "5f3c62fb9c5caca6d41174b339831c4b9b1f1e8a51cc9983ba9575a485d142fc"
+  },
+  "ac7d6f16-68ad-400a-a12a-3baad8108ec6": {
+    "slug": "formation-poker-ou-mentorat",
+    "published_at": "2026-12-20T19:02:17.805Z",
+    "title": "Formation de poker ou mentorat : quel parcours choisir ?",
+    "meta_description": "formation poker ou mentorat : comparez les contenus, le suivi, le temps requis et le budget pour choisir un cadre adapté à vos objectifs.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Plusieurs joueurs manipulent des cartes et des jetons autour d’une table dans une salle de poker."
+    },
+    "revision": "1797751048864520",
+    "operation_id": "0cbea2d78cfc09e31c713f0d6f3d0f931d323668f054c7b3b195da253feaff2f"
   }
 }
