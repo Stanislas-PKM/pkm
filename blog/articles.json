@@ -2032,5 +2032,17 @@
     },
     "revision": "1797664828037816",
     "operation_id": "fd7ddb7c7a4efdc5b2afd66fd7d7c33071cb57bb57bdc8b77b2ba8d20093bf2a"
+  },
+  "661cb3da-da2d-41c0-86e1-161d50def6de": {
+    "slug": "lag",
+    "published_at": "2026-12-20T11:02:18.006Z",
+    "title": "LAG au poker : définition, stratégie et différence avec TAG",
+    "meta_description": "Comprenez le lag au poker, ses différences avec le TAG, ses risques et les repères pour jouer de façon plus disciplinée.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Une salle de poker bondée, avec un joueur au premier plan levant une main."
+    },
+    "revision": "1797722084787409",
+    "operation_id": "5f3c62fb9c5caca6d41174b339831c4b9b1f1e8a51cc9983ba9575a485d142fc"
   }
 }
