@@ -39,6 +39,14 @@ NEW_SINCE = {"en": "2026-12-19"}.get(LANG, "2026-12-21")
 PRIORITY = ["gto-poker", "comment-gerer-la-variance", "le-tilt-comment-garder-son-sang-froid",
             "strategie-de-tournoi", "comment-bluffer-au-poker", "overbet", "gutshot",
             "open-shove-poker", "quelle-bankroll-pour-chaque-format", "quand-relancer-au-poker"]
+# Articles qui remontent dans Google (releve hebdomadaire Search Console) : passent
+# en tete de la liste prioritaire. tools/i18n/priority.json = {"all": [slugs FR],
+# "<code>": [slugs FR propres a une langue]}.
+_PJ = ROOT / "tools" / "i18n" / "priority.json"
+if _PJ.exists():
+    _p = json.loads(_PJ.read_text(encoding="utf-8"))
+    _extra = _p.get(LANG, []) + _p.get("all", [])
+    PRIORITY = list(dict.fromkeys(_extra + PRIORITY))
 
 
 def load(p):
