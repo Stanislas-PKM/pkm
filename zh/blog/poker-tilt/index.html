@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>德州扑克心态：如何控制Tilt，在牌桌上保持冷静 · Vincent Coach Poker</title>
+<meta name="description" content="德州扑克心态失控怎么办？学会识别Tilt的早期信号，建立牌前、牌中、牌后的固定流程，避免冲动决策，守住你的策略。">
+<link rel="canonical" href="https://vincentcoachpoker.com/zh/blog/poker-tilt/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/zh/blog/poker-tilt/">
+<meta property="og:title" content="德州扑克心态：如何控制Tilt，在牌桌上保持冷静">
+<meta property="og:description" content="德州扑克心态失控怎么办？学会识别Tilt的早期信号，建立牌前、牌中、牌后的固定流程，避免冲动决策，守住你的策略。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "德州扑克心态：如何控制Tilt，在牌桌上保持冷静", "description": "德州扑克心态失控怎么办？学会识别Tilt的早期信号，建立牌前、牌中、牌后的固定流程，避免冲动决策，守住你的策略。", "url": "https://vincentcoachpoker.com/zh/blog/poker-tilt/", "mainEntityOfPage": "https://vincentcoachpoker.com/zh/blog/poker-tilt/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "zh", "datePublished": "2026-12-21T14:32:24Z", "dateModified": "2026-12-21T14:32:24Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/zh/my-story/", "jobTitle": "扑克教练", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/le-tilt-comment-garder-son-sang-froid/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://vincentcoachpoker.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "博客", "item": "https://vincentcoachpoker.com/zh/blog/"}, {"@type": "ListItem", "position": 3, "name": "德州扑克心态：如何控制Tilt，在牌桌上保持冷静", "item": "https://vincentcoachpoker.com/zh/blog/poker-tilt/"}]}]}</script>
+<script src="/assets/i18n/zh.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/le-tilt-comment-garder-son-sang-froid/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-tilt/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/tilt-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/tilt-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-tilt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/poker-tilt/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/le-tilt-comment-garder-son-sang-froid/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "被bad beat就说明我在Tilt吗？", "acceptedAnswer": {"@type": "Answer", "text": "不是。bad beat描述的是不利的结果，而不是你的心理状态。只有当情绪开始改变你的决策或打牌行为时，才是Tilt。"}}, {"@type": "Question", "name": "怎么知道自己是不是在Tilt？", "acceptedAnswer": {"@type": "Answer", "text": "留意你偏离平时打法的地方：仓促、玩的牌太宽，或者想翻本。如果这些迹象反复出现，就尽快中断牌局。"}}, {"@type": "Question", "name": "一感到沮丧就该停止打牌吗？", "acceptedAnswer": {"@type": "Answer", "text": "不一定，但如果挫败感已经影响到你的专注，就该暂停。如果你无法回到自己的决策标准，就结束这场牌局。"}}, {"@type": "Question", "name": "德州扑克里能彻底避免Tilt吗？", "acceptedAnswer": {"@type": "Answer", "text": "固定流程和停止规则有助于减少冲动决策，但不会消除所有情绪。最有用的是认出自己的信号，并在策略跑偏之前采取行动。"}}, {"@type": "Question", "name": "指导能帮助应对Tilt吗？", "acceptedAnswer": {"@type": "Answer", "text": "一对一指导可以帮你检查自己的触发因素、心理漏洞和决策。时光屋包含心理准备和个性化指导，但其介绍中没有详细说明专门针对Tilt的方案。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/zh/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/my-story/">我的故事</a></li>
+      <li><a href="/zh/poker-coaching/">时光屋</a></li>
+      <li><a href="/zh/testimonials/">学员见证</a></li>
+      <li><a href="/zh/blog/">博客</a></li>
+      <li><a class="btn" href="/zh/diagnostic/">免费诊断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="语言 : 简体中文"><span data-flag="cn">ZH</span></summary><span class="lang-list"><a href="/blog/le-tilt-comment-garder-son-sang-froid/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/poker-tilt/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/tilt-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/tilt-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/poker-tilt/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><span lang="zh-Hans" data-flag="cn" aria-current="true">简体中文</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">发布于2026年12月21日</span>
+      <h1>德州扑克心态：如何控制Tilt，在牌桌上保持冷静</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="德州扑克牌室里，一名玩家坐在前景，背景是其他牌桌" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>摘要：</strong>处理Tilt的办法是先识别早期信号，在决策偏离策略时中断牌局，再在冷静后分析触发原因。在牌前、牌中和牌后各建立一套固定流程，既能守住纪律，也能避免把一手坏牌误当成决策失误。</div>
+<p>一张糟糕的河牌，就足以让你加注范围过宽、跟注本来会弃牌的下注，或者再开一场牌局去翻本吗？<strong>德州扑克心态</strong>失控，也就是Tilt，从情绪改变你的计划那一刻开始。想在艰难时刻理清思路，<a href="/blog/le-coaching-poker-aide-t-il-a-mieux-gerer-le-tilt-et-les-decisions-difficiles/" hreflang="fr">管理Tilt与艰难决策</a>也是我们一对一指导的一个重点。</p>
+<p>Tilt不只是愤怒，也可能表现为急躁、反常的冒险，或者想立刻把输掉的钱赢回来。2020年发表的一项研究以291名在线扑克玩家为对象，考察了Tilt发作与过度赌博之间的关系。研究强调了识别这些发作的价值，但并没有证明Tilt本身就会导致赌博问题。（<a href="https://pubmed.ncbi.nlm.nih.gov/32668576/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov</a>）</p>
+<h2>什么是德州扑克里的Tilt？</h2>
+<p>一个玩家输掉一个大底池，不一定就是Tilt。区别不在结果，而在下一个决策：你还在根据局面选择合适的行动，还是在为了报复、寻求安慰或抹平损失而出手？</p>
+<p>Tilt指的是<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7400001/" target="_blank" rel="noopener noreferrer">情绪失控</a>，它会扰乱判断，让玩家偏离自己的策略。它的表现通常很具体：你玩的牌比计划的多，没有策略理由就加大下注，思考时间变短，或者只盯着结果而不是手头的信息。</p>
+<p>要发现它，就把你的决策和平时的打法对比。单独一手牌不足以下结论，但如果短时间内连续出现偏差，再加上紧迫感或挫败感，就值得暂停一下。</p>
+<h2>你为什么会失去冷静？</h2>
+<p>一次<strong>bad beat</strong>、一个代价高昂的失误、一连串的亏损，或者对手的一句话，都可能引发Tilt。疲劳和牌桌外的压力也会让你更难保持专注。触发原因各不相同，但反应总能从行为的变化中看出来。</p>
+<p>赫尔辛基大学2013年发表的一篇博士论文，把对亏损的情绪敏感度与更严重的Tilt联系了起来。论文也修正了“经验会自动起保护作用”的看法：经验可以帮你更好地察觉自己的反应，但并不能阻止Tilt发作。</p>
+<p>方差解释了为什么一个正确的决策并不总能赢下这手牌，但它不能成为你为了翻本而改变打法的理由。如果坏结果总会触发这种反应，不妨花时间<a href="/blog/gerer-les-swings-au-poker/" hreflang="fr">管理扑克中的起伏</a>，它能帮你分清波动和决策。</p>
+<h2>出现Tilt的第一个信号时该怎么办？</h2>
+<p>当你发觉自己有反常的反应时，不要想着“赢下一手”来让自己平静。在第一个合理的时机中断行动，离开牌桌，等紧张感退去，再决定要不要继续。</p>
+<ol>
+<li><strong>说出这个信号</strong>：是挫败感、仓促、想翻本，还是注意力下降。</li>
+<li><strong>暂停一下</strong>：站起来，慢慢呼吸，不要为了翻本而去加注。</li>
+<li><strong>重新做决定</strong>：问自己，如果没有刚才的损失或上一手牌，你还会这样打吗？</li>
+</ol>
+<p>如果你在锦标赛里无法离开牌桌，就放慢决策速度，回到这手牌的要素：位置、之前的行动和可用的选项。眼下的目标不是消除情绪，而是不让情绪替你选择行动。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="几名玩家坐在德州扑克牌桌前，在室内牌室里摆弄筹码和扑克牌" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>如何在牌局开始前降低风险？</h2>
+<p><strong><a href="/blog/comment-gerer-ses-emotions-au-poker/" hreflang="fr">情绪管理</a></strong>在第一手牌之前就开始了。提前定好打牌的时长和停止条件，比如明显的疲劳、注意力下降，或者一直想翻本。冷静时定下的规则，在压力下更容易执行。</p>
+<p>坐下之前也检查一下自己的状态：睡够了吗？有没有被别的事分心？有没有时间不慌不忙地打？如果你已经烦躁或走神，推迟这场牌局有时恰恰是最有纪律的决定。</p>
+<p>最后给自己准备一句简单的策略提醒，例如“我根据这手牌的信息选择行动，而不是根据上一手的结果”。如果连续的亏损让你心烦，我们关于<a href="/zh/blog/poker-variance-bankroll/">如何应对德州扑克方差</a>的建议，会帮你把这些波动放回比赛的正常范围内。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-d65ab0e1-e483-4464-a174-0ca73406e828-img-2.webp" alt="三步清单插图：识别信号、暂停休息、冷静后复盘" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Tilt发作后如何复盘一场牌局？</h2>
+<p>牌局结束后，记下当时的背景、触发原因，以及随后做出的决策。把可观察的事实和你的解读分开：“我拿着优势牌输了”描述的是结果，而“我必须加大下注把钱赢回来”是一个情绪化的结论。</p>
+<p>然后回到相关的手牌，问自己：在你做决定的那一刻，这个决策和你的策略一致吗？普林斯顿大学2025年发表的一篇论文，探索了如何从在线手牌记录中检测Tilt，这说明观察一连串的打法，比只看一手牌的结果更有价值。</p>
+<p>如果这些情况反复出现，就找出共同的规律：同类型的亏损、牌局中的同一时段，或者同样的冲动反应。想弄清一段倒霉的牌运和方法上的问题有什么区别，你还可以参考我们关于<a href="/blog/comment-gerer-les-bad-runs/" hreflang="fr">应对bad run</a>的要点。</p>
+<h2>把复盘变成固定习惯</h2>
+<p>一次复盘能解决眼前的问题，固定的习惯才会带来长期的改变。你可以在每场牌局后，用同样几个问题给自己打个简单的记录：我什么时候第一次感到不对劲？我当时做了什么？如果重来一次，我会在哪里停下？</p>
+<p>常见的错误有三个。第一，在气头上继续打，想着“再打一会儿就能回本”。第二，把运气不好当成唯一的原因，不再检查自己的决策。第三，只在输钱的牌局后才复盘，而赢钱的牌局里同样可能藏着情绪化的决策。</p>
+<p>记录越具体，规律就越清楚。几周之后，你会发现自己最容易在什么时间、什么类型的亏损之后偏离策略，也就能提前设好停止规则，而不是事后才后悔。</p>
+<section class="article-conclusion"><h2>找回更清醒的打法</h2><p>在扑克中保持冷静，并不意味着什么都不感受。关键是认出Tilt的迹象，在决策跑偏之前停下来，再去分析是什么引发了它。提前定好的停止规则，加上定期复盘手牌，能帮你在遇到令人沮丧的一手牌之后，依然守住自己的策略。</p></section>
+<section class="brand-cta"><h2>用系统的指导构建你的进步</h2><p>当Tilt经常复发时，找出你的触发因素、弄清自己的决策，需要一套长期坚持的方法。我们的指导结合了心理准备、一对一指导和对牌局决策的训练，并根据每位玩家的赛制和困难量身调整。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>时光屋是一个导师计划，包含系统化的内容和社群，需提交申请后加入。这套方法重点训练心理和技术漏洞的诊断，以及从翻牌前到河牌的决策。结果取决于你的投入和对训练内容的落实。想了解更多，请<a href="/zh/poker-coaching/">了解德州扑克导师计划</a>，也可以先做<a href="/zh/diagnostic/">免费诊断</a>。</p></section>
+<section class="article-faq"><h2>常见问题</h2><h3>被bad beat就说明我在Tilt吗？</h3><p>不是。bad beat描述的是不利的结果，而不是你的心理状态。只有当情绪开始改变你的决策或打牌行为时，才是Tilt。</p><h3>怎么知道自己是不是在Tilt？</h3><p>留意你偏离平时打法的地方：仓促、玩的牌太宽，或者想翻本。如果这些迹象反复出现，就尽快中断牌局。</p><h3>一感到沮丧就该停止打牌吗？</h3><p>不一定，但如果挫败感已经影响到你的专注，就该暂停。如果你无法回到自己的决策标准，就结束这场牌局。</p><h3>德州扑克里能彻底避免Tilt吗？</h3><p>固定流程和停止规则有助于减少冲动决策，但不会消除所有情绪。最有用的是认出自己的信号，并在策略跑偏之前采取行动。</p><h3>指导能帮助应对Tilt吗？</h3><p>一对一指导可以帮你检查自己的触发因素、心理漏洞和决策。时光屋包含心理准备和个性化指导，但其介绍中没有详细说明专门针对Tilt的方案。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">哪个漏洞让你亏得最多？</p>
+        <p>9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/zh/diagnostic/">开始免费诊断</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/zh/">Vincent Coach Poker</a>
+        <p>我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。</p>
+      </div>
+      <div>
+        <h3>社交媒体</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>链接</h3>
+        <ul>
+          <li><a href="/zh/">首页</a></li>
+          <li><a href="/zh/my-story/">我的故事</a></li>
+          <li><a href="/zh/poker-coaching/">时光屋</a></li>
+          <li><a href="/zh/poker-coaching/" data-seo="coaching">扑克培训</a></li>
+          <li><a href="/zh/testimonials/">学员见证</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+          <li><a href="/zh/poker-leaks-guide/">7大漏洞指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">销售条款（法语）</a> · <a href="/mentions-legales/" hreflang="fr">法律声明（法语）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/zh/diagnostic/">开始免费诊断</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
