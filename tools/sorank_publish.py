@@ -64,7 +64,7 @@ HEAD_COMMON = """<link rel="preload" href="/assets/fonts/inter.woff2" as="font" 
 <link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=4">
 <link rel="stylesheet" href="/assets/blog.css?v=5">
-<link rel="stylesheet" href="/assets/clair.css?v=12">"""
+<link rel="stylesheet" href="/assets/clair.css?v=13">"""
 
 NAV = """<header class="nav" id="nav">
   <div class="wrap nav-inner">

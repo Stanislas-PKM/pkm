@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>扑克策略与教学博客 · Vincent Coach Poker</title>
+<meta name="description" content="策略、心态与资金管理：Vincent Coach Poker 的扑克教学文章，帮你成为盈利的扑克玩家。">
+<link rel="canonical" href="https://vincentcoachpoker.com/zh/blog/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vincentcoachpoker.com/zh/blog/">
+<meta property="og:title" content="扑克策略与教学博客 · Vincent Coach Poker">
+<meta property="og:description" content="策略、心态与资金管理：Vincent Coach Poker 的扑克教学文章，帮你成为盈利的扑克玩家。">
+<meta property="og:image" content="https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Blog", "name": "扑克策略与教学博客", "url": "https://vincentcoachpoker.com/zh/blog/", "inLanguage": "zh", "author": {"@id": "https://vincentcoachpoker.com/#vincent"}}</script>
+<script src="/assets/i18n/zh.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/zh/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/my-story/">我的故事</a></li>
+      <li><a href="/zh/poker-coaching/">时光屋</a></li>
+      <li><a href="/zh/testimonials/">学员见证</a></li>
+      <li><a href="/zh/blog/">博客</a></li>
+      <li><a class="btn" href="/zh/diagnostic/">免费诊断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="语言 : 简体中文"><span data-flag="cn">ZH</span></summary><span class="lang-list"><a href="/blog/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/" hreflang="de" lang="de" data-flag="de">Deutsch</a><a href="/it/blog/" hreflang="it" lang="it" data-flag="it">Italiano</a><a href="/ru/blog/" hreflang="ru" lang="ru" data-flag="ru">Русский</a><a href="/pl/blog/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><span lang="zh-Hans" data-flag="cn" aria-current="true">简体中文</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="wrap">
+    <div class="blog-head">
+      <img src="/assets/img/clair/vincent-blog.webp" width="686" height="686" alt="扑克教练樊尚面带微笑坐在牌桌前">
+      <div class="blog-head-text">
+        <h1>博客</h1>
+        <p class="lead">策略、心态、资金管理：想成为盈利玩家，你需要的都在这里。</p>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">哪个漏洞让你亏得最多？</p>
+        <p>9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/zh/diagnostic/">开始免费诊断</a>
+      </div>
+    </div>
+    <div class="post-list">
+      <a class="post-card" href="/zh/blog/gto-poker/">
+        <span class="post-date">作者：Vincent Coach Poker</span>
+        <h2>GTO扑克：理解均衡，做出更好的决策</h2>
+        <p>了解GTO扑克的纳什均衡、求解器的作用，以及何时该调整策略，帮助你做出更明智的决策。</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/zh/">Vincent Coach Poker</a>
+        <p>我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。</p>
+      </div>
+      <div>
+        <h3>社交媒体</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>链接</h3>
+        <ul>
+          <li><a href="/zh/">首页</a></li>
+          <li><a href="/zh/my-story/">我的故事</a></li>
+          <li><a href="/zh/poker-coaching/">时光屋</a></li>
+          <li><a href="/zh/poker-coaching/" data-seo="coaching">扑克培训</a></li>
+          <li><a href="/zh/testimonials/">学员见证</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+          <li><a href="/zh/poker-leaks-guide/">7大漏洞指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">销售条款（法语）</a> · <a href="/mentions-legales/" hreflang="fr">法律声明（法语）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/zh/diagnostic/">开始免费诊断</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+{
+ "_doc": "Genere par python3 tools/i18n_build.py --blog ja (ne pas modifier a la main : corriger blog-extra.json ou les pages, puis relancer).",
+ "chrome": [
+  [
+   "aria-label=\"Ouvrir le menu\"",
+   "aria-label=\"メニューを開く\"",
+   1
+  ],
+  [
+   ">Accueil</a>",
+   ">ホーム</a>",
+   2
+  ],
+  [
+   ">Mon parcours</a>",
+   ">私の歩み</a>",
+   2
+  ],
+  [
+   ">Témoignages</a>",
+   ">受講生の声</a>",
+   2
+  ],
+  [
+   ">La Salle du Temps</a>",
+   ">時の部屋</a>",
+   2
+  ],
+  [
+   ">Articles</a>",
+   ">ブログ</a>",
+   2
+  ],
+  [
+   ">Diagnostic offert</a>",
+   ">無料診断</a>",
+   1
+  ],
+  [
+   ">Découvrir la chaîne YouTube</a>",
+   ">YouTubeチャンネルを見る（フランス語）</a>",
+   null
+  ],
+  [
+   "Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.",
+   "私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。",
+   1
+  ],
+  [
+   "<h3>Réseaux</h3>",
+   "<h3>SNS</h3>",
+   1
+  ],
+  [
+   "<h3>Liens</h3>",
+   "<h3>リンク</h3>",
+   1
+  ],
+  [
+   "data-seo=\"coaching\">Coaching poker</a>",
+   "data-seo=\"coaching\">ポーカーコーチング</a>",
+   1
+  ],
+  [
+   ">Guide des 7 fuites</a>",
+   ">7つのリークガイド</a>",
+   1
+  ],
+  [
+   ">CGV</a>",
+   ">販売条件（フランス語）</a>",
+   1
+  ],
+  [
+   ">Mentions légales</a>",
+   ">法的表示（フランス語）</a>",
+   1
+  ],
+  [
+   ">Faire le diagnostic offert</a>",
+   ">無料診断を受ける</a>",
+   null
+  ],
+  [
+   "Quelle fuite te coûte le plus cher&nbsp;?",
+   "いちばん損をしているリークはどれですか？",
+   1
+  ],
+  [
+   "Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.",
+   "9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。",
+   1
+  ]
+ ],
+ "index_chrome": [
+  [
+   "alt=\"Vincent, coach poker, souriant à une table de poker\"",
+   "alt=\"ポーカーテーブルで微笑むポーカーコーチのVincent\"",
+   1
+  ],
+  [
+   "<h1>Le blog</h1>",
+   "<h1>ブログ</h1>",
+   1
+  ],
+  [
+   "Stratégie, mental, bankroll : tout pour progresser vers la rentabilité.",
+   "戦略、マインドセット、バンクロール。勝てるプレイヤーになるために必要なことをすべてまとめています。",
+   1
+  ],
+  [
+   "Rédigé par Vincent Coach Poker",
+   "執筆：Vincent Coach Poker",
+   null
+  ]
+ ],
+ "home": "ホーム",
+ "blog": "ブログ",
+ "index_title": "ポーカー上達ブログ：戦略・マインドセット・バンクロール",
+ "index_desc": "戦略、マインドセット、バンクロールを学んで、ポーカーで勝てるプレイヤーになるための記事を、ポーカーコーチのVincent Coach Pokerがお届けします。",
+ "months": [
+  "1月",
+  "2月",
+  "3月",
+  "4月",
+  "5月",
+  "6月",
+  "7月",
+  "8月",
+  "9月",
+  "10月",
+  "11月",
+  "12月"
+ ],
+ "date": "{y}年{m}{d}日",
+ "published": "{date}公開",
+ "updated": " · {date}更新",
+ "job": "ポーカーコーチ"
+}

@@ -158,6 +158,10 @@ def blog_map(code):
     return out
 
 
+CJK = ("ja", "zh")
+CJK_CHAR = re.compile(r"[\u3000-\u30ff\u3400-\u9fff\uff00-\uffef]")
+
+
 def build(fr_path, code):
     L = langs.LANGS[code]
     pmap = {**langs.path_map(code), **blog_map(code)}
@@ -196,8 +200,14 @@ def build(fr_path, code):
                 tok = rewrite_links(tok, fr_path, pmap)
             out.append(tok)
         elif tok.strip() and LETTER.search(tok):
-            s = tok.strip()
-            out.append(tok[:len(tok) - len(tok.lstrip())] + table[s] + tok[len(tok.rstrip()):])
+            s, t = tok.strip(), table[tok.strip()]
+            lead, trail = tok[:len(tok) - len(tok.lstrip())], tok[len(tok.rstrip()):]
+            if code in CJK:  # pas d'espace entre une balise et un texte japonais ou chinois
+                lead = "" if CJK_CHAR.match(t[:1]) else lead
+                trail = "" if CJK_CHAR.match(t[-1:]) else trail
+            out.append(lead + t + trail)
+        elif code in CJK and tok.strip() in (".", ")."):  # ponctuation pleine chasse apres un lien
+            out.append(tok.replace(").", "）。").replace(".", "。"))
         else:
             out.append(tok)
     page = "".join(out)

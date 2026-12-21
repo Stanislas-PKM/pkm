@@ -1,0 +1,139 @@
+{
+ "_doc": "Genere par python3 tools/i18n_build.py --blog zh (ne pas modifier a la main : corriger blog-extra.json ou les pages, puis relancer).",
+ "chrome": [
+  [
+   "aria-label=\"Ouvrir le menu\"",
+   "aria-label=\"打开菜单\"",
+   1
+  ],
+  [
+   ">Accueil</a>",
+   ">首页</a>",
+   2
+  ],
+  [
+   ">Mon parcours</a>",
+   ">我的故事</a>",
+   2
+  ],
+  [
+   ">Témoignages</a>",
+   ">学员见证</a>",
+   2
+  ],
+  [
+   ">La Salle du Temps</a>",
+   ">时光屋</a>",
+   2
+  ],
+  [
+   ">Articles</a>",
+   ">博客</a>",
+   2
+  ],
+  [
+   ">Diagnostic offert</a>",
+   ">免费诊断</a>",
+   1
+  ],
+  [
+   ">Découvrir la chaîne YouTube</a>",
+   ">前往YouTube频道（法语）</a>",
+   null
+  ],
+  [
+   "Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.",
+   "我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。",
+   1
+  ],
+  [
+   "<h3>Réseaux</h3>",
+   "<h3>社交媒体</h3>",
+   1
+  ],
+  [
+   "<h3>Liens</h3>",
+   "<h3>链接</h3>",
+   1
+  ],
+  [
+   "data-seo=\"coaching\">Coaching poker</a>",
+   "data-seo=\"coaching\">扑克培训</a>",
+   1
+  ],
+  [
+   ">Guide des 7 fuites</a>",
+   ">7大漏洞指南</a>",
+   1
+  ],
+  [
+   ">CGV</a>",
+   ">销售条款（法语）</a>",
+   1
+  ],
+  [
+   ">Mentions légales</a>",
+   ">法律声明（法语）</a>",
+   1
+  ],
+  [
+   ">Faire le diagnostic offert</a>",
+   ">开始免费诊断</a>",
+   null
+  ],
+  [
+   "Quelle fuite te coûte le plus cher&nbsp;?",
+   "哪个漏洞让你亏得最多？",
+   1
+  ],
+  [
+   "Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.",
+   "9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。",
+   1
+  ]
+ ],
+ "index_chrome": [
+  [
+   "alt=\"Vincent, coach poker, souriant à une table de poker\"",
+   "alt=\"扑克教练樊尚面带微笑坐在牌桌前\"",
+   1
+  ],
+  [
+   "<h1>Le blog</h1>",
+   "<h1>博客</h1>",
+   1
+  ],
+  [
+   "Stratégie, mental, bankroll : tout pour progresser vers la rentabilité.",
+   "策略、心态、资金管理：想成为盈利玩家，你需要的都在这里。",
+   1
+  ],
+  [
+   "Rédigé par Vincent Coach Poker",
+   "作者：Vincent Coach Poker",
+   null
+  ]
+ ],
+ "home": "首页",
+ "blog": "博客",
+ "index_title": "扑克策略与教学博客",
+ "index_desc": "策略、心态与资金管理：Vincent Coach Poker 的扑克教学文章，帮你成为盈利的扑克玩家。",
+ "months": [
+  "1月",
+  "2月",
+  "3月",
+  "4月",
+  "5月",
+  "6月",
+  "7月",
+  "8月",
+  "9月",
+  "10月",
+  "11月",
+  "12月"
+ ],
+ "date": "{y}年{m}{d}日",
+ "published": "发布于{date}",
+ "updated": " · 更新于{date}",
+ "job": "扑克教练"
+}
