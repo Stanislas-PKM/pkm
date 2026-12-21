@@ -1,0 +1,139 @@
+{
+ "_doc": "Genere par python3 tools/i18n_build.py --blog ru (ne pas modifier a la main : corriger blog-extra.json ou les pages, puis relancer).",
+ "chrome": [
+  [
+   "aria-label=\"Ouvrir le menu\"",
+   "aria-label=\"Открыть меню\"",
+   1
+  ],
+  [
+   ">Accueil</a>",
+   ">Главная</a>",
+   2
+  ],
+  [
+   ">Mon parcours</a>",
+   ">Моя история</a>",
+   2
+  ],
+  [
+   ">Témoignages</a>",
+   ">Отзывы</a>",
+   2
+  ],
+  [
+   ">La Salle du Temps</a>",
+   ">Комната времени</a>",
+   2
+  ],
+  [
+   ">Articles</a>",
+   ">Блог</a>",
+   2
+  ],
+  [
+   ">Diagnostic offert</a>",
+   ">Бесплатная диагностика</a>",
+   1
+  ],
+  [
+   ">Découvrir la chaîne YouTube</a>",
+   ">Посмотрите канал на YouTube (на французском)</a>",
+   null
+  ],
+  [
+   "Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.",
+   "Моя миссия: помогать игрокам в покер выстроить стабильный, долгосрочный доход за столами с помощью метода «Уравнение 3D».",
+   1
+  ],
+  [
+   "<h3>Réseaux</h3>",
+   "<h3>Соцсети</h3>",
+   1
+  ],
+  [
+   "<h3>Liens</h3>",
+   "<h3>Ссылки</h3>",
+   1
+  ],
+  [
+   "data-seo=\"coaching\">Coaching poker</a>",
+   "data-seo=\"coaching\">Коучинг по покеру</a>",
+   1
+  ],
+  [
+   ">Guide des 7 fuites</a>",
+   ">Руководство по 7 ликам</a>",
+   1
+  ],
+  [
+   ">CGV</a>",
+   ">Условия продажи (на французском)</a>",
+   1
+  ],
+  [
+   ">Mentions légales</a>",
+   ">Юридическая информация (на французском)</a>",
+   1
+  ],
+  [
+   ">Faire le diagnostic offert</a>",
+   ">Пройти бесплатную диагностику</a>",
+   null
+  ],
+  [
+   "Quelle fuite te coûte le plus cher&nbsp;?",
+   "Какой лик обходится вам дороже всего?",
+   1
+  ],
+  [
+   "Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.",
+   "Бесплатная диагностика из 9 вопросов: сразу ваш лик №1, затем полный рейтинг и руководство по 7 ликам.",
+   1
+  ]
+ ],
+ "index_chrome": [
+  [
+   "alt=\"Vincent, coach poker, souriant à une table de poker\"",
+   "alt=\"Улыбающийся Венсан, покерный тренер, за покерным столом\"",
+   1
+  ],
+  [
+   "<h1>Le blog</h1>",
+   "<h1>Блог</h1>",
+   1
+  ],
+  [
+   "Stratégie, mental, bankroll : tout pour progresser vers la rentabilité.",
+   "Стратегия, майндсет, банкролл: всё, что нужно, чтобы стать плюсовым игроком.",
+   1
+  ],
+  [
+   "Rédigé par Vincent Coach Poker",
+   "Автор: Vincent Coach Poker",
+   null
+  ]
+ ],
+ "home": "Главная",
+ "blog": "Блог",
+ "index_title": "Блог о покерной стратегии",
+ "index_desc": "Стратегия, майндсет и банкролл: статьи Vincent Coach Poker о том, как стать плюсовым игроком в покер.",
+ "months": [
+  "января",
+  "февраля",
+  "марта",
+  "апреля",
+  "мая",
+  "июня",
+  "июля",
+  "августа",
+  "сентября",
+  "октября",
+  "ноября",
+  "декабря"
+ ],
+ "date": "{d} {m} {y}",
+ "published": "Опубликовано {date}",
+ "updated": " · обновлено {date}",
+ "job": "Покерный тренер"
+}

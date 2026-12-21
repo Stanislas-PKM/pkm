@@ -28,7 +28,7 @@ LANGS = {
     "zh": {"hreflang": "zh-Hans", "html": "zh-Hans", "og": "zh_CN", "name": "简体中文", "short": "ZH", "flag": "cn"},
 }
 # langues publiees (selecteur, hreflang, sitemap), dans l'ordre d'affichage
-LIVE = ["fr", "en", "es", "pt", "de", "it"]
+LIVE = ["fr", "en", "es", "pt", "de", "it", "ru", "pl"]
 
 # page francaise -> chemin dans chaque langue
 PAGES = {
