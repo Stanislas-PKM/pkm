@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ポーカー ティルト対策：冷静さを保つ方法とルーティン · Vincent Coach Poker</title>
+<meta name="description" content="ポーカーのティルト対策を解説。きっかけとサインに気づき、セッションの前・最中・後のルーティンで衝動的な判断を防ぐ方法をまとめました。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/poker-tilt/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/poker-tilt/">
+<meta property="og:title" content="ポーカー ティルト対策：冷静さを保つ方法とルーティン">
+<meta property="og:description" content="ポーカーのティルト対策を解説。きっかけとサインに気づき、セッションの前・最中・後のルーティンで衝動的な判断を防ぐ方法をまとめました。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ポーカー ティルト対策：冷静さを保つ方法とルーティン", "description": "ポーカーのティルト対策を解説。きっかけとサインに気づき、セッションの前・最中・後のルーティンで衝動的な判断を防ぐ方法をまとめました。", "url": "https://vincentcoachpoker.com/ja/blog/poker-tilt/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/poker-tilt/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "ja", "datePublished": "2026-12-21T13:32:43Z", "dateModified": "2026-12-21T13:32:43Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/le-tilt-comment-garder-son-sang-froid/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ポーカー ティルト対策：冷静さを保つ方法とルーティン", "item": "https://vincentcoachpoker.com/ja/blog/poker-tilt/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/le-tilt-comment-garder-son-sang-froid/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-tilt/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/tilt-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/tilt-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-tilt/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/le-tilt-comment-garder-son-sang-froid/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "バッドビートを食らったら、ティルトしているということですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。バッドビートは不利な結果を指す言葉で、あなたの精神状態を指すものではありません。ティルトは、感情が判断やプレイの行動を変え始めたときに現れます。"}}, {"@type": "Question", "name": "自分がティルトしかけているかどうかは、どうすればわかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "いつものプレイからのずれに注目してください。焦り、広すぎるハンド選択、負けを取り戻したい気持ちなどです。こうしたサインが繰り返されるなら、できるだけ早くセッションを中断しましょう。"}}, {"@type": "Question", "name": "イライラしたら、すぐにプレイをやめるべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "必ずしもそうではありませんが、集中を乱すほどの苛立ちなら休憩が必要です。自分の判断基準に戻れないなら、セッションをやめましょう。"}}, {"@type": "Question", "name": "ポーカーのティルトを完全に避けることはできますか？", "acceptedAnswer": {"@type": "Answer", "text": "ルーティンとストップのルールは衝動的な判断を減らしますが、感情をすべてなくせるわけではありません。大切なのは、自分のサインに気づき、戦略がずれる前に動くことです。"}}, {"@type": "Question", "name": "指導を受けると、ティルトの克服に役立ちますか？", "acceptedAnswer": {"@type": "Answer", "text": "フォローがあれば、きっかけ、メンタル面のリーク、判断を一緒に見直せます。時の部屋にはメンタルの準備と個別のサポートが含まれますが、紹介されている内容に、ティルト専用のプロトコルは書かれていません。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/le-tilt-comment-garder-son-sang-froid/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/poker-tilt/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/tilt-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/tilt-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月21日公開</span>
+      <h1>ポーカー ティルト対策：冷静さを保つ方法とルーティン</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="手前に一人のプレイヤーが座り、奥に他のテーブルが並ぶ、にぎわうポーカールーム。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>ティルトへの対処は、早い段階のサインに気づくこと、判断が自分の戦略からずれたらセッションを中断すること、そして落ち着いてからきっかけを分析することです。プレイの前、最中、後のルーティンを持てば、規律を守りつつ、運の悪いカードとプレイの判断ミスを混同せずにすみます。</div>
+<p>リバーで一枚悪いカードが落ちただけで、広すぎるレンジでレイズしたり、普段ならフォールドするベットをコールしたり、負けを取り戻そうと新しいセッションを始めたりしたことはありませんか？<strong>ポーカーのティルト</strong>は、感情がプランを書き換えたときに始まります。苦しい場面で判断を整理する方法として、<a href="/blog/le-coaching-poker-aide-t-il-a-mieux-gerer-le-tilt-et-les-decisions-difficiles/" hreflang="fr">ティルトと難しい判断への向き合い方</a>も、私たちの指導の柱のひとつです。</p>
+<p>ティルトは怒りだけではありません。焦り、普段しないようなリスクの取り方、すぐに負けを取り戻したいという気持ちとして表れることもあります。2020年に発表された、オンラインポーカープレイヤー291人を対象にした研究は、ティルトのエピソードと過度なギャンブルとの関係を調べています。この研究はそうしたエピソードに気づくことの大切さを示していますが、ティルトだけでギャンブルの問題が生じると証明したわけではありません。（<a href="https://pubmed.ncbi.nlm.nih.gov/32668576/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov</a>）</p>
+<h2>ポーカーのティルトとは？</h2>
+<p>大きなポットを失っても、ティルトしているとは限りません。違いは結果そのものより、その次の判断にあります。状況に合ったアクションを選び続けているのか、それとも仕返しをしたい、安心したい、負けを帳消しにしたいという気持ちで反応しているのかが分かれ目です。</p>
+<p>ティルトとは、推論を乱してプレイヤーを自分の戦略から外れさせる、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7400001/" target="_blank" rel="noopener noreferrer">感情のコントロールを失った状態</a>のことです。そのサインは具体的なことが多く、予定より多くのハンドをプレイする、戦略的な理由なくベット額を上げる、考える時間が短くなる、手元の情報より結果ばかり気にするといった形で表れます。</p>
+<p>ティルトに気づくには、自分の判断をいつものプレイスタイルと比べてみましょう。ひとつのハンドだけで結論を出すことはできません。ただ、短い間に複数のずれが重なり、切迫感や苛立ちがあるなら、休憩を取るべきです。</p>
+<h2>なぜ冷静さを失うのか？</h2>
+<p><strong>バッドビート</strong>、高くついたミス、負けの連続、相手の一言がティルトの引き金になることがあります。疲れやゲーム以外のストレスも、集中を保つことを難しくします。きっかけは人それぞれですが、反応は行動の変化として表れます。</p>
+<p>2013年に発表されたヘルシンキ大学の博士論文は、損失に対する感情の敏感さが、ティルトの深刻さと関係していると結論づけています。また、経験があれば自動的に防げるという考え方にも留保をつけています。経験は自分の反応に気づく助けにはなりますが、ティルトのエピソードを防ぐわけではありません。</p>
+<p>バリアンスがあるため、正しい判断をしても、いつもポットに勝てるとは限りません。それでも、負けを追いかけるためにプレイを変える理由にはなりません。悪い結果のたびにこうした反応が出るなら、<a href="/blog/gerer-les-swings-au-poker/" hreflang="fr">ポーカーのスイングへの対処</a>を学ぶことで、変動と判断を切り分けやすくなります。</p>
+<h2>ティルトの最初のサインが出たら、どうする？</h2>
+<p>いつもと違う反応に気づいたら、気持ちを落ち着かせるために「次のポットに勝とう」としないでください。無理のない最初のタイミングでアクションを止め、テーブルから離れ、緊張が収まってから再開するかどうかを決めましょう。</p>
+<ol>
+<li><strong>サインに名前をつける</strong>：苛立ち、焦り、取り返したい気持ち、集中力の低下など。</li>
+<li><strong>休憩する</strong>：席を立ち、ゆっくり呼吸し、取り戻すつもりでハンドをレイズしない。</li>
+<li><strong>判断をやり直す</strong>：負けや直前のポットがなかったとしても、同じように動くかを自問する。</li>
+</ol>
+<p>トーナメント中でテーブルを離れられないときは、判断のペースを落とし、そのハンドの要素に立ち返りましょう。ポジション、それまでのアクション、選べる選択肢です。さしあたっての目標は、感情をなくすことではなく、感情にあなたの代わりにアクションを選ばせないことです。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="室内のポーカーテーブルに座った数人のプレイヤーが、チップとカードを扱っている。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>セッションの前に、リスクを減らすには？</h2>
+<p><strong><a href="/blog/comment-gerer-ses-emotions-au-poker/" hreflang="fr">感情のコントロール</a></strong>は、最初のハンドの前から始まります。プレイ時間と、やめる条件を事前に決めておきましょう。たとえば、強い疲れ、集中力の低下、負けを取り戻したいという気持ちが続くことなどです。冷静なときに決めたルールは、プレッシャーの中でも守りやすくなります。</p>
+<p>席に着く前に、自分の状態も確認してください。十分に眠れたか、ほかのことが気にかかっていないか、焦らずにプレイできる時間があるか。すでにイライラしていたり、気が散っていたりするなら、セッションを延期するのが最も規律ある判断になることもあります。</p>
+<p>最後に、戦略を思い出すための簡単なメモを用意しましょう。たとえば「直前の結果ではなく、そのハンドの情報に基づいてアクションを選ぶ」。負けが続いて動揺するなら、<a href="/ja/blog/how-to-manage-poker-variance/">ポーカーのバリアンスへの対処</a>のアドバイスが、そうした変動をゲームの枠組みの中に位置づけてくれます。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-d65ab0e1-e483-4464-a174-0ca73406e828-img-2.webp" alt="3ステップのチェックリストのイラスト：サインに気づく、休憩する、冷静に再開する。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>ティルトの後、セッションをどう分析する？</h2>
+<p>セッションが終わったら、状況、きっかけ、その後の判断を書き留めましょう。観察できた事実と、自分の解釈を分けてください。「有利なハンドで負けた」は結果の描写です。「負けを取り戻すためにベット額を上げなければ」は感情的な結論です。</p>
+<p>次に該当のハンドに戻り、その時点の戦略と照らして自分の判断が一貫していたかを自問しましょう。2025年に発表されたプリンストン大学の論文は、オンラインのハンド履歴からティルトを検出することを試みています。これは、ひとつのポットの結果だけでなく、プレイの流れを観察することの意義を示しています。</p>
+<p>エピソードが繰り返されるなら、共通のパターンを探してください。同じタイプの負け、セッションの同じタイミング、同じ衝動的な反応などです。悪い流れと方法の問題を見分けるためには、<a href="/blog/comment-gerer-les-bad-runs/" hreflang="fr">バッドランへの対処</a>の目安も参考になります。</p>
+<section class="article-conclusion"><h2>より冷静なプレイを取り戻す</h2><p>ポーカーで冷静でいることは、何も感じないという意味ではありません。ティルトのサインに気づき、判断がずれる前にやめ、そのあとで何がきっかけだったかを分析することです。事前に決めたストップのルールと、ハンドの定期的な見直しは、悔しいポットのあとでも戦略を守る助けになります。</p></section>
+<section class="brand-cta"><h2>上達を組み立てるためのサポート</h2><p>ティルトが頻繁に戻ってくるなら、きっかけを見つけて自分の判断を理解するには、時間をかけて続ける方法が必要です。私たちの指導は、メンタルの準備、マンツーマンのフォロー、プレイ判断のトレーニングを組み合わせ、プレイヤーそれぞれのフォーマットと課題に合わせて進めます。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>時の部屋は、体系的なコンテンツとコミュニティを備えたメンタリングプログラムで、参加は申込制です。この方法では、特にメンタル面と技術面のリークの診断と、プリフロップからリバーまでの意思決定に取り組みます。結果は、あなたの取り組みと、学んだことの実践次第です。詳しくは、<a href="/ja/poker-coaching/">ポーカーのメンタリングプログラムをご覧ください</a>。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>バッドビートを食らったら、ティルトしているということですか？</h3><p>いいえ。バッドビートは不利な結果を指す言葉で、あなたの精神状態を指すものではありません。ティルトは、感情が判断やプレイの行動を変え始めたときに現れます。</p><h3>自分がティルトしかけているかどうかは、どうすればわかりますか？</h3><p>いつものプレイからのずれに注目してください。焦り、広すぎるハンド選択、負けを取り戻したい気持ちなどです。こうしたサインが繰り返されるなら、できるだけ早くセッションを中断しましょう。</p><h3>イライラしたら、すぐにプレイをやめるべきですか？</h3><p>必ずしもそうではありませんが、集中を乱すほどの苛立ちなら休憩が必要です。自分の判断基準に戻れないなら、セッションをやめましょう。</p><h3>ポーカーのティルトを完全に避けることはできますか？</h3><p>ルーティンとストップのルールは衝動的な判断を減らしますが、感情をすべてなくせるわけではありません。大切なのは、自分のサインに気づき、戦略がずれる前に動くことです。</p><h3>指導を受けると、ティルトの克服に役立ちますか？</h3><p>フォローがあれば、きっかけ、メンタル面のリーク、判断を一緒に見直せます。時の部屋にはメンタルの準備と個別のサポートが含まれますが、紹介されている内容に、ティルト専用のプロトコルは書かれていません。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

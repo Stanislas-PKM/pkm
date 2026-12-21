@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ポーカーの分散とは？バンクロールを守る管理法 · Vincent Coach Poker</title>
+<meta name="description" content="ポーカーの分散との付き合い方を解説。バンクロールを守り、判断を正しく評価し、ダウンスウィングでもティルトせず上達を続ける方法です。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/how-to-manage-poker-variance/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/how-to-manage-poker-variance/">
+<meta property="og:title" content="ポーカーの分散とは？バンクロールを守る管理法">
+<meta property="og:description" content="ポーカーの分散との付き合い方を解説。バンクロールを守り、判断を正しく評価し、ダウンスウィングでもティルトせず上達を続ける方法です。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ポーカーの分散とは？バンクロールを守る管理法", "description": "ポーカーの分散との付き合い方を解説。バンクロールを守り、判断を正しく評価し、ダウンスウィングでもティルトせず上達を続ける方法です。", "url": "https://vincentcoachpoker.com/ja/blog/how-to-manage-poker-variance/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/how-to-manage-poker-variance/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "ja", "datePublished": "2026-12-21T13:32:43Z", "dateModified": "2026-12-21T13:32:43Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-gerer-la-variance/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ポーカーの分散とは？バンクロールを守る管理法", "item": "https://vincentcoachpoker.com/ja/blog/how-to-manage-poker-variance/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-gerer-la-variance/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/how-to-manage-poker-variance/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/gestionar-varianza-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/wariancja-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/how-to-manage-poker-variance/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-gerer-la-variance/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ポーカーの分散はなくせますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ、分散はゲームの結果に本来備わっている変動の一部です。バンクロールを守り、戦略を貫くことで、その影響をうまく受け止められるようになります。"}}, {"@type": "Question", "name": "負けが続くのは、自分のプレイが悪いからですか？", "acceptedAnswer": {"@type": "Answer", "text": "必ずしもそうではありません。マイナスの結果だけでは判断の良し悪しは決まらないからです。該当のハンドを見直し、プレイした時点で自分の考えが筋の通ったものだったかを確かめましょう。"}}, {"@type": "Question", "name": "自分がティルトしているかどうか、どう分かりますか？", "acceptedAnswer": {"@type": "Answer", "text": "行動の変化に注意してください。たとえば、負けをすぐに取り戻したくなる、普段しないリスクを取るといったサインです。計画に従えなくなったら、セッションを終えましょう。"}}, {"@type": "Question", "name": "トーナメントでは分散の扱いが変わりますか？", "acceptedAnswer": {"@type": "Answer", "text": "フォーマットによって結果の分かれ方が変わります。特に、飛べばそこで大会が終わるという違いがあります。バンクロールや判断の検証を、そのフォーマットの状況に合わせて調整しましょう。"}}, {"@type": "Question", "name": "コーチングは分散への対処に役立ちますか？", "acceptedAnswer": {"@type": "Answer", "text": "マンツーマン指導では、判断、リーク、メンタル面の準備を検証する方法を身につけられます。メンタリングプログラム「時の部屋」では、プレイヤーのフォーマットやニーズに合わせてこうした点に取り組みます。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/comment-gerer-la-variance/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/how-to-manage-poker-variance/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/gestionar-varianza-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/wariancja-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月21日公開</span>
+      <h1>ポーカーの分散とは？バンクロールを守る管理法</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="人でいっぱいの屋内ポーカールーム。手前のテーブルに座る一人の人物。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>ポーカーの分散を管理するとは、短期の結果が判断の質をそのまま映すとは限らないと受け入れることです。バンクロールを守り、確率に基づいて一つひとつのハンドを評価し、悪い結果をプレイミスと取り違えずにセッションを振り返ります。一貫した方法があれば、ティルトの影響を抑えながら上達を続けられます。</div>
+<p>正しくプレイしても大きなポットを失うことがあれば、疑問の残る判断のあとに勝つこともあります。このズレこそ、数ハンドだけではポーカーの良し悪しを判断しにくい理由です。変動のイメージをつかむには、<a href="/blog/poker-variance-simulator/" hreflang="fr">ポーカー分散シミュレーター</a>も参考にしてください。目的は運の要素をなくすことではありません。たった一つの結果が、あなたの戦略やリミット、次の判断を左右しないようにすることです。</p>
+<p><strong>ポーカーの分散への向き合い方</strong>は、三つの要素を切り分けることに尽きます。判断の質、実際に出た結果、そして良い環境でプレイを続けられる力です。分散はキャッシュゲームにもトーナメントにも影響しますが、表れ方は同じではありません。バンクロール、ハンドの記録、安定したプレイのルーティンは、結果にイライラしたときの具体的な指針になります。</p>
+<h2>ポーカーの分散とは何ですか？</h2>
+<p>有利なハンドでチップを入れたのに、最後のカードで負けたとします。結果はマイナスですが、判断が悪かった証拠にはなりません。ポーカーでは、判断はその時点で得られていた情報、つまりカード、ベット、確率に照らして評価します。</p>
+<p><strong>ポーカーの分散</strong>とは、長い判断の積み重ねで期待できる結果の周りで、実際の結果が上下に揺れることです。良い判断がすぐに利益になるとは限りません。反対に、リスクの高い判断が結果的に報われることもあります。そのため、獲得したポットや失ったポットだけでプレイを評価するのは避けましょう。</p>
+<p>分散は、あなたが予測できる流れではありません。負けが続いたからといって、次のハンドが有利になるわけではないのです。分散を認めることは、自分でコントロールできること、つまり判断、ベットサイズ、規律に意識を向け続ける助けになります。</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="ポーカールームのテーブルに座り、カードとチップを扱う複数のプレイヤー。" loading="lazy" />
+
+<h2>悪い結果と悪い判断はどう見分けますか？</h2>
+<p>負けたハンドは、まず自分がそう動いた理由を組み立て直してください。各ストリートで何を知っていたか、どんな選択肢があったか、ベットは状況の読みと合っていたかを自問します。そのうえで、この分析を最終的な結果から切り離します。</p>
+<p>2024年に発表された研究では、テキサスホールデムとビデオポーカーにおける分散の低減が検討されています。これは分散を数学的に扱う手法についての研究で、バンクロールの変動を消す方法を示すものではありません。</p>
+<p>有益な振り返りのために、重要なハンドを記録し、それぞれに具体的な問いを立てましょう。「得られていた情報で、自分の選択は妥当だったか」。答えがはっきりしなければ、他の人の意見を聞くか、考えられる複数のラインを比べます。<strong>ハンドレビュー</strong>を行えば、悔しい結果を学びの材料に変えられます。ただし、1ハンドだけで自分のレベルを診断できるわけではありません。</p>
+<p>判断の分析を体系化したいときは、<a href="/blog/strategies-de-poker-avancees/" hreflang="fr">上級ポーカー戦略</a>の記事が役立ちます。ただし、実際のハンドの検証に代わるものではありません。</p>
+<h2>ダウンスウィング中にバンクロールを守るには？</h2>
+<p>最初のルールは、バンクロールを日々の生活費から分けることです。失うと住まいや支払い、その他の約束に支障が出るお金で、ゲームの資金を作ってはいけません。2026年7月30日に公開された<a href="https://www.statology.org/variance-bankroll-management-and-the-law-of-large-numbers-in-texas-hold-em/" target="_blank" rel="noopener noreferrer">バンクロールに関するStatologyの記事</a>でも、ポーカー専用の資金と個人の支出を分ける重要性が指摘されています。</p><p>仕事をしながら<a href="/blog/arrondir-ses-fins-de-mois-au-poker-quand-on-a-un-travail/" hreflang="fr">副業としてポーカー</a>をプレイするなら、収益は変動するものと考え、必要な支出には組み込まないでください。こうして分けておけば、一回のセッションの結果に支払いを左右されずに済みます。</p>
+<p>プレイする前に、自分の状況に合った<a href="https://www.anj.fr/jouer-en-toute-securite/je-maitrise-mon-jeu" target="_blank" rel="noopener noreferrer">リミットを設定</a>し、何セッション負けが続いても守りましょう。資金が自分で決めた基準を下回ったら、ステークスを下げるか、しばらくプレイを休むことで余裕を守れます。ステークスを上げて負けを取り戻そうとするより、計画に沿ってリミットを調整するほうがずっと賢明です。</p>
+<p><strong>バンクロール管理</strong>は、フォーマットや変動への耐性にも左右されます。トーナメントでは、結果の大部分が少数のインマネに集中することがありますが、キャッシュゲームではセッションごとに結果を確認できます。どちらの場合も、悪い時期のあとに記憶に頼るのではなく、お金の出入りを記録してください。</p>
+<h2>トーナメントでは分散への対処は変わりますか？</h2>
+<p>トーナメントでは、確率的に有利な判断をしていても、飛べばその大会での道は終わります。そのため、トーナメントの結果は、いくつかの重要な場面に大きく左右されることがあります。だからといって、毎ハンドを過度に慎重に打つ理由にも、状況を無視してリスクを取る理由にもなりません。</p>
+<p>セッションの前に、予定しているバイインが予算に合っているか、慌てずにプレイできる時間があるかを確認しましょう。大会中は、スタックサイズ、ポジション、その局面での状況に合わせて判断を調整します。飛んだあとは、最終順位だけでパフォーマンス全体を判断せず、重要なハンドを見直してください。</p>
+<p>主にトーナメントをプレイするなら、<a href="/ja/blog/poker-tournament-strategy/">ポーカーのトーナメント戦略</a>の記事で、このフォーマット特有の判断を扱っています。体系的に考えれば、飛んだことと一つひとつの判断の質を混同せずにプレイを検証できます。</p>
+<h2>冷静でいるために、どんなルーティンを持てばいいですか？</h2>
+<p>セッションの前、最中、後にシンプルな計画を持っておくと、感情に任せた判断を減らせます。プレイ前に、時間、リミット、休憩を取る条件を決めておきましょう。セッション中は、負けをすぐに取り戻したくなる、普段ならフォールドするハンドを打ちたくなるといった、ティルトのサインに注意します。</p>
+<p>セッションのあとは、結果を記録し、見直すハンドをいくつか選びます。ポーカープレイヤーの習慣に関する調査レポートでも、バンクロール管理のために収支を記録することが取り上げられています。継続して記録しておけば、金銭的な結果とプレイの評価を比べやすくなります。</p>
+<p>苦しい時期を評価するには、繰り返している判断、フォーマットごとの結果、プレイしたリミット、メンタルの状態を確認します。<strong>セッションの記録</strong>で分散がなくなるわけではありませんが、自分の選択が見えやすくなり、繰り返しているミスを見つけられます。感情がプレイを乱していると気づいたら、焦った判断の悪循環を続けず、セッションを終えましょう。</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-a9b6ac1d-8c38-4173-adfe-a50e3f492fcd-img-2.webp" alt="リミットの設定、プランの実行、ティルトの察知、ハンドの見直しを4ステップで示した図解チェックリスト。" loading="lazy" />
+
+<section class="article-conclusion"><h2>ポーカーの分散について大切なこと</h2><p><strong>ポーカーの分散を管理する</strong>には、得られていた情報から判断を評価し、バンクロールを守り、セッションを定期的に記録します。悪い流れの終わりを予測しようとはせず、あらかじめ決めたルールでリミットを調整し、感情に飲まれそうなら休みましょう。こうした習慣が、プレイの質に集中し続ける助けになります。</p></section>
+<section class="brand-cta"><h2>ポーカーの判断を体系化する</h2><p>結果が揺れているとき、数ハンドを見直すだけでは、繰り返している技術的なミスや感情面のミスを理解しきれないことがあります。確率、相手の読み、プレイの判断を結びつける方法があれば、実践しているフォーマットに当てはめられる具体的な土台になります。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>私たちのメンタリングプログラム「時の部屋」では、リーク、相手のパターン、プリフロップからリバーまでプレイヤーを導く判断マトリクスに取り組みます。マンツーマン指導を含み、意欲のあるプレイヤーを対象に、申し込み制で受け付けています。このアプローチについて詳しく知り、自分に合うかどうか確かめたい方は、<a href="/ja/poker-coaching/">ポーカーのメンタリングプログラムをご覧ください</a>。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>ポーカーの分散はなくせますか？</h3><p>いいえ、分散はゲームの結果に本来備わっている変動の一部です。バンクロールを守り、戦略を貫くことで、その影響をうまく受け止められるようになります。</p><h3>負けが続くのは、自分のプレイが悪いからですか？</h3><p>必ずしもそうではありません。マイナスの結果だけでは判断の良し悪しは決まらないからです。該当のハンドを見直し、プレイした時点で自分の考えが筋の通ったものだったかを確かめましょう。</p><h3>自分がティルトしているかどうか、どう分かりますか？</h3><p>行動の変化に注意してください。たとえば、負けをすぐに取り戻したくなる、普段しないリスクを取るといったサインです。計画に従えなくなったら、セッションを終えましょう。</p><h3>トーナメントでは分散の扱いが変わりますか？</h3><p>フォーマットによって結果の分かれ方が変わります。特に、飛べばそこで大会が終わるという違いがあります。バンクロールや判断の検証を、そのフォーマットの状況に合わせて調整しましょう。</p><h3>コーチングは分散への対処に役立ちますか？</h3><p>マンツーマン指導では、判断、リーク、メンタル面の準備を検証する方法を身につけられます。メンタリングプログラム「時の部屋」では、プレイヤーのフォーマットやニーズに合わせてこうした点に取り組みます。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

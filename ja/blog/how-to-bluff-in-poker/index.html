@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ポーカーのブラフのやり方：タイミングとラインの選び方 · Vincent Coach Poker</title>
+<meta name="description" content="ポーカーのブラフのやり方を解説。相手、ボード、エクイティを見て筋の通ったラインを選び、損の大きいブラフを減らす方法を紹介します。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/how-to-bluff-in-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/how-to-bluff-in-poker/">
+<meta property="og:title" content="ポーカーのブラフのやり方：タイミングとラインの選び方">
+<meta property="og:description" content="ポーカーのブラフのやり方を解説。相手、ボード、エクイティを見て筋の通ったラインを選び、損の大きいブラフを減らす方法を紹介します。">
+<meta property="og:image" content="https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ポーカーのブラフのやり方：タイミングとラインの選び方", "description": "ポーカーのブラフのやり方を解説。相手、ボード、エクイティを見て筋の通ったラインを選び、損の大きいブラフを減らす方法を紹介します。", "url": "https://vincentcoachpoker.com/ja/blog/how-to-bluff-in-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/how-to-bluff-in-poker/", "image": "https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg", "inLanguage": "ja", "datePublished": "2026-12-21T13:32:43Z", "dateModified": "2026-12-21T13:32:43Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-bluffer-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ポーカーのブラフのやり方：タイミングとラインの選び方", "item": "https://vincentcoachpoker.com/ja/blog/how-to-bluff-in-poker/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-bluffer-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/how-to-bluff-in-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/como-hacer-farol-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/jak-blefowac-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/how-to-bluff-in-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-bluffer-au-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ブラフはどんなときに打つべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "相手がフォールドできると示していて、自分のラインが説得力のあるハンドを表していて、ポットがリスクに見合うときです。自分のベットで降りるのがすでに劣るハンドだけなら、別の判断を優先しましょう。"}}, {"@type": "Question", "name": "ピュアブラフとセミブラフの違いは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "ピュアブラフは主に相手のフォールドに賭けます。セミブラフは、相手がコールしたときにハンドが改善する可能性にも賭けます。"}}, {"@type": "Question", "name": "よくコールする相手にブラフすべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "弱いハンドでよくコールしてくる相手には、ピュアブラフを減らしましょう。それより、劣るハンドにコールされそうなハンドを持っているときに、バリューのためにベットします。"}}, {"@type": "Question", "name": "ブロッカーがあればブラフの根拠として十分ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。ブロッカーは強いハンドの可能性を下げることはありますが、筋の通ったラインの代わりにはなりません。ボード、ベットサイズ、相手のタイプも合わせて考えましょう。"}}, {"@type": "Question", "name": "ブラフの判断を上達させるには？", "acceptedAnswer": {"@type": "Answer", "text": "セッションの後にハンドを見直し、それぞれのブラフの根拠を書き留めましょう。個別のサポートをお探しなら、私たちの時の部屋のプログラムが、申込制で、あなたの形式と課題に合わせて取り組みを調整します。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/comment-bluffer-au-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/how-to-bluff-in-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/como-hacer-farol-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/jak-blefowac-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月21日公開</span>
+      <h1>ポーカーのブラフのやり方：タイミングとラインの選び方</h1>
+    </div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>ポーカーでブラフをするなら、フォールドできる相手を選び、自分のストーリーを支えるボードで、ポットに見合ったベットサイズを使います。ピュアブラフと、ハンドが改善する可能性を残すセミブラフを区別しましょう。ポジション、相手のタイプ、ブロッカー、ブラフの頻度によって、そのアグレッシブなプレイが通用するかどうかが決まります。</div>
+<p>ブラフとは、弱いハンドを埋め合わせるために打つベットではありません。説得力のあるストーリーを語り、フォールドできる相手を狙う判断です。ブラフをより広い戦略の中に位置づけたい方は、<a href="/blog/strategies-de-poker-avancees/" hreflang="fr">上級ポーカー戦略</a>も参考にしてください。目的はブラフを増やすことではなく、プレッシャーをかける意味があるスポットを見極めることです。</p>
+<p><strong>ポーカーのブラフのやり方</strong>を知りたいなら、相手の傾向、コミュニティカード、自分のポジション、リスクする金額をまとめて考えます。単発のベットだけでは相手を納得させられません。コールされたときに何が起こるかを考えながら、自分が持ちうる強いハンドと矛盾しないラインを組み立てる必要があります。</p>
+<h2>ブラフとは何か、セミブラフとの違いは？</h2>
+<p>ポーカーにおけるブラフとは、ショーダウンでおそらく勝てないハンドでベットし、より強いハンドを降ろそうとすることです。つまり目的は、ただアグレッシブな姿勢を見せることではなく、フォールドを引き出すことです。相手が弱いペアでいつもコールしてくるなら、エクイティのない大きなベットは高くつく恐れがあります。</p>
+<p><strong>ピュアブラフ</strong>は、相手がコールした場合にハンドが改善する見込みがほとんどありません。一方、<strong>セミブラフ</strong>には2つの勝ち筋があります。その場でポットを獲得するか、後のストリートでハンドを改善するかです。たとえばフラッシュドローやストレートドローがあれば、ハンドが完成していなくてもベットする理由になります。</p>
+<p>1971年、ローレンス・フリードマンの研究がブラフをゲーム理論の問題として分析し、単純化したモデルの中で、ベットとコールの判断が結びついていることを示しました。あらゆる状況に当てはまる万能の頻度が得られるわけではありませんが、ブラフが相手の反応の予想にも左右されることを思い出させてくれます。<a href="https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.17.12.b764" rel="noopener noreferrer" target="_blank">フリードマンの研究</a>はこちらで読めます。</p>
+<h2>どんな相手ならフォールドしてくれる？</h2>
+<p>あなたがボタンにいて、相手がリバーまでよくコールしてくるタイプなら、大きなブラフにはとくにしっかりした根拠が必要です。まず漠然とした印象に頼らず、実際のアクションを観察しましょう。2回目のベットにフォールドしたことはあるか。ショーダウンで弱いハンドでコールしていないか。過去の判断から、プレッシャーへの反応が見えてきます。</p>
+<p>よくコールする相手には、ピュアブラフを減らし、十分に強いハンドを持っているときはバリューベットを優先します。逆に、ベットが大きくなるとすぐ降りる相手は、ストーリーさえ成立していれば、より頻繁に狙えます。こうした観察を整理して、再現できる判断につなげたい方は、<a href="/blog/elaborer-un-plan-de-jeu-au-poker/" hreflang="fr">ポーカーのゲームプランの作り方</a>が役に立ちます。</p>
+
+<!-- [IMAGE_PROMPT] Photographie éditoriale réaliste d’une salle intérieure de poker vue depuis le bord d’une table. Plusieurs joueurs assis manipulent des jetons et des cartes, tandis que d’autres personnes et tables apparaissent à proximité. Éclairage intérieur, écrans muraux visibles. Représenter uniquement les éléments décrits par la ressource de galerie, sans marques ni détails inventés. -->
+<p>ゲームの形式も大切です。トーナメントでは、オールインや脱落のプレッシャーが判断を変えます。キャッシュゲームでは、同じベットでもプレイヤーによって反応が違うことがあります。あるテーブルでうまくいったブラフを、そのまま別のテーブルに持ち込まないようにしましょう。</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/GELaFOhwU0Y?rel=0&amp;playsinline=1" title="Spot du Jour : Bluff VS Profil Passif au Poker #poker #cashgame" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot du Jour : Bluff VS Profil Passif au Poker #poker #cashgame</figcaption></figure>
+<h2>ボードとラインは同じストーリーを語っているか？</h2>
+<p>プリフロップでレイズし、フロップにエースが出たとします。ここでベットすれば、そのアクションはエースのペアを表せます。最初のレイズと筋が通るハンドだからです。しかし、ストーリーを補強しないカードでもベットを続けると、相手が矛盾に気づき、中程度のハンドでコールしてくるかもしれません。</p>
+<p>ボードはストリートごとに評価しましょう。フラッシュやストレートを完成させるカードは、両者にありうるハンドを変えます。自分のラインがどんな強いハンドを表しているかを考え、それまでのベットがそのハンドと合っているかを確かめてください。リバーの大きなベットは、金額が大きいというだけでは説得力を持ちません。</p><p>反対に、強いハンドをチェックで<a href="/blog/poker-slow-play/" hreflang="fr">スロープレイする</a>ことで、相手のベットを誘ったり、劣るハンドをポットに残したりできる場合もあります。ただしその代わりに相手にフリーカードを与えてしまい、得られるバリューが減ることもあります。</p>
+<p>ポジションもタイミングの判断を助けます。相手より後に行動できれば、相手がベットするのか、コールするのか、弱さを見せるのかを確認してから決められます。この情報があってもブラフが自動的に成立するわけではありませんが、状況の読みが良くなり、意味のないベットを避けられます。</p>
+<h2>いくらベットして、どれだけエクイティを残す？</h2>
+<p>ポットが100で、リバーにピュアブラフとして50をベットするとします。すでにポットにある100を獲得するために50をリスクする形です。コールされたときのエクイティをゼロと見なすと、このベットが損益分岐点に達するには、相手が3回に1回より多くフォールドする必要があります。この見積もりには、すでに投入済みの以前のベットや、ポットに残っている他のプレイヤーは含まれていません。</p>
+<p>この計算は、2つのミスを避けるのに役立ちます。ひとつは、降りないハンドを降ろすにはベットが小さすぎること。もうひとつは、小さなポットを取るために不釣り合いな金額をリスクすることです。適切なサイズは、降ろしたいハンドと、相手の反応の予想によって決まります。ポジションがあるなら、相手のチェックはチャンスになりえます。一方、相手のレイズは、機械的にベットを続けるのではなく、状況を見直すべきサインであることが多いです。</p>
+<p>理論的なアプローチでは、判断を単発のプレイの連続としてではなく、ハンドの集合全体で考えます。この考え方を深めたい方には、<a href="/ja/blog/gto-poker/">ポーカーのGTOを理解する</a>ための記事があります。2015年には、MITの意思決定に関する講座で、ブラフ、ハンドの価値、エクスプロイトする戦略の関係などが扱われました。<a href="https://ocw.mit.edu/courses/15-s50-poker-theory-and-analytics-january-iap-2015/resources/decision-making/" rel="noopener noreferrer" target="_blank">MITの意思決定の講座</a>を読むと、これらの概念をより広い戦略的思考の中に位置づけやすくなります。</p>
+<h2>ピュアブラフとセミブラフ、どのハンドを選ぶ？</h2>
+<p>弱いハンドでベットするなら、相手がコールしても改善の可能性が残るハンドを選ぶことが多くなります。そうすれば勝ち筋が2つあります。その場でフォールドを取るか、次のカードでより強いハンドになるかです。ピュアブラフは、相手がフォールドできるかどうかにより強く左右されます。</p>
+<p><strong>ブロッカー</strong>も選択を絞り込む助けになります。手札の1枚が、相手の持ちうる強いコンビネーションの数を減らすことがあります。ただし、それだけでベットを正当化することはできません。ライン、ボードのテクスチャ、相手のタイプもそのシナリオを支えている必要があります。</p>
+<p>2012年にオックスフォード大学に提出された研究は、ブラフを混合戦略として説明しています。プレイヤーは、同じ種類のハンドでいつもベットするのではなく、アクションを使い分けることができるという考え方です。この考え方は、バランスが1枚のカードではなく状況全体で決まる理由を理解するのに役立ちます。この資料は<a href="https://ora.ox.ac.uk/objects/uuid%3A33b4d993-b563-42bf-b38a-8b8a1951396b" rel="noopener noreferrer" target="_blank">オックスフォード大学</a>のアーカイブで閲覧できます。</p>
+<h2>予測されずにブラフするには、どのくらいの頻度が良い？</h2>
+<p>ボードを外すたびにベットしていると、他のプレイヤーはやがてもっと頻繁にコールしてくるようになります。逆に一度もブラフをしなければ、あなたのバリューベットに対して相手があまりにも簡単に降りてしまうかもしれません。実践で大切なのは、同じ状況でいつも同じアクションを選ばないことです。</p>
+<p>ベットする前に、次の3点を確認しましょう。相手はフォールドできるか。自分のラインは説得力のあるハンドを表しているか。必要な金額はポットと目的に見合っているか。ひとつでも欠けていたら、スピードを落とすか、ブラフをやめましょう。こうした判断を全体の戦略の中に位置づけるために、<a href="/blog/comment-gagner-au-poker/" hreflang="fr">ポーカーで勝つ方法</a>についても解説しています。</p>
+
+<!-- [IMAGE_PROMPT] Infographie éditoriale en illustration vectorielle plate, rendu professionnel et sobre, sur fond clair uni avec beaucoup d’espace blanc. Construire une seule liste verticale de trois étapes, avec de grands chiffres, une case à cocher et une icône simple par ligne. Libellés courts et lisibles, exclusivement en français : « Adversaire », « Histoire », « Équité ». Utiliser #C8A55F comme accent principal pour les badges, cases et icônes, avec du gris foncé pour le texte et des couleurs secondaires discrètes. Aucun logo, aucune marque, aucun texte supplémentaire, aucun tableau de bord ni décoration dense. -->
+<p>セッションの後は、コールされたブラフや、相手を降ろせたブラフを見直しましょう。ポジション、ボード、それまでのベット、相手のタイプを書き留めます。定期的に分析すれば、筋の通った挑戦と、苛立ちや失ったポットを取り返したい気持ちだけで打ったベットを区別できるようになります。</p>
+<section class="article-conclusion"><h2>ブラフの前に確認したい基準</h2><p>見極めたうえで<strong>ポーカーのブラフ</strong>をするには、まず相手のタイプから考え、ボードと自分のラインが同じストーリーを支えているかを確認し、リスクする金額と獲得できるポットを比べます。セミブラフには改善の可能性が残りますが、ピュアブラフにはより多くのフォールドが必要です。要素がそろわないなら、ベットを見送るのも戦略的な判断です。</p></section>
+<section class="brand-cta"><h2>ポーカーの上達を体系化する</h2><p>ブラフがまだ直感頼みなら、判断の枠組みを持つことで、自分の習慣を見直し、どこで思考が崩れるのかを理解しやすくなります。私たちのメンタリングプログラムは、マンツーマン指導、確率にもとづく方法、そしてキャッシュゲームでもトーナメントでも、あなたの形式に合わせた取り組みを組み合わせています。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>時の部屋には、プレイヤーのコミュニティもあり、技術面とメンタル面のリーク、相手のリード、プリフロップからリバーまでの判断に取り組みます。参加は申込制で、このプログラムがあなたの状況に合うかどうかを確かめます。<a href="/ja/poker-coaching/">ポーカーのメンタリングプログラムを見る</a>。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>ブラフはどんなときに打つべきですか？</h3><p>相手がフォールドできると示していて、自分のラインが説得力のあるハンドを表していて、ポットがリスクに見合うときです。自分のベットで降りるのがすでに劣るハンドだけなら、別の判断を優先しましょう。</p><h3>ピュアブラフとセミブラフの違いは何ですか？</h3><p>ピュアブラフは主に相手のフォールドに賭けます。セミブラフは、相手がコールしたときにハンドが改善する可能性にも賭けます。</p><h3>よくコールする相手にブラフすべきですか？</h3><p>弱いハンドでよくコールしてくる相手には、ピュアブラフを減らしましょう。それより、劣るハンドにコールされそうなハンドを持っているときに、バリューのためにベットします。</p><h3>ブロッカーがあればブラフの根拠として十分ですか？</h3><p>いいえ。ブロッカーは強いハンドの可能性を下げることはありますが、筋の通ったラインの代わりにはなりません。ボード、ベットサイズ、相手のタイプも合わせて考えましょう。</p><h3>ブラフの判断を上達させるには？</h3><p>セッションの後にハンドを見直し、それぞれのブラフの根拠を書き留めましょう。個別のサポートをお探しなら、私たちの時の部屋のプログラムが、申込制で、あなたの形式と課題に合わせて取り組みを調整します。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
