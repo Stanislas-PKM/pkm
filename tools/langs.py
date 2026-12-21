@@ -20,18 +20,24 @@ LANGS = {
     "en": {"hreflang": "en", "html": "en", "og": "en_US", "name": "English", "short": "EN", "flag": "gb"},
     "es": {"hreflang": "es", "html": "es", "og": "es_ES", "name": "Español", "short": "ES", "flag": "es"},
     "pt": {"hreflang": "pt-BR", "html": "pt-BR", "og": "pt_BR", "name": "Português", "short": "PT", "flag": "br"},
+    "de": {"hreflang": "de", "html": "de", "og": "de_DE", "name": "Deutsch", "short": "DE", "flag": "de"},
+    "it": {"hreflang": "it", "html": "it", "og": "it_IT", "name": "Italiano", "short": "IT", "flag": "it"},
+    "ru": {"hreflang": "ru", "html": "ru", "og": "ru_RU", "name": "Русский", "short": "RU", "flag": "ru"},
+    "pl": {"hreflang": "pl", "html": "pl", "og": "pl_PL", "name": "Polski", "short": "PL", "flag": "pl"},
+    "ja": {"hreflang": "ja", "html": "ja", "og": "ja_JP", "name": "日本語", "short": "JA", "flag": "jp"},
+    "zh": {"hreflang": "zh-Hans", "html": "zh-Hans", "og": "zh_CN", "name": "简体中文", "short": "ZH", "flag": "cn"},
 }
 # langues publiees (selecteur, hreflang, sitemap), dans l'ordre d'affichage
-LIVE = ["fr", "en", "es", "pt"]
+LIVE = ["fr", "en", "es", "pt", "de", "it"]
 
 # page francaise -> chemin dans chaque langue
 PAGES = {
-    "/": {"en": "/en/", "es": "/es/", "pt": "/pt/"},
-    "/mon-parcours/": {"en": "/en/my-story/", "es": "/es/mi-historia/", "pt": "/pt/minha-historia/"},
-    "/temoignages/": {"en": "/en/testimonials/", "es": "/es/testimonios/", "pt": "/pt/depoimentos/"},
-    "/guide-7-fuites/": {"en": "/en/poker-leaks-guide/", "es": "/es/guia-fugas-poker/", "pt": "/pt/guia-leaks-poker/"},
-    "/diagnostic/": {"en": "/en/diagnostic/", "es": "/es/diagnostico/", "pt": "/pt/diagnostico/"},
-    "/la-salle-du-temps/": {"en": "/en/poker-coaching/", "es": "/es/coaching-poker/", "pt": "/pt/coaching-poker/"},
+    "/": {"en": "/en/", "es": "/es/", "pt": "/pt/", "de": "/de/", "it": "/it/", "ru": "/ru/", "pl": "/pl/", "ja": "/ja/", "zh": "/zh/"},
+    "/mon-parcours/": {"en": "/en/my-story/", "es": "/es/mi-historia/", "pt": "/pt/minha-historia/", "de": "/de/mein-weg/", "it": "/it/la-mia-storia/", "ru": "/ru/moya-istoriya/", "pl": "/pl/moja-historia/", "ja": "/ja/my-story/", "zh": "/zh/my-story/"},
+    "/temoignages/": {"en": "/en/testimonials/", "es": "/es/testimonios/", "pt": "/pt/depoimentos/", "de": "/de/erfahrungen/", "it": "/it/testimonianze/", "ru": "/ru/otzyvy/", "pl": "/pl/opinie/", "ja": "/ja/testimonials/", "zh": "/zh/testimonials/"},
+    "/guide-7-fuites/": {"en": "/en/poker-leaks-guide/", "es": "/es/guia-fugas-poker/", "pt": "/pt/guia-leaks-poker/", "de": "/de/poker-leaks-ratgeber/", "it": "/it/guida-leak-poker/", "ru": "/ru/gid-po-likam/", "pl": "/pl/poradnik-leaki-poker/", "ja": "/ja/poker-leaks-guide/", "zh": "/zh/poker-leaks-guide/"},
+    "/diagnostic/": {"en": "/en/diagnostic/", "es": "/es/diagnostico/", "pt": "/pt/diagnostico/", "de": "/de/diagnose/", "it": "/it/diagnosi/", "ru": "/ru/diagnostika/", "pl": "/pl/diagnoza/", "ja": "/ja/diagnostic/", "zh": "/zh/diagnostic/"},
+    "/la-salle-du-temps/": {"en": "/en/poker-coaching/", "es": "/es/coaching-poker/", "pt": "/pt/coaching-poker/", "de": "/de/poker-coaching/", "it": "/it/coaching-poker/", "ru": "/ru/kouching-poker/", "pl": "/pl/coaching-pokerowy/", "ja": "/ja/poker-coaching/", "zh": "/zh/poker-coaching/"},
 }
 
 

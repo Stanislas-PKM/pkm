@@ -50,3 +50,40 @@ les inscrits étrangers.
 - tapis -> all-in -> all-in -> all-in
 - blinds -> blinds -> ciegas -> blinds
 - limper -> limp -> limpear (« hacer limp ») -> dar limp
+
+## Autres langues (21/12) : de, it, ru, pl, ja, zh
+Mêmes règles que ci-dessus. Pour chaque langue : vouvoiement ou tutoiement, mots-clés SEO
+(à placer naturellement dans les titles, H1 et descriptions), puis les termes fixes.
+
+- **Allemand (de)** : « du » (usage des communautés poker), majuscules des noms. SEO « Poker Coach »,
+  « Poker Coaching », « Pokertraining ». Termes : der Raum der Zeit (La Salle du Temps) ;
+  die 3D-Gleichung ; Die Wucht (La Percussion) ; der Pazifist / der Blutegel / der Barbar / die Festung ;
+  der Trainingsraum des Grinders ; Mentoring-Programm ; profitabler Spieler (winning player) ;
+  Leak / Leaks ; kostenlose Diagnose ; persönliche Betreuung (jamais « Follow-up »).
+  Guillemets „…“.
+- **Italien (it)** : « tu ». SEO « coach di poker », « coaching poker », « lezioni di poker ».
+  Termes : la Stanza del Tempo ; l'Equazione 3D ; L'Impatto ; il Pacifista / la Sanguisuga /
+  il Barbaro / la Fortezza ; la Sala di Allenamento del Grinder ; programma di mentoring ;
+  giocatore vincente ; leak (pluriel invariable) ; diagnosi gratuita ; affiancamento individuale.
+  Guillemets « … ».
+- **Russe (ru)** : « вы » (vouvoiement, standard du web russe). SEO « покерный тренер »,
+  « коучинг по покеру », « обучение покеру ». Termes : Комната времени ; Уравнение 3D ;
+  Удар (La Percussion) ; Пацифист / Пиявка / Варвар / Крепость ; Тренировочный зал гриндера ;
+  программа менторства ; плюсовой игрок (winning player) ; лик / лики ; бесплатная диагностика ;
+  индивидуальное сопровождение. Vocabulaire des joueurs russophones (кэш, МТТ, банкролл, тильт,
+  рейз, колл, фолд, лимп, блайнды). Guillemets « … ». Montants : « 5 000 € ».
+- **Polonais (pl)** : « ty ». SEO « trener pokera », « coaching pokerowy », « nauka pokera ».
+  Termes : Komnata Czasu ; Równanie 3D ; Uderzenie ; Pacyfista / Pijawka / Barbarzyńca / Twierdza ;
+  Sala treningowa grindera ; program mentoringowy ; wygrywający gracz ; leak / leaki ;
+  darmowa diagnoza ; indywidualna opieka. Guillemets „…”.
+- **Japonais (ja)** : registre poli です・ます, naturel, sans lourdeur. SEO « ポーカーコーチ »,
+  « ポーカー コーチング », « ポーカー 上達 ». Termes : 時の部屋 ; 3D方程式 ; インパクト ;
+  平和主義者 / ヒル / バーバリアン / 要塞 ; グラインダーのトレーニングルーム ;
+  メンタリングプログラム ; 勝てるプレイヤー ; リーク ; 無料診断 ; マンツーマン指導.
+  Ponctuation japonaise （、。「」）, pas d'espaces entre les mots. Montants en euros : « 5,000ユーロ ».
+- **Chinois simplifié (zh)** : « 你 ». SEO « 扑克教练 », « 扑克培训 », « 扑克教学 ». Termes :
+  时光屋 ; 3D方程式 ; 冲击 ; 和平主义者 / 水蛭 / 野蛮人 / 堡垒 ; Grinder训练室 ; 导师计划 ;
+  盈利玩家 ; 漏洞 (leak) ; 免费诊断 ; 一对一指导. Ponctuation chinoise pleine chasse （，。：？“”）.
+  Montants : « 5000欧元 ».
+- **Slugs de blog** (ru, ja, zh) : toujours en lettres latines minuscules et tirets
+  (translittération pour le russe : `strategiya-turnirov` ; anglais pour ja et zh : `gto-poker`).

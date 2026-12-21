@@ -239,7 +239,7 @@
     box.innerHTML = '<p class="eyebrow">' + T.last + '</p><h2 class="quiz-q" tabindex="-1">' + T.book + '</h2>' +
       '<p>' + (st.top < 0
         ? T.bookNone
-        : T.bookTop.replace('{l}', esc(LEAKS[st.top].t.toLowerCase()))) + '</p>' +
+        : T.bookTop.replace('{l}', esc(LANG === 'de' ? LEAKS[st.top].t : LEAKS[st.top].t.charAt(0).toLowerCase() + LEAKS[st.top].t.slice(1)))) /* allemand : majuscules des noms */ + '</p>' +
       guide +
       (EN ? '' : '<div class="quiz-book"><iframe src="' + BOOK + q + '" id="r1-vincent_booking" title="' + T.bookTitle + '"></iframe></div>' +
       '<p class="muted-s quiz-book-alt">' + T.agenda.replace('{u}', BOOK + q) + '</p>') + // sur /en/ : résultats et guide, sans rendez-vous

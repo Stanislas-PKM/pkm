@@ -1,0 +1,139 @@
+{
+ "_doc": "Genere par python3 tools/i18n_build.py --blog de (ne pas modifier a la main : corriger blog-extra.json ou les pages, puis relancer).",
+ "chrome": [
+  [
+   "aria-label=\"Ouvrir le menu\"",
+   "aria-label=\"Menü öffnen\"",
+   1
+  ],
+  [
+   ">Accueil</a>",
+   ">Startseite</a>",
+   2
+  ],
+  [
+   ">Mon parcours</a>",
+   ">Mein Weg</a>",
+   2
+  ],
+  [
+   ">Témoignages</a>",
+   ">Erfahrungsberichte</a>",
+   2
+  ],
+  [
+   ">La Salle du Temps</a>",
+   ">Der Raum der Zeit</a>",
+   2
+  ],
+  [
+   ">Articles</a>",
+   ">Blog</a>",
+   2
+  ],
+  [
+   ">Diagnostic offert</a>",
+   ">Kostenlose Diagnose</a>",
+   1
+  ],
+  [
+   ">Découvrir la chaîne YouTube</a>",
+   ">Den YouTube-Kanal entdecken (auf Französisch)</a>",
+   null
+  ],
+  [
+   "Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.",
+   "Meine Mission: Pokerspielern zu helfen, mit der Methode der 3D-Gleichung ein regelmäßiges, dauerhaftes Einkommen am Tisch aufzubauen.",
+   1
+  ],
+  [
+   "<h3>Réseaux</h3>",
+   "<h3>Netzwerke</h3>",
+   1
+  ],
+  [
+   "<h3>Liens</h3>",
+   "<h3>Links</h3>",
+   1
+  ],
+  [
+   "data-seo=\"coaching\">Coaching poker</a>",
+   "data-seo=\"coaching\">Poker Coaching</a>",
+   1
+  ],
+  [
+   ">Guide des 7 fuites</a>",
+   ">Guide zu den 7 Leaks</a>",
+   1
+  ],
+  [
+   ">CGV</a>",
+   ">AGB (auf Französisch)</a>",
+   1
+  ],
+  [
+   ">Mentions légales</a>",
+   ">Impressum (auf Französisch)</a>",
+   1
+  ],
+  [
+   ">Faire le diagnostic offert</a>",
+   ">Die kostenlose Diagnose machen</a>",
+   null
+  ],
+  [
+   "Quelle fuite te coûte le plus cher&nbsp;?",
+   "Welcher Leak kostet dich am meisten?",
+   1
+  ],
+  [
+   "Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.",
+   "Die kostenlose Diagnose in 9 Fragen: sofort dein Leak Nr. 1, danach deine vollständige Rangliste und der Guide zu den 7 Leaks.",
+   1
+  ]
+ ],
+ "index_chrome": [
+  [
+   "alt=\"Vincent, coach poker, souriant à une table de poker\"",
+   "alt=\"Vincent, Poker Coach, lächelnd an einem Pokertisch\"",
+   1
+  ],
+  [
+   "<h1>Le blog</h1>",
+   "<h1>Der Blog</h1>",
+   1
+  ],
+  [
+   "Stratégie, mental, bankroll : tout pour progresser vers la rentabilité.",
+   "Strategie, Mindset, Bankroll: alles, was du brauchst, um ein profitabler Spieler zu werden.",
+   1
+  ],
+  [
+   "Rédigé par Vincent Coach Poker",
+   "Geschrieben von Vincent Coach Poker",
+   null
+  ]
+ ],
+ "home": "Startseite",
+ "blog": "Blog",
+ "index_title": "Pokerstrategie-Blog",
+ "index_desc": "Strategie, Mindset und Bankroll: Artikel von Vincent Coach Poker, mit denen du zum profitablen Pokerspieler wirst.",
+ "months": [
+  "Januar",
+  "Februar",
+  "März",
+  "April",
+  "Mai",
+  "Juni",
+  "Juli",
+  "August",
+  "September",
+  "Oktober",
+  "November",
+  "Dezember"
+ ],
+ "date": "{d}. {m} {y}",
+ "published": "Veröffentlicht am {date}",
+ "updated": " · aktualisiert am {date}",
+ "job": "Poker Coach"
+}

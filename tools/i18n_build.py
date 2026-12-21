@@ -56,10 +56,40 @@ def name_of(fr_path):
 
 def en_ref(fr_path):
     """Traductions anglaises existantes (reference pour les traducteurs)."""
+    if fr_path == "/":
+        return home_en_ref()
     p = I18N / f"{name_of(fr_path)}.json"
     if not p.exists():
         return {}
     return {r["fr"]: r["en"] for r in json.loads(p.read_text(encoding="utf-8"))}
+
+
+def home_en_ref():
+    """Accueil : reference anglaise tiree de la table TEXT de en_home.py (fragments HTML ;
+    « ≈ » = fragment plus large que le texte, a decouper)."""
+    import en_home
+    strip = lambda x: " ".join(re.sub(r"<[^>]+>", " ", x).split())  # noqa: E731
+    out = {en_home.TITLE: None}
+    page = page_file("/").read_text(encoding="utf-8")
+    ref = {}
+    for s in segments(page):
+        for row in en_home.TEXT:
+            if s in row[0]:
+                ref[s] = strip(row[1]) if strip(row[0]) == " ".join(s.split()) else "≈ " + row[1]
+                break
+    m = re.search(r"<title>(.*?)</title>", page)
+    if m:
+        ref[m.group(1)] = en_home.TITLE
+    m = re.search(r'<meta name="description" content="([^"]*)"', page)
+    if m:
+        ref[m.group(1)] = en_home.DESC
+    m = re.search(r'<meta property="og:description" content="([^"]*)"', page)
+    if m:
+        ref[m.group(1)] = en_home.OG_DESC
+    for s in ("Vincent Coach Poker", "Instagram", "© 2026 Vincent Coach Poker"):
+        ref[s] = s
+    del out
+    return ref
 
 
 def load(code, fr_path):
@@ -207,6 +237,60 @@ def extract(code):
         print(f"{p.relative_to(ROOT)} : {len(new)} ajout(s), {sum(1 for r in rows if not r.get(code))} a traduire")
 
 
+BLOG_EXTRA_KEYS = ["youtube", "diag_box", "index_alt", "index_h1", "index_sub", "written_by", "index_title",
+                   "index_desc", "months", "date", "published", "updated", "job"]
+
+
+def make_blog(code):
+    """tools/i18n/<code>/blog.json (habillage du blog, lu par en_blog.py) a partir des menus
+    deja traduits des pages et de tools/i18n/<code>/blog-extra.json (textes propres au blog)."""
+    from en_blog import CHROME, INDEX_CHROME
+    t = {}
+    for f in sorted((I18N / code).glob("*.json")):
+        rows = json.loads(f.read_text(encoding="utf-8"))
+        if isinstance(rows, list):
+            for r in rows:
+                if r.get(code):
+                    t.setdefault(r["fr"], r[code])
+    x = json.loads((I18N / code / "blog-extra.json").read_text(encoding="utf-8"))
+    miss = [k for k in BLOG_EXTRA_KEYS if not x.get(k)]
+    if miss:
+        sys.exit(f"blog-extra.json ({code}) : a remplir : {miss}")
+
+    def tr(fr):
+        if fr not in t:
+            sys.exit(f"blog {code} : texte du menu sans traduction : {fr}")
+        return t[fr]
+    def tag(fr_html):
+        m = re.fullmatch(r"(.*?>)([^<>]+)(</a>|</h3>)", fr_html)
+        return m.group(1) + tr(m.group(2)) + m.group(3)
+    rows = []
+    for row in CHROME:
+        fr = row[0]
+        n = row[2] if len(row) > 2 else 1
+        if fr.startswith("aria-label="):
+            new = f'aria-label="{tr("Ouvrir le menu")}"'
+        elif "YouTube" in fr:
+            new = f'>{x["youtube"]}</a>'
+        elif fr.startswith("Le diagnostic offert en 9 questions"):
+            new = x["diag_box"]
+        elif fr.startswith("Ma mission") or fr.startswith("Quelle fuite"):
+            new = tr(fr)
+        else:
+            new = tag(fr)
+        rows.append([fr, new, n])
+    idx = [[INDEX_CHROME[0][0], f'alt="{x["index_alt"]}"', 1],
+           [INDEX_CHROME[1][0], f'<h1>{x["index_h1"]}</h1>', 1],
+           [INDEX_CHROME[2][0], x["index_sub"], 1],
+           [INDEX_CHROME[3][0], x["written_by"], None]]
+    out = {"_doc": "Genere par python3 tools/i18n_build.py --blog " + code + " (ne pas modifier a la main : "
+           "corriger blog-extra.json ou les pages, puis relancer).",
+           "chrome": rows, "index_chrome": idx, "home": tr("Accueil"), "blog": tr("Articles"),
+           **{k: x[k] for k in ("index_title", "index_desc", "months", "date", "published", "updated", "job")}}
+    (I18N / code / "blog.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"tools/i18n/{code}/blog.json ecrit")
+
+
 def fr_home():
     """Hreflang et selecteur de l'accueil francais (les autres pages FR : en_pages.py)."""
     f = page_file("/")
@@ -216,6 +300,10 @@ def fr_home():
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if "--blog" in sys.argv:
+        for code in args:
+            make_blog(code)
+        return 0
     if "--extract" in sys.argv:
         for code in args:
             extract(code)

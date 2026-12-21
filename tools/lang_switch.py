@@ -9,7 +9,8 @@ LI_RE = re.compile(r'<li(?: data-lang)?><a [^>]*hreflang="(?:fr|en)" lang="(?:fr
                    r'|<li class="lang-sw"[^>]*>.*?</details></li>'
                    r'|<li class="lang-sw"[^>]*>(?:(?!<details).)*?</li>', re.S)
 
-LABEL = {"fr": "Langue", "en": "Language", "es": "Idioma", "pt": "Idioma"}
+LABEL = {"fr": "Langue", "en": "Language", "es": "Idioma", "pt": "Idioma", "de": "Sprache", "it": "Lingua",
+         "ru": "Язык", "pl": "Język", "ja": "言語", "zh": "语言"}
 
 
 def li(cur, alts):
