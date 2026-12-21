@@ -113,11 +113,33 @@
   </url>
   <url>
     <loc>https://vincentcoachpoker.com/blog/lag/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/lag/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/lag-poker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/lag/"/>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/en/blog/lag-poker/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/lag/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/lag-poker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/lag/"/>
     <lastmod>2026-12-20</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-bankroll-management-brm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/en/blog/poker-bankroll-management-brm/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-bankroll-management-brm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"/>
     <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
   </url>
