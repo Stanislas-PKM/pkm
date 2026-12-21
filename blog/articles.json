@@ -2056,5 +2056,17 @@
     },
     "revision": "1797751048864520",
     "operation_id": "0cbea2d78cfc09e31c713f0d6f3d0f931d323668f054c7b3b195da253feaff2f"
+  },
+  "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
+    "slug": "jouer-sur-plusieurs-tables",
+    "published_at": "2026-12-21T11:03:19.400Z",
+    "title": "Jouer sur plusieurs tables au poker : trouver le bon rythme",
+    "meta_description": "Jouer sur plusieurs tables au poker exige méthode : évaluez votre concentration, la qualité de vos décisions et votre rendement avant d’ajouter du volume.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Une salle de poker intérieure animée, avec des personnes autour de plusieurs tables."
+    },
+    "revision": "1797808753221883",
+    "operation_id": "2132e213c5d3bb8960cc43ca5e8796b4aab02a5cee4b6f65397531a86e9784f6"
   }
 }
