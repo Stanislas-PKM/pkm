@@ -568,6 +568,9 @@ def main():
     for fr_path, tr in en_blog.run(reg).items():
         ALTERNATES.setdefault(fr_path, {}).update(tr)
     SITEMAP.write_text(render_sitemap(reg), encoding="utf-8")
+    # FAQ balisee (FAQPage) sur les articles de toutes les langues
+    import faq_ld
+    faq_ld.run()
     print(f"{len(queue)} livraison(s) traitee(s), "
           f"{len(reg)} article(s) au total.")
     return 0 if (changed or not queue) else 0
