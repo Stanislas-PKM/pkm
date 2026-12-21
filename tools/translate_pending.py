@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Articles francais a traduire pour le blog anglais (utilise par le cron
-Harness « Blog anglais » du topic site-web).
+"""Articles francais a traduire pour un blog traduit (utilise par les crons
+Harness « Blog anglais » et « Blog espagnol et portugais » du topic site-web).
+Option --lang CODE (en par defaut ; es, pt, ou toute langue de tools/langs.py).
 
   python3 tools/translate_pending.py --list         etat : traduits, a mettre a jour, ecartes
   python3 tools/translate_pending.py --next 2       les 2 prochains articles a traduire (JSON)
@@ -20,7 +21,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FR_REG = ROOT / "blog" / "articles.json"
+LANG = "en"
+if "--lang" in sys.argv:
+    i = sys.argv.index("--lang")
+    LANG = sys.argv[i + 1]
+    del sys.argv[i:i + 2]
 EN_REG = ROOT / "en" / "blog" / "articles.json"
+TR_REG = ROOT / LANG / "blog" / "articles.json"
 
 COACHING = re.compile(r"coach|mentorat|mentor|accompagnement|formation", re.I)
 FRENCH_MARKET = re.compile(
@@ -28,7 +35,7 @@ FRENCH_MARKET = re.compile(
     r"france|francais|fiscal|impot|anj\b|arjel|legal|vincent-coach-poker-ou", re.I)
 # Les articles publies par SoRank a partir de cette date sont traduits en
 # premier (double publication) ; les plus anciens suivent la reprise par lots.
-NEW_SINCE = "2026-12-19"
+NEW_SINCE = {"en": "2026-12-19"}.get(LANG, "2026-12-21")
 PRIORITY = ["gto-poker", "comment-gerer-la-variance", "le-tilt-comment-garder-son-sang-froid",
             "strategie-de-tournoi", "comment-bluffer-au-poker", "overbet", "gutshot",
             "open-shove-poker", "quelle-bankroll-pour-chaque-format", "quand-relancer-au-poker"]
@@ -65,7 +72,7 @@ def excluded(e):
 
 
 def queue():
-    fr, en = load(FR_REG), load(EN_REG)
+    fr, en = load(FR_REG), load(TR_REG)
     recent = NEW_SINCE
     stale, new, prio, rest, skipped = [], [], [], [], []
     for k, e in fr.items():
@@ -97,6 +104,14 @@ def article_html(slug):
     return re.sub(r"\n?<!-- seo:(\w+) -->.*?<!-- /seo:\1 -->", "", body, flags=re.S).strip()
 
 
+def en_html(article_id):
+    e = load(EN_REG).get(article_id)
+    if not e:
+        return None
+    p = ROOT / "en" / "blog" / e["slug"] / "content.html"
+    return p.read_text(encoding="utf-8") if p.exists() else None
+
+
 def main():
     args = sys.argv[1:]
     stale, new, prio, rest, skipped, en = queue()
@@ -117,10 +132,13 @@ def main():
         fr = load(FR_REG)
         e = fr[args[1]]
         print(json.dumps({"translation_of": args[1], "source_revision": e.get("revision", ""),
-                          "slug_fr": e["slug"], "existing_en_slug": (en.get(args[1]) or {}).get("slug"),
+                          "lang": LANG, "slug_fr": e["slug"], "existing_slug": (en.get(args[1]) or {}).get("slug"),
+                          "existing_en_slug": (load(EN_REG).get(args[1]) or {}).get("slug"),
                           "title": e["title"], "meta_description": e.get("meta_description", ""),
                           "image_alt": (e.get("featured_image") or {}).get("alt", ""),
-                          "content": article_html(e["slug"])}, ensure_ascii=False, indent=1))
+                          "content": article_html(e["slug"]),
+                          # hors anglais : la version anglaise (deja adaptee, sans appel) sert de reference
+                          "en_reference": en_html(args[1]) if LANG != "en" else None}, ensure_ascii=False, indent=1))
         return 0
     print(__doc__)
     return 1

@@ -1,0 +1,139 @@
+{
+ "_doc": "Habillage du blog traduit (tools/en_blog.py). chrome/index_chrome : [francais exact du gabarit sorank_publish.py, traduction, nombre attendu (null = 0 ou plus)].",
+ "chrome": [
+  [
+   "aria-label=\"Ouvrir le menu\"",
+   "aria-label=\"Abrir el menú\"",
+   1
+  ],
+  [
+   ">Accueil</a>",
+   ">Inicio</a>",
+   2
+  ],
+  [
+   ">Mon parcours</a>",
+   ">Mi historia</a>",
+   2
+  ],
+  [
+   ">Témoignages</a>",
+   ">Testimonios</a>",
+   2
+  ],
+  [
+   ">La Salle du Temps</a>",
+   ">La Sala del Tiempo</a>",
+   2
+  ],
+  [
+   ">Articles</a>",
+   ">Artículos</a>",
+   2
+  ],
+  [
+   ">Diagnostic offert</a>",
+   ">Diagnóstico gratis</a>",
+   1
+  ],
+  [
+   ">Découvrir la chaîne YouTube</a>",
+   ">Descubrir el canal de YouTube (en francés)</a>",
+   null
+  ],
+  [
+   "Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.",
+   "Mi misión: ayudar a los jugadores de póker a generar un ingreso regular y duradero en las mesas con el método de la Ecuación 3D.",
+   1
+  ],
+  [
+   "<h3>Réseaux</h3>",
+   "<h3>Redes</h3>",
+   1
+  ],
+  [
+   "<h3>Liens</h3>",
+   "<h3>Enlaces</h3>",
+   1
+  ],
+  [
+   "data-seo=\"coaching\">Coaching poker</a>",
+   "data-seo=\"coaching\">Coaching de póker</a>",
+   1
+  ],
+  [
+   ">Guide des 7 fuites</a>",
+   ">Guía de las 7 fugas</a>",
+   1
+  ],
+  [
+   ">CGV</a>",
+   ">Condiciones de venta (en francés)</a>",
+   1
+  ],
+  [
+   ">Mentions légales</a>",
+   ">Aviso legal (en francés)</a>",
+   1
+  ],
+  [
+   ">Faire le diagnostic offert</a>",
+   ">Hacer el diagnóstico gratis</a>",
+   null
+  ],
+  [
+   "Quelle fuite te coûte le plus cher&nbsp;?",
+   "¿Qué fuga te cuesta más dinero?",
+   1
+  ],
+  [
+   "Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.",
+   "El diagnóstico gratis en 9 preguntas: tu fuga n.º 1 al instante, y después tu clasificación completa y la guía de las 7 fugas.",
+   1
+  ]
+ ],
+ "index_chrome": [
+  [
+   "alt=\"Vincent, coach poker, souriant à une table de poker\"",
+   "alt=\"Vincent, coach de póker, sonriendo en una mesa de póker\"",
+   1
+  ],
+  [
+   "<h1>Le blog</h1>",
+   "<h1>El blog</h1>",
+   1
+  ],
+  [
+   "Stratégie, mental, bankroll : tout pour progresser vers la rentabilité.",
+   "Estrategia, mentalidad, bankroll: todo lo que necesitas para convertirte en un jugador ganador.",
+   1
+  ],
+  [
+   "Rédigé par Vincent Coach Poker",
+   "Escrito por Vincent Coach Poker",
+   null
+  ]
+ ],
+ "index_title": "Blog de estrategia de póker",
+ "index_desc": "Estrategia, mentalidad y bankroll: artículos de Vincent Coach Poker para convertirte en un jugador de póker ganador.",
+ "months": [
+  "enero",
+  "febrero",
+  "marzo",
+  "abril",
+  "mayo",
+  "junio",
+  "julio",
+  "agosto",
+  "septiembre",
+  "octubre",
+  "noviembre",
+  "diciembre"
+ ],
+ "date": "{d} de {m} de {y}",
+ "published": "Publicado el {date}",
+ "updated": " · actualizado el {date}",
+ "home": "Inicio",
+ "blog": "Blog",
+ "job": "Coach de póker"
+}

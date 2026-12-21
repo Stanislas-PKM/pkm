@@ -228,6 +228,8 @@
     <loc>https://vincentcoachpoker.com/blog/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/"/>
     <priority>0.7</priority>
   </url>
@@ -235,6 +237,26 @@
     <loc>https://vincentcoachpoker.com/en/blog/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/es/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/pt/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/"/>
     <priority>0.7</priority>
   </url>
@@ -1857,6 +1879,8 @@
     <loc>https://vincentcoachpoker.com/blog/gto-poker/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/gto-poker/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/gto-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/gto-poker/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/gto-poker/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/gto-poker/"/>
     <lastmod>2026-10-13</lastmod>
     <priority>0.6</priority>
@@ -1865,6 +1889,28 @@
     <loc>https://vincentcoachpoker.com/en/blog/gto-poker/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/gto-poker/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/gto-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/gto-poker/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/gto-poker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/gto-poker/"/>
+    <lastmod>2026-10-13</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/es/blog/gto-poker/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/gto-poker/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/gto-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/gto-poker/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/gto-poker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/gto-poker/"/>
+    <lastmod>2026-10-13</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/pt/blog/gto-poker/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/gto-poker/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/gto-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/gto-poker/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/gto-poker/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/gto-poker/"/>
     <lastmod>2026-10-13</lastmod>
     <priority>0.6</priority>

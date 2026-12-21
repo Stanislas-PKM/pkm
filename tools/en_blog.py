@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Blog anglais (/en/blog/), appele par sorank_publish.py apres le blog francais.
+"""Blogs traduits (/en/blog/, /es/blog/, /pt/blog/...), appele par sorank_publish.py
+apres le blog francais. Langues : celles de tools/langs.py (LIVE) qui ont un habillage
+(anglais : tables ci-dessous ; autres : tools/i18n/<code>/blog.json).
 
 SoRank publie en francais. La version anglaise d'un article est sa traduction,
-deposee dans en/blog/_queue/<id>.json par le cron Harness du topic site-web
+deposee dans <code>/blog/_queue/<id>.json par les crons Harness du topic site-web
 (voir tools/translate_pending.py). Format d'une livraison :
 
-  {"lang": "en", "translation_of": "<id SoRank de l'article francais>",
+  {"lang": "<code>", "translation_of": "<id SoRank de l'article francais>",
    "source_revision": "<revision francaise traduite>",
    "slug": "slug-anglais", "title": "...", "meta_description": "...",
    "image_alt": "...", "content": "<p>... HTML de l'article ...</p>"}
@@ -24,22 +26,19 @@ import html
 import json
 import re
 from lang_switch import LI_RE, li as lang_li
+import langs
 import sys
 from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BLOG = ROOT / "blog"
-EN_BLOG = ROOT / "en" / "blog"
-EN_QUEUE = EN_BLOG / "_queue"
-EN_REGISTRY = EN_BLOG / "articles.json"
 SITE = "https://vincentcoachpoker.com"
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December"]
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sorank_publish as sp  # noqa: E402
-from en_pages import EN_PATHS  # noqa: E402
 from seo_enrich import AUTHOR, OG_DEFAULT  # noqa: E402
 
 # Habillage du gabarit francais -> anglais. Chaque ligne doit etre trouvee :
@@ -77,6 +76,27 @@ INDEX_TITLE = "Poker strategy blog"
 INDEX_DESC = "Strategy, mindset and bankroll: articles by Vincent Coach Poker to help you become a winning poker player."
 
 
+CONF_EN = {"chrome": CHROME, "index_chrome": INDEX_CHROME, "index_title": INDEX_TITLE, "index_desc": INDEX_DESC,
+           "months": MONTHS, "date": "{m} {d}, {y}", "published": "Published {date}", "updated": " · updated on {date}",
+           "home": "Home", "blog": "Blog", "job": "Poker coach"}
+
+
+def conf(code):
+    """Habillage d'une langue, ou None si son blog n'est pas encore prepare."""
+    if code == "en":
+        return CONF_EN
+    p = ROOT / "tools" / "i18n" / code / "blog.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
+def blog_langs():
+    return [c for c in langs.LIVE if c != "fr" and conf(c)]
+
+
+def blog_dir(code):
+    return ROOT / code / "blog"
+
+
 def esc(s):
     return html.escape(str(s or ""), quote=True)
 
@@ -85,12 +105,12 @@ def clean(s):
     return html.unescape(re.sub(r"<[^>]+>", "", s or "")).replace("\xa0", " ").strip()
 
 
-def date_en(iso):
+def date_tr(iso, c):
     try:
         d = datetime.fromisoformat(str(iso).replace("Z", "+00:00"))
     except ValueError:
         d = datetime.now()
-    return f"{MONTHS[d.month - 1]} {d.day}, {d.year}"
+    return c["date"].format(m=c["months"][d.month - 1], d=d.day, y=d.year)
 
 
 def iso(d):
@@ -105,7 +125,7 @@ def load(path):
 def apply(page, table, where):
     for row in table:
         fr, en = row[0], row[1]
-        n = row[2] if len(row) > 2 else 1
+        n = row[2] if len(row) > 2 else 1  # None : 0 ou plusieurs
         found = page.count(fr)
         if (n is None and not found) or (n is not None and found != n):
             sys.exit(f"en_blog ({where}) : attendu {n}, trouve {found} : {fr[:80]}")
@@ -123,53 +143,53 @@ def render(fn, *args):
         sp.fr = keep
 
 
-def localize_links(page, slug_map):
+def localize_links(page, slug_map, code="en"):
+    pmap = langs.path_map(code)
+    own = tuple(f"/{c}/" for c in langs.LANGS if c != "fr")
     def repl(m):
         pre, url = m.group(1), m.group(2)
         path = url[len(SITE):] if url.startswith(SITE + "/") else url
-        if not path.startswith("/") or path.startswith("/assets/") or path.startswith("/en/"):
+        if not path.startswith("/") or path.startswith("/assets/") or path.startswith(own):
             return m.group(0)
         base = re.split(r"[?#]", path)[0]
         rest = path[len(base):]
         mb = re.fullmatch(r"/blog/([^/]+)/", base)
-        if base in EN_PATHS:
-            return f'{pre}href="{EN_PATHS[base]}{rest}"'
+        if base in pmap:
+            return f'{pre}href="{pmap[base]}{rest}"'
         if mb and mb.group(1) in slug_map:
-            return f'{pre}href="/en/blog/{slug_map[mb.group(1)]}/{rest}"'
+            return f'{pre}href="/{code}/blog/{slug_map[mb.group(1)]}/{rest}"'
         if base == "/blog/" and slug_map:
-            return f'{pre}href="/en/blog/{rest}"'
+            return f'{pre}href="/{code}/blog/{rest}"'
         tail = "" if "hreflang=" in m.group(0) else ' hreflang="fr"'
         return f'{pre}href="{path}"{tail}'
     return re.sub(r'(<a (?:[^>]*? )?)href="([^"]*)"', repl, page)
 
 
-def lang_block(fr_path, en_path):
-    return ("<!-- seo:lang -->\n"
-            f'<link rel="alternate" hreflang="fr" href="{SITE}{fr_path}">\n'
-            f'<link rel="alternate" hreflang="en" href="{SITE}{en_path}">\n'
-            f'<link rel="alternate" hreflang="x-default" href="{SITE}{fr_path}">\n'
-            "<!-- /seo:lang -->")
+def lang_block(alts):
+    return "<!-- seo:lang -->\n" + langs.hreflang_lines(alts) + "\n<!-- /seo:lang -->"
 
 
-def set_lang(page, fr_path, en_path, switch_href, switch_label, switch_lang):
-    """Pose (ou remplace) le bloc hreflang et le lien de langue du menu."""
+def set_lang(page, alts, cur):
+    """Pose (ou remplace) le bloc hreflang et le selecteur de langue du menu.
+    alts : {langue: chemin} de toutes les versions publiees ; cur : langue de la page."""
     page = re.sub(r"\n?<!-- seo:lang -->.*?<!-- /seo:lang -->", "", page, flags=re.S)
     page = re.sub(r'\n\s*(?:' + LI_RE.pattern + ')', "", page, flags=re.S)
-    page = page.replace("</head>", lang_block(fr_path, en_path) + "\n</head>", 1)
-    li = lang_li("en" if switch_lang == "fr" else "fr", {"fr": fr_path, "en": en_path})
+    page = page.replace("</head>", lang_block(alts) + "\n</head>", 1)
+    li = lang_li(cur, alts)
     m = re.search(r'(<ul class="nav-menu"[^>]*>.*?)(\n\s*</ul>)', page, re.S)
     if m:
         page = page[:m.end(1)] + "\n      " + li + page[m.end(1):]
     return page
 
 
-def head_en(page, title, desc, url, og_type, ld):
-    page = page.replace('<html lang="fr">', '<html lang="en">', 1)
+def head_tr(page, title, desc, url, og_type, ld, code="en"):
+    L = langs.LANGS[code]
+    page = page.replace('<html lang="fr">', f'<html lang="{L["html"]}">', 1)
     page = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">', page, count=1)
     page = re.sub(r'\n<meta property="og:[^>]*>|\n<meta name="twitter:card"[^>]*>', "", page)
     og = "\n".join([
         '<meta property="og:site_name" content="Vincent Coach Poker">',
-        '<meta property="og:locale" content="en_US">',
+        f'<meta property="og:locale" content="{L["og"]}">',
         '<meta property="og:locale:alternate" content="fr_FR">',
         f'<meta property="og:type" content="{og_type}">',
         f'<meta property="og:url" content="{url}">',
@@ -178,22 +198,26 @@ def head_en(page, title, desc, url, og_type, ld):
         f'<meta property="og:image" content="{esc(ld.pop("_image", OG_DEFAULT))}">',
         '<meta name="twitter:card" content="summary_large_image">',
         '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"])
+    if code != "en":  # textes du quiz et de l'encart du blog (assets/i18n/<code>.js)
+        og += f'\n<script src="/assets/i18n/{code}.js?v=1"></script>'
     return page.replace("</head>", og + "\n</head>", 1)
 
 
-def process_queue(reg):
+def process_queue(reg, code):
+    bdir = blog_dir(code)
+    queue = bdir / "_queue"
     changed = False
-    for path in sorted(EN_QUEUE.glob("*.json")) if EN_QUEUE.exists() else []:
+    for path in sorted(queue.glob("*.json")) if queue.exists() else []:
         try:
             rec = json.loads(path.read_text(encoding="utf-8"))
         except json.JSONDecodeError as exc:
-            print(f"  en_blog : JSON invalide {path.name} ({exc}), supprime")
+            print(f"  blog {code} : JSON invalide {path.name} ({exc}), supprime")
             path.unlink()
             continue
         src = str(rec.get("translation_of") or "")
-        ok = rec.get("lang") == "en" and src and rec.get("title") and rec.get("content")
+        ok = rec.get("lang") == code and src and rec.get("title") and rec.get("content")
         if not ok:
-            print(f"  en_blog : livraison incomplete {path.name}, ignoree")
+            print(f"  blog {code} : livraison incomplete {path.name}, ignoree")
             path.unlink()
             continue
         entry = reg.get(src)
@@ -205,14 +229,14 @@ def process_queue(reg):
             while slug in taken:
                 slug, n = f"{base}-{n}", n + 1
             entry = reg[src] = {"slug": slug, "published_at": now}
-            print(f"  en_blog : publie /en/blog/{slug}/")
+            print(f"  blog {code} : publie /{code}/blog/{slug}/")
         else:
             entry["updated_at"] = now
-            print(f"  en_blog : met a jour /en/blog/{entry['slug']}/")
+            print(f"  blog {code} : met a jour /{code}/blog/{entry['slug']}/")
         for k in ("title", "meta_description", "image_alt", "source_revision"):
             if rec.get(k) is not None:
                 entry[k] = rec[k]
-        d = EN_BLOG / entry["slug"]
+        d = bdir / entry["slug"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "content.html").write_text(sp.strip_leading_h1(rec["content"]), encoding="utf-8")
         path.unlink()
@@ -220,79 +244,104 @@ def process_queue(reg):
     return changed
 
 
+def write(path, page):
+    if not path.exists() or path.read_text(encoding="utf-8") != page:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(page, encoding="utf-8")
+
+
 def run(fr_reg):
-    reg = load(EN_REGISTRY)
-    process_queue(reg)
-    # articles francais disparus ou redirigés : la traduction n'est plus reliee
-    live = {k: e for k, e in reg.items() if k in fr_reg and not fr_reg[k].get("redirect_to")
-            and (EN_BLOG / e["slug"] / "content.html").exists()}
-    slug_map = {fr_reg[k]["slug"]: e["slug"] for k, e in live.items()}
+    codes = blog_langs()
+    state = {}
+    for code in codes:
+        reg = load(blog_dir(code) / "articles.json")
+        process_queue(reg, code)
+        # articles francais disparus ou rediriges : la traduction n'est plus reliee
+        live = {k: e for k, e in reg.items() if k in fr_reg and not fr_reg[k].get("redirect_to")
+                and (blog_dir(code) / e["slug"] / "content.html").exists()}
+        state[code] = (reg, live)
+
+    # toutes les versions de chaque article et de l'index
+    alts = {}
+    for code in codes:
+        for k, e in state[code][1].items():
+            alts.setdefault(k, {"fr": f"/blog/{fr_reg[k]['slug']}/"})[code] = f"/{code}/blog/{e['slug']}/"
+    index_alts = {"fr": "/blog/", **{c: f"/{c}/blog/" for c in codes if state[c][1]}}
     pairs = {}
 
-    for k, e in live.items():
-        fe = fr_reg[k]
-        fr_path, en_path = f"/blog/{fe['slug']}/", f"/en/blog/{e['slug']}/"
-        url = SITE + en_path
-        fi = dict(fe.get("featured_image") or {})
-        if fi:
-            fi["alt"] = e.get("image_alt") or ""
-        like = {"slug": e["slug"], "title": e["title"], "meta_description": e.get("meta_description", ""),
-                "published_at": e["published_at"], "updated_at": e.get("updated_at"), "featured_image": fi}
-        content = (EN_BLOG / e["slug"] / "content.html").read_text(encoding="utf-8")
-        page = render(sp.render_article, like, content)
-        page = apply(page, CHROME, en_path)
-        line = f"Published {date_en(e['published_at'])}"
-        if e.get("updated_at") and e["updated_at"][:10] != e["published_at"][:10]:
-            line += f" · updated on {date_en(e['updated_at'])}"
-        page = re.sub(r'<span class="post-date">[^<]*</span>', f'<span class="post-date">{esc(line)}</span>', page, count=1)
-        ld = {"@context": "https://schema.org", "@graph": [
-            {"@type": "BlogPosting", "headline": clean(e["title"])[:110], "description": e.get("meta_description", ""),
-             "url": url, "mainEntityOfPage": url, "image": fi.get("url") or OG_DEFAULT, "inLanguage": "en-US",
-             "datePublished": iso(e["published_at"]), "dateModified": iso(e.get("updated_at") or e["published_at"]),
-             "author": {**AUTHOR, "url": f"{SITE}/en/my-story/", "jobTitle": "Poker coach"},
-             "publisher": {"@id": f"{SITE}/#vincent"}, "translationOfWork": {"@id": SITE + fr_path}},
-            {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/en/"},
-                {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE}/en/blog/"},
-                {"@type": "ListItem", "position": 3, "name": clean(e["title"]), "item": url}]}],
-            "_image": fi.get("url") or OG_DEFAULT}
-        page = head_en(page, clean(e["title"]), e.get("meta_description", ""), url, "article", ld)
-        page = localize_links(page, slug_map)
-        page = set_lang(page, fr_path, en_path, fr_path, "Français", "fr")
-        out = EN_BLOG / e["slug"] / "index.html"
-        if not out.exists() or out.read_text(encoding="utf-8") != page:
-            out.write_text(page, encoding="utf-8")
-        fr_file = BLOG / fe["slug"] / "index.html"
-        if fr_file.exists():
-            s = fr_file.read_text(encoding="utf-8")
-            t = set_lang(s, fr_path, en_path, en_path, "English", "en")
+    for code in codes:
+        c = conf(code)
+        reg, live = state[code]
+        bdir = blog_dir(code)
+        slug_map = {fr_reg[k]["slug"]: e["slug"] for k, e in live.items()}
+        my_story = langs.PAGES["/mon-parcours/"].get(code, "/mon-parcours/")
+        home = langs.PAGES["/"].get(code, "/")
+        in_lang = {"en": "en-US", "pt": "pt-BR"}.get(code, code)
+        for k, e in live.items():
+            fe = fr_reg[k]
+            fr_path, path = f"/blog/{fe['slug']}/", f"/{code}/blog/{e['slug']}/"
+            url = SITE + path
+            fi = dict(fe.get("featured_image") or {})
+            if fi:
+                fi["alt"] = e.get("image_alt") or ""
+            like = {"slug": e["slug"], "title": e["title"], "meta_description": e.get("meta_description", ""),
+                    "published_at": e["published_at"], "updated_at": e.get("updated_at"), "featured_image": fi}
+            content = (bdir / e["slug"] / "content.html").read_text(encoding="utf-8")
+            page = render(sp.render_article, like, content)
+            page = apply(page, c["chrome"], path)
+            line = c["published"].format(date=date_tr(e["published_at"], c))
+            if e.get("updated_at") and e["updated_at"][:10] != e["published_at"][:10]:
+                line += c["updated"].format(date=date_tr(e["updated_at"], c))
+            page = re.sub(r'<span class="post-date">[^<]*</span>', f'<span class="post-date">{esc(line)}</span>', page, count=1)
+            ld = {"@context": "https://schema.org", "@graph": [
+                {"@type": "BlogPosting", "headline": clean(e["title"])[:110], "description": e.get("meta_description", ""),
+                 "url": url, "mainEntityOfPage": url, "image": fi.get("url") or OG_DEFAULT, "inLanguage": in_lang,
+                 "datePublished": iso(e["published_at"]), "dateModified": iso(e.get("updated_at") or e["published_at"]),
+                 "author": {**AUTHOR, "url": f"{SITE}{my_story}", "jobTitle": c["job"]},
+                 "publisher": {"@id": f"{SITE}/#vincent"}, "translationOfWork": {"@id": SITE + fr_path}},
+                {"@type": "BreadcrumbList", "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": c["home"], "item": f"{SITE}{home}"},
+                    {"@type": "ListItem", "position": 2, "name": c["blog"], "item": f"{SITE}/{code}/blog/"},
+                    {"@type": "ListItem", "position": 3, "name": clean(e["title"]), "item": url}]}],
+                "_image": fi.get("url") or OG_DEFAULT}
+            page = head_tr(page, clean(e["title"]), e.get("meta_description", ""), url, "article", ld, code)
+            page = localize_links(page, slug_map, code)
+            page = set_lang(page, alts[k], code)
+            write(bdir / e["slug"] / "index.html", page)
+            pairs.setdefault(fr_path, {})[code] = path
+
+        # index de la langue (seulement s'il y a au moins un article)
+        if live:
+            title = c["index_title"]
+            page = render(sp.render_index, dict(live))
+            page = apply(page, c["chrome"], f"/{code}/blog/")
+            page = apply(page, c["index_chrome"], f"/{code}/blog/")
+            page = re.sub(r"<title>[^<]*</title>", f"<title>{esc(title)} · Vincent Coach Poker</title>", page, count=1)
+            page = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(c["index_desc"])}">', page, count=1)
+            page = page.replace('href="/blog/', f'href="/{code}/blog/')  # cartes : slugs traduits
+            ld = {"@context": "https://schema.org", "@type": "Blog", "name": title, "url": f"{SITE}/{code}/blog/",
+                  "inLanguage": in_lang, "author": {"@id": f"{SITE}/#vincent"}}
+            page = head_tr(page, f"{title} · Vincent Coach Poker", c["index_desc"], f"{SITE}/{code}/blog/", "website", ld, code)
+            page = localize_links(page, slug_map, code)
+            page = set_lang(page, index_alts, code)
+            write(bdir / "index.html", page)
+            pairs.setdefault("/blog/", {})[code] = f"/{code}/blog/"
+
+        bdir.mkdir(parents=True, exist_ok=True)
+        (bdir / "articles.json").write_text(json.dumps(reg, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        print(f"blog {code} : {len(live)} article(s)")
+
+    # articles et index francais : hreflang et selecteur de toutes les versions
+    for k, a in alts.items():
+        f = BLOG / fr_reg[k]["slug"] / "index.html"
+        if f.exists():
+            s = f.read_text(encoding="utf-8")
+            t = set_lang(s, a, "fr")
             if t != s:
-                fr_file.write_text(t, encoding="utf-8")
-        pairs[fr_path] = en_path
-
-    # index anglais (seulement s'il y a au moins un article)
-    entries = {k: {**e, "slug": e["slug"]} for k, e in live.items()}
-    if entries:
-        page = render(sp.render_index, entries)
-        page = apply(page, CHROME, "/en/blog/")
-        page = apply(page, INDEX_CHROME, "/en/blog/")
-        page = re.sub(r"<title>[^<]*</title>", f"<title>{esc(INDEX_TITLE)} · Vincent Coach Poker</title>", page, count=1)
-        page = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(INDEX_DESC)}">', page, count=1)
-        page = page.replace('href="/blog/', 'href="/en/blog/')  # cartes : slugs anglais
-        ld = {"@context": "https://schema.org", "@type": "Blog", "name": INDEX_TITLE, "url": f"{SITE}/en/blog/",
-              "inLanguage": "en-US", "author": {"@id": f"{SITE}/#vincent"}}
-        page = head_en(page, f"{INDEX_TITLE} · Vincent Coach Poker", INDEX_DESC, f"{SITE}/en/blog/", "website", ld)
-        page = localize_links(page, slug_map)
-        page = set_lang(page, "/blog/", "/en/blog/", "/blog/", "Français", "fr")
-        (EN_BLOG / "index.html").write_text(page, encoding="utf-8")
-        fr_index = BLOG / "index.html"
-        s = fr_index.read_text(encoding="utf-8")
-        fr_index.write_text(set_lang(s, "/blog/", "/en/blog/", "/en/blog/", "English", "en"), encoding="utf-8")
-        pairs["/blog/"] = "/en/blog/"
-
-    EN_BLOG.mkdir(parents=True, exist_ok=True)
-    EN_REGISTRY.write_text(json.dumps(reg, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-    print(f"en_blog : {len(live)} article(s) anglais")
+                f.write_text(t, encoding="utf-8")
+    if len(index_alts) > 1:
+        f = BLOG / "index.html"
+        f.write_text(set_lang(f.read_text(encoding="utf-8"), index_alts, "fr"), encoding="utf-8")
     return pairs
 
 

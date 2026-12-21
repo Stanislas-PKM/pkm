@@ -565,8 +565,8 @@ def main():
     # Version anglaise : traductions deposees dans en/blog/_queue/, hreflang
     # sur chaque paire, puis sitemap avec les paires fr/en
     import en_blog
-    for fr_path, en_path in en_blog.run(reg).items():
-        ALTERNATES.setdefault(fr_path, {})["en"] = en_path
+    for fr_path, tr in en_blog.run(reg).items():
+        ALTERNATES.setdefault(fr_path, {}).update(tr)
     SITEMAP.write_text(render_sitemap(reg), encoding="utf-8")
     print(f"{len(queue)} livraison(s) traitee(s), "
           f"{len(reg)} article(s) au total.")

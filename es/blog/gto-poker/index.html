@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>GTO en el póker: entiende el equilibrio y decide mejor · Vincent Coach Poker</title>
+<meta name="description" content="GTO en el póker: entiende el equilibrio de Nash, qué calcula un solver y cuándo adaptar tu estrategia para tomar decisiones más informadas.">
+<link rel="canonical" href="https://vincentcoachpoker.com/es/blog/gto-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=11">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/es/blog/gto-poker/">
+<meta property="og:title" content="GTO en el póker: entiende el equilibrio y decide mejor">
+<meta property="og:description" content="GTO en el póker: entiende el equilibrio de Nash, qué calcula un solver y cuándo adaptar tu estrategia para tomar decisiones más informadas.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-1f54cf88-077a-452e-8189-7cc201c0833a-img-0.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "GTO en el póker: entiende el equilibrio y decide mejor", "description": "GTO en el póker: entiende el equilibrio de Nash, qué calcula un solver y cuándo adaptar tu estrategia para tomar decisiones más informadas.", "url": "https://vincentcoachpoker.com/es/blog/gto-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/es/blog/gto-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-1f54cf88-077a-452e-8189-7cc201c0833a-img-0.webp", "inLanguage": "es", "datePublished": "2026-12-21T11:25:20Z", "dateModified": "2026-12-21T11:25:20Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/es/mi-historia/", "jobTitle": "Coach de póker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/gto-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://vincentcoachpoker.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "GTO en el póker: entiende el equilibrio y decide mejor", "item": "https://vincentcoachpoker.com/es/blog/gto-poker/"}]}]}</script>
+<script src="/assets/i18n/es.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/gto-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/gto-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/gto-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/gto-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/gto-poker/">
+<!-- /seo:lang -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/es/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir el menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/es/">Inicio</a></li>
+      <li><a href="/es/mi-historia/">Mi historia</a></li>
+      <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+      <li><a href="/es/testimonios/">Testimonios</a></li>
+      <li><a href="/es/blog/">Artículos</a></li>
+      <li><a class="btn" href="/es/diagnostico/">Diagnóstico gratis</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Idioma : Español"><span data-flag="es">ES</span></summary><span class="lang-list"><a href="/blog/gto-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/gto-poker/" hreflang="en" lang="en" data-flag="gb">English</a><span lang="es" data-flag="es" aria-current="true">Español</span><a href="/pt/blog/gto-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publicado el 21 de diciembre de 2026</span>
+      <h1>GTO en el póker: entiende el equilibrio y decide mejor</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-1f54cf88-077a-452e-8189-7cc201c0833a-img-0.webp" alt="Cartas y fichas sobre una mesa de póker, que evocan una decisión estratégica equilibrada." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Resumen:</strong> La GTO en el póker es una estrategia equilibrada, surgida de la teoría de juegos, pensada para limitar que tus decisiones sean explotadas en un escenario definido. Un solver estima frecuencias para ese marco, pero sus resultados no sustituyen la observación ni la adaptación a los errores del rival. Entenderla sirve como referencia, no como receta universal.</div>
+<p>¿Una estrategia equilibrada impide de verdad que tus rivales aprovechen tus decisiones? La <strong>estrategia GTO en el póker</strong> busca que tu juego sea difícil de explotar, dentro de un marco matemático definido. No significa ganar todas las manos ni seguir una tabla a ciegas. Para sentar las bases del preflop, ponemos a tu disposición una <a href="/blog/tableau-de-range-poker/" hreflang="fr">tabla de ranges de póker</a>, que debes leer según tu posición y la situación.</p>
+<p>La dificultad viene de la distancia entre la solución teórica y la partida real. La GTO supone reglas, profundidades de stack y acciones posibles claramente definidas. Cambiar un solo parámetro puede mover la estrategia. Hay que entender qué protege el equilibrio, qué calcula un solver y cuándo la observación de un rival justifica un ajuste. Un aprendizaje eficaz une teoría, práctica y análisis de manos, en lugar de memorizar sin más.</p>
+
+<h2>¿Qué significa realmente la GTO en el póker?</h2>
+<p>Imagina dos jugadores que conocen a la perfección las reglas y las estrategias posibles. La GTO, de <em>Game Theory Optimal</em>, designa una estrategia de equilibrio basada en la teoría de juegos. En una situación modelada para dos jugadores, ninguno puede mejorar su resultado cambiando solo él de estrategia si el otro mantiene la suya. Es el principio del <strong>equilibrio de Nash</strong>.</p>
+<p>En el póker, ese equilibrio depende de la información disponible, de las acciones posibles y de las reglas del juego. Una estrategia GTO busca reducir las ocasiones en que el rival puede sacar partido de un patrón predecible. No garantiza ganar cada mano, ni ganarle a cualquier jugador en cada partida. Describe un punto de referencia teórico, no un resultado económico asegurado.</p>
+<p>Una <a href="https://arxiv.org/abs/2401.06168" rel="noopener noreferrer" target="_blank">síntesis de investigación</a> dedicada a la GTO, publicada en 2024, recoge, entre otros, los métodos de abstracción, los modelos de apuestas y los enfoques algorítmicos que se usan para estudiar el póker. Las soluciones dependen, por tanto, de cómo se represente el juego, y no de una fórmula universal.</p>
+
+<h2>¿Por qué el equilibrio se basa en frecuencias?</h2>
+<p>Supongamos que un jugador siempre sube con sus manos fuertes y abandona sistemáticamente las débiles. Su rival puede explotar ese hábito tirándose ante sus subidas y atacando cuando muestra debilidad. El equilibrio busca evitar esa previsibilidad repartiendo las manos y las acciones de forma coherente.</p>
+<p>Un <strong>range equilibrado</strong> mezcla así manos fuertes, faroles y manos intermedias en ciertas secuencias. Una <strong>estrategia mixta</strong> consiste en elegir varias acciones con una misma mano según frecuencias dadas. Por ejemplo, una mano podría apostar en una parte de los casos y hacer check en los demás. Esa cifra ilustra el mecanismo, no es una solución universal.</p>
+<p>Las frecuencias no sirven para volver misteriosa cada decisión. Sobre todo impiden que el rival deduzca automáticamente la fuerza de tu mano a partir de tu acción. Para aplicarlas, debes conocer el contexto de la mano: posición, profundidad de los stacks, acciones previas y textura del board. Una frecuencia estudiada en un escenario no se traslada mecánicamente a otro.</p>
+
+<h2>¿Qué calcula realmente un solver de póker?</h2>
+<p>Supongamos que quieres estudiar una decisión concreta después de una subida preflop. Un <strong>solver de póker</strong> analiza un escenario definido a partir de los ranges, el tamaño de los stacks, el bote y las apuestas permitidas. Calcula una estrategia para ese marco, con las acciones y las frecuencias asociadas. No lee las cartas ocultas de tu rival ni adivina sus errores.</p>
+<p>La precisión de la respuesta depende de los supuestos que introduces. Un cálculo que limita las apuestas a ciertos tamaños no describe todas las opciones posibles en la mesa. Del mismo modo, una solución construida para un número preciso de jugadores no corresponde automáticamente a una partida distinta. Por eso conviene leer los parámetros antes de interpretar un resultado como una regla de juego.</p>
+<p>Un <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6709840" rel="noopener noreferrer" target="_blank">working paper publicado en 2026</a> estudia un modelo de apuestas heads-up a partir de una matriz de equity del Texas Hold’em y de distintas relaciones entre apuesta y bote. Este ejemplo muestra por qué una solución siempre debe entenderse dentro de su marco de cálculo.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-1f54cf88-077a-452e-8189-7cc201c0833a-img-1.webp" alt="Una persona revisa una mano de póker con cartas, fichas y un cuaderno abierto." loading="lazy" />
+<!-- [IMAGE_PROMPT] Photographie éditoriale réaliste, ton professionnel, format horizontal 16:9. Montrer une personne adulte étudiant une main de poker après une session, vue de trois quarts au-dessus de l’épaule, à une table calme éclairée par la lumière naturelle. Sur la table : quelques jetons réalistes, des cartes ordinaires, un carnet ouvert avec une petite grille dessinée mais sans mots ni chiffres, et un ordinateur portable dont l’écran reste flou, sans interface lisible ni surimpression. Moment concentré, non posé, composition distincte d’une partie de poker en direct. Utiliser #C8A55F sur un stylo ou un petit détail du carnet, avec un ou deux accents secondaires seulement. Tons neutres, matériaux et lumière naturels, aucune dominante colorée, aucun logo, aucune marque. Aucun texte visible ; si un texte apparaît, il doit être exclusivement en français. --><p></p>
+
+<h2>¿Cuándo toma el relevo la estrategia explotativa?</h2>
+<p>En una mesa donde todavía no conoces a tus rivales, una base equilibrada limita los errores causados por suposiciones apresuradas. Tras varias observaciones fiables, puedes detectar a un jugador que se tira demasiado ante las apuestas o que paga con demasiadas manos débiles. Una <strong>estrategia explotativa</strong> adapta entonces tus decisiones a esa tendencia concreta.</p>
+<p>La diferencia está en el objetivo. La GTO reduce las posibilidades de que tu juego sea explotado dentro de un modelo dado. El juego explotativo busca aprovechar una debilidad observada, aunque esa adaptación deje tu propia estrategia más vulnerable frente a un rival que se ajusta. Por ejemplo, farolear menos contra un jugador que paga demasiado puede ser más acertado que mantener una frecuencia teórica de farol.</p>
+<p>Un trabajo de investigación difundido en 2025 examina agentes diseñados para maximizar el beneficio en el No Limit Hold’em, más allá de un enfoque GTO por sí solo. Esta distinción recuerda que la resistencia a la explotación y el máximo beneficio frente a un rival concreto no son el mismo objetivo.</p>
+<p>Si juegas cash game, detallamos las claves de la <a href="/blog/cash-game-poker/" hreflang="fr">estrategia de póker en cash game</a>. Lo esencial es adaptar una hipótesis a observaciones repetidas, y no a la impresión de una sola mano.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/5xJd36kjIvk?rel=0&amp;playsinline=1" title="J&#39;ai PERDU 50 000€ en jouant GTO ! (ne fais pas la même erreur)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>J&#39;ai PERDU 50 000€ en jouant GTO ! (ne fais pas la même erreur)</figcaption></figure>
+
+<h2>¿Cómo estudiar la GTO sin jugar en piloto automático?</h2>
+<p>Después de una sesión, elige una situación recurrente en lugar de intentar estudiar todas las posibilidades. Fija los parámetros, examina las acciones propuestas y pregúntate por qué algunas manos apuestan, pagan o se tiran. Este método convierte las frecuencias en una lógica comprensible y más fácil de aplicar.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-1f54cf88-077a-452e-8189-7cc201c0833a-img-2.webp" alt="Checklist ilustrada: definir el spot, entender las frecuencias y ajustar con pruebas." loading="lazy" />
+<!-- [IMAGE_PROMPT] Infographie en illustration vectorielle plate, ton professionnel, format horizontal 16:9, fond blanc cassé uni et généreux espaces. Créer une seule checklist linéaire de trois étapes, alignées verticalement, avec de grands badges numérotés, une icône simple par étape et des libellés courts, lisibles, exclusivement en français : 1 « Définir le spot », icône cartes et jetons ; 2 « Comprendre les fréquences », icône balance ou répartition ; 3 « Ajuster avec des preuves », icône loupe. Utiliser #C8A55F comme accent principal des numéros, connecteurs et icônes, avec du gris foncé et des tons neutres pour le contraste. Hiérarchie claire, aucune microtypographie, aucun tableau dense, aucun logo, aucune marque, aucune décoration superflue. Tout texte visible doit être exclusivement en français. --><p></p>
+<ol>
+<li><strong>Define el spot</strong>: anota la posición, los stacks efectivos, el tamaño del bote y las acciones previas.</li>
+<li><strong>Entiende la frecuencia</strong>: comprueba por qué una mano elige una acción y no otra, y qué opciones permite el cálculo.</li>
+<li><strong>Adapta con pruebas</strong>: compara la teoría con las tendencias repetidas de tus rivales y modifica tu juego si la diferencia es clara.</li>
+</ol>
+<p>Para trabajar el preflop fuera de las mesas, ofrecemos <a href="/blog/ranges-poker-pdf/" hreflang="fr">ranges de póker en PDF</a>. Sirven como material de estudio, siempre que respetes las situaciones y los supuestos asociados. Una tabla sigue siendo una referencia, no un sustituto del análisis de las acciones después del flop.</p>
+<p>Si quieres conectar la GTO con la lectura de los rivales y con las decisiones desde el preflop hasta el river, nuestro programa de mentoría La Sala del Tiempo aplica un método personalizado. La <strong>Ecuación 3D</strong> reúne el diagnóstico de los errores técnicos y psicológicos, la detección de los patrones del rival y una matriz de decisión. El acompañamiento individual tiene en cuenta el formato y las dificultades propias de cada jugador.</p>
+
+<section class="article-conclusion"><h2>La GTO, una referencia que hay que adaptar</h2><p>La <strong>estrategia GTO en el póker</strong> ofrece un marco para equilibrar tus decisiones y limitar que te las exploten en un escenario concreto. Estudia los supuestos del solver, entiende la lógica de las frecuencias y adapta tu estrategia cuando unas tendencias repetidas del rival lo justifiquen.</p></section>
+
+<section class="brand-cta"><h2>Une la teoría con tu progreso</h2><p>Cuando quieras aplicar los conceptos GTO a tus decisiones reales, trabajamos justo ese paso en La Sala del Tiempo, un programa de mentoría adaptado al cash game, a los torneos y a otros formatos. El objetivo es estructurar el estudio, identificar los errores recurrentes y aplicar un método mano tras mano, sin prometer ningún resultado económico.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1440/810;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Puedes <a href="/es/coaching-poker/">descubrir La Sala del Tiempo</a>. El programa combina acompañamiento individual, contenido, comunidad, preparación mental y un método de decisión basado en las probabilidades. En su trayectoria personal, Vincent afirma haber obtenido más de 100 000 € de beneficio en las mesas en 2025. Ese resultado individual no es ni una garantía ni una promesa aplicable a todos los jugadores.</p></section>
+
+<section class="article-faq"><h2>Preguntas frecuentes</h2><h3>¿Qué significa GTO en el póker?</h3><p>GTO significa <em>Game Theory Optimal</em>, es decir, estrategia óptima según la teoría de juegos. En el póker, el término designa una estrategia de equilibrio calculada para un marco definido.</p><h3>¿Jugar GTO garantiza ganar?</h3><p>No. La GTO no garantiza ganar una mano ni terminar una sesión con beneficio, porque describe una estrategia teórica y no un resultado asegurado.</p><h3>¿Hay que jugar siempre GTO?</h3><p>No. La GTO ofrece una base frente a un rival desconocido o difícil de leer, mientras que una adaptación explotativa puede ser acertada cuando se observa con claridad una debilidad.</p><h3>¿Un solver da la decisión correcta en todas las partidas?</h3><p>Calcula una estrategia para los parámetros definidos, como los stacks y las apuestas permitidas. Si tu situación es distinta, su respuesta no se aplica necesariamente tal cual.</p><h3>¿Cómo progreso si empiezo con la GTO?</h3><p>Empieza por estudiar situaciones frecuentes y entender las razones de las acciones propuestas. Nuestro programa de mentoría La Sala del Tiempo une ese estudio con la lectura de los rivales y un acompañamiento individual.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">¿Qué fuga te cuesta más dinero?</p>
+        <p>El diagnóstico gratis en 9 preguntas: tu fuga n.º 1 al instante, y después tu clasificación completa y la guía de las 7 fugas.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/es/">Vincent Coach Poker</a>
+        <p>Mi misión: ayudar a los jugadores de póker a generar un ingreso regular y duradero en las mesas con el método de la Ecuación 3D.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/mi-historia/">Mi historia</a></li>
+          <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+          <li><a href="/es/coaching-poker/" data-seo="coaching">Coaching de póker</a></li>
+          <li><a href="/es/testimonios/">Testimonios</a></li>
+          <li><a href="/es/blog/">Artículos</a></li>
+          <li><a href="/es/guia-fugas-poker/">Guía de las 7 fugas</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condiciones de venta (en francés)</a> · <a href="/mentions-legales/" hreflang="fr">Aviso legal (en francés)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

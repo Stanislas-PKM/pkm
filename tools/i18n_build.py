@@ -115,9 +115,22 @@ def rewrite_links(tok, base, pmap):
     return re.sub(r'\b(href|src|srcset|action)="([^"]*)"', one, tok)
 
 
+def blog_map(code):
+    """Blog de la langue (s'il existe) : index et articles traduits."""
+    reg_p = ROOT / code / "blog" / "articles.json"
+    if not (ROOT / code / "blog" / "index.html").exists() or not reg_p.exists():
+        return {}
+    fr_reg = json.loads((ROOT / "blog" / "articles.json").read_text(encoding="utf-8"))
+    out = {"/blog/": f"/{code}/blog/"}
+    for k, e in json.loads(reg_p.read_text(encoding="utf-8")).items():
+        if k in fr_reg:
+            out[f"/blog/{fr_reg[k]['slug']}/"] = f"/{code}/blog/{e['slug']}/"
+    return out
+
+
 def build(fr_path, code):
     L = langs.LANGS[code]
-    pmap = langs.path_map(code)
+    pmap = {**langs.path_map(code), **blog_map(code)}
     out_path = pmap[fr_path]
     table = {r["fr"]: r.get(code) for r in load(code, fr_path)}
     page = source_page(fr_path, code)
