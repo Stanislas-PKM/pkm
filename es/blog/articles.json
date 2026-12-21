@@ -1,4 +1,12 @@
 {
+  "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
+    "image_alt": "Una sala de póker interior animada, con personas alrededor de varias mesas.",
+    "meta_description": "Multitabling en póker: evalúa tu concentración, la calidad de tus decisiones y tu rendimiento por hora antes de añadir más mesas a tu sesión.",
+    "published_at": "2026-12-21T12:19:07.238577Z",
+    "slug": "multitabling-poker",
+    "source_revision": "1797808753221883",
+    "title": "Multitabling en póker: cuántas mesas jugar"
+  },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
     "image_alt": "Cartas y fichas sobre una mesa de póker, que evocan una decisión estratégica equilibrada.",
     "meta_description": "GTO en el póker: entiende el equilibrio de Nash, qué calcula un solver y cuándo adaptar tu estrategia para tomar decisiones más informadas.",
@@ -6,5 +14,37 @@
     "slug": "gto-poker",
     "source_revision": "1791837535255173",
     "title": "GTO en el póker: entiende el equilibrio y decide mejor"
+  },
+  "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
+    "image_alt": "",
+    "meta_description": "Cómo hacer un farol en póker: observa al rival, la mesa y la equity para elegir una línea coherente y limitar los faroles costosos.",
+    "published_at": "2026-12-21T12:19:07.239750Z",
+    "slug": "como-hacer-farol-poker",
+    "source_revision": "1797348177614728",
+    "title": "Cómo hacer un farol en póker: momento y línea correctos"
+  },
+  "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
+    "image_alt": "Sala de póker interior llena de gente, con una persona en primer plano sentada a una mesa.",
+    "meta_description": "Aprende a gestionar la varianza en el póker: protege tu bankroll, analiza tus decisiones y mantén el rumbo durante las rachas difíciles.",
+    "published_at": "2026-12-21T12:19:07.240328Z",
+    "slug": "gestionar-varianza-poker",
+    "source_revision": "1797347826755876",
+    "title": "Cómo gestionar la varianza en el póker y cuidar el bankroll"
+  },
+  "c4576c25-ed2d-49c0-97f2-46118bd3ccac": {
+    "image_alt": "Sala de póker interior llena de gente: un jugador en primer plano levanta la mano mientras otras personas rodean las mesas.",
+    "meta_description": "Estrategia de torneo de póker: adapta tu juego a las ciegas, a la profundidad del stack, a los perfiles rivales y a la presión de los premios.",
+    "published_at": "2026-12-21T12:19:07.240758Z",
+    "slug": "estrategia-de-torneo-poker",
+    "source_revision": "1797419142339433",
+    "title": "Estrategia de torneo de póker: adapta tu juego a cada fase"
+  },
+  "d65ab0e1-e483-4464-a174-0ca73406e828": {
+    "image_alt": "Sala de póker concurrida, con un jugador sentado en primer plano y otras mesas al fondo.",
+    "meta_description": "Aprende a controlar el tilt en el póker: detecta los detonantes y crea una rutina para evitar decisiones impulsivas en la mesa.",
+    "published_at": "2026-12-21T12:19:07.241133Z",
+    "slug": "tilt-poker",
+    "source_revision": "1797348129002365",
+    "title": "Tilt en el póker: cómo mantener la calma en la mesa"
   }
 }

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Cómo hacer un farol en póker: momento y línea correctos · Vincent Coach Poker</title>
+<meta name="description" content="Cómo hacer un farol en póker: observa al rival, la mesa y la equity para elegir una línea coherente y limitar los faroles costosos.">
+<link rel="canonical" href="https://vincentcoachpoker.com/es/blog/como-hacer-farol-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/es/blog/como-hacer-farol-poker/">
+<meta property="og:title" content="Cómo hacer un farol en póker: momento y línea correctos">
+<meta property="og:description" content="Cómo hacer un farol en póker: observa al rival, la mesa y la equity para elegir una línea coherente y limitar los faroles costosos.">
+<meta property="og:image" content="https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Cómo hacer un farol en póker: momento y línea correctos", "description": "Cómo hacer un farol en póker: observa al rival, la mesa y la equity para elegir una línea coherente y limitar los faroles costosos.", "url": "https://vincentcoachpoker.com/es/blog/como-hacer-farol-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/es/blog/como-hacer-farol-poker/", "image": "https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg", "inLanguage": "es", "datePublished": "2026-12-21T12:19:07Z", "dateModified": "2026-12-21T12:19:07Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/es/mi-historia/", "jobTitle": "Coach de póker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-bluffer-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://vincentcoachpoker.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Cómo hacer un farol en póker: momento y línea correctos", "item": "https://vincentcoachpoker.com/es/blog/como-hacer-farol-poker/"}]}]}</script>
+<script src="/assets/i18n/es.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-bluffer-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/how-to-bluff-in-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/como-hacer-farol-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-bluffer-au-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuándo conviene intentar un farol?", "acceptedAnswer": {"@type": "Answer", "text": "Cuando el rival ha demostrado que puede hacer fold, tu línea representa una mano creíble y el bote justifica el riesgo. Si tu apuesta solo hace retirarse a manos que ya son más débiles, elige otra decisión."}}, {"@type": "Question", "name": "¿Cuál es la diferencia entre farol puro y semifarol?", "acceptedAnswer": {"@type": "Answer", "text": "Un farol puro apuesta sobre todo al fold del rival. Un semifarol apuesta también a la posibilidad de mejorar tu mano si el rival paga."}}, {"@type": "Question", "name": "¿Hay que hacerle un farol a un jugador que paga a menudo?", "acceptedAnswer": {"@type": "Answer", "text": "Reduce los faroles puros contra un jugador que paga con frecuencia con manos débiles. Apuesta mejor por valor cuando tengas una mano que pueda ser pagada por otras peores."}}, {"@type": "Question", "name": "¿Bastan los bloqueadores para justificar un farol?", "acceptedAnswer": {"@type": "Answer", "text": "No. Pueden hacer menos probables ciertas manos fuertes, pero no sustituyen una línea coherente. Ten en cuenta también la mesa, el tamaño de la apuesta y el perfil del rival."}}, {"@type": "Question", "name": "¿Cómo mejorar tus decisiones de farol?", "acceptedAnswer": {"@type": "Answer", "text": "Revisa las manos después de tus sesiones y anota los elementos que justificaban cada intento. Si buscas un seguimiento personalizado, nuestro acompañamiento La Sala del Tiempo adapta el trabajo a tu formato y a tus dificultades, solo por solicitud y empezando por el diagnóstico gratis."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/es/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir el menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/es/">Inicio</a></li>
+      <li><a href="/es/mi-historia/">Mi historia</a></li>
+      <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+      <li><a href="/es/testimonios/">Testimonios</a></li>
+      <li><a href="/es/blog/">Artículos</a></li>
+      <li><a class="btn" href="/es/diagnostico/">Diagnóstico gratis</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Idioma : Español"><span data-flag="es">ES</span></summary><span class="lang-list"><a href="/blog/comment-bluffer-au-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/how-to-bluff-in-poker/" hreflang="en" lang="en" data-flag="gb">English</a><span lang="es" data-flag="es" aria-current="true">Español</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publicado el 21 de diciembre de 2026</span>
+      <h1>Cómo hacer un farol en póker: momento y línea correctos</h1>
+    </div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Resumen:</strong> Para hacer un farol en póker, elige a un rival capaz de hacer fold, una mesa que respalde tu historia y una apuesta coherente con el bote. Distingue el farol puro del semifarol, en el que tu mano aún puede mejorar. La posición, el perfil del rival, los bloqueadores y la frecuencia con la que haces faroles determinan si la agresión se sostiene.</div>
+<p>Un farol no es una apuesta lanzada para compensar una mano débil. Es una decisión que debe contar una historia creíble y apuntar a un rival capaz de hacer fold. Para encajar esta decisión en un método de juego más amplio, consulta nuestras <a href="/blog/strategies-de-poker-avancees/" hreflang="fr">estrategias avanzadas de póker</a>. El objetivo no es hacer más faroles, sino reconocer las situaciones en las que la presión tiene una lógica real.</p>
+<p>Si quieres entender <strong>cómo hacer un farol en póker</strong>, evalúa varios elementos a la vez: las tendencias del rival, las cartas comunitarias, tu posición y la cantidad que arriesgas. Una apuesta aislada no basta para convencer. Tu línea debe seguir siendo coherente con las manos fuertes que podrías tener, teniendo en cuenta lo que puede pasar si te pagan.</p>
+<h2>¿Qué es un farol y en qué se diferencia de un semifarol?</h2>
+<p>En póker, hacer un farol consiste en apostar con una mano que probablemente no gana en el showdown, con la esperanza de que se retire una mano mejor. El objetivo es, por tanto, provocar un fold, y no simplemente mostrar agresividad. Si el rival siempre paga con un par débil, una apuesta grande sin equity puede salir cara.</p>
+<p>Un <strong>farol puro</strong> tiene pocas o ninguna posibilidad de mejorar cuando el rival paga. El <strong>semifarol</strong>, en cambio, combina dos opciones: ganar el bote de inmediato o mejorar tu mano más adelante. Un proyecto de color o de escalera, por ejemplo, puede darte una razón para apostar aunque tu mano todavía no esté hecha.</p>
+<p>En 1971, un estudio de Lawrence Friedman analizó el farol como un problema de teoría de juegos y mostró, en un modelo simplificado, que las decisiones de apostar y de pagar están ligadas. Esto no da una frecuencia universal para cada situación, pero recuerda que un farol también depende de la respuesta probable del rival. Puedes consultar <a href="https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.17.12.b764" rel="noopener noreferrer" target="_blank">el estudio de Friedman</a>.</p>
+<h2>¿Qué rival es capaz de hacer fold?</h2>
+<p>Estás en el botón y un rival paga a menudo hasta el river: un farol grande necesita entonces una razón especialmente sólida. Empieza por observar acciones concretas en lugar de fiarte de una impresión general. ¿Ha hecho fold alguna vez ante una segunda apuesta? ¿Paga con manos débiles en el showdown? Sus decisiones anteriores dan pistas sobre cómo reacciona a la presión.</p>
+<p>Contra un jugador que paga con frecuencia, reduce los faroles puros y prefiere apostar por valor cuando tengas una mano lo bastante fuerte. En cambio, a un rival que hace fold en cuanto la apuesta se vuelve importante puedes apuntarle más a menudo, siempre que tu historia se sostenga. Para organizar estas observaciones y convertirlas en decisiones repetibles, puedes consultar nuestro recurso para <a href="/blog/elaborer-un-plan-de-jeu-au-poker/" hreflang="fr">elaborar un plan de juego en póker</a>.</p>
+
+<!-- [IMAGE_PROMPT] Photographie éditoriale réaliste d’une salle intérieure de poker vue depuis le bord d’une table. Plusieurs joueurs assis manipulent des jetons et des cartes, tandis que d’autres personnes et tables apparaissent à proximité. Éclairage intérieur, écrans muraux visibles. Représenter uniquement les éléments décrits par la ressource de galerie, sans marques ni détails inventés. -->
+<p>El formato de la partida también cuenta. En un torneo, los all-in y la presión de la eliminación cambian las decisiones; en cash game, los jugadores pueden reaccionar de forma distinta a la misma apuesta. Por eso no traslades automáticamente un farol que funcionó en una mesa a otra.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/GELaFOhwU0Y?rel=0&amp;playsinline=1" title="Spot du Jour : Bluff VS Profil Passif au Poker #poker #cashgame" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot du Jour : Bluff VS Profil Passif au Poker #poker #cashgame</figcaption></figure>
+<h2>¿Cuentan la mesa y tu línea la misma historia?</h2>
+<p>Imagina que subes antes del flop y cae un as en el flop. Si apuestas, tu acción puede representar un par de ases, porque esa mano es compatible con tu subida inicial. Pero si sigues apostando con cartas que no mejoran tu historia, el rival puede detectar la incoherencia y pagar con una mano media.</p>
+<p>Evalúa la mesa calle por calle. Las cartas que completan un color o una escalera pueden cambiar las manos plausibles de los dos jugadores. Pregúntate qué manos fuertes representa tu línea y si las apuestas anteriores encajan con esas manos. Una apuesta grande en el river no se vuelve creíble solo porque sea grande.</p><p>Por el contrario, <a href="/blog/poker-slow-play/" hreflang="fr">hacer slow play con una mano fuerte</a> haciendo check puede animar al rival a apostar o mantener en el bote manos peores. Esa línea, sin embargo, le regala una carta gratis y puede reducir el valor que sacas.</p>
+<p>Tu posición también ayuda a elegir el momento. Actuar después del rival te permite ver si apuesta, paga o muestra debilidad antes de decidir. Esa información no hace que el farol sea automático, pero mejora tu lectura de la situación y evita que apuestes a ciegas.</p>
+<h2>¿Cuánto apostar y qué equity conservar?</h2>
+<p>Supongamos que el bote tiene 100 unidades y apuestas 50 en el river con un farol puro. Arriesgas 50 para ganar los 100 que ya están en el centro. Sin contar ninguna equity si te pagan, el rival debe hacer fold más de una vez de cada tres para que esa apuesta alcance el punto de equilibrio. Esta estimación no tiene en cuenta las apuestas anteriores, ya comprometidas, ni a otros jugadores en la mano.</p>
+<p>Este cálculo ayuda a evitar dos errores: apostar demasiado poco para que se retire una mano que no va a soltar, o arriesgar una cantidad desproporcionada para ganar un bote modesto. El tamaño adecuado depende de la mano que quieres que se retire y de la respuesta probable del rival. En posición, un check del rival puede ofrecer una oportunidad; una subida en contra suele indicar que toca reevaluar en lugar de seguir de forma mecánica.</p>
+<p>Los enfoques teóricos examinan las decisiones a escala de un conjunto de manos, y no como una serie de jugadas aisladas. Para profundizar en esta lógica, nuestro recurso te ayuda a <a href="/es/blog/gto-poker/">entender el GTO en póker</a>. En 2015, un curso del MIT sobre toma de decisiones abordaba, entre otras cosas, los vínculos entre farol, valor de las manos y estrategias de explotación; el <a href="https://ocw.mit.edu/courses/15-s50-poker-theory-and-analytics-january-iap-2015/resources/decision-making/" rel="noopener noreferrer" target="_blank">curso de decisión del MIT</a> permite situar estas nociones en una reflexión estratégica más amplia.</p>
+<h2>Farol puro o semifarol: ¿qué mano elegir?</h2>
+<p>Si apuestas con una mano débil, prefiere a menudo las que conservan potencial de mejora cuando el rival paga. Así tienes dos formas de ganar: el fold inmediato o una mejor mano en la carta siguiente. Un farol puro depende más de la capacidad del rival para hacer fold.</p>
+<p>Los <strong>bloqueadores</strong> también pueden afinar tu elección. Una carta en tu mano puede reducir el número de combinaciones fuertes que el rival puede tener. Pero ese elemento por sí solo no justifica una apuesta: tu línea, la textura de la mesa y el perfil del rival también deben respaldar el escenario.</p>
+<p>Una investigación depositada en la Universidad de Oxford en 2012 describe el farol como una estrategia mixta, en la que un jugador puede variar sus acciones en lugar de apostar siempre con los mismos tipos de mano. Esta idea ayuda a entender por qué el equilibrio depende del conjunto de la situación y no de una carta aislada. El documento se puede consultar en los archivos de la <a href="https://ora.ox.ac.uk/objects/uuid%3A33b4d993-b563-42bf-b38a-8b8a1951396b" rel="noopener noreferrer" target="_blank">Universidad de Oxford</a>.</p>
+<h2>¿Con qué frecuencia hacer faroles sin volverte predecible?</h2>
+<p>Si apuestas cada vez que fallas la mesa, los demás jugadores pueden acabar pagándote más a menudo. Si nunca haces un farol, corren el riesgo contrario: hacer fold con demasiada facilidad ante tus apuestas por valor. Lo práctico es no elegir siempre la misma acción en las mismas situaciones.</p>
+<p>Antes de apostar, comprueba estos tres puntos: ¿puede el rival hacer fold?, ¿tu línea representa una mano creíble? y ¿la cantidad que pones corresponde al bote y a tu objetivo? Si falta uno solo, frena o renuncia al farol. Para situar estas decisiones en tu estrategia global, también hablamos de <a href="/blog/comment-gagner-au-poker/" hreflang="fr">cómo ganar al póker</a>.</p>
+
+<!-- [IMAGE_PROMPT] Infographie éditoriale en illustration vectorielle plate, rendu professionnel et sobre, sur fond clair uni avec beaucoup d’espace blanc. Construire une seule liste verticale de trois étapes, avec de grands chiffres, une case à cocher et une icône simple par ligne. Libellés courts et lisibles, exclusivement en français : « Adversaire », « Histoire », « Équité ». Utiliser #C8A55F comme accent principal pour les badges, cases et icônes, avec du gris foncé pour le texte et des couleurs secondaires discrètes. Aucun logo, aucune marque, aucun texte supplémentaire, aucun tableau de bord ni décoration dense. -->
+<p>Después de la sesión, revisa los faroles que te pagaron o que hicieron retirarse al rival. Anota la posición, la mesa, las apuestas anteriores y el perfil de enfrente. Un análisis regular permite distinguir un intento coherente de una apuesta motivada solo por la frustración o las ganas de recuperar un bote perdido.</p>
+<section class="article-conclusion"><h2>Los criterios que debes tener claros antes de hacer un farol</h2><p>Para <strong>hacer un farol en póker</strong> con criterio, parte del perfil del rival, comprueba que la mesa y tu línea respaldan la misma historia y compara después lo que arriesgas con el bote que puedes ganar. Un semifarol conserva una posibilidad de mejora; un farol puro exige más folds. Si los elementos no se alinean, renunciar a la apuesta sigue siendo una decisión estratégica.</p></section>
+<section class="brand-cta"><h2>Estructura tu progresión en el póker</h2><p>Si tus faroles todavía se basan en el instinto, un marco de decisión puede ayudarte a revisar tus hábitos y a entender dónde se debilita tu razonamiento. Nuestro acompañamiento individual combina seguimiento personal, un método basado en las probabilidades y un trabajo adaptado a tu formato, tanto en cash game como en torneos.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Sala del Tiempo incluye también una comunidad de jugadores y un trabajo sobre las fugas técnicas y psicológicas, la lectura de los rivales y las decisiones desde el preflop hasta el river. El acceso es solo por solicitud, empezando por el diagnóstico gratis, para evaluar si este acompañamiento encaja con tu situación. <a href="/es/coaching-poker/">Descubre el acompañamiento de póker</a>.</p></section>
+<section class="article-faq"><h2>Preguntas frecuentes</h2><h3>¿Cuándo conviene intentar un farol?</h3><p>Cuando el rival ha demostrado que puede hacer fold, tu línea representa una mano creíble y el bote justifica el riesgo. Si tu apuesta solo hace retirarse a manos que ya son más débiles, elige otra decisión.</p><h3>¿Cuál es la diferencia entre farol puro y semifarol?</h3><p>Un farol puro apuesta sobre todo al fold del rival. Un semifarol apuesta también a la posibilidad de mejorar tu mano si el rival paga.</p><h3>¿Hay que hacerle un farol a un jugador que paga a menudo?</h3><p>Reduce los faroles puros contra un jugador que paga con frecuencia con manos débiles. Apuesta mejor por valor cuando tengas una mano que pueda ser pagada por otras peores.</p><h3>¿Bastan los bloqueadores para justificar un farol?</h3><p>No. Pueden hacer menos probables ciertas manos fuertes, pero no sustituyen una línea coherente. Ten en cuenta también la mesa, el tamaño de la apuesta y el perfil del rival.</p><h3>¿Cómo mejorar tus decisiones de farol?</h3><p>Revisa las manos después de tus sesiones y anota los elementos que justificaban cada intento. Si buscas un seguimiento personalizado, nuestro acompañamiento La Sala del Tiempo adapta el trabajo a tu formato y a tus dificultades, solo por solicitud y empezando por el diagnóstico gratis.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">¿Qué fuga te cuesta más dinero?</p>
+        <p>El diagnóstico gratis en 9 preguntas: tu fuga n.º 1 al instante, y después tu clasificación completa y la guía de las 7 fugas.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/es/">Vincent Coach Poker</a>
+        <p>Mi misión: ayudar a los jugadores de póker a generar un ingreso regular y duradero en las mesas con el método de la Ecuación 3D.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/mi-historia/">Mi historia</a></li>
+          <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+          <li><a href="/es/coaching-poker/" data-seo="coaching">Coaching de póker</a></li>
+          <li><a href="/es/testimonios/">Testimonios</a></li>
+          <li><a href="/es/blog/">Artículos</a></li>
+          <li><a href="/es/guia-fugas-poker/">Guía de las 7 fugas</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condiciones de venta (en francés)</a> · <a href="/mentions-legales/" hreflang="fr">Aviso legal (en francés)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
