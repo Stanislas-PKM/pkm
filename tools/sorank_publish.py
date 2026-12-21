@@ -39,14 +39,10 @@ SITE = "https://vincentcoachpoker.com"
 # anglais. Le sitemap declare les deux URL avec leurs liens hreflang ; les
 # balises <link rel="alternate"> des pages elles-memes doivent dire la meme
 # chose (voir index.html et tools/en_home.py).
-ALTERNATES = {
-    "/": "/en/",
-    "/mon-parcours/": "/en/my-story/",
-    "/temoignages/": "/en/testimonials/",
-    "/guide-7-fuites/": "/en/poker-leaks-guide/",
-    "/diagnostic/": "/en/diagnostic/",
-    "/la-salle-du-temps/": "/en/poker-coaching/",
-}
+# {page francaise: {langue: chemin}} : pages fixes depuis tools/langs.py (toutes les
+# langues publiees), articles traduits ajoutes par en_blog.run().
+import langs as _langs  # noqa: E402
+ALTERNATES = {fr: {c: p for c, p in _langs.alternates(fr).items() if c != "fr"} for fr in _langs.PAGES}
 
 MONTHS_FR = ["janvier", "fevrier", "mars", "avril", "mai", "juin", "juillet",
              "aout", "septembre", "octobre", "novembre", "decembre"]
@@ -135,7 +131,7 @@ FOOTER = """<footer class="footer">
   });
 </script>
 <div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
-<script src="/assets/blog.js?v=5" defer></script>"""
+<script src="/assets/blog.js?v=6" defer></script>"""
 
 BLOG_CSS = """<style>
   .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
@@ -444,27 +440,30 @@ def render_sitemap(reg):
             _, lastmod = date_fr(e.get("updated_at") or e.get("published_at"))
             urls.append((f"{SITE}/blog/{e['slug']}/", "0.6", lastmod))
 
-    # Version anglaise de chaque page traduite, juste apres la francaise
-    pairs = {}
-    with_en = []
+    # Versions traduites de chaque page, juste apres la francaise
+    groups = {}
+    full = []
     for loc, prio, lastmod in urls:
-        with_en.append((loc, prio, lastmod))
+        full.append((loc, prio, lastmod))
         path = loc[len(SITE):]
-        if path in ALTERNATES:
-            en = SITE + ALTERNATES[path]
-            pairs[loc] = pairs[en] = (loc, en)
-            with_en.append((en, prio, lastmod))
+        alts = ALTERNATES.get(path)
+        if alts:
+            group = [("fr", loc)] + [(c, SITE + p) for c, p in sorted(alts.items(), key=lambda kv: _langs.LIVE.index(kv[0]) if kv[0] in _langs.LIVE else 99)]
+            for _, u in group:
+                groups[u] = group
+            full += [(u, prio, lastmod) for _, u in group[1:]]
 
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
            'xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for loc, prio, lastmod in with_en:
+    for loc, prio, lastmod in full:
         out.append("  <url>")
         out.append(f"    <loc>{esc(loc)}</loc>")
-        if loc in pairs:
-            fr_url, en_url = pairs[loc]
-            for lang, href in (("fr", fr_url), ("en", en_url), ("x-default", fr_url)):
-                out.append(f'    <xhtml:link rel="alternate" hreflang="{lang}" href="{esc(href)}"/>')
+        if loc in groups:
+            group = groups[loc]
+            for code, href in group + [("x-default", group[0][1])]:
+                hl = _langs.LANGS[code]["hreflang"] if code in _langs.LANGS else code
+                out.append(f'    <xhtml:link rel="alternate" hreflang="{hl}" href="{esc(href)}"/>')
         if lastmod:
             out.append(f"    <lastmod>{lastmod}</lastmod>")
         out.append(f"    <priority>{prio}</priority>")
@@ -566,7 +565,8 @@ def main():
     # Version anglaise : traductions deposees dans en/blog/_queue/, hreflang
     # sur chaque paire, puis sitemap avec les paires fr/en
     import en_blog
-    ALTERNATES.update(en_blog.run(reg))
+    for fr_path, en_path in en_blog.run(reg).items():
+        ALTERNATES.setdefault(fr_path, {})["en"] = en_path
     SITEMAP.write_text(render_sitemap(reg), encoding="utf-8")
     print(f"{len(queue)} livraison(s) traitee(s), "
           f"{len(reg)} article(s) au total.")

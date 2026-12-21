@@ -156,7 +156,7 @@ def set_lang(page, fr_path, en_path, switch_href, switch_label, switch_lang):
     page = re.sub(r"\n?<!-- seo:lang -->.*?<!-- /seo:lang -->", "", page, flags=re.S)
     page = re.sub(r'\n\s*(?:' + LI_RE.pattern + ')', "", page, flags=re.S)
     page = page.replace("</head>", lang_block(fr_path, en_path) + "\n</head>", 1)
-    li = lang_li("en" if switch_lang == "fr" else "fr", switch_href)
+    li = lang_li("en" if switch_lang == "fr" else "fr", {"fr": fr_path, "en": en_path})
     m = re.search(r'(<ul class="nav-menu"[^>]*>.*?)(\n\s*</ul>)', page, re.S)
     if m:
         page = page[:m.end(1)] + "\n      " + li + page[m.end(1):]

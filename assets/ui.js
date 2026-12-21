@@ -5,7 +5,7 @@
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'yt-facade';
     b.style.backgroundImage = 'url(https://i.ytimg.com/vi/' + m[1] + '/hqdefault.jpg)';
-    b.setAttribute('aria-label', (document.documentElement.lang === 'en' ? 'Play video: ' : 'Lire la vidéo : ') + (f.title || ''));
+    b.setAttribute('aria-label', ((window.I18N && window.I18N.ui) ? window.I18N.ui.play : document.documentElement.lang === 'en' ? 'Play video: ' : 'Lire la vidéo : ') + (f.title || ''));
     b.addEventListener('click', function () {
       if (window.gtag) gtag('event', 'lecture_video', { video_id: m[1], video_title: f.title || '' });
       f.src = f.src + (f.src.indexOf('?') < 0 ? '?' : '&') + 'autoplay=1';

@@ -6,7 +6,9 @@
   var box = document.getElementById('quiz');
   if (!box) return;
 
-  var EN = document.documentElement.lang === 'en';
+  var LANG = (document.documentElement.lang || 'fr').slice(0, 2);
+  var EN = LANG !== 'fr'; // hors français (/en/, /es/, /pt/...) : pas de téléphone, pas d'appel (décision du 19/12)
+  var X = (window.I18N && window.I18N.quiz) || null; // textes des autres langues : assets/i18n/<code>.js
 
   var PROFILE_FR = [
     { key: 'play', q: 'Tu joues surtout…', a: [['live', 'En live'], ['online', 'Online'], ['mixte', 'Les deux']] },
@@ -93,8 +95,8 @@
       why: 'You can have enough money to play and still not enough to last. Without rules, one downswing is all it takes to knock you out of the game.',
       fix: 'Count your buy-ins: 30 for your stakes if you have a job, 50 if you play for a living. And write down your rules for moving up and down while you\'re calm.' }
   ];
-  var PROFILE = EN ? PROFILE_EN : PROFILE_FR, LEAKS = EN ? LEAKS_EN : LEAKS_FR;
-  var T = EN ? {
+  var PROFILE = X ? X.PROFILE : EN ? PROFILE_EN : PROFILE_FR, LEAKS = X ? X.LEAKS : EN ? LEAKS_EN : LEAKS_FR;
+  var T = X ? X.T : EN ? {
     qof: 'Question {n} of {t}', back: '← Previous question', res: 'Your result', none: 'Solid base: no obvious leak',
     noneP: 'You answered like a player who already has a framework. Your next step is about precision: reading player types, and using the same thought process on every decision.',
     todo: 'Your fix for next session', top: 'Your #1 leak', gateH: 'Get your full ranking of the 7 leaks',
@@ -263,7 +265,7 @@
     var payload = JSON.stringify({
       first_name: d.first_name.trim(), email: d.email.trim(), phone: (d.phone || '').trim(), website: d.website || '',
       source: 'diagnostic', play: st.profile.play, format: st.profile.format, goal: st.profile.goal,
-      leak: st.top + 1, scores: st.scores, lang: EN ? 'en' : 'fr'
+      leak: st.top + 1, scores: st.scores, lang: LANG
     });
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: payload })
       .then(function (r) { if (!r.ok) throw new Error('relay'); return r.json(); })

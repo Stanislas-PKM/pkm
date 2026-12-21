@@ -15,7 +15,7 @@ Usage : python3 tools/en_home.py           ecrit en/index.html
 import html
 import json
 import re
-from lang_switch import li as lang_li
+import langs
 import sys
 from pathlib import Path
 
@@ -45,7 +45,6 @@ TEXT = [
     ('>Témoignages</a>', '>Testimonials</a>', 2),
     ('>Articles</a>', '>Blog</a>', 2),
     ('>Diagnostic offert</a>', '>Free diagnostic</a>'),
-    (lang_li("fr", "/en/"), lang_li("en", "/")),
     ('aria-label="Ouvrir le menu"', 'aria-label="Open the menu"'),
     ("Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.",
      "My mission: helping poker players build a steady, lasting income at the tables with the 3D Equation method."),
@@ -307,6 +306,8 @@ def build():
             sys.exit(f"En-tete : element introuvable : {pat[:80]}")
 
     page = page.replace("</head>", faq_jsonld(page) + "\n</head>", 1)
+    alts = langs.alternates("/")
+    page = langs.set_switch(langs.set_hreflang(page, alts), "en", alts)
     return page
 
 

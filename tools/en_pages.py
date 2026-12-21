@@ -24,6 +24,7 @@ import html
 import json
 import re
 from lang_switch import LI_RE, li as lang_li
+import langs
 import sys
 from pathlib import Path
 from urllib.parse import urljoin
@@ -33,7 +34,7 @@ I18N = ROOT / "tools" / "i18n"
 SITE = "https://vincentcoachpoker.com"
 
 # page francaise -> page anglaise (slugs anglais). Garder en phase avec
-# ALTERNATES dans tools/sorank_publish.py (verifie par --check).
+# langs.py (registre des langues, lu aussi par le sitemap).
 PAGES = {
     "/mon-parcours/": "/en/my-story/",
     "/temoignages/": "/en/testimonials/",
@@ -131,37 +132,19 @@ def localize_url(url, base):
     return absu, path.startswith("/assets/") or path.startswith("/favicon") or path.startswith("/en/")
 
 
-def hreflang_block(fr_path, en_path):
-    return (f'<link rel="alternate" hreflang="fr" href="{SITE}{fr_path}">\n'
-            f'<link rel="alternate" hreflang="en" href="{SITE}{en_path}">\n'
-            f'<link rel="alternate" hreflang="x-default" href="{SITE}{fr_path}">')
-
-
 def add_hreflang(page, fr_path, en_path):
-    block = hreflang_block(fr_path, en_path)
-    page = re.sub(r'<link rel="alternate" hreflang="[^"]+" href="[^"]*">\n?', "", page)
-    anchor = "<!-- /seo:head -->" if "<!-- /seo:head -->" in page else "</head>"
-    if anchor == "</head>":
-        return page.replace("</head>", block + "\n</head>", 1)
-    return page.replace(anchor, anchor + "\n" + block, 1)
+    return langs.set_hreflang(page, langs.alternates(fr_path))
 
 
-def add_switch(page, cur, other_href):
-    """Selecteur FR | EN (tools/lang_switch.py) en fin de menu, l'ancien retire."""
-    li = lang_li(cur, other_href)
-    page = re.sub(r'\n\s*(?:' + LI_RE.pattern + ')', "", page, flags=re.S)
-    m = re.search(r'(<ul class="nav-menu"[^>]*>.*?)(\n(\s*)</ul>)', page, re.S)
-    if not m:
-        return page
-    indent = re.search(r"\n(\s*)<li>", m.group(1))
-    ind = indent.group(1) if indent else "      "
-    return page[:m.end(1)] + f"\n{ind}{li}" + page[m.end(1):]
+def add_switch(page, cur, fr_path):
+    """Selecteur de langue (tools/lang_switch.py), toutes les versions publiees."""
+    return langs.set_switch(page, cur, langs.alternates(fr_path))
 
 
 def french_page(fr_path, en_path):
     page = fr_file(fr_path).read_text(encoding="utf-8")
     page = add_hreflang(page, fr_path, en_path)
-    return add_switch(page, "fr", en_path)
+    return add_switch(page, "fr", fr_path)
 
 
 def english_page(fr_path, en_path):
@@ -223,7 +206,7 @@ def english_page(fr_path, en_path):
         page = page.replace('<link rel="alternate" hreflang="fr"',
                             f'<link rel="canonical" href="{SITE}{en_path}">\n<link rel="alternate" hreflang="fr"', 1)
     # lien de langue : « Français » vers la page francaise
-    page = page.replace("<!--lang-sw-->", lang_li("en", fr_path))
+    page = page.replace("<!--lang-sw-->", lang_li("en", langs.alternates(fr_path)))
     # hreflang : les trois lignes restent identiques a la page francaise
     page = re.sub(r'(<link rel="alternate" hreflang="(?:fr|x-default)" href=")[^"]*(">)',
                   lambda m: m.group(1) + SITE + fr_path + m.group(2), page)
@@ -283,12 +266,6 @@ def main():
                 if not check:
                     f.parent.mkdir(parents=True, exist_ok=True)
                     f.write_text(content, encoding="utf-8")
-    src = (ROOT / "tools" / "sorank_publish.py").read_text(encoding="utf-8")
-    for fr_path, en_path in EN_PATHS.items():
-        if f'"{fr_path}": "{en_path}"' not in src:
-            print(f"ALTERNATES (tools/sorank_publish.py) : ligne manquante {fr_path} -> {en_path}")
-            if check:
-                return 1
     if check:
         if stale:
             print("pas a jour : " + ", ".join(stale))

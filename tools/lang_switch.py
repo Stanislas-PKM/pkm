@@ -1,19 +1,30 @@
-"""Selecteur de langue du menu (21/12) : « FR | EN », la langue courante surlignee
-et non cliquable, l'autre en lien avec hreflang. Partage par en_home, en_pages, en_blog."""
+"""Selecteur de langue du menu : menu deroulant natif (<details>), la langue courante
+en titre (drapeau + code), la liste des langues ecrites dans leur propre langue.
+Les liens restent dans le HTML (lus par Google). Langues : tools/langs.py."""
 import re
+from langs import LANGS, LIVE
 
-LABEL = {"fr": "FR", "en": "EN"}
-TITLE = {"fr": "Version française", "en": "English version"}
-
-# ancien format (lien seul « English »/« Français ») et nouveau format
+# anciens formats (lien seul « English »/« Français », pastille FR | EN) et format actuel
 LI_RE = re.compile(r'<li(?: data-lang)?><a [^>]*hreflang="(?:fr|en)" lang="(?:fr|en)">(?:English|Français)</a></li>'
-                   r'|<li class="lang-sw"[^>]*>.*?</li>', re.S)
+                   r'|<li class="lang-sw"[^>]*>.*?</details></li>'
+                   r'|<li class="lang-sw"[^>]*>(?:(?!<details).)*?</li>', re.S)
+
+LABEL = {"fr": "Langue", "en": "Language", "es": "Idioma", "pt": "Idioma"}
 
 
-def li(cur, other_href):
-    other = "en" if cur == "fr" else "fr"
-    cur_html = f'<span lang="{cur}" aria-current="true">{LABEL[cur]}</span>'
-    oth_html = (f'<a href="{other_href}" hreflang="{other}" lang="{other}" '
-                f'title="{TITLE[other]}" aria-label="{TITLE[other]}">{LABEL[other]}</a>')
-    parts = [cur_html, oth_html] if cur == "fr" else [oth_html, cur_html]
-    return f'<li class="lang-sw" data-lang>{"".join(parts)}</li>'
+def li(cur, alts):
+    """cur : langue de la page ; alts : {langue: chemin} des versions publiees."""
+    L = LANGS[cur]
+    items = []
+    for code in LIVE:
+        if code not in alts:
+            continue
+        c = LANGS[code]
+        if code == cur:
+            items.append(f'<span lang="{c["html"]}" data-flag="{c["flag"]}" aria-current="true">{c["name"]}</span>')
+        else:
+            items.append(f'<a href="{alts[code]}" hreflang="{c["hreflang"]}" lang="{c["html"]}" data-flag="{c["flag"]}">{c["name"]}</a>')
+    label = LABEL.get(cur, "Language")
+    return (f'<li class="lang-sw" data-lang><details><summary aria-label="{label} : {L["name"]}">'
+            f'<span data-flag="{L["flag"]}">{L["short"]}</span></summary>'
+            f'<span class="lang-list">{"".join(items)}</span></details></li>')

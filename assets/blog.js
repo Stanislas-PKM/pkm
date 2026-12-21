@@ -10,7 +10,7 @@
     if (h2.length >= 4) {
       var box = document.createElement('aside');
       box.className = 'blog-mid';
-      box.innerHTML = document.documentElement.lang === 'en'
+      box.innerHTML = (window.I18N && window.I18N.blog) ? window.I18N.blog.mid : document.documentElement.lang === 'en'
         ? '<p><strong>Free diagnostic:</strong> 9 questions to find the leak that costs you the most. The 7 leaks guide is yours at the end.</p>' +
           '<a class="btn" href="/en/diagnostic/" data-zone="milieu-article">Take the diagnostic</a>'
         : '<p><strong>Diagnostic offert :</strong> 9 questions pour trouver la fuite qui te coûte le plus cher. Le guide des 7 fuites t\'est offert à la fin.</p>' +
