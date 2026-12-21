@@ -23,6 +23,7 @@ Rien n'est modifie dans le texte des articles francais.
 import html
 import json
 import re
+from lang_switch import LI_RE, li as lang_li
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -153,9 +154,9 @@ def lang_block(fr_path, en_path):
 def set_lang(page, fr_path, en_path, switch_href, switch_label, switch_lang):
     """Pose (ou remplace) le bloc hreflang et le lien de langue du menu."""
     page = re.sub(r"\n?<!-- seo:lang -->.*?<!-- /seo:lang -->", "", page, flags=re.S)
-    page = re.sub(r'\n\s*<li data-lang><a [^>]*>[^<]*</a></li>', "", page)
+    page = re.sub(r'\n\s*(?:' + LI_RE.pattern + ')', "", page, flags=re.S)
     page = page.replace("</head>", lang_block(fr_path, en_path) + "\n</head>", 1)
-    li = f'<li data-lang><a href="{switch_href}" hreflang="{switch_lang}" lang="{switch_lang}">{switch_label}</a></li>'
+    li = lang_li("en" if switch_lang == "fr" else "fr", switch_href)
     m = re.search(r'(<ul class="nav-menu"[^>]*>.*?)(\n\s*</ul>)', page, re.S)
     if m:
         page = page[:m.end(1)] + "\n      " + li + page[m.end(1):]

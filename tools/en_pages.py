@@ -23,6 +23,7 @@ Usage : python3 tools/en_pages.py             ecrit les pages anglaises
 import html
 import json
 import re
+from lang_switch import LI_RE, li as lang_li
 import sys
 from pathlib import Path
 from urllib.parse import urljoin
@@ -145,9 +146,10 @@ def add_hreflang(page, fr_path, en_path):
     return page.replace(anchor, anchor + "\n" + block, 1)
 
 
-def add_switch(page, href, label, lang):
-    li = f'<li><a href="{href}" hreflang="{lang}" lang="{lang}">{label}</a></li>'
-    page = re.sub(r'\n\s*<li><a href="[^"]*" hreflang="(?:en|fr)" lang="(?:en|fr)">(?:English|Français)</a></li>', "", page)
+def add_switch(page, cur, other_href):
+    """Selecteur FR | EN (tools/lang_switch.py) en fin de menu, l'ancien retire."""
+    li = lang_li(cur, other_href)
+    page = re.sub(r'\n\s*(?:' + LI_RE.pattern + ')', "", page, flags=re.S)
     m = re.search(r'(<ul class="nav-menu"[^>]*>.*?)(\n(\s*)</ul>)', page, re.S)
     if not m:
         return page
@@ -159,13 +161,15 @@ def add_switch(page, href, label, lang):
 def french_page(fr_path, en_path):
     page = fr_file(fr_path).read_text(encoding="utf-8")
     page = add_hreflang(page, fr_path, en_path)
-    return add_switch(page, en_path, "English", "en")
+    return add_switch(page, "fr", en_path)
 
 
 def english_page(fr_path, en_path):
     name = name_of(fr_path)
     table = {r["fr"]: r["en"] for r in load(name)}
     page = french_page(fr_path, en_path)
+    # le selecteur de langue n'est pas traduit : mis de cote puis remplace par la version EN
+    page = LI_RE.sub("<!--lang-sw-->", page)
     missing = [s for s in segments(page) if not table.get(s)]
     if missing:
         sys.exit(f"{fr_path} : {len(missing)} texte(s) sans traduction dans tools/i18n/{name}.json "
@@ -219,8 +223,7 @@ def english_page(fr_path, en_path):
         page = page.replace('<link rel="alternate" hreflang="fr"',
                             f'<link rel="canonical" href="{SITE}{en_path}">\n<link rel="alternate" hreflang="fr"', 1)
     # lien de langue : « Français » vers la page francaise
-    page = re.sub(r'<li><a href="[^"]*" hreflang="en" lang="en">English</a></li>',
-                  f'<li><a href="{fr_path}" hreflang="fr" lang="fr">Français</a></li>', page)
+    page = page.replace("<!--lang-sw-->", lang_li("en", fr_path))
     # hreflang : les trois lignes restent identiques a la page francaise
     page = re.sub(r'(<link rel="alternate" hreflang="(?:fr|x-default)" href=")[^"]*(">)',
                   lambda m: m.group(1) + SITE + fr_path + m.group(2), page)
