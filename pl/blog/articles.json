@@ -1,4 +1,12 @@
 {
+  "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
+    "image_alt": "Skupiony gracz śledzi kilka stołów pokera online na ekranie.",
+    "meta_description": "Multitabling w pokerze wymaga metody: sprawdź koncentrację, jakość decyzji i zysk na godzinę, zanim dodasz kolejny stół. Zacznij od wygodnej liczby.",
+    "published_at": "2026-12-21T12:33:31.400163Z",
+    "slug": "multitabling-poker",
+    "source_revision": "1797808753221883",
+    "title": "Multitabling w pokerze: ile stołów to dobra liczba?"
+  },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
     "image_alt": "Karta i żetony na stole pokerowym, symbolizujące zrównoważoną decyzję strategiczną.",
     "meta_description": "GTO w pokerze: poznaj równowagę Nasha, rolę solverów i sytuacje, w których warto dostosować strategię, by podejmować świadome decyzje.",
@@ -6,5 +14,37 @@
     "slug": "gto-poker",
     "source_revision": "1791837535255173",
     "title": "GTO w pokerze: zrozum równowagę i lepiej decyduj"
+  },
+  "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
+    "image_alt": "Stół pokerowy z graczami, żetonami i kartami w sali pokerowej",
+    "meta_description": "Jak blefować w pokerze: obserwuj przeciwnika, stół i equity, żeby wybrać spójną linię i ograniczyć kosztowne blefy. Czysty blef kontra semi-blef.",
+    "published_at": "2026-12-21T12:33:31.401206Z",
+    "slug": "jak-blefowac-w-pokerze",
+    "source_revision": "1797348177614728",
+    "title": "Jak blefować w pokerze: kiedy i jaką linią"
+  },
+  "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
+    "image_alt": "Zatłoczona sala pokerowa, na pierwszym planie osoba siedząca przy stole.",
+    "meta_description": "Wariancja w pokerze: jak odróżnić zły wynik od złej decyzji, chronić bankroll w downswingu i zachować spokój. Praktyczne zasady dla graczy cash i MTT.",
+    "published_at": "2026-12-21T12:33:31.402150Z",
+    "slug": "wariancja-w-pokerze",
+    "source_revision": "1797347826755876",
+    "title": "Wariancja w pokerze: jak chronić bankroll i nie tiltować"
+  },
+  "c4576c25-ed2d-49c0-97f2-46118bd3ccac": {
+    "image_alt": "Zatłoczona pokerowa sala, gracz na pierwszym planie podnosi rękę, a wokół stołów stoją inne osoby.",
+    "meta_description": "Strategia turniejowa w pokerze: dopasuj grę do blindów, głębokości stacka, profili rywali i presji skoków wypłat. Praktyczne wskazówki dla graczy.",
+    "published_at": "2026-12-21T12:33:31.402606Z",
+    "slug": "strategia-turniejowa-poker",
+    "source_revision": "1797419142339433",
+    "title": "Strategia turniejowa w pokerze: dopasuj grę do fazy"
+  },
+  "d65ab0e1-e483-4464-a174-0ca73406e828": {
+    "image_alt": "Zatłoczona sala pokerowa z graczem siedzącym na pierwszym planie i innymi stołami w tle.",
+    "meta_description": "Tilt w pokerze: rozpoznaj wyzwalacze, przerwij grę na czas i ułóż rutynę, która chroni cię przed impulsywnymi decyzjami przy stole.",
+    "published_at": "2026-12-21T12:33:31.403409Z",
+    "slug": "tilt-w-pokerze",
+    "source_revision": "1797348129002365",
+    "title": "Tilt w pokerze: jak zachować zimną krew przy stole"
   }
 }
