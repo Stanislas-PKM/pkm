@@ -66,13 +66,13 @@ Mêmes règles que ci-dessus. Pour chaque langue : vouvoiement ou tutoiement, mo
   il Barbaro / la Fortezza ; la Sala di Allenamento del Grinder ; programma di mentoring ;
   giocatore vincente ; leak (pluriel invariable) ; diagnosi gratuita ; affiancamento individuale.
   Guillemets « … ».
-- **Russe (ru)** : « вы » (vouvoiement, standard du web russe). SEO « покерный тренер »,
-  « коучинг по покеру », « обучение покеру ». Termes : Комната времени ; Уравнение 3D ;
+- **Russe (ru)** : « вы » (vouvoiement, standard du web russe). SEO (recherche du 21/12) « тренер по покеру », « обучение покеру »,
+  « ошибки в покере » (« коучинг по покеру » n'est pas tapé). Termes : Комната времени ; Уравнение 3D ;
   Удар (La Percussion) ; Пацифист / Пиявка / Варвар / Крепость ; Тренировочный зал гриндера ;
   программа менторства ; плюсовой игрок (winning player) ; лик / лики ; бесплатная диагностика ;
   индивидуальное сопровождение. Vocabulaire des joueurs russophones (кэш, МТТ, банкролл, тильт,
   рейз, колл, фолд, лимп, блайнды). Guillemets « … ». Montants : « 5 000 € ».
-- **Polonais (pl)** : « ty ». SEO « trener pokera », « coaching pokerowy », « nauka pokera ».
+- **Polonais (pl)** : « ty ». SEO « trener pokera », « nauka pokera », « kurs pokera » (« coaching pokerowy » n'est pas tapé).
   Termes : Komnata Czasu ; Równanie 3D ; Uderzenie ; Pacyfista / Pijawka / Barbarzyńca / Twierdza ;
   Sala treningowa grindera ; program mentoringowy ; wygrywający gracz ; leak / leaki ;
   darmowa diagnoza ; indywidualna opieka. Guillemets „…”.
@@ -81,9 +81,12 @@ Mêmes règles que ci-dessus. Pour chaque langue : vouvoiement ou tutoiement, mo
   平和主義者 / ヒル / バーバリアン / 要塞 ; グラインダーのトレーニングルーム ;
   メンタリングプログラム ; 勝てるプレイヤー ; リーク ; 無料診断 ; マンツーマン指導.
   Ponctuation japonaise （、。「」）, pas d'espaces entre les mots. Montants en euros : « 5,000ユーロ ».
-- **Chinois simplifié (zh)** : « 你 ». SEO « 扑克教练 », « 扑克培训 », « 扑克教学 ». Termes :
+- **Chinois simplifié (zh)** : « 你 ». SEO « 德州扑克教练 », « 德州扑克 教学 », « 德州扑克 技巧 », « 德州扑克课程 » (les gens tapent « 德州扑克 » plutôt que « 扑克 » seul). Termes :
   时光屋 ; 3D方程式 ; 冲击 ; 和平主义者 / 水蛭 / 野蛮人 / 堡垒 ; Grinder训练室 ; 导师计划 ;
   盈利玩家 ; 漏洞 (leak) ; 免费诊断 ; 一对一指导. Ponctuation chinoise pleine chasse （，。：？“”）.
   Montants : « 5000欧元 ».
 - **Slugs de blog** (ru, ja, zh) : toujours en lettres latines minuscules et tirets
   (translittération pour le russe : `strategiya-turnirov` ; anglais pour ja et zh : `gto-poker`).
+
+## Recherche de mots-clés
+Avant de fixer un title, un H1, une meta ou un slug : `python3 tools/kw_suggest.py <code> "<sujet>" --deep` (suggestions Google des pays de la langue). Adapter au mot-clé réellement tapé, ne pas traduire mot à mot.

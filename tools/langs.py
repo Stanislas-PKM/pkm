@@ -37,7 +37,7 @@ PAGES = {
     "/temoignages/": {"en": "/en/testimonials/", "es": "/es/testimonios/", "pt": "/pt/depoimentos/", "de": "/de/erfahrungen/", "it": "/it/testimonianze/", "ru": "/ru/otzyvy/", "pl": "/pl/opinie/", "ja": "/ja/testimonials/", "zh": "/zh/testimonials/"},
     "/guide-7-fuites/": {"en": "/en/poker-leaks-guide/", "es": "/es/guia-fugas-poker/", "pt": "/pt/guia-leaks-poker/", "de": "/de/poker-leaks-ratgeber/", "it": "/it/guida-leak-poker/", "ru": "/ru/gid-po-likam/", "pl": "/pl/poradnik-leaki-poker/", "ja": "/ja/poker-leaks-guide/", "zh": "/zh/poker-leaks-guide/"},
     "/diagnostic/": {"en": "/en/diagnostic/", "es": "/es/diagnostico/", "pt": "/pt/diagnostico/", "de": "/de/diagnose/", "it": "/it/diagnosi/", "ru": "/ru/diagnostika/", "pl": "/pl/diagnoza/", "ja": "/ja/diagnostic/", "zh": "/zh/diagnostic/"},
-    "/la-salle-du-temps/": {"en": "/en/poker-coaching/", "es": "/es/coaching-poker/", "pt": "/pt/coaching-poker/", "de": "/de/poker-coaching/", "it": "/it/coaching-poker/", "ru": "/ru/kouching-poker/", "pl": "/pl/coaching-pokerowy/", "ja": "/ja/poker-coaching/", "zh": "/zh/poker-coaching/"},
+    "/la-salle-du-temps/": {"en": "/en/poker-coaching/", "es": "/es/coaching-poker/", "pt": "/pt/coaching-poker/", "de": "/de/poker-coaching/", "it": "/it/coaching-poker/", "ru": "/ru/trener-po-pokeru/", "pl": "/pl/nauka-pokera/", "ja": "/ja/poker-coaching/", "zh": "/zh/poker-coaching/"},
 }
 
 
