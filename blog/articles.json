@@ -2080,5 +2080,17 @@
     },
     "revision": "1797837583159306",
     "operation_id": "2f4f059b6d60191551834ae0506003462eda0278b4b1619daae430a8f8e9f893"
+  },
+  "10f6dcde-7f27-46e5-8d0d-5d1dfd5e1345": {
+    "slug": "toujours-avoir-le-bon-nombre-de-tables-en-mtt",
+    "published_at": "2026-12-22T11:03:19.603Z",
+    "title": "Nombre de tables MTT : trouver votre rythme de jeu en tournoi",
+    "meta_description": "Le nombre de tables MTT dépend de votre concentration, des phases de tournoi et de la qualité de vos décisions. Testez votre plafond pas à pas.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Un joueur au premier plan d’une salle de poker animée."
+    },
+    "revision": "1797897538336762",
+    "operation_id": "2f455153148d66f5d5baaa1adc5a7dae5e45a838597dc48cb68945b58a6d1cac"
   }
 }
