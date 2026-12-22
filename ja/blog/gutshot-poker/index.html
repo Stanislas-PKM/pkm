@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ガットショットとは？ポーカーのアウツと確率・コールの目安 · Vincent Coach Poker</title>
+<meta name="description" content="ガットショットとは何か。ポーカーのアウツ4枚と確率、ポットオッズとの比べ方を解説し、フロップでコールすべきかの判断基準を紹介します。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/gutshot-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/gutshot-poker/">
+<meta property="og:title" content="ガットショットとは？ポーカーのアウツと確率・コールの目安">
+<meta property="og:description" content="ガットショットとは何か。ポーカーのアウツ4枚と確率、ポットオッズとの比べ方を解説し、フロップでコールすべきかの判断基準を紹介します。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ガットショットとは？ポーカーのアウツと確率・コールの目安", "description": "ガットショットとは何か。ポーカーのアウツ4枚と確率、ポットオッズとの比べ方を解説し、フロップでコールすべきかの判断基準を紹介します。", "url": "https://vincentcoachpoker.com/ja/blog/gutshot-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/gutshot-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "ja", "datePublished": "2026-12-22T13:31:55Z", "dateModified": "2026-12-22T13:31:55Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/gutshot/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ガットショットとは？ポーカーのアウツと確率・コールの目安", "item": "https://vincentcoachpoker.com/ja/blog/gutshot-poker/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/gutshot/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/gutshot-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/gutshot-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/gutshot-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/gutshot-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/gutshot/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ポーカーのガットショットとは？", "acceptedAnswer": {"@type": "Answer", "text": "インサイドストレートドローのことです。5つ連続するランクの真ん中に1つだけ欠けたランクがあり、そのランクのカードが1枚来ればストレートが完成します。"}}, {"@type": "Question", "name": "ガットショットとオープンエンドのドローの違いは？", "acceptedAnswer": {"@type": "Answer", "text": "ガットショットは内側の1つのランクだけを待ちますが、オープンエンドのドローは両端の2つのランクのどちらでも完成します。そのため、オープンエンドのほうが通常はアウツが多くなります。"}}, {"@type": "Question", "name": "ガットショットのアウツはいつも4枚ですか？", "acceptedAnswer": {"@type": "Answer", "text": "単純なガットショットは、通常、欠けているランクのカード4枚です。すでに見えているカードがあったり、引いても勝てなかったりする場合は、使えるアウツが減ります。"}}, {"@type": "Question", "name": "フロップでガットショットならコールすべき？", "acceptedAnswer": {"@type": "Answer", "text": "必ずしもそうではありません。コールの価格と引ける確率を比べ、アウツの質を確かめ、その後に迫られるベットも考えましょう。"}}, {"@type": "Question", "name": "ドローの判断はどう練習すればよい？", "acceptedAnswer": {"@type": "Answer", "text": "アウツの数え方、ポットオッズの計算、その後のアクションの予想を繰り返し練習しましょう。時の部屋では、上達を体系立てて進めたい方に向けて、個別のメンタリングを行っています。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/gutshot/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/gutshot-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/gutshot-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/gutshot-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月22日公開</span>
+      <h1>ガットショットとは？ポーカーのアウツと確率・コールの目安</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="ポーカールームの手前に座るプレイヤーと、奥に並ぶほかのテーブル" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>ガットショットとは、ストレートの途中の1つのランクだけが欠けているインサイドストレートドローのことです。アウツは通常4枚で、フロップからならターンで引ける確率は約8.5%、リバーまで2枚とも見られる場合は約16.5%です。コールするかどうかは、この確率とコールの価格を比べ、さらにアウツが本当に勝てるカードかどうかを確認して決めましょう。</div>
+<p>ストレートまで4枚そろっていれば、それだけでコールする価値があるのでしょうか。答えは、必ずしもそうではありません。<strong>ガットショット</strong>（インサイドストレートドロー）は、オープンエンドのドローに比べて完成できるカードが少なくなります。<a href="/blog/comment-prendre-des-decisions-grace-aux-probabilites-au-poker/" hreflang="fr">確率に基づいてポーカーの判断をする</a>には、まずアウツを数え、その価値を求められている金額や状況と比べます。</p>
+<p>テキサスホールデムでは、ハンドとフロップを合わせて5つ連続するランクのうち4つがそろい、真ん中の1つだけが欠けているときにこのドローが生まれます。ストレートを完成させるのにスートは関係ありません。ただし、そのカードを引けても、ポットに勝てるとは限りません。相手がより強いハンドを持っていたり、ボードに新たな危険が生まれたりすることがあるからです。</p>
+<h2>ポーカーのガットショットとは？</h2>
+<p>手札が9と8で、フロップがJ、7、2だとします。10が来れば7、8、9、10、Jのストレートが完成します。必要なランクが並びの内側で欠けているため、これが<strong>ガットショット</strong>です。「ベリーバスター」とも呼ばれます。</p>
+<p>通常のデッキでは、欠けているランクのカードが4枚残っています。これが<strong>アウツ</strong>、つまりハンドを改善できるカードです。2026年11月7日付のPokerTrackingのガイドは、この<a href="https://www.pokertracking.com/resources/gutshot-odds" target="_blank" rel="noopener noreferrer">ガットショットの定義</a>を示し、典型的なガットショットのアウツは、まだ残っていれば4枚だと説明しています。</p>
+<p>オープンエンドのドローとの違いは、具体例で見るとわかりやすくなります。手札が9と8でフロップが7、6、Kなら、5か10のどちらでもストレートが完成します。両端が開いているので、通常のアウツは8枚です。一方、典型的なガットショットが待つのは真ん中の1つのランクだけなので、完成する確率はそれだけ低くなります。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="ポーカーテーブルに座った人がピンクのチップを持っている、室内のゲームルーム" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>インサイドストレートドローの見つけ方</h2>
+<p>まず、手札とボードで作れる最も良い5連続のランクを探します。4つのランクがそろい、途中の1つだけが欠けていれば、それがガットショットです。たとえば手札が6と8で、フロップが5、9、Kなら、7が来れば5、6、7、8、9が完成します。</p>
+<p>見えているカードの枚数とアウツの数を混同しないようにしましょう。単純なガットショットのアウツは通常4枚ですが、必要なカードがすでに見えていたり、相手の手に入っていたりすることもあります。反対に、ダブルガットショットなら、内側で完成する2つのランクがあります。それぞれ4枚ずつ残っていれば、アウツは合計8枚となり、オープンエンドのドローと同じ数になります。</p>
+<p>次に、そのカードが本当にハンドを勝たせてくれるかを確かめます。10でストレートが完成しても、同時に相手にフラッシュが完成するなら、勝てるアウツとは言えません。ストレートが完成しても相手のほうが強いハンドになるカードは、「汚れたアウツ」と呼ばれることがよくあります。</p>
+<h2>ガットショットの確率はどれくらい？</h2>
+<p>フロップ後、自分の2枚の手札と3枚のボードを知っているプレイヤーから見えていないカードは47枚です。アウツが4枚あれば、次の1枚でそのどれかを引く確率は47分の4、つまり約8.5%です。ターンで引けなかった場合、リバーで引ける確率もほぼ同じで、約8.7%になります。</p>
+<p>ターンとリバーの両方を見られるなら、4枚のアウツのうち少なくとも1枚を引く確率は約16.5%になります。2026年10月の計算を載せたWorld Poker Federationのガイドは、テキサスホールデムでよくあるドローの<a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" target="_blank" rel="noopener noreferrer">オッズ</a>をまとめています。</p>
+<table>
+<li></li>
+</table>
+<table>
+<li></li>
+</table>
+<table>
+<li></li>
+</table>
+<p>これらの目安は、アウツがまだ残っていて、引けば勝てることを前提にしています。6回に1回きっかり当たるという意味ではありません。似た状況を何度も繰り返したときの、理論上の頻度です。英語圏のプレイヤーは、こうした計算を<em>gutshot odds</em>とよく呼びます。</p>
+<h2>確率がコールを正当化するのはどんなとき？</h2>
+<p>引ける確率を、ポットオッズと比べます。ポットオッズとは、コールして支払う額を、コール後の最終的なポットで割ったものです。ポットが100チップで、相手が25チップをベットしたなら、25を支払って最終ポットは150になります。将来の利益を考えなければ、コールには約16.7%のエクイティが必要です。</p>
+<p>典型的なガットショットは、リバーまで2枚とも見られるなら約16.5%で完成します。この例の必要値よりわずかに低く、しかもフロップでベットを払った後に、リバーまで無料で見られるとは限りません。ターンでも完成せず、相手がまたベットしてきたら、もう一度判断が必要になります。</p>
+<p>ポットオッズだけで決めるわけにはいきません。ポジション、この先のベットサイズ、アウツが「汚れている」危険も考えましょう。フロップで次の1枚だけのためにコールするなら、すぐに完成する約8.5%の確率と自分の支払いを比べ、ターンで状況を見直します。</p>
+<p>こうした計算を相手のハンドの読みと組み合わせて整理するには、<a href="/ja/blog/gto-poker/">ポーカーのGTO戦略</a>の記事をご覧ください。簡単な目安は確率の見積もりに役立ちますが、生きているアウツを数えることや、ベットの分析の代わりにはなりません。</p>
+<h2>ガットショットの価値を変えるほかの要素</h2>
+<p>ほかにも改善の可能性があれば、インサイドストレートドローはより魅力的になります。オーバーカード、フラッシュドロー、ブラフに使えるカードがあれば、全体のエクイティは上がります。ただし、アウツを足し合わせるのは、それぞれが重複していないこと、そして同時に相手に勝てるハンドを与えないことを確かめてからにしましょう。</p>
+<p>2026年2月にCard Playerが公表した確率表には、アウツが12枚ある状況でリバーまでに約45%で完成するとあります。この数字はハンドが完成する確率を表すもので、特定の相手のハンドに対するエクイティをそのまま示すわけではありません。ブロッカー、ボードのカード、ポットを分け合う可能性によって、エクイティは変わります。</p>
+<p>フロップ後に起こりうるアクションも判断に影響します。ポジションがあれば、相手がチェックしたときに追加のベットなしで次のカードを見られることがあります。ポジションがないと、ターンで追加の投資を迫られる危険が高まります。こうした考え方をさまざまな場面に当てはめて理解を深めるには、ほかの<a href="/blog/strategies-de-poker-avancees/" hreflang="fr">上級ポーカー戦略</a>の記事で詳しく解説しています。</p>
+<section class="article-conclusion"><h2>ガットショットのまとめ</h2><p>典型的なガットショットは、アウツがすべて残っていれば4枚のインサイドストレートドローです。フロップからなら、ターンで引ける確率は約8.5%、2枚とも見られる場合にリバーまでで約16.5%と覚えておきましょう。コールする前に、アウツが勝てるカードか確かめ、コールの価格を自分のエクイティと比べ、ターンで起こりうるアクションを考えておきましょう。</p></section>
+<section class="brand-cta"><h2>テーブルでの判断を整理しよう</h2><p>アウツを数えるのは最初の一歩にすぎません。確かな判断には、ベットサイズ、ポジション、相手のタイプも欠かせません。これらを経験豊富なコーチと一緒に磨きたいなら、私たちのメンタリングプログラムは、やる気のある初心者から伸び悩んでいるプレイヤーまで、幅広い方に向けて作られています。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>時の部屋は、マンツーマン指導、体系立った教材、コミュニティを組み合わせ、あなたのフォーマットと弱点に合わせて進めていきます。参加は申込制です。<a href="https://vincentcoachpoker.com">パーソナルなポーカーのメンタリングプログラム</a>について詳しくは、サイトをご覧のうえ、ご自身の目標に合うかどうかを確かめてください。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>ポーカーのガットショットとは？</h3><p>インサイドストレートドローのことです。5つ連続するランクの真ん中に1つだけ欠けたランクがあり、そのランクのカードが1枚来ればストレートが完成します。</p><h3>ガットショットとオープンエンドのドローの違いは？</h3><p>ガットショットは内側の1つのランクだけを待ちますが、オープンエンドのドローは両端の2つのランクのどちらでも完成します。そのため、オープンエンドのほうが通常はアウツが多くなります。</p><h3>ガットショットのアウツはいつも4枚ですか？</h3><p>単純なガットショットは、通常、欠けているランクのカード4枚です。すでに見えているカードがあったり、引いても勝てなかったりする場合は、使えるアウツが減ります。</p><h3>フロップでガットショットならコールすべき？</h3><p>必ずしもそうではありません。コールの価格と引ける確率を比べ、アウツの質を確かめ、その後に迫られるベットも考えましょう。</p><h3>ドローの判断はどう練習すればよい？</h3><p>アウツの数え方、ポットオッズの計算、その後のアクションの予想を繰り返し練習しましょう。時の部屋では、上達を体系立てて進めたい方に向けて、個別のメンタリングを行っています。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

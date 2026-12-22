@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ポーカーのオーバーベットとは？計算と使いどころ · Vincent Coach Poker</title>
+<meta name="description" content="ポーカーのオーバーベットの計算方法、使いどころ、避けたいミスを解説。ポットより大きく賭ける前に確認したい点を整理します。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/poker-overbet/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/poker-overbet/">
+<meta property="og:title" content="ポーカーのオーバーベットとは？計算と使いどころ">
+<meta property="og:description" content="ポーカーのオーバーベットの計算方法、使いどころ、避けたいミスを解説。ポットより大きく賭ける前に確認したい点を整理します。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ポーカーのオーバーベットとは？計算と使いどころ", "description": "ポーカーのオーバーベットの計算方法、使いどころ、避けたいミスを解説。ポットより大きく賭ける前に確認したい点を整理します。", "url": "https://vincentcoachpoker.com/ja/blog/poker-overbet/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/poker-overbet/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "ja", "datePublished": "2026-12-22T13:31:55Z", "dateModified": "2026-12-22T13:31:55Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/overbet/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ポーカーのオーバーベットとは？計算と使いどころ", "item": "https://vincentcoachpoker.com/ja/blog/poker-overbet/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/overbet/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-overbet/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/overbet-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/overbet-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-overbet/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/overbet/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "オーバーベットは、ポットサイズベットより常に大きいですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。賭ける額は、自分のアクションの前のポットを超えている必要があります。ポットと同額のベットはオーバーベットではありません。"}}, {"@type": "Question", "name": "オーバーベットをブラフに使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。ラインが強いハンドを表現でき、相手が十分な数のハンドをフォールドできるなら可能です。ブラフのコストと、コールされたときのエクイティも考えてください。"}}, {"@type": "Question", "name": "オーバーベットはリバー専用ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。レンジ、ボード、残りスタックに応じて、ポストフロップのさまざまなストリートで検討できます。額は、その後のハンドの展開と矛盾しないようにしましょう。"}}, {"@type": "Question", "name": "強いハンドでなぜポットより大きく賭けるのですか？", "acceptedAnswer": {"@type": "Answer", "text": "弱いハンドがコールしてくれる場合、大きなベットはより多くのチップを獲得できます。全員がフォールドするなら、小さいベットのほうが多く稼げたこともあります。"}}, {"@type": "Question", "name": "オーバーベットの選び方を上達させるには？", "acceptedAnswer": {"@type": "Answer", "text": "ベットの前に、レンジ、ポットの額、目的、期待する反応を書き留めます。セッションの後で、自分の考えを相手のありうるアクションと比べ、前提を修正しましょう。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/overbet/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/poker-overbet/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/overbet-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/overbet-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月22日公開</span>
+      <h1>ポーカーのオーバーベットとは？計算と使いどころ</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="にぎやかなポーカールーム。手前に一人、奥に複数のテーブルが見える。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>オーバーベットとは、アクションの前にあるポットより大きい額のベットです。相手に提示する価格が上がるため、バリューベットやブラフとして使われます。有効かどうかは、レンジ、ボード、そして相手に期待する反応で決まります。</div>
+<p>普通のベットで足りるのに、なぜポットより多くのチップを賭けるのでしょうか。<strong>ポーカーのオーバーベット</strong>は派手なプレイではなく、サイズの選択です。相手に提示する価格と、相手のレンジにかける圧力を変えます。この判断を自分のプランに役立てるには、金額をレンジの相対的な強さ、ボード、そして引き出したいアクションと結びつけて考えることが大切です。ベットを構造的に考えると、単にハンドから切り離した金額を選ぶのではなく、<a href="/blog/le-bon-sizing-pour-se-faire-caller-highlights-133/" hreflang="fr">コールされやすいサイジングに調整する</a>こともできます。</p>
+<p>原則はシンプルですが、実践では「とても大きいだけのベット」と「根拠のあるベット」を見分ける必要があります。大きなベットは強いハンドをフォールドさせる一方で、自分が勝っているハンドまで降ろしてしまうことがあります。相手が十分にフォールドしなければ、ブラフとして高くつきます。ですから、ポット、双方がありうるハンド、そしてベットの目的を確認しましょう。</p>
+<h2>ポーカーのオーバーベットとは何か</h2>
+<p>オーバーベットとは、<strong>ポットより大きいベット</strong>のことです。ベットする時点のポットサイズを超える額を賭けます。ポットが100チップで120をベットすれば、ポットの120%です。100ならポットサイズベット、50ならハーフポットベットになります。</p>
+<p><a href="https://worldpokerfederation.org/fr/poker/comment-jouer-a-poker/termes-dargot-poker/" target="_blank" rel="noopener noreferrer">WPFの定義</a>では、100のポットに150をベットする例でこの用語を説明しています。基準になるのは、ベット前のポットと賭ける額の比較であり、相手がコールした後のポットではありません。この目安はノーリミット・ホールデムのポストフロップのベットに当てはまります。</p><p>アクションの順番も重要です。前のストリートでアグレッサーだった相手に対して、ポジションなしで先にベットすると<a href="/blog/donk-bet/" hreflang="fr">ドンクベット</a>になることがあります。ドンクベットかどうかはアクションの順番で決まり、金額では決まりません。</p>
+<p>ポットより大きいベットが、自動的にオールインになるわけではありません。残りスタックがポットより大きければ、中間の額を選べます。賭ける額が全チップならオールインで、それもポットより大きいことがあります。</p>
+<h2>サイズと圧力の計算方法</h2>
+<p>ポットが100チップで、150をベットしたとします。ベットはポットの1.5倍、つまり150%です。相手がコールすれば、相手も150を出します。最終的なポットは400になります（例では、それ以前のベットは含めていません）。</p>
+<p>コールするために、相手は400の最終ポットを争うのに150を投資します。この単純化した計算では、コールが利益になるには約37.5%のエクイティが必要です。額が大きいほどコールの価格は上がりますが、フォールドが保証されるわけではありません。相手がどのハンドとドローで続けるかによって変わります。</p><p>「<a href="/blog/lart-de-rendre-son-adversaire-pot-comitted/" hreflang="fr">ポットコミット</a>」かどうかは、すでに投資したチップの量だけでなく、コールの価格と必要なエクイティで判断します。すでに多くのチップを入れていても、自分のハンドのエクイティとコールの価格を比べて、コールが妥当かどうかを決める必要があります。</p>
+<p>コールされたときにエクイティがまったくない純粋なブラフでは、100のポットに150をベットした場合、すぐに利益を出すには相手が60%を超える頻度でフォールドする必要があります。計算は、リスクである150を、ポットの100と自分のベット150を足した250で割ったものです。コールされた後も勝てる可能性があるハンドなら、そのエクイティが結果を改善します。ですからこの基準は、状況を読むことの代わりにはなりません。</p>
+<h2>オーバーベットに一貫性があるのはどんなときか</h2>
+<p>リバーで、自分のレンジに非常に強いハンドが含まれ、相手はミドルストレングスのハンドで来ることが多い場面を想像してください。ポットより大きいベットは、そうしたハンドに高くつく決断を迫れます。一貫性を保つには、ベットのレンジに、バリュー用の強いハンドと選んだブラフの両方を入れる必要があります。大きなベットをでたらめに重ねるのは避けましょう。</p>
+<p>2025年に公開された記事で、<a href="https://www.pokerstars.fr/poker/learn/strategies/overbet-poker-strategie/" target="_blank" rel="noopener noreferrer">PokerStarsはオーバーベットを分析</a>しており、非常に強いハンドとブラフを中心にし、ミドルストレングスのハンドを減らす分極化した戦略と結びつけています。この考え方は金額選びの助けになりますが、それだけでは足りません。ボードのテクスチャーや、それまでのアクションによって、そのストーリーが信じられるものになっているかも確認する必要があります。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7f832c2e-a890-44e2-87b2-cbb28645db73-img-1.webp" alt="ポーカーテーブルで大きなベットを検討する意思決定の場面。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>ターンやリバーのカードによっては、ボードの変化が自分のレンジの強いハンドに有利に働きます。逆に、相手が持ちうるドローが完成するカードなら、大きなベットは強いハンドにぶつかる危険があります。アクションの前に、どの弱いハンドがバリューでコールできるか、どのブラフがより良いハンドを降ろせるかを自問しましょう。</p>
+<p>より強いハンドをフォールドさせるのが目的なら、オーバーベットは<a href="/ja/blog/how-to-bluff-in-poker/">ポーカーのブラフ</a>であり、筋の通った物語を語る必要があります。強いハンドでコールを引き出すためにベットするなら、その額についてこられる劣ったハンドがあるかを確認してください。どちらの場合も、サイズは目的に合っているべきで、プレッシャーをかけたいという気持ちだけで決めるものではありません。</p>
+<h2>ポットより大きく賭ける前に確認すること</h2>
+<p>チップを押し出す前に、具体的な点をいくつか確認しましょう。</p>
+<ul>
+<li><strong>目的</strong>：弱いハンドにコールさせたいのか、より強いハンドを降ろしたいのか。</li>
+<li><strong>自分のレンジ</strong>：プリフロップからのラインで、強いハンドを表現できるか。</li>
+<li><strong>相手の反応</strong>：このサイズに対して、相手はどのハンドでコール、レイズ、フォールドするか。</li>
+<li><strong>ブラフのコスト</strong>：必要なフォールドの回数は、この場面で現実的か。</li>
+</ul>
+<p>GTO戦略は、自分のハンドだけで考えるのではなく、レンジの観点から判断を研究するための理論的な枠組みを与えてくれます。2026年にPokerNewsが公開した記事では、ポーカーにおけるゲーム理論の基礎が紹介されています。実戦では、すべてのプレイヤーが理論モデルどおりに反応すると決めつけず、実際に観察した相手の傾向とこの枠組みを照らし合わせてください。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="ポーカーテーブルに座り、ピンクのチップを持つ人。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>よくコールする相手には、高くつくブラフの魅力は薄れます。すぐ諦めすぎる相手には、ラインが強いハンドを表現できている限り、ブラフが現実的になる場面があります。こうした反応の読み方を深めるには、<a href="/blog/comment-jouer-contre-un-joueur-agressif/" hreflang="fr">アグレッシブなプレイヤーとの戦い方</a>も学んでみてください。</p>
+<section class="article-conclusion"><h2>このサイジングを選ぶ前に押さえたいポイント</h2><p>オーバーベットとは、アクションの前のポットを超えるベットです。そのサイズはコールのコストと相手のレンジへの圧力を高めますが、バリューを得る、特定のハンドを降ろすといった明確な理由が必要です。ベットする前に、自分のラインが強いハンドを表現できているか、ブラフが必要なフォールド率に届くか、相手の傾向がプランを裏付けているかを確認してください。<strong>ポットより大きいベット</strong>は、自動的に使う戦略ではなく、特定の場面で使う判断の道具です。</p></section>
+<section class="brand-cta"><h2>ポストフロップの判断を体系化する</h2><p>オーバーベットを選ぶには、確率、レンジ、相手のプロフィールを結びつけ、ハンドの後に判断を振り返る必要があります。感覚に頼ったプレイから抜け出したいなら、体系的なサポートが、あなたのゲームフォーマットの中でこれらの要素を分析する助けになります。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>時の部屋は、マンツーマン指導、方法を体系化するコンテンツ、プレイヤーのコミュニティを備えたメンタリングプログラムです。意欲のあるプレイヤー、決意ある初心者も対象で、参加は面談のうえ申込制です。このプログラムでは、意思決定、リーク、相手の読みに取り組みます。<a href="/ja/poker-coaching/">ポーカーのメンタリングプログラムを見る</a>と、仕組みと参加方法を詳しく確認できます。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>オーバーベットは、ポットサイズベットより常に大きいですか？</h3><p>はい。賭ける額は、自分のアクションの前のポットを超えている必要があります。ポットと同額のベットはオーバーベットではありません。</p><h3>オーバーベットをブラフに使えますか？</h3><p>はい。ラインが強いハンドを表現でき、相手が十分な数のハンドをフォールドできるなら可能です。ブラフのコストと、コールされたときのエクイティも考えてください。</p><h3>オーバーベットはリバー専用ですか？</h3><p>いいえ。レンジ、ボード、残りスタックに応じて、ポストフロップのさまざまなストリートで検討できます。額は、その後のハンドの展開と矛盾しないようにしましょう。</p><h3>強いハンドでなぜポットより大きく賭けるのですか？</h3><p>弱いハンドがコールしてくれる場合、大きなベットはより多くのチップを獲得できます。全員がフォールドするなら、小さいベットのほうが多く稼げたこともあります。</p><h3>オーバーベットの選び方を上達させるには？</h3><p>ベットの前に、レンジ、ポットの額、目的、期待する反応を書き留めます。セッションの後で、自分の考えを相手のありうるアクションと比べ、前提を修正しましょう。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

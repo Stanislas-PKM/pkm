@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ポーカーのオールイン（オープンプッシュ）：押す場面の見極め方 · Vincent Coach Poker</title>
+<meta name="description" content="ポーカーのオールイン（オープンプッシュ）をトーナメントで解説。スタック、ポジション、フォールドエクイティ、ICMから、プッシュ・ミニレイズ・フォールドを選ぶ。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/open-shove-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/open-shove-poker/">
+<meta property="og:title" content="ポーカーのオールイン（オープンプッシュ）：押す場面の見極め方">
+<meta property="og:description" content="ポーカーのオールイン（オープンプッシュ）をトーナメントで解説。スタック、ポジション、フォールドエクイティ、ICMから、プッシュ・ミニレイズ・フォールドを選ぶ。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ポーカーのオールイン（オープンプッシュ）：押す場面の見極め方", "description": "ポーカーのオールイン（オープンプッシュ）をトーナメントで解説。スタック、ポジション、フォールドエクイティ、ICMから、プッシュ・ミニレイズ・フォールドを選ぶ。", "url": "https://vincentcoachpoker.com/ja/blog/open-shove-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/open-shove-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "ja", "datePublished": "2026-12-22T13:31:55Z", "dateModified": "2026-12-22T13:31:55Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/open-shove-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ポーカーのオールイン（オープンプッシュ）：押す場面の見極め方", "item": "https://vincentcoachpoker.com/ja/blog/open-shove-poker/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/open-shove-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/open-shove-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/open-shove-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/open-shove-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/open-shove-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/open-shove-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "オープンプッシュとリスチールの違いは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "オープンプッシュは、全員がフォールドして自分に回ってきて、自分が最初に自発的にチップを賭けるときに行います。リスチールは、相手のオープンに対する3ベットのオールインです。"}}, {"@type": "Question", "name": "何ビッグブラインドから押すべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "すべてのポジションとテーブルに通用する基準はありません。スタックの深さ、後ろのプレイヤー、トーナメントの構造によって、プッシュ、ミニレイズ、フォールドのどれが良いかが決まります。"}}, {"@type": "Question", "name": "ショートスタックなら常にオープンプッシュが最善ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。ショートスタックではプッシュ・フォールドの考え方が重要になることが多いですが、ポジションや相手によっては他の選択肢が残る場面もあります。"}}, {"@type": "Question", "name": "なぜポジションでプッシュのレンジが変わるのですか？", "acceptedAnswer": {"@type": "Answer", "text": "行動が遅いほど、降ろすべき相手は少なくなります。早いポジションからだと、コールできる相手が多く残るため、プレイのリスクが変わります。"}}, {"@type": "Question", "name": "メンタリングプログラムはプッシュの判断に役立ちますか？", "acceptedAnswer": {"@type": "Answer", "text": "時の部屋は、マンツーマン指導と、プレイヤーのフォーマットや弱点に合わせた取り組みを提供しています。参加は申込制で、まず無料診断から始まります。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/open-shove-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/open-shove-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/open-shove-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/open-shove-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月22日公開</span>
+      <h1>ポーカーのオールイン（オープンプッシュ）：押す場面の見極め方</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="屋内のポーカーテーブルの周りで、複数のプレイヤーがカードとチップを扱っている。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>ポーカーのオープンプッシュとは、全員がフォールドして自分に回ってきたとき、プリフロップで全チップを賭けることです。スタックの深さ、ポジション、まだ行動していないプレイヤー、フォールドエクイティがリスクに見合うときに有効です。中程度の深さではミニレイズやフォールドも比較する価値があり、バブルでは計算が変わります。</div>
+<p>フロップの前にオールインすべきか、小さくレイズしてオープンすべきか。答えは手札2枚だけでなく、まず状況で決まります。出発点の目安を確認するには、<a href="/blog/tableau-de-range-poker/" hreflang="fr">ポーカーのレンジ表</a>を見て、ポジションごとの違いを押さえてください。</p>
+<p><strong>ポーカーのオープンプッシュ（プリフロップのオールイン）</strong>は、相手がコールした瞬間にトーナメント全体を賭けることになるプリフロップの判断です。ショーダウンなしでブラインドとアンティを獲得できますが、コールされると自分の選択肢は狭まります。正しく選ぶには、実効スタック、後ろにいるプレイヤーの人数、コールされる確率を見積もります。</p>
+
+<h2>ポーカーのオープンプッシュとは？</h2>
+<p>自分が最初に自発的にポットへ参加し、スタックを全部賭けるのがオープンプッシュです。相手のオープンに対して3ベットでオールインするリスチール（resteal）とは区別されます。</p>
+<p>トーナメントでは、ブラインド、アンティ、すでにポットにあるチップを獲得するために自分のチップを賭けます。価値の源は2つで、全員をフォールドさせるか、相手がコールしても十分な<strong>ショーダウンエクイティ</strong>を持っていることです。</p>
+
+<h2>スタックの深さはプッシュをどう変える？</h2>
+<p>ボタンで12ビッグブラインド、全員がフォールドしてきたとします。相手にするのは2つのブラインドだけですが、自分のハンドと相手の傾向は依然として重要です。</p>
+<p>2026年に公開された戦略ガイドで、888pokerは、およそ10ビッグブラインド以下ではプリフロップのオールインが主な選択肢のひとつになることが多いとしています。これは傾向であり、万能の基準ではありません。<a href="https://www.888poker.com/magazine/poker-tournament-beginner-strategy-tips" rel="noopener noreferrer" target="_blank">ショートスタックについてのこのガイド</a>も、スタックが深くなればどんなハンドでも押してよいわけではないと述べています。</p>
+<p>中程度の深さでは、プッシュをミニレイズやフォールドと比べてください。小さいレイズは、ブラインドを取るために賭けるチップが少なくて済みますが、相手にコールや3ベットの余地を残します。スタックが深いほど、プッシュは追加のリスクに見合う理由が必要です。</p>
+<p>比べるべきは<strong>実効スタック</strong>、つまりコールしうる各プレイヤーに対して実際に失う可能性のある額です。相手のスタックが自分より少なければ、その額を超えて自分をカバーすることはできません。この違いは、脱落や入賞ラインが絡む場面では特に重要です。</p>
+
+<h2>なぜポジションと後ろのプレイヤーが重要なのか？</h2>
+<p>ボタンからなら、フォールドさせるべき相手は一般に早いポジションより少なくなります。まだ行動していないプレイヤーは、それぞれコールの可能性を持っているため、戦わずにポットを取れる確率が下がります。</p>
+<p><strong>フォールドエクイティ</strong>とは、相手がフォールドすることで生まれる価値のことです。自分のイメージだけでなく、相手のポジション、傾向、支払うことになる価格によっても変わります。テーブル上の位置による出発点の違いを学ぶには、<a href="/blog/range-poker-6-max/" hreflang="fr">プリフロップのレンジ</a>を比べてみてください。</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="ぼやけた室内のポーカーテーブルで、座った人がピンクのチップを手にしている。" loading="lazy" />
+<p>相手のタイプにも合わせましょう。よくフォールドする相手には、控えめなオープンでも少ないリスクで同じ結果になることがあります。広くコールしすぎる相手には、コールされても持ちこたえやすいハンドを選びます。</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/8XDqHPAH5bg?rel=0&amp;playsinline=1" title="Un spot de bluff facile ? #cashgamepoker #poker #pokerstrategy #pokerlife #cashgame #pokerlive" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Un spot de bluff facile ? #cashgamepoker #poker #pokerstrategy #pokerlife #cashgame #pokerlive</figcaption></figure>
+
+<h2>オープンプッシュ、ミニレイズ、フォールドの選び方は？</h2>
+<p>プッシュが向くのは、フロップ後にプレイするより相手を降ろしたいハンドです。また、小さなレイズだと3ベットに対して扱いにくいスタックのときにも向いています。</p><p><a href="/blog/faut-il-toujours-aller-a-tapis-avec-as-roi/" hreflang="fr">エース・キング</a>は強いハンドですが、プリフロップではAAやKKに支配されます。相手がコールしたとき、そのエクイティは相手のレンジの構成にも左右されます。</p>
+<p><strong>ミニレイズ</strong>は、相手がフォールドしたときに多くのチップを残し、フロップ後にプレイする余地も残します。フロップ後にうまく戦えるハンドや、弱いハンドからコールを引き出したいときに向いています。</p>
+<p>後ろのプレイヤーがコールしすぎそうで、自分のハンドが相手のコールレンジに対して十分に戦えないなら、フォールドが正解です。2020年のトーナメントシミュレーションに関する博士論文は、スタックの大きさやトーナメントのレベルが、オールインかフォールドかの戦略にどう影響するかを検討しています。<a href="https://era.ed.ac.uk/server/api/core/bitstreams/35e1ec7d-9c56-4a60-9e13-9bedf977bbe1/content" rel="noopener noreferrer" target="_blank">このシミュレーション研究</a>は、単独のルールに従うより状況を評価することの大切さを示しています。</p>
+<p>決める前に4点を確認します。実効スタック、ポジション、コールされる確率、入賞ラインのプレッシャーです。見かけの強さと利益の出る判断を混同せずにハンド選択を鍛えるには、<a href="/blog/quizz-1-selection-des-mains-preflop/" hreflang="fr">プリフロップのハンド選択</a>も復習してください。</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-302b1c57-b301-4324-b23b-9e24a9fb137f-img-2.webp" alt="プリフロップでプッシュを決める4つのチェックポイント：実効スタック、ポジション、コールされる確率、ICM。" loading="lazy" />
+
+<p>このチェックリストは判断を整理する助けになりますが、トーナメントの構造や、相手が起こしそうな反応の分析に代わるものではありません。</p>
+
+<h2>ICMを取り入れてレンジを鍛えるには？</h2>
+<p>バブルや賞金ジャンプの近くでは、チップの価値はトーナメント上の枚数だけでは測れません。脱落が近いなら、リスクの高いプッシュは得るものより失うものが大きくなることがあります。2026年に888pokerが公開したトーナメント戦略ガイドは、<a href="/blog/tableau-push-or-fold/" hreflang="fr">プッシュ・フォールド表</a>はあくまで出発点であり唯一の選択肢ではないこと、レイズ・フォールドも場面によっては有効であることを述べています。<a href="https://www.888poker.com/magazine/strategy/late-stage-poker-tournament-strategy" rel="noopener noreferrer" target="_blank">終盤戦についてのこのガイド</a>は、入賞ラインと各プレイヤーのスタックの重要性も強調しています。</p>
+<p>セッションの後は、ポジション、ブラインド、アンティ、スタック、コールできたプレイヤーを記録しましょう。2026年2月に<a href="https://www.cardplayer.com/wp-content/uploads/2026/02/39_03_web.pdf" rel="noopener noreferrer" target="_blank">Card Playerの戦略コラム</a>に掲載された分析は、ブラフはフォールドさせる力だけでなく、コールされたときのエクイティでも評価すべきだという有用な原則を示しています。</p>
+<p>プリフロップの判断をトーナメント全体の文脈に結びつけるには、<a href="/ja/blog/poker-tournament-strategy/">ポーカーのトーナメント戦略</a>をさらに掘り下げてください。大切なのは、表を調整せず暗唱することではなく、ポジション、スタック、まだ行動するプレイヤーによってハンドの価値がなぜ変わるのかを理解することです。</p>
+<p>実践的なミスとしては、次のようなものがよくあります。ショートスタックだからといって、ポジションを考えずに同じレンジで押し続けること。バブルでICMを無視して、脱落のコストを軽く見ること。相手のスタックを確認せず、実効スタックを自分のスタックと取り違えること。毎回の判断の前に4つのチェックポイントを声に出して確認する習慣をつけると、こうしたミスは減らせます。</p>
+
+<section class="article-conclusion"><h2>オープンプッシュのまとめ</h2><p><strong>プリフロップのオールイン</strong>は、実効スタックの深さ、ポジション、予想されるコール、ICMから判断します。レンジを出発点にして、まだ行動していないプレイヤーに応じてプッシュをミニレイズやフォールドと比べましょう。バブルでは、脱落によって何を失うかも確認してください。</p></section>
+<section class="brand-cta"><h2>トーナメントでの判断を整理する</h2><p>レンジは目安を与えてくれますが、使いこなすには相手を見極め、自分のミスを理解することも必要です。プリフロップの判断と、その後のハンド全体との関係を伸ばすには、あなたのフォーマットに合ったマンツーマン指導が自己学習を補ってくれます。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>時の部屋は、マンツーマン指導、体系化されたコンテンツ、コミュニティ、メンタル面のトレーニングを組み合わせたものです。3D方程式は、リークの診断、相手のパターンの読み取り、プリフロップからリバーまでの判断マトリクスを結びつけます。メンタリングプログラムはトーナメント、キャッシュゲーム、その他のフォーマットを対象にしています。参加は申込制で、まず無料診断から始まります。<a href="/ja/poker-coaching/">メンタリングプログラムを見る</a>と、自分の取り組み方に合うかどうか確認できます。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>オープンプッシュとリスチールの違いは何ですか？</h3><p>オープンプッシュは、全員がフォールドして自分に回ってきて、自分が最初に自発的にチップを賭けるときに行います。リスチールは、相手のオープンに対する3ベットのオールインです。</p><h3>何ビッグブラインドから押すべきですか？</h3><p>すべてのポジションとテーブルに通用する基準はありません。スタックの深さ、後ろのプレイヤー、トーナメントの構造によって、プッシュ、ミニレイズ、フォールドのどれが良いかが決まります。</p><h3>ショートスタックなら常にオープンプッシュが最善ですか？</h3><p>いいえ。ショートスタックではプッシュ・フォールドの考え方が重要になることが多いですが、ポジションや相手によっては他の選択肢が残る場面もあります。</p><h3>なぜポジションでプッシュのレンジが変わるのですか？</h3><p>行動が遅いほど、降ろすべき相手は少なくなります。早いポジションからだと、コールできる相手が多く残るため、プレイのリスクが変わります。</p><h3>メンタリングプログラムはプッシュの判断に役立ちますか？</h3><p>時の部屋は、マンツーマン指導と、プレイヤーのフォーマットや弱点に合わせた取り組みを提供しています。参加は申込制で、まず無料診断から始まります。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
