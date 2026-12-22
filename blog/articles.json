@@ -424,9 +424,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
       "alt": "Plusieurs joueurs sont assis autour d’une table dans une salle de poker intérieure."
     },
-    "revision": "1797348256489343",
-    "operation_id": "1784de2e3c4f97b18a61249675ac8f0777f5b882414cab06c3d95d35b1673bf2",
-    "updated_at": "2026-12-15T15:24:16.627Z"
+    "revision": "1797970763988249",
+    "operation_id": "5cb35e91df2563e0b0e112c9b4363a1cec1b6cc9cf2dc48ee2992654eb4b99c2",
+    "updated_at": "2026-12-22T20:19:24.163Z"
   },
   "3dcbd474-8c80-46b5-9123-70837795d1ec": {
     "slug": "poker-variance-simulator",
@@ -2066,8 +2066,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
       "alt": "Une salle de poker intérieure animée, avec des personnes autour de plusieurs tables."
     },
-    "revision": "1797808753221883",
-    "operation_id": "2132e213c5d3bb8960cc43ca5e8796b4aab02a5cee4b6f65397531a86e9784f6"
+    "revision": "1797970754405592",
+    "operation_id": "87234f4ea7e4e54146b629bbbc7583901fcb6439d9bfdb5b8094abc5b148b81a",
+    "updated_at": "2026-12-22T20:19:14.737Z"
   },
   "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
     "slug": "les-pots-3bet-cut-off-vs-bouton-en-defense-highlights-207",
