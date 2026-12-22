@@ -1,4 +1,12 @@
 {
+  "10f6dcde-7f27-46e5-8d0d-5d1dfd5e1345": {
+    "image_alt": "Gracz na pierwszym planie w ruchliwej sali pokerowej.",
+    "meta_description": "Multitabling w pokerze: ile stołów grać w turniejach MTT? Sprawdź, jak krok po kroku znaleźć swój limit i zachować jakość decyzji.",
+    "published_at": "2026-12-22T12:33:45.247467Z",
+    "slug": "multitabling-poker-2",
+    "source_revision": "1797897538336762",
+    "title": "Multitabling w MTT: ile stołów grać w pokerze?"
+  },
   "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
     "image_alt": "Skupiony gracz śledzi kilka stołów pokera online na ekranie.",
     "meta_description": "Multitabling w pokerze wymaga metody: sprawdź koncentrację, jakość decyzji i zysk na godzinę, zanim dodasz kolejny stół. Zacznij od wygodnej liczby.",
@@ -14,6 +22,38 @@
     "slug": "gto-poker",
     "source_revision": "1791837535255173",
     "title": "GTO w pokerze: zrozum równowagę i lepiej decyduj"
+  },
+  "302b1c57-b301-4324-b23b-9e24a9fb137f": {
+    "image_alt": "Kilku graczy trzyma karty i żetony przy stołach pokerowych w sali wewnątrz budynku.",
+    "meta_description": "Open shove w pokerze w turnieju: oceń stack, pozycję, fold equity i ICM, by wybrać między all-inem, podbiciem a foldem.",
+    "published_at": "2026-12-22T12:33:45.248449Z",
+    "slug": "open-shove-poker",
+    "source_revision": "1797419115182500",
+    "title": "Open shove w pokerze: kiedy iść all-in preflop?"
+  },
+  "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
+    "image_alt": "Osoba trzyma różowe żetony przy stole pokerowym w sali gry.",
+    "meta_description": "Obrona przed 3-betem w pokerze: cutoff kontra button. Range preflop, wybór między callem a 4-betem i decyzje po flopie bez pozycji.",
+    "published_at": "2026-12-22T12:33:45.249054Z",
+    "slug": "obrona-przed-3-betem",
+    "source_revision": "1797837583159306",
+    "title": "Obrona przed 3-betem: cutoff vs button w pokerze"
+  },
+  "62578187-8abb-495c-aabd-0d3b59b2595d": {
+    "image_alt": "Pełna sala pokerowa z graczem siedzącym na pierwszym planie i kolejnymi stołami w tle.",
+    "meta_description": "Gutshot w pokerze: ile ma outów, jakie są szanse na trafienie i kiedy call na flopie z drawem od środka się opłaca. Przykłady i pot odds.",
+    "published_at": "2026-12-22T12:33:45.249580Z",
+    "slug": "gutshot-poker",
+    "source_revision": "1795079378370458",
+    "title": "Gutshot w pokerze: outy, szanse i kiedy dopłacać"
+  },
+  "7f832c2e-a890-44e2-87b2-cbb28645db73": {
+    "image_alt": "Tętniąca życiem sala pokerowa, osoba na pierwszym planie i kilka stołów w tle.",
+    "meta_description": "Overbet w pokerze: sprawdź, jak go obliczyć, kiedy ma sens i jakich błędów unikać, zanim postawisz więcej niż pula. Lepsze decyzje przy stole.",
+    "published_at": "2026-12-22T12:33:45.250359Z",
+    "slug": "overbet-poker",
+    "source_revision": "1797348105727620",
+    "title": "Overbet w pokerze: definicja, obliczenia i zastosowanie"
   },
   "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
     "image_alt": "Stół pokerowy z graczami, żetonami i kartami w sali pokerowej",
