@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Open shove en póker: cuándo ir all-in preflop · Vincent Coach Poker</title>
+<meta name="description" content="Aprende cuándo hacer open shove en póker de torneo: stack efectivo, posición, fold equity e ICM para elegir entre all-in, min-raise o fold.">
+<link rel="canonical" href="https://vincentcoachpoker.com/es/blog/open-shove-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/es/blog/open-shove-poker/">
+<meta property="og:title" content="Open shove en póker: cuándo ir all-in preflop">
+<meta property="og:description" content="Aprende cuándo hacer open shove en póker de torneo: stack efectivo, posición, fold equity e ICM para elegir entre all-in, min-raise o fold.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Open shove en póker: cuándo ir all-in preflop", "description": "Aprende cuándo hacer open shove en póker de torneo: stack efectivo, posición, fold equity e ICM para elegir entre all-in, min-raise o fold.", "url": "https://vincentcoachpoker.com/es/blog/open-shove-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/es/blog/open-shove-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "es", "datePublished": "2026-12-22T07:33:05Z", "dateModified": "2026-12-22T07:33:05Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/es/mi-historia/", "jobTitle": "Coach de póker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/open-shove-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://vincentcoachpoker.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Open shove en póker: cuándo ir all-in preflop", "item": "https://vincentcoachpoker.com/es/blog/open-shove-poker/"}]}]}</script>
+<script src="/assets/i18n/es.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/open-shove-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/open-shove-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/open-shove-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/open-shove-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la diferencia entre un open shove y un resteal?", "acceptedAnswer": {"@type": "Answer", "text": "El open shove ocurre cuando todos se han retirado hasta ti y eres el primero en poner fichas voluntariamente. El resteal es un all-in como 3-bet tras la apertura de un rival."}}, {"@type": "Question", "name": "¿Con cuántas ciegas hay que hacer shove?", "acceptedAnswer": {"@type": "Answer", "text": "No hay un umbral válido para todas las posiciones y todas las mesas. La profundidad, los jugadores de detrás y la estructura del torneo determinan si es mejor el shove, el min-raise o el fold."}}, {"@type": "Question", "name": "¿Es siempre mejor el open shove con un stack corto?", "acceptedAnswer": {"@type": "Answer", "text": "No. Un stack corto suele dar más importancia al enfoque push-fold, pero algunas situaciones conservan otras opciones, según tu posición y los rivales."}}, {"@type": "Question", "name": "¿Por qué cambia la posición el rango de shove?", "acceptedAnswer": {"@type": "Answer", "text": "Cuanto más tarde hablas, menos jugadores quedan a los que convencer de que se retiren. Desde una posición temprana, más rivales pueden pagar todavía, y eso cambia el riesgo de la jugada."}}, {"@type": "Question", "name": "¿Puede un programa de mentoría ayudarte a elegir mejor tus shoves?", "acceptedAnswer": {"@type": "Answer", "text": "La Sala del Tiempo ofrece acompañamiento individual y un trabajo adaptado al formato y a los puntos débiles de cada jugador. El acceso es por solicitud, empezando por el diagnóstico gratis."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/es/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir el menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/es/">Inicio</a></li>
+      <li><a href="/es/mi-historia/">Mi historia</a></li>
+      <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+      <li><a href="/es/testimonios/">Testimonios</a></li>
+      <li><a href="/es/blog/">Artículos</a></li>
+      <li><a class="btn" href="/es/diagnostico/">Diagnóstico gratis</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Idioma : Español"><span data-flag="es">ES</span></summary><span class="lang-list"><a href="/blog/open-shove-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/open-shove-poker/" hreflang="en" lang="en" data-flag="gb">English</a><span lang="es" data-flag="es" aria-current="true">Español</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publicado el 22 de diciembre de 2026</span>
+      <h1>Open shove en póker: cuándo ir all-in preflop</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Varios jugadores manejan cartas y fichas alrededor de mesas de póker en una sala interior." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Resumen:</strong> Un open shove en póker consiste en jugarte todo el stack preflop cuando todos se han retirado hasta ti. Tiene sentido cuando la profundidad, la posición, los jugadores que aún tienen que hablar y la fold equity compensan el riesgo. Con stacks intermedios, el min-raise o el fold siguen siendo opciones que conviene comparar, y la burbuja puede cambiar el cálculo.</div>
+<p>¿Conviene ir all-in antes del flop o abrir con una subida pequeña? La respuesta depende primero del contexto, no solo de tus dos cartas. Para comprobar tus referencias de partida, consulta nuestra <a href="/blog/tableau-de-range-poker/" hreflang="fr">tabla de rangos de póker</a> y fíjate en las diferencias entre posiciones.</p>
+<p>Un <strong>open shove en póker</strong> es una decisión preflop que pone en juego tu torneo de inmediato si un rival paga. Puede ganar las ciegas y los antes sin llegar al showdown, pero un jugador que paga reduce tu margen de maniobra. Para elegir bien, estima el stack efectivo, el número de jugadores que quedan detrás de ti y la probabilidad de que te paguen.</p>
+
+<h2>¿Qué significa open shove en póker?</h2>
+<p>Eres el primer jugador en entrar voluntariamente en la mano y apuestas todo tu stack: eso es un open shove. Se distingue del resteal, que consiste en responder con un all-in a la apertura de un rival.</p>
+<p>En torneo, esta jugada arriesga tus fichas para ganar las ciegas, los antes y las fichas que ya haya en el bote. Su valor descansa en dos posibilidades: que todos se retiren o conservar suficiente <strong>equity de showdown</strong> cuando un rival paga.</p>
+
+<h2>¿Cómo cambia la profundidad del stack el shove?</h2>
+<p>Imagina que estás en el botón con 12 ciegas y todos se han retirado. Solo tienes que enfrentarte a las dos ciegas, pero tu mano y las tendencias de esos jugadores siguen siendo decisivas.</p>
+<p>En una guía de estrategia publicada en 2026, 888poker sitúa con frecuencia el all-in preflop entre las opciones principales hacia las 10 ciegas o menos. Esa referencia describe una tendencia, no un umbral universal: <a href="https://www.888poker.com/magazine/poker-tournament-beginner-strategy-tips" rel="noopener noreferrer" target="_blank">esta guía sobre el juego con short stack</a> recuerda además que un stack más profundo no justifica empujar cualquier mano.</p>
+<p>Con una profundidad intermedia, compara el shove con el min-raise y con el fold. Una subida más pequeña arriesga menos fichas para ganar las ciegas, pero deja a los rivales la posibilidad de pagar o de hacer 3-bet. Cuanto más profundo es tu stack, más debe justificar el shove el riesgo adicional.</p>
+<p>Compara el <strong>stack efectivo</strong>, es decir, la cantidad que realmente puedes perder contra cada jugador que podría pagarte. Si un rival tiene menos fichas que tú, no puede cubrirte más allá de su stack. Esa diferencia importa, sobre todo cuando la eliminación y los saltos de premio entran en la ecuación.</p>
+
+<h2>¿Por qué importan la posición y los jugadores que quedan detrás?</h2>
+<p>Desde el botón, suele haber menos rivales a los que convencer de que se retiren que desde una posición temprana. Cada jugador que aún tiene que hablar es una posibilidad de call, lo que reduce tus opciones de ganar el bote sin tener que llegar al showdown.</p>
+<p>La <strong>fold equity</strong> es el valor que creas cuando tus rivales se retiran. No depende solo de tu imagen: también varía con su posición, sus tendencias y el precio que tendrán que pagar. Para estudiar las diferencias de partida según el sitio en la mesa, compara nuestros <a href="/blog/range-poker-6-max/" hreflang="fr">rangos preflop en póker</a>.</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Una persona sentada sostiene fichas rosas en una mesa de póker, en una sala interior desenfocada." loading="lazy" />
+<p>Adapta también tu elección al perfil de los jugadores. Contra rivales que se retiran a menudo, una apertura más modesta puede conseguir el mismo resultado arriesgando menos. Contra jugadores que pagan demasiado, prioriza manos que se defienden mejor cuando les pagan.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/8XDqHPAH5bg?rel=0&amp;playsinline=1" title="¿Un spot de farol fácil? #cashgamepoker #poker #pokerstrategy #pokerlife #cashgame #pokerlive" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>¿Un spot de farol fácil? #cashgamepoker #poker #pokerstrategy #pokerlife #cashgame #pokerlive</figcaption></figure>
+
+<h2>Open shove, min-raise o fold: ¿cómo elegir?</h2>
+<p>El shove puede ir bien con una mano que prefiere hacer que se retiren las manos rivales en lugar de jugar después del flop. También puede encajar cuando tu stack hace difícil jugar una subida modesta frente a un 3-bet.</p><p>La <a href="/blog/faut-il-toujours-aller-a-tapis-avec-as-roi/" hreflang="fr">mano As-Rey</a> sigue siendo fuerte, pero los pares de Ases o de Reyes la dominan preflop. Cuando un rival paga, su equity depende también de la composición de su rango.</p>
+<p>El <strong>min-raise</strong> conserva más fichas cuando los rivales se retiran y deja margen para jugar después del flop. Esta opción va mejor con manos que se juegan bien postflop, o cuando quieres que te paguen manos más débiles.</p>
+<p>El fold se impone cuando los jugadores de detrás pueden pagar demasiado a menudo y tu mano no se comporta lo bastante bien contra sus rangos de call. Una tesis universitaria de 2020 dedicada a las simulaciones de torneo examina, entre otras cosas, el efecto del tamaño de los stacks y del nivel del torneo sobre las estrategias de all-in o fold. <a href="https://era.ed.ac.uk/server/api/core/bitstreams/35e1ec7d-9c56-4a60-9e13-9bedf977bbe1/content" rel="noopener noreferrer" target="_blank">Este estudio sobre simulaciones</a> recuerda la importancia de evaluar el contexto en lugar de seguir una regla aislada.</p>
+<p>Antes de decidir, revisa cuatro elementos: el stack efectivo, tu posición, la probabilidad de call y la presión de los saltos de premio. Para trabajar la selección de manos sin confundir fuerza aparente con decisión rentable, repasa también nuestra <a href="/blog/quizz-1-selection-des-mains-preflop/" hreflang="fr">selección de manos preflop</a>.</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-302b1c57-b301-4324-b23b-9e24a9fb137f-img-2.webp" alt="Checklist de cuatro puntos para decidir un shove preflop: stack efectivo, posición, riesgo de call e ICM." loading="lazy" />
+
+<p>Esta checklist ayuda a estructurar la decisión, pero no sustituye el análisis de la estructura del torneo ni de las reacciones probables de los jugadores.</p>
+
+<h2>¿Cómo integrar el ICM y trabajar tus rangos?</h2>
+<p>Cerca de la burbuja o de un salto de premios, el valor de las fichas ya no se reduce a su valor en el torneo. Un shove arriesgado puede costarte más de lo que aporta, sobre todo si tu eliminación está cerca. Una guía de estrategia de torneos publicada en 2026 por 888poker recuerda que las <a href="/blog/tableau-push-or-fold/" hreflang="fr">tablas push-fold</a> son un marco de partida, no la única opción, y que el raise-fold conserva su lugar en ciertos spots. <a href="https://www.888poker.com/magazine/strategy/late-stage-poker-tournament-strategy" rel="noopener noreferrer" target="_blank">Esta guía sobre el final de torneo</a> subraya también la importancia de los saltos de premio y de los stacks en juego.</p>
+<p>Después de una sesión, anota la posición, las ciegas, los antes, los stacks y los jugadores que podían pagarte. Un análisis publicado en febrero de 2026 en <a href="https://www.cardplayer.com/wp-content/uploads/2026/02/39_03_web.pdf" rel="noopener noreferrer" target="_blank">la sección de estrategia de Card Player</a> ilustra un principio útil: un farol se juzga también por su equity cuando le pagan, no solo por su capacidad de hacer que los rivales se retiren.</p>
+<p>Para conectar las decisiones preflop con el contexto más amplio del torneo, puedes profundizar en nuestra <a href="/es/blog/estrategia-de-torneo-poker/">estrategia de torneos de póker</a>. El objetivo es entender por qué una mano cambia de valor según la posición, los stacks y los jugadores que aún tienen que hablar, en lugar de recitar una tabla sin adaptarla.</p>
+
+<section class="article-conclusion"><h2>Lo esencial sobre el open shove</h2><p>Un <strong>all-in preflop</strong> se decide a partir de la profundidad efectiva, la posición, los calls esperados y el ICM. Usa los rangos como punto de partida y luego compara el shove con el min-raise y el fold según los jugadores que aún tienen que hablar. En la burbuja, comprueba también qué perderías con la eliminación.</p></section>
+<section class="brand-cta"><h2>Estructura tus decisiones en torneo</h2><p>Los rangos dan referencias, pero aplicarlos exige también evaluar a los rivales y entender tus propios errores. Para mejorar tus decisiones preflop y su relación con el resto de la mano, un acompañamiento individual adaptado a tu formato puede complementar tu trabajo personal.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Sala del Tiempo combina acompañamiento individual, contenido metodológico, comunidad y trabajo de preparación mental. La Ecuación 3D une el diagnóstico de tus leaks, la lectura de los patrones del rival y una matriz de decisión desde el preflop hasta el river. El programa de mentoría cubre torneos, cash game y otros formatos. El acceso es por solicitud, empezando por el diagnóstico gratis. Puedes <a href="/es/coaching-poker/">descubrir el programa de mentoría</a> y comprobar si encaja con tu forma de trabajar.</p></section>
+<section class="article-faq"><h2>Preguntas frecuentes</h2><h3>¿Cuál es la diferencia entre un open shove y un resteal?</h3><p>El open shove ocurre cuando todos se han retirado hasta ti y eres el primero en poner fichas voluntariamente. El resteal es un all-in como 3-bet tras la apertura de un rival.</p><h3>¿Con cuántas ciegas hay que hacer shove?</h3><p>No hay un umbral válido para todas las posiciones y todas las mesas. La profundidad, los jugadores de detrás y la estructura del torneo determinan si es mejor el shove, el min-raise o el fold.</p><h3>¿Es siempre mejor el open shove con un stack corto?</h3><p>No. Un stack corto suele dar más importancia al enfoque push-fold, pero algunas situaciones conservan otras opciones, según tu posición y los rivales.</p><h3>¿Por qué cambia la posición el rango de shove?</h3><p>Cuanto más tarde hablas, menos jugadores quedan a los que convencer de que se retiren. Desde una posición temprana, más rivales pueden pagar todavía, y eso cambia el riesgo de la jugada.</p><h3>¿Puede un programa de mentoría ayudarte a elegir mejor tus shoves?</h3><p>La Sala del Tiempo ofrece acompañamiento individual y un trabajo adaptado al formato y a los puntos débiles de cada jugador. El acceso es por solicitud, empezando por el diagnóstico gratis.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">¿Qué fuga te cuesta más dinero?</p>
+        <p>El diagnóstico gratis en 9 preguntas: tu fuga n.º 1 al instante, y después tu clasificación completa y la guía de las 7 fugas.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/es/">Vincent Coach Poker</a>
+        <p>Mi misión: ayudar a los jugadores de póker a generar un ingreso regular y duradero en las mesas con el método de la Ecuación 3D.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/mi-historia/">Mi historia</a></li>
+          <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+          <li><a href="/es/coaching-poker/" data-seo="coaching">Coaching de póker</a></li>
+          <li><a href="/es/testimonios/">Testimonios</a></li>
+          <li><a href="/es/blog/">Artículos</a></li>
+          <li><a href="/es/guia-fugas-poker/">Guía de las 7 fugas</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condiciones de venta (en francés)</a> · <a href="/mentions-legales/" hreflang="fr">Aviso legal (en francés)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
