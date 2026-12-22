@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Тильт в покере: как сохранять спокойствие за столом · Vincent Coach Poker</title>
+<meta name="description" content="Тильт в покере: как не тильтовать за столом. Узнайте ранние признаки, триггеры и простую рутину, которая защитит вас от импульсивных решений.">
+<link rel="canonical" href="https://vincentcoachpoker.com/ru/blog/tilt-v-pokere/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ru/blog/tilt-v-pokere/">
+<meta property="og:title" content="Тильт в покере: как сохранять спокойствие за столом">
+<meta property="og:description" content="Тильт в покере: как не тильтовать за столом. Узнайте ранние признаки, триггеры и простую рутину, которая защитит вас от импульсивных решений.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Тильт в покере: как сохранять спокойствие за столом", "description": "Тильт в покере: как не тильтовать за столом. Узнайте ранние признаки, триггеры и простую рутину, которая защитит вас от импульсивных решений.", "url": "https://vincentcoachpoker.com/ru/blog/tilt-v-pokere/", "mainEntityOfPage": "https://vincentcoachpoker.com/ru/blog/tilt-v-pokere/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "ru", "datePublished": "2026-12-22T11:33:23Z", "dateModified": "2026-12-22T11:33:23Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ru/moya-istoriya/", "jobTitle": "Покерный тренер", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/le-tilt-comment-garder-son-sang-froid/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vincentcoachpoker.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://vincentcoachpoker.com/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Тильт в покере: как сохранять спокойствие за столом", "item": "https://vincentcoachpoker.com/ru/blog/tilt-v-pokere/"}]}]}</script>
+<script src="/assets/i18n/ru.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/le-tilt-comment-garder-son-sang-froid/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-tilt/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/tilt-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/tilt-no-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/tilt-poker-vermeiden/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/tilt-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/tilt-v-pokere/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/tilt-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-tilt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/poker-tilt/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/le-tilt-comment-garder-son-sang-froid/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Значит ли бэд бит, что я на тильте?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, бэд бит описывает неудачный результат, а не ваше психическое состояние. Тильт появляется, когда эмоции начинают менять ваши решения или манеру игры."}}, {"@type": "Question", "name": "Как понять, что я начинаю тильтовать?", "acceptedAnswer": {"@type": "Answer", "text": "Ищите отклонения от обычной игры: спешку, слишком широкий набор рук или желание отыграть потери. Если эти признаки повторяются, закончите сессию как можно скорее."}}, {"@type": "Question", "name": "Нужно ли бросать игру, как только вы раздражены?", "acceptedAnswer": {"@type": "Answer", "text": "Не обязательно, но раздражение, которое мешает концентрации, требует паузы. Если вы не можете вернуться к своим критериям решений, заканчивайте сессию."}}, {"@type": "Question", "name": "Можно ли полностью избежать тильта в покере?", "acceptedAnswer": {"@type": "Answer", "text": "Рутина и правила остановки помогают ограничить импульсивные решения, но не убирают все эмоции. Полезнее всего распознавать свои сигналы и действовать до того, как стратегия поплывёт."}}, {"@type": "Question", "name": "Может ли сопровождение помочь поработать с тильтом?", "acceptedAnswer": {"@type": "Answer", "text": "Сопровождение помогает разобрать ваши триггеры, психологические лики и решения. Комната времени включает психологическую подготовку и персональную поддержку, хотя отдельного протокола именно для тильта в её описании нет."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ru/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ru/">Главная</a></li>
+      <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+      <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+      <li><a href="/ru/otzyvy/">Отзывы</a></li>
+      <li><a href="/ru/blog/">Блог</a></li>
+      <li><a class="btn" href="/ru/diagnostika/">Бесплатная диагностика</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Язык : Русский"><span data-flag="ru">RU</span></summary><span class="lang-list"><a href="/blog/le-tilt-comment-garder-son-sang-froid/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/poker-tilt/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/tilt-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/tilt-no-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/tilt-poker-vermeiden/" hreflang="de" lang="de" data-flag="de">Deutsch</a><a href="/it/blog/tilt-poker/" hreflang="it" lang="it" data-flag="it">Italiano</a><span lang="ru" data-flag="ru" aria-current="true">Русский</span><a href="/pl/blog/tilt-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/poker-tilt/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/poker-tilt/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Опубликовано 22 декабря 2026</span>
+      <h1>Тильт в покере: как сохранять спокойствие за столом</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Переполненный покерный зал: на переднем плане сидит игрок, на заднем плане видны другие столы." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Кратко:</strong> с тильтом справляются так: замечают ранние сигналы, прерывают сессию, когда решения расходятся с вашей стратегией, а затем спокойно разбирают, что его вызвало. Рутина до игры, во время неё и после неё защищает дисциплину и помогает не путать плохую карту с ошибкой в решении.</div>
+<p>Достаточно ли одной неудачной ривер-карты, чтобы вы начали рейзить слишком широко, заколлировали ставку, которую обычно сфолдили бы, или сели за новую сессию ради отыгрыша? <strong>Тильт в покере</strong> начинается тогда, когда эмоции меняют ваш план. Чтобы яснее видеть свои решения в тяжёлые моменты, прочтите про <a href="/blog/le-coaching-poker-aide-t-il-a-mieux-gerer-le-tilt-et-les-decisions-difficiles/" hreflang="fr">работу с тильтом и сложными решениями</a>: это одно из направлений нашего индивидуального сопровождения.</p>
+<p>Тильт не сводится к злости: он может проявляться и как нетерпение, необычная склонность к риску или желание немедленно отыграть потерю. Исследование 2020 года с участием 291 онлайн-игрока в покер изучало связь между эпизодами тильта и чрезмерной игрой. Оно подчёркивает, что такие эпизоды важно замечать, но не доказывает, что один лишь тильт приводит к проблемам с азартными играми. (<a href="https://pubmed.ncbi.nlm.nih.gov/32668576/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov</a>)</p>
+<h2>Что такое тильт в покере?</h2>
+<p>Игрок может проиграть крупный банк и не оказаться в тильте. Разница не столько в результате, сколько в следующем решении: вы по-прежнему выбираете действие, подходящее к ситуации, или реагируете, чтобы отомстить, успокоиться или стереть потерю?</p>
+<p>Тильт означает <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7400001/" target="_blank" rel="noopener noreferrer">потерю эмоционального контроля</a>, которая нарушает мышление и уводит игрока от его стратегии. Признаки обычно вполне конкретные: вы играете больше рук, чем планировали, повышаете ставки без стратегической причины, думаете над решениями всё меньше или смотрите на результат вместо информации, которая у вас есть.</p>
+<p>Чтобы заметить тильт, сравните свои решения с обычной манерой игры. Одной раздачи для вывода мало. А вот несколько отклонений подряд на фоне чувства спешки или раздражения уже повод для паузы.</p>
+<h2>Почему вы теряете самообладание?</h2>
+<p>Запустить тильт могут <strong>бэд бит</strong>, дорогая ошибка, серия проигрышей или реплика соперника. Усталость и стресс вне игры тоже мешают удерживать внимание. Триггер у всех разный, но реакцию видно по изменению поведения.</p>
+<p>Диссертация Хельсинкского университета 2013 года связывает эмоциональную чувствительность к потерям с более тяжёлым тильтом. Она же ставит под сомнение мысль, что опыт защищает автоматически: он может помочь лучше замечать свои реакции, но не исключает эпизодов тильта.</p>
+<p>Дисперсия объясняет, почему хорошее решение не всегда выигрывает раздачу. Но она не оправдывает перемену игры ради того, чтобы догнать потерю. Если плохие результаты регулярно запускают такую реакцию, стоит разобраться, как <a href="/blog/gerer-les-swings-au-poker/" hreflang="fr">справляться со свингами в покере</a>: это поможет отделять колебания от решений.</p>
+<h2>Что делать при первых признаках тильта?</h2>
+<p>Когда вы замечаете необычную реакцию, не пытайтесь «выиграть следующую раздачу», чтобы успокоиться. Остановите игру при первой разумной возможности, отойдите от столов и дайте напряжению спасть, а уже потом решайте, продолжать или нет.</p>
+<ol>
+<li><strong>Назовите сигнал</strong>: раздражение, спешка, желание отыграться или потеря концентрации.</li>
+<li><strong>Сделайте паузу</strong>: встаньте, медленно подышите и не рейзите ради того, чтобы вернуть деньги.</li>
+<li><strong>Вернитесь к решению</strong>: спросите себя, поступили бы вы так же без этой потери или без предыдущей раздачи.</li>
+</ol>
+<p>Если вы играете турнир и не можете выйти из-за стола, замедлите решение и вернитесь к фактам раздачи: позициям, предыдущим действиям и доступным вариантам. Ближайшая цель не в том, чтобы убрать эмоцию, а в том, чтобы она не выбирала действие вместо вас.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Несколько игроков за покерным столом держат фишки и карты в помещении." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Как снизить риск перед сессией?</h2>
+<p><strong><a href="/blog/comment-gerer-ses-emotions-au-poker/" hreflang="fr">Управление эмоциями</a></strong> начинается до первой раздачи. Заранее определите длительность игры и условия остановки, например сильную усталость, потерю концентрации или стойкое желание отыграться. Правило, принятое на холодную голову, проще выполнить под давлением.</p>
+<p>Проверьте и своё состояние, прежде чем садиться: выспались ли вы, не заняты ли мысли чем-то другим, есть ли время играть без спешки? Если вы уже раздражены или рассеяны, перенести сессию иногда оказывается самым дисциплинированным решением.</p>
+<p>Наконец, подготовьте короткое напоминание о стратегии, например: «я выбираю действие по информации в раздаче, а не по предыдущему результату». Если повторяющиеся проигрыши выбивают вас из колеи, наши советы о том, как <a href="/ru/blog/dispersiya-v-pokere/">справляться с дисперсией в покере</a>, помогут увидеть эти колебания как часть игры.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-d65ab0e1-e483-4464-a174-0ca73406e828-img-2.webp" alt="Иллюстрированный чек-лист из трёх шагов: заметить сигнал, сделать паузу и вернуться к решению на холодную голову." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Как разобрать сессию после эпизода тильта?</h2>
+<p>Когда сессия закончилась, запишите контекст, триггер и решения, которые за ним последовали. Отделяйте наблюдаемые факты от интерпретации: «я проиграл с рукой-фаворитом» описывает результат, а «мне нужно повысить ставки, чтобы отыграться» уже эмоциональный вывод.</p>
+<p>Затем вернитесь к раздачам, о которых идёт речь, и спросите себя, соответствовало ли решение вашей стратегии в тот момент, когда вы его принимали. Принстонская диссертация 2025 года исследовала выявление тильта по истории рук в онлайне. Это показывает, что полезнее смотреть на последовательности игры, а не только на итог одной раздачи.</p>
+<p>Если эпизоды повторяются, ищите общую закономерность: тот же тип потери, то же время сессии или та же импульсивная реакция. Чтобы понять, чем плохая серия отличается от проблемы в методе, можно также заглянуть в наши ориентиры о том, как <a href="/blog/comment-gerer-les-bad-runs/" hreflang="fr">справляться с бэд-ранами</a>.</p>
+<h2>Как вернуть ясную игру</h2><p>Сохранять спокойствие в покере не значит ничего не чувствовать. Нужно распознавать признаки тильта, останавливаться до того, как решения начнут дрейфовать, а затем разбирать, что их запустило. Правило остановки, заданное заранее, и регулярный разбор раздач помогают защитить вашу стратегию даже после неприятной раздачи.</p></section>
+<section class="brand-cta"><h2>Индивидуальное сопровождение для структурного роста</h2><p>Когда тильт возвращается часто, чтобы найти свои триггеры и понять свои решения, нужен метод, которому вы следуете со временем. Наша программа менторства сочетает психологическую подготовку, индивидуальное сопровождение и работу над игровыми решениями, с подходом под формат и трудности каждого игрока.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Комната времени: это программа менторства со структурированным материалом и сообществом, вход по заявке. Метод, в частности, работает с диагностикой психологических и технических ликов и с принятием решений от префлопа до ривера. Результаты зависят от вашей вовлечённости и от того, как вы применяете проработанное. Чтобы узнать больше, <a href="/ru/trener-po-pokeru/">познакомьтесь с программой менторства по покеру</a>.</p></section>
+<section class="article-faq"><h2>Часто задаваемые вопросы</h2><h3>Значит ли бэд бит, что я на тильте?</h3><p>Нет, бэд бит описывает неудачный результат, а не ваше психическое состояние. Тильт появляется, когда эмоции начинают менять ваши решения или манеру игры.</p><h3>Как понять, что я начинаю тильтовать?</h3><p>Ищите отклонения от обычной игры: спешку, слишком широкий набор рук или желание отыграть потери. Если эти признаки повторяются, закончите сессию как можно скорее.</p><h3>Нужно ли бросать игру, как только вы раздражены?</h3><p>Не обязательно, но раздражение, которое мешает концентрации, требует паузы. Если вы не можете вернуться к своим критериям решений, заканчивайте сессию.</p><h3>Можно ли полностью избежать тильта в покере?</h3><p>Рутина и правила остановки помогают ограничить импульсивные решения, но не убирают все эмоции. Полезнее всего распознавать свои сигналы и действовать до того, как стратегия поплывёт.</p><h3>Может ли сопровождение помочь поработать с тильтом?</h3><p>Сопровождение помогает разобрать ваши триггеры, психологические лики и решения. Комната времени включает психологическую подготовку и персональную поддержку, хотя отдельного протокола именно для тильта в её описании нет.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Какой лик обходится вам дороже всего?</p>
+        <p>Бесплатная диагностика из 9 вопросов: сразу ваш лик №1, затем полный рейтинг и руководство по 7 ликам.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ru/">Vincent Coach Poker</a>
+        <p>Моя миссия: помогать игрокам в покер выстроить стабильный, долгосрочный доход за столами с помощью метода «Уравнение 3D».</p>
+      </div>
+      <div>
+        <h3>Соцсети</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ссылки</h3>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+          <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+          <li><a href="/ru/trener-po-pokeru/" data-seo="coaching">Коучинг по покеру</a></li>
+          <li><a href="/ru/otzyvy/">Отзывы</a></li>
+          <li><a href="/ru/blog/">Блог</a></li>
+          <li><a href="/ru/gid-po-likam/">Руководство по 7 ликам</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Условия продажи (на французском)</a> · <a href="/mentions-legales/" hreflang="fr">Юридическая информация (на французском)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

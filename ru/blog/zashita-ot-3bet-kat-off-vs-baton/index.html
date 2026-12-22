@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Защита от 3-бета: катофф против баттона в 3-бет поте · Vincent Coach Poker</title>
+<meta name="description" content="Защита от 3-бета катофф против баттона: префлоп-рейнджи, выбор между коллом и 4-бетом и план игры после флопа с учётом борда и стеков.">
+<link rel="canonical" href="https://vincentcoachpoker.com/ru/blog/zashita-ot-3bet-kat-off-vs-baton/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ru/blog/zashita-ot-3bet-kat-off-vs-baton/">
+<meta property="og:title" content="Защита от 3-бета: катофф против баттона в 3-бет поте">
+<meta property="og:description" content="Защита от 3-бета катофф против баттона: префлоп-рейнджи, выбор между коллом и 4-бетом и план игры после флопа с учётом борда и стеков.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Защита от 3-бета: катофф против баттона в 3-бет поте", "description": "Защита от 3-бета катофф против баттона: префлоп-рейнджи, выбор между коллом и 4-бетом и план игры после флопа с учётом борда и стеков.", "url": "https://vincentcoachpoker.com/ru/blog/zashita-ot-3bet-kat-off-vs-baton/", "mainEntityOfPage": "https://vincentcoachpoker.com/ru/blog/zashita-ot-3bet-kat-off-vs-baton/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp", "inLanguage": "ru", "datePublished": "2026-12-22T11:33:23Z", "dateModified": "2026-12-22T11:33:23Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ru/moya-istoriya/", "jobTitle": "Покерный тренер", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/les-pots-3bet-cut-off-vs-bouton-en-defense-highlights-207/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vincentcoachpoker.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://vincentcoachpoker.com/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Защита от 3-бета: катофф против баттона в 3-бет поте", "item": "https://vincentcoachpoker.com/ru/blog/zashita-ot-3bet-kat-off-vs-baton/"}]}]}</script>
+<script src="/assets/i18n/ru.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/les-pots-3bet-cut-off-vs-bouton-en-defense-highlights-207/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/cutoff-vs-button-3bet-defense/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/defensa-3bet-cutoff-vs-boton-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/defesa-3bet-cutoff-vs-botao/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/3bet-pot-cutoff-button/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/difesa-3bet-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/zashita-ot-3bet-kat-off-vs-baton/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/les-pots-3bet-cut-off-vs-bouton-en-defense-highlights-207/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Кто защищается от 3-бета в споте катофф против баттона?", "acceptedAnswer": {"@type": "Answer", "text": "Обычный случай: катофф открывает, а баттон делает рейз сверху. Тогда катофф выбирает между фолдом, коллом и 4-бетом."}}, {"@type": "Question", "name": "Почему катофф играет без позиции?", "acceptedAnswer": {"@type": "Answer", "text": "На постфлоп-улицах баттон ходит после него. Поэтому катоффу нужно предугадывать ставки соперника и выбирать руки, способные продолжать без преимущества позиции."}}, {"@type": "Question", "name": "Какие руки стоит коллировать против 3-бета баттона?", "acceptedAnswer": {"@type": "Answer", "text": "Ответ зависит от размера ставки, стеков и предполагаемого рейнджа 3-бета. Оставляйте руки с ценностью для продолжения и достаточной играбельностью, не защищая механически каждую пару или каждую одномастную руку."}}, {"@type": "Question", "name": "Когда выбирать 4-бет вместо колла?", "acceptedAnswer": {"@type": "Answer", "text": "4-бет нужен, чтобы получать вэлью с самыми сильными руками и балансировать рейндж подходящими блефами. Колл больше подходит рукам, которые хорошо играются после флопа и которым не нужно сразу раздувать пот."}}, {"@type": "Question", "name": "Достаточно ли таблицы рейнджей, чтобы прогрессировать?", "acceptedAnswer": {"@type": "Answer", "text": "Таблица даёт отправную точку, но не заменяет анализ размеров ставок, стеков и текстур. Комната времени предлагает индивидуальную программу менторства, чтобы структурировать техническую работу и решения за столом."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ru/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ru/">Главная</a></li>
+      <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+      <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+      <li><a href="/ru/otzyvy/">Отзывы</a></li>
+      <li><a href="/ru/blog/">Блог</a></li>
+      <li><a class="btn" href="/ru/diagnostika/">Бесплатная диагностика</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Язык : Русский"><span data-flag="ru">RU</span></summary><span class="lang-list"><a href="/blog/les-pots-3bet-cut-off-vs-bouton-en-defense-highlights-207/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/cutoff-vs-button-3bet-defense/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/defensa-3bet-cutoff-vs-boton-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/defesa-3bet-cutoff-vs-botao/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/3bet-pot-cutoff-button/" hreflang="de" lang="de" data-flag="de">Deutsch</a><a href="/it/blog/difesa-3bet-poker/" hreflang="it" lang="it" data-flag="it">Italiano</a><span lang="ru" data-flag="ru" aria-current="true">Русский</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Опубликовано 22 декабря 2026</span>
+      <h1>Защита от 3-бета: катофф против баттона в 3-бет поте</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Человек держит розовые фишки за покерным столом в игровом зале." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Кратко:</strong> когда катофф открывает рейзом, а баттон делает 3-бет, катофф защищается без позиции и выбирает между фолдом, коллом и 4-бетом. Решение зависит от размера ставки, эффективных стеков и рейнджа соперника. После флопа текстура борда и изменение эквити подсказывают, где коллировать, где рейзить, а где фолдить.</div>
+<p>Всегда ли у баттона преимущество в 3-бет поте против катоффа? Позиция после флопа остаётся за ним, но каждое решение зависит ещё и от префлоп-рейнджа и от борда. Чтобы разобрать эту дуэль в контексте, прочитайте <a href="/blog/les-pots-3bet-bouton-vs-cut-off-highlights-189/" hreflang="fr">стратегию игры в 3-бет потах на баттоне против катоффа</a>. <strong>Защита от 3-бета в споте катофф против баттона</strong> начинается с простого различия: кто открыл раздачу, кто сделал рейз сверху и кто будет говорить последним.</p>
+<p>В разбираемой ситуации катофф открывает, баттон делает 3-бет, а катофф решает продолжить. Он играет без позиции, то есть после флопа ходит раньше баттона. Рейндж для защиты не сводится к списку рук: он должен учитывать решения на разных текстурах и при разных размерах ставок.</p>
+<h2>Кто защищается и у кого позиция после флопа?</h2>
+<p>Представьте, что катофф открылся, а баттон ответил 3-бетом. У катоффа есть три варианта: фолд, колл или 4-бет. Если он коллирует, баттон сохраняет позицию на следующих улицах. Отсутствие позиции влияет на то, как катофф реализует своё эквити и какие руки выбирает для продолжения.</p>
+<p>Баттон не обязательно имеет лучшую руку на каждом флопе. Зато он ходит после соперника, и это облегчает его решения о ставках и контроле пота. Поэтому <strong>рейндж катоффа против баттона в покере</strong> должен включать руки, способные продолжать на разных типах бордов, а не только руки, сильные префлоп.</p>
+<p>В <a href="https://fr.pokernews.com/strategie/trois-erreurs-preflop-et-les-tableaux-pour-les-corriger-77187.htm" rel="noopener noreferrer" target="_blank">статье PokerNews о префлоп-ошибках</a> напоминают, что позиция, выбранные руки и покрываемые борды влияют на построение рейнджей. Эта рамка помогает понять, почему две руки близкой силы после флопа играются по-разному.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Игроки за столом перебирают карты и фишки в покерном зале." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Как построить префлоп-защиту катоффа?</h2>
+<p>Против 3-бета баттона начните с размера ставки и эффективных стеков. Большая ставка повышает цену колла и сужает пространство для манёвра после флопа. Сумма, которую катофф уже вложил, не оправдывает колл: важна только прибыльность решения с этого момента.</p>
+<p>Разделите свои руки на три категории: фолд, колл и 4-бет. Самые сильные руки формируют вэлью-часть 4-бета. К ним можно добавить некоторые руки с блокерами в качестве блефа, а играбельные руки, которые хорошо чувствуют себя на флопе, могут войти в <strong>рейндж для колла</strong>. Слишком слабые руки и те, которые трудно защищать, уходят в фолд.</p>
+<p>Таблицы остаются ориентирами, привязанными к конкретным допущениям. В <a href="https://www.888poker.com/magazine/strategy/texas-holdem/3-bet-poker/" rel="noopener noreferrer" target="_blank">руководстве 888poker по рейнджам для 3-бета</a> ситуации разделены в том числе по позиции и глубине стека. Возьмите таблицу как отправную точку, а потом подстройте её под размер ставки и профиль соперника.</p>
+<p>Чтобы допущения оставались согласованными в кэш-игре, сверяйте свои решения с <a href="/blog/range-poker-6-max/" hreflang="fr">рейнджами в покере 6-max</a>. Таблица открытия, рейндж защиты и рейндж 4-бета должны описывать один и тот же сценарий, с теми же позициями и теми же глубинами стека.</p>
+<h2>Как защищаться после флопа без позиции?</h2>
+<p>На флопе A-K-4 без флеш-дро у баттона в рейндже 3-бета часто много сильных комбинаций из крупных карт. Он может сделать небольшую ставку многими типами рук. Но катофф не должен отвечать, опираясь только на абсолютную силу своей пары: дро, будущие карты и размер ставки тоже имеют значение.</p>
+<p>На низкой связанной текстуре, например 8-7-6, у катоффа могут остаться сильные руки и дро, которых у баттона бывает не всегда. Ответ не в том, чтобы рейзить все хорошие руки. Выбирайте руки для колла, чек-рейза и фолда с учётом их эквити и возможностей продолжить на терне.</p>
+<p><strong>Карты терна</strong> могут изменить преимущество рейнджей. Старшая карта способна усилить часть комбинаций баттона, а карта, которая соединяется с руками катоффа, может изменить ценность его пар и дро. Решение должно соответствовать рейнджу, который приходит на эту улицу, а не только руке, которая у вас на руках.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)</figcaption></figure>
+<h2>Какие ориентиры использовать для размеров ставок и терна?</h2>
+<p>Префлоп-колл приводит к большому поту относительно оставшихся стеков. Это соотношение называется <strong>SPR</strong>: оно сокращает число возможных ставок, прежде чем игроки окажутся в пот-коммите. Учебные материалы по покеру Калифорнийского университета в Беркли за 2025 год указывают, что стандартные размеры 3-бета часто немного превышают размер пота. Фактически использованный размер затем определяет цену вашей защиты.</p>
+<p>На флопе отмечайте, как ходит баттон: ставит мало, ставит много или чекает. Небольшая ставка позволяет продолжать большим числом рук, но это не делает каждую пару выгодной для колла. Против крупной ставки отдавайте предпочтение рукам, которые выдержат ещё одно давление или могут улучшиться до сильной комбинации.</p>
+<p>На терне спросите себя, какие более слабые руки ещё могут ставить и какие более сильные руки могут сбросить. <strong>Блокеры</strong> помогают выбрать между блефами схожей силы: карта у вас на руках может сократить комбинации соперника, но может и заблокировать его блефы. Не ставьте автоматически только потому, что не попали в дро.</p>
+<h2>Как отрабатывать этот спот, не заучивая отдельную таблицу?</h2>
+<p>После сессии сгруппируйте раздачи по префлопу, флопу и терну. Для каждого решения запишите позицию, стеки, размер ставки и категорию рук соперника, на которую вы целились. Такая рутина помогает отличить ошибку в рейндже от ошибки в чтении борда.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-499f49e6-cdf2-4a42-b65b-acecbc0bf04f-img-2.webp" alt="Инфографика из трёх шагов: позиция, рейндж и флоп." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Когда одни и те же решения повторяются, продуманный метод лучше импровизации в каждой раздаче. Вы также можете <a href="/blog/simplifier-ses-strategies-avec-un-3bet-pot-highlights-175/" hreflang="fr">упростить свои решения в 3-бет поте</a>, связав префлоп-рейнджи с планами на постфлоп. Цель в том, чтобы заранее знать, какие руки продолжают на важных текстурах.</p>
+<p>Индивидуальное сопровождение помогает находить повторяющиеся ошибки в таких ситуациях и строить план под ваш формат. Стратегия игры в 3-бет потах зависит от конкретных параметров, в частности от глубины стеков и привычек соперника, а не от единого ответа, подходящего на все случаи.</p>
+<section class="article-conclusion"><h2>Главное о защите катоффа против баттона</h2><p>Когда катофф открывает, а баттон делает 3-бет, катофф защищается без позиции. Стройте варианты фолда, колла и 4-бета, исходя из размера ставки, стеков и рейнджа соперника, а затем пересматривайте каждую руку в зависимости от флопа и терна. Таблица служит рабочей основой, а не автоматическим решением.</p></section>
+<section class="brand-cta"><h2>Оцените свою стратегию в покере</h2><p>Вы знаете принципы, но всё ещё сомневаетесь, коллировать, рейзить или фолдить в 3-бет потах? Взгляд со стороны поможет заметить повторяющиеся ошибки и упорядочить решения от префлопа до ривера.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Комната времени сочетает индивидуальное сопровождение, метод принятия решений и сообщество игроков. Vincent Bellepaume начинал с микролимитов NL2 и NL5, затем играл в Монреале, Лас-Вегасе и на Мальте. Он заявляет о более чем 100 000 € прибыли за столами в 2025 году. Результаты зависят от вашей работы и от того, насколько хорошо вы применяете метод. Доступ к программе менторства открывается по заявке, начиная с бесплатной диагностики. Чтобы обсудить ваши задачи, <a href="/ru/diagnostika/">пройдите бесплатную диагностику игры в покер</a>.</p></section>
+<section class="article-faq"><h2>Часто задаваемые вопросы</h2><h3>Кто защищается от 3-бета в споте катофф против баттона?</h3><p>Обычный случай: катофф открывает, а баттон делает рейз сверху. Тогда катофф выбирает между фолдом, коллом и 4-бетом.</p><h3>Почему катофф играет без позиции?</h3><p>На постфлоп-улицах баттон ходит после него. Поэтому катоффу нужно предугадывать ставки соперника и выбирать руки, способные продолжать без преимущества позиции.</p><h3>Какие руки стоит коллировать против 3-бета баттона?</h3><p>Ответ зависит от размера ставки, стеков и предполагаемого рейнджа 3-бета. Оставляйте руки с ценностью для продолжения и достаточной играбельностью, не защищая механически каждую пару или каждую одномастную руку.</p><h3>Когда выбирать 4-бет вместо колла?</h3><p>4-бет нужен, чтобы получать вэлью с самыми сильными руками и балансировать рейндж подходящими блефами. Колл больше подходит рукам, которые хорошо играются после флопа и которым не нужно сразу раздувать пот.</p><h3>Достаточно ли таблицы рейнджей, чтобы прогрессировать?</h3><p>Таблица даёт отправную точку, но не заменяет анализ размеров ставок, стеков и текстур. Комната времени предлагает индивидуальную программу менторства, чтобы структурировать техническую работу и решения за столом.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Какой лик обходится вам дороже всего?</p>
+        <p>Бесплатная диагностика из 9 вопросов: сразу ваш лик №1, затем полный рейтинг и руководство по 7 ликам.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ru/">Vincent Coach Poker</a>
+        <p>Моя миссия: помогать игрокам в покер выстроить стабильный, долгосрочный доход за столами с помощью метода «Уравнение 3D».</p>
+      </div>
+      <div>
+        <h3>Соцсети</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ссылки</h3>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+          <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+          <li><a href="/ru/trener-po-pokeru/" data-seo="coaching">Коучинг по покеру</a></li>
+          <li><a href="/ru/otzyvy/">Отзывы</a></li>
+          <li><a href="/ru/blog/">Блог</a></li>
+          <li><a href="/ru/gid-po-likam/">Руководство по 7 ликам</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Условия продажи (на французском)</a> · <a href="/mentions-legales/" hreflang="fr">Юридическая информация (на французском)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
