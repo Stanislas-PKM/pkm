@@ -1,4 +1,12 @@
 {
+  "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
+    "image_alt": "Una sala da poker interna animata, con persone sedute intorno a più tavoli.",
+    "meta_description": "Multitabling poker: scopri quanti tavoli giocare valutando concentrazione, qualità delle decisioni e guadagno orario prima di aumentare il volume.",
+    "published_at": "2026-12-22T10:32:33.892314Z",
+    "slug": "multitabling-poker",
+    "source_revision": "1797808753221883",
+    "title": "Multitabling poker: quanti tavoli giocare davvero"
+  },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
     "image_alt": "Carte e chip su un tavolo da poker, a evocare una decisione strategica bilanciata.",
     "meta_description": "GTO nel poker: capisci l’equilibrio di Nash, il ruolo dei solver e quando adattare la tua strategia per prendere decisioni più consapevoli.",
@@ -6,5 +14,37 @@
     "slug": "gto-poker",
     "source_revision": "1791837535255173",
     "title": "GTO nel poker: capire l’equilibrio e decidere meglio"
+  },
+  "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
+    "image_alt": "Una persona tiene in mano chip rosa a un tavolo da poker, in una sala da gioco al chiuso.",
+    "meta_description": "Difesa nei pot 3bet poker tra cutoff e bottone: range preflop, scelta tra call e 4bet e aggiustamenti postflop in base a flop e stack.",
+    "published_at": "2026-12-22T10:32:33.893818Z",
+    "slug": "difesa-3bet-poker",
+    "source_revision": "1797837583159306",
+    "title": "Difesa nei pot 3bet: cutoff contro bottone nel poker"
+  },
+  "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
+    "image_alt": "Sala da poker affollata, con una persona in primo piano seduta a un tavolo.",
+    "meta_description": "Varianza nel poker: scopri come proteggere il bankroll, analizzare le tue decisioni e mantenere la rotta durante i periodi difficili.",
+    "published_at": "2026-12-22T10:32:33.894352Z",
+    "slug": "varianza-poker",
+    "source_revision": "1797347826755876",
+    "title": "Come gestire la varianza nel poker e proteggere il bankroll"
+  },
+  "c4576c25-ed2d-49c0-97f2-46118bd3ccac": {
+    "image_alt": "Sala da poker al chiuso affollata: in primo piano un giocatore alza la mano mentre altre persone circondano i tavoli.",
+    "meta_description": "Strategia torneo poker: adatta il tuo gioco a bui, stack, profili degli avversari e pressione dell’ICM vicino ai premi, fase dopo fase.",
+    "published_at": "2026-12-22T10:32:33.894986Z",
+    "slug": "strategia-torneo-poker",
+    "source_revision": "1797419142339433",
+    "title": "Strategia torneo poker: adatta il gioco a ogni fase"
+  },
+  "d65ab0e1-e483-4464-a174-0ca73406e828": {
+    "image_alt": "Sala da poker affollata, con un giocatore seduto in primo piano e altri tavoli sullo sfondo.",
+    "meta_description": "Tilt nel poker: riconosci gli inneschi e adotta una routine per non prendere decisioni impulsive e restare lucido al tavolo.",
+    "published_at": "2026-12-22T10:32:33.895524Z",
+    "slug": "tilt-poker",
+    "source_revision": "1797348129002365",
+    "title": "Tilt nel poker: come mantenere la calma al tavolo"
   }
 }
