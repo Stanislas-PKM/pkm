@@ -1,4 +1,12 @@
 {
+  "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
+    "image_alt": "Ein belebter Pokerraum in einer Halle, mit Menschen an mehreren Tischen.",
+    "meta_description": "Multitabling beim Poker: So findest du deine Tischanzahl. Prüfe Konzentration, Entscheidungsqualität und Stundenverdienst, bevor du mehr Volumen spielst.",
+    "published_at": "2026-12-22T09:32:53.958304Z",
+    "slug": "multitabling-poker",
+    "source_revision": "1797808753221883",
+    "title": "Multitabling Poker: Wie viele Tische sind richtig für dich?"
+  },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
     "image_alt": "Karten und Chips auf einem Pokertisch, Sinnbild für eine ausbalancierte strategische Entscheidung.",
     "meta_description": "GTO im Poker verstehen: Nash-Gleichgewicht, Rolle der Solver und die Situationen, in denen du deine Strategie anpassen solltest, um klüger zu entscheiden.",
@@ -6,5 +14,37 @@
     "slug": "gto-poker",
     "source_revision": "1791837535255173",
     "title": "GTO im Poker: Gleichgewicht verstehen, besser entscheiden"
+  },
+  "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
+    "image_alt": "Eine Person hält rosa Chips an einem Pokertisch in einem Spielsaal.",
+    "meta_description": "3-Bet-Pot im Poker: So verteidigst du als Cutoff gegen den Button. Preflop-Ranges, Call oder 4-Bet und die richtigen Anpassungen nach dem Flop.",
+    "published_at": "2026-12-22T09:32:53.959140Z",
+    "slug": "3bet-pot-cutoff-button",
+    "source_revision": "1797837583159306",
+    "title": "3-Bet-Pot im Poker: Cutoff gegen Button verteidigen"
+  },
+  "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
+    "image_alt": "Volles Pokerzimmer, im Vordergrund sitzt eine Person an einem Tisch.",
+    "meta_description": "Varianz im Poker verstehen: Schütze deine Bankroll, analysiere deine Entscheidungen und behalte in schwierigen Phasen einen kühlen Kopf.",
+    "published_at": "2026-12-22T09:32:53.959639Z",
+    "slug": "varianz-poker",
+    "source_revision": "1797347826755876",
+    "title": "Varianz im Poker meistern und die Bankroll schützen"
+  },
+  "c4576c25-ed2d-49c0-97f2-46118bd3ccac": {
+    "image_alt": "Überfüllter Pokerraum in einer Halle, ein Spieler im Vordergrund hebt die Hand, während andere Personen die Tische umringen.",
+    "meta_description": "Turnierstrategie im Poker: Passe dein Spiel an Blinds, Stacktiefe, Gegnerprofile und den Druck der Auszahlungssprünge an. Mit ICM und Praxisbeispielen.",
+    "published_at": "2026-12-22T09:32:53.960332Z",
+    "slug": "turnierstrategie-poker",
+    "source_revision": "1797419142339433",
+    "title": "Turnierstrategie Poker: Spiel an jede Phase anpassen"
+  },
+  "d65ab0e1-e483-4464-a174-0ca73406e828": {
+    "image_alt": "Gut besuchter Pokerraum mit einem Spieler im Vordergrund und weiteren Tischen im Hintergrund.",
+    "meta_description": "Tilt im Poker erkennen und vermeiden: Auslöser finden, früh pausieren und mit einer Routine impulsive Entscheidungen am Tisch stoppen.",
+    "published_at": "2026-12-22T09:32:53.960975Z",
+    "slug": "tilt-poker-vermeiden",
+    "source_revision": "1797348129002365",
+    "title": "Tilt im Poker vermeiden: So behältst du die Nerven"
   }
 }

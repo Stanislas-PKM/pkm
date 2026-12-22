@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>3-Bet-Pot im Poker: Cutoff gegen Button verteidigen · Vincent Coach Poker</title>
+<meta name="description" content="3-Bet-Pot im Poker: So verteidigst du als Cutoff gegen den Button. Preflop-Ranges, Call oder 4-Bet und die richtigen Anpassungen nach dem Flop.">
+<link rel="canonical" href="https://vincentcoachpoker.com/de/blog/3bet-pot-cutoff-button/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/de/blog/3bet-pot-cutoff-button/">
+<meta property="og:title" content="3-Bet-Pot im Poker: Cutoff gegen Button verteidigen">
+<meta property="og:description" content="3-Bet-Pot im Poker: So verteidigst du als Cutoff gegen den Button. Preflop-Ranges, Call oder 4-Bet und die richtigen Anpassungen nach dem Flop.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "3-Bet-Pot im Poker: Cutoff gegen Button verteidigen", "description": "3-Bet-Pot im Poker: So verteidigst du als Cutoff gegen den Button. Preflop-Ranges, Call oder 4-Bet und die richtigen Anpassungen nach dem Flop.", "url": "https://vincentcoachpoker.com/de/blog/3bet-pot-cutoff-button/", "mainEntityOfPage": "https://vincentcoachpoker.com/de/blog/3bet-pot-cutoff-button/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp", "inLanguage": "de", "datePublished": "2026-12-22T09:32:53Z", "dateModified": "2026-12-22T09:32:53Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/de/mein-weg/", "jobTitle": "Poker Coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/les-pots-3bet-cut-off-vs-bouton-en-defense-highlights-207/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://vincentcoachpoker.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "3-Bet-Pot im Poker: Cutoff gegen Button verteidigen", "item": "https://vincentcoachpoker.com/de/blog/3bet-pot-cutoff-button/"}]}]}</script>
+<script src="/assets/i18n/de.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/les-pots-3bet-cut-off-vs-bouton-en-defense-highlights-207/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/cutoff-vs-button-3bet-defense/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/defensa-3bet-cutoff-vs-boton-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/defesa-3bet-cutoff-vs-botao/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/3bet-pot-cutoff-button/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/les-pots-3bet-cut-off-vs-bouton-en-defense-highlights-207/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wer verteidigt gegen den 3-Bet im Duell Cutoff gegen Button?", "acceptedAnswer": {"@type": "Answer", "text": "Der übliche Fall ist, dass der Cutoff öffnet und der Button re-raised. Der Cutoff wählt dann zwischen Fold, Call und 4-Bet."}}, {"@type": "Question", "name": "Warum spielt der Cutoff ohne Position?", "acceptedAnswer": {"@type": "Answer", "text": "Der Button handelt auf den Postflop-Streets nach ihm. Der Cutoff muss deshalb die Bets seines Gegners vorwegnehmen und Hände wählen, die ohne Positionsvorteil weiterspielen können."}}, {"@type": "Question", "name": "Mit welchen Händen solltest du gegen den 3-Bet des Buttons callen?", "acceptedAnswer": {"@type": "Answer", "text": "Das hängt von Sizing, Stacks und der geschätzten 3-Bet-Range ab. Behalte Hände mit Fortsetzungswert und genug Spielbarkeit, ohne mechanisch jedes Paar oder jede suited Hand zu verteidigen."}}, {"@type": "Question", "name": "Wann solltest du 4-betten statt callen?", "acceptedAnswer": {"@type": "Answer", "text": "Ein 4-Bet kann dazu dienen, mit deinen stärksten Händen Value zu holen und deine Range mit passenden Bluffs auszubalancieren. Der Call passt eher zu Händen, die postflop gut spielbar sind, ohne dass du den Pot sofort aufblähen musst."}}, {"@type": "Question", "name": "Reicht ein Range-Chart, um besser zu werden?", "acceptedAnswer": {"@type": "Answer", "text": "Ein Chart bietet einen Ausgangspunkt, ersetzt aber nicht die Analyse von Sizings, Stacks und Texturen. Der Raum der Zeit bietet ein persönliches Mentoring-Programm, um die technische Arbeit und die Entscheidungen am Tisch zu strukturieren."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/de/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/de/">Startseite</a></li>
+      <li><a href="/de/mein-weg/">Mein Weg</a></li>
+      <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+      <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+      <li><a href="/de/blog/">Blog</a></li>
+      <li><a class="btn" href="/de/diagnose/">Kostenlose Diagnose</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Sprache : Deutsch"><span data-flag="de">DE</span></summary><span class="lang-list"><a href="/blog/les-pots-3bet-cut-off-vs-bouton-en-defense-highlights-207/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/cutoff-vs-button-3bet-defense/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/defensa-3bet-cutoff-vs-boton-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/defesa-3bet-cutoff-vs-botao/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><span lang="de" data-flag="de" aria-current="true">Deutsch</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Veröffentlicht am 22. Dezember 2026</span>
+      <h1>3-Bet-Pot im Poker: Cutoff gegen Button verteidigen</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Eine Person hält rosa Chips an einem Pokertisch in einem Spielsaal." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Zusammenfassung:</strong> Wenn der Cutoff öffnet und der Button 3-bettet, verteidigt der Cutoff ohne Position und wählt zwischen Fold, Call und 4-Bet. Seine Entscheidung hängt von Sizing, effektiven Stacks und der gegnerischen Range ab. Nach dem Flop leiten die Board-Textur und die Veränderung der Equity die Calls, Raises und Folds.</div>
+<p>Hat der Button in einem 3-Bet-Pot gegen den Cutoff immer den Vorteil? Er behält nach dem Flop die Position, aber jede Entscheidung hängt auch von der Preflop-Range und vom Board ab. Um dieses Duell einzuordnen, lies <a href="/blog/les-pots-3bet-bouton-vs-cut-off-highlights-189/" hreflang="fr">die Strategie für 3-Bet-Pots am Button gegen den Cutoff</a>. Die <strong>Verteidigung im 3-Bet-Pot zwischen Cutoff und Button</strong> beginnt mit einer einfachen Unterscheidung: Wer hat geöffnet, wer hat re-raised und wer handelt zuletzt?</p>
+<p>In der Situation, die wir hier betrachten, öffnet der Cutoff, der Button 3-bettet und der Cutoff entscheidet sich weiterzuspielen. Er spielt dann ohne Position, das heißt, er handelt nach dem Flop vor dem Button. Eine Verteidigungs-Range ist mehr als eine Liste von Händen: Sie muss auch die Entscheidungen auf verschiedenen Texturen und bei unterschiedlichen Bet-Größen einplanen.</p>
+<h2>Wer verteidigt und wer hat nach dem Flop die Position?</h2>
+<p>Stell dir ein Open vom Cutoff vor, gefolgt von einem 3-Bet vom Button. Der Cutoff kann folden, callen oder 4-betten. Callt er, behält der Button auf den folgenden Streets die Position. Dieser Positionsnachteil beeinflusst, wie der Cutoff seine Equity realisiert und welche Hände er zum Weiterspielen auswählt.</p>
+<p>Der Button hat nicht automatisch auf jedem Flop die beste Hand. Er hat aber den Vorteil, nach seinem Gegner zu handeln, was ihm Entscheidungen über Bets und Potkontrolle erleichtert. Eine <strong>Cutoff-gegen-Button-Range im Poker</strong> muss deshalb Hände enthalten, die auf mehreren Boardtypen weiterspielen können, nicht nur Hände, die preflop stark sind.</p>
+<p>Ein <a href="https://fr.pokernews.com/strategie/trois-erreurs-preflop-et-les-tableaux-pour-les-corriger-77187.htm" rel="noopener noreferrer" target="_blank">Artikel von PokerNews über Preflop-Fehler</a> erinnert daran, dass Position, gewählte Hände und abgedeckte Boards den Aufbau von Ranges beeinflussen. Dieser Rahmen hilft zu verstehen, warum zwei Hände von ähnlicher Stärke nach dem Flop unterschiedlich gespielt werden können.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Spieler an einem Tisch hantieren in einem Pokerraum mit Karten und Chips." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Wie baust du die Preflop-Verteidigung des Cutoffs auf?</h2>
+<p>Gegen den 3-Bet des Buttons notierst du zuerst das Sizing und die effektiven Stacks. Ein größerer Raise erhöht den Preis für den Call und verkleinert den Spielraum nach dem Flop. Das Geld, das der Cutoff schon investiert hat, rechtfertigt keinen Call: Entscheidend ist nur, ob die Entscheidung ab jetzt profitabel ist.</p>
+<p>Teile deine Hände in drei Kategorien ein: Fold, Call und 4-Bet. Die stärksten Hände bilden den Value-Teil des 4-Bets. Manche Hände mit Blockern können als Bluff hinzukommen, während spielbare Hände, die auf dem Flop gut funktionieren, in die <strong>Call-Range</strong> gehören. Zu schwache oder schwer zu verteidigende Hände gehen in den Fold.</p>
+<p>Charts bleiben Orientierungshilfen, die auf bestimmten Annahmen beruhen. Der <a href="https://www.888poker.com/magazine/strategy/texas-holdem/3-bet-poker/" rel="noopener noreferrer" target="_blank">Leitfaden von 888poker zu 3-Bet-Ranges</a> unterscheidet die Situationen unter anderem nach Position und Stack-Tiefe. Nimm ein Chart als Ausgangspunkt und passe es dann an Sizing und Gegnerprofil an.</p>
+<p>Damit diese Annahmen im Cash Game konsistent bleiben, vergleiche deine Entscheidungen mit <a href="/blog/range-poker-6-max/" hreflang="fr">den Ranges im 6-max-Poker</a>. Eine Open-Range, eine Verteidigungs-Range und eine 4-Bet-Range müssen dasselbe Szenario beschreiben, mit denselben Positionen und denselben Stack-Tiefen.</p>
+<h2>Wie verteidigst du nach dem Flop ohne Position?</h2>
+<p>Auf einem A-K-4-Flop ohne Flush Draw hat der Button in seiner 3-Bet-Range oft starke Kombinationen aus hohen Karten. Er kann mit mehreren Handtypen einen kleinen Bet setzen. Der Cutoff sollte trotzdem nicht nur nach dem absoluten Wert seines Paars antworten: Draws, kommende Karten und das Sizing zählen ebenfalls.</p>
+<p>Auf einer niedrigen, verbundenen Textur wie 8-7-6 kann der Cutoff starke Hände und Draws halten, die der Button nicht immer hat. Die Antwort lautet nicht, alle guten Hände zu raisen. Wähle Hände für Call, Check-Raise und Fold und berücksichtige dabei ihre Equity und die Möglichkeiten, auf dem Turn weiterzuspielen.</p>
+<p>Die <strong>Turn-Karten</strong> können den Vorteil der Ranges verschieben. Eine hohe Karte kann einige Combos des Buttons stärken, während eine Karte, die zu den Händen des Cutoffs passt, den Wert seiner Paare und Draws verändert. Die Entscheidung muss zu der Range passen, die auf dieser Street ankommt, und nicht nur zu der Hand, die du gerade hältst.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)</figcaption></figure>
+<h2>Welche Anhaltspunkte helfen bei Sizings und Turns?</h2>
+<p>Ein Preflop-Call führt zu einem großen Pot im Verhältnis zu den verbleibenden Stacks. Dieses Verhältnis heißt <strong>SPR</strong> und verringert die Zahl der möglichen Bets, bevor die Spieler committed sind. Die Pokerkursunterlagen der Universität Berkeley von 2025 geben an, dass übliche 3-Bet-Sizings die Potgröße oft leicht übersteigen. Das tatsächlich verwendete Sizing bestimmt dann den Preis deiner Verteidigung.</p>
+<p>Achte am Flop darauf, ob der Button klein setzt, groß setzt oder checkt. Ein kleiner Bet erlaubt es, mit mehr Händen weiterzuspielen, macht aber nicht jedes Paar im Call profitabel. Gegen einen großen Bet bevorzugst du Hände, die weiteren Druck aushalten oder sich zu einer starken Kombination verbessern können.</p>
+<p>Frag dich am Turn, welche schlechteren Hände noch setzen können und welche besseren Hände zum Folden gebracht werden können. <strong>Blocker</strong> helfen, Bluffs von ähnlicher Stärke zu unterscheiden: Eine Karte in deiner Hand kann gegnerische Kombinationen reduzieren, aber auch seine Bluffs blockieren. Bette nicht automatisch, nur weil dein Draw nicht angekommen ist.</p>
+<h2>Wie trainierst du diesen Spot, ohne ein einzelnes Chart auswendig zu lernen?</h2>
+<p>Sortiere deine Hände nach einer Session nach Preflop, Flop und Turn. Notiere für jede Entscheidung Position, Stacks, Sizing und die Handkategorie des Gegners, die du anvisierst. Mit dieser Routine unterscheidest du einen Range-Fehler von einem Fehler beim Lesen des Boards.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-499f49e6-cdf2-4a42-b65b-acecbc0bf04f-img-2.webp" alt="Infografik in drei Schritten: Position, Range und Flop." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Wenn sich mehrere Entscheidungen wiederholen, ist eine strukturierte Methode besser als bei jeder Hand zu improvisieren. Du kannst außerdem <a href="/blog/simplifier-ses-strategies-avec-un-3bet-pot-highlights-175/" hreflang="fr">deine Entscheidungen im 3-Bet-Pot vereinfachen</a>, indem du die Preflop-Ranges mit den Plänen für nach dem Flop verbindest. Das Ziel ist, im Voraus zu wissen, welche Hände auf den wichtigen Texturen weiterspielen.</p>
+<p>Eine persönliche Betreuung kann helfen, wiederkehrende Fehler in diesen Situationen zu erkennen und einen Plan aufzubauen, der zu deinem Format passt. Die 3-Bet-Strategie im Poker hängt von konkreten Parametern ab, vor allem von den Stack-Tiefen und den Gewohnheiten des Gegners, und nicht von einer einzigen Antwort, die überall gilt.</p>
+<section class="article-conclusion"><h2>Das Wichtigste zur Verteidigung Cutoff gegen Button</h2><p>Wenn der Cutoff öffnet und der Button 3-bettet, verteidigt der Cutoff ohne Position. Baue seine Optionen Fold, Call und 4-Bet aus Sizing, Stacks und gegnerischer Range auf und bewerte dann jede Hand je nach Flop und Turn neu. Ein Chart ist eine Arbeitsgrundlage und keine automatische Entscheidung.</p></section>
+<section class="brand-cta"><h2>Prüfe deine Pokerstrategie</h2><p>Du kennst die Prinzipien, zögerst aber in 3-Bet-Pots immer noch zwischen Call, Raise und Fold? Ein Blick von außen kann dir helfen, wiederkehrende Fehler zu erkennen und deine Entscheidungen vom Preflop bis zum River zu ordnen.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Der Raum der Zeit verbindet persönliche Betreuung, eine Methode für Entscheidungen und eine Community von Spielern. Vincent Bellepaume hat auf den Micro-Stakes NL2 und NL5 angefangen und dann in Montréal, Las Vegas und auf Malta gespielt. Er gibt an, 2025 am Tisch mehr als 100.000 € Profit gemacht zu haben. Die Ergebnisse hängen von der Arbeit und von der konsequenten Anwendung der Methode ab. Der Zugang zum Mentoring-Programm erfolgt per Bewerbung, beginnend mit der kostenlosen Diagnose. Um deinen Bedarf zu klären, <a href="/de/diagnose/">mach die kostenlose Poker-Diagnose</a>.</p></section>
+<section class="article-faq"><h2>Häufig gestellte Fragen</h2><h3>Wer verteidigt gegen den 3-Bet im Duell Cutoff gegen Button?</h3><p>Der übliche Fall ist, dass der Cutoff öffnet und der Button re-raised. Der Cutoff wählt dann zwischen Fold, Call und 4-Bet.</p><h3>Warum spielt der Cutoff ohne Position?</h3><p>Der Button handelt auf den Postflop-Streets nach ihm. Der Cutoff muss deshalb die Bets seines Gegners vorwegnehmen und Hände wählen, die ohne Positionsvorteil weiterspielen können.</p><h3>Mit welchen Händen solltest du gegen den 3-Bet des Buttons callen?</h3><p>Das hängt von Sizing, Stacks und der geschätzten 3-Bet-Range ab. Behalte Hände mit Fortsetzungswert und genug Spielbarkeit, ohne mechanisch jedes Paar oder jede suited Hand zu verteidigen.</p><h3>Wann solltest du 4-betten statt callen?</h3><p>Ein 4-Bet kann dazu dienen, mit deinen stärksten Händen Value zu holen und deine Range mit passenden Bluffs auszubalancieren. Der Call passt eher zu Händen, die postflop gut spielbar sind, ohne dass du den Pot sofort aufblähen musst.</p><h3>Reicht ein Range-Chart, um besser zu werden?</h3><p>Ein Chart bietet einen Ausgangspunkt, ersetzt aber nicht die Analyse von Sizings, Stacks und Texturen. Der Raum der Zeit bietet ein persönliches Mentoring-Programm, um die technische Arbeit und die Entscheidungen am Tisch zu strukturieren.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Welcher Leak kostet dich am meisten?</p>
+        <p>Die kostenlose Diagnose in 9 Fragen: sofort dein Leak Nr. 1, danach deine vollständige Rangliste und der Guide zu den 7 Leaks.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/de/">Vincent Coach Poker</a>
+        <p>Meine Mission: Pokerspielern zu helfen, mit der Methode der 3D-Gleichung ein regelmäßiges, dauerhaftes Einkommen am Tisch aufzubauen.</p>
+      </div>
+      <div>
+        <h3>Netzwerke</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/de/">Startseite</a></li>
+          <li><a href="/de/mein-weg/">Mein Weg</a></li>
+          <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+          <li><a href="/de/poker-coaching/" data-seo="coaching">Poker Coaching</a></li>
+          <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+          <li><a href="/de/blog/">Blog</a></li>
+          <li><a href="/de/poker-leaks-ratgeber/">Guide zu den 7 Leaks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">AGB (auf Französisch)</a> · <a href="/mentions-legales/" hreflang="fr">Impressum (auf Französisch)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
