@@ -647,8 +647,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-ec369fa1-0a93-4c43-aff4-60cfc92676a7-img-0.webp",
       "alt": "Des joueurs réunis autour d’une table de poker, pour illustrer le choix d’un accompagnement destiné à un débutant motivé."
     },
-    "revision": "1792822570098033",
-    "operation_id": "a48146d45cb5d5777cceec1b81b4b6d2cbe4347fb14801a433c348122c20d1e5"
+    "revision": "1797970824020593",
+    "operation_id": "875ef41fc38887ad0bc2e0047a4163bb2a8005bba7d04a48807c38b046c46472",
+    "updated_at": "2026-12-22T20:20:24.305Z"
   },
   "618ef1fc-39a4-4650-b651-4c350c468ead": {
     "slug": "c-est-quoi-exactement-un-mentorat-poker-personnalise",
@@ -1379,9 +1380,9 @@
       "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
       "alt": "Salle de poker animée, avec un joueur au premier plan et des tables occupées en arrière-plan."
     },
-    "revision": "1797347822076837",
-    "operation_id": "e12e4b499550c498ff0d75cca010062aa52298d1cd764c8d085f2a6a138e66ed",
-    "updated_at": "2026-12-15T15:17:02.218Z"
+    "revision": "1797970813094660",
+    "operation_id": "224ea7a7cc131547efa1ef178f1bda90259b1d7b3214ae977b2cebc8afe492cf",
+    "updated_at": "2026-12-22T20:20:13.309Z"
   },
   "2b2e4ce6-6f7a-4e5b-b4b5-3a664ee5ad4d": {
     "slug": "comment-detecter-rapidement-un-recreatif-dun-reg-highlights-128",
