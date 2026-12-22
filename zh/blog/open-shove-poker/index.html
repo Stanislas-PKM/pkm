@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>德州扑克全押：翻牌前什么时候该全押？ · Vincent Coach Poker</title>
+<meta name="description" content="掌握锦标赛中的德州扑克 open shove：评估筹码、位置、弃牌收益和 ICM，在全押、加注与弃牌之间做出选择。">
+<link rel="canonical" href="https://vincentcoachpoker.com/zh/blog/open-shove-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/zh/blog/open-shove-poker/">
+<meta property="og:title" content="德州扑克全押：翻牌前什么时候该全押？">
+<meta property="og:description" content="掌握锦标赛中的德州扑克 open shove：评估筹码、位置、弃牌收益和 ICM，在全押、加注与弃牌之间做出选择。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "德州扑克全押：翻牌前什么时候该全押？", "description": "掌握锦标赛中的德州扑克 open shove：评估筹码、位置、弃牌收益和 ICM，在全押、加注与弃牌之间做出选择。", "url": "https://vincentcoachpoker.com/zh/blog/open-shove-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/zh/blog/open-shove-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "zh", "datePublished": "2026-12-22T14:32:53Z", "dateModified": "2026-12-22T14:32:53Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/zh/my-story/", "jobTitle": "扑克教练", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/open-shove-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://vincentcoachpoker.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "博客", "item": "https://vincentcoachpoker.com/zh/blog/"}, {"@type": "ListItem", "position": 3, "name": "德州扑克全押：翻牌前什么时候该全押？", "item": "https://vincentcoachpoker.com/zh/blog/open-shove-poker/"}]}]}</script>
+<script src="/assets/i18n/zh.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/open-shove-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/open-shove-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/open-shove-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/open-shove-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/open-shove-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/open-shove-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/open-shove-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "open shove 和 resteal 有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "open shove 发生在前面玩家都弃牌、你是第一个主动投入筹码的时候。resteal 则是对手开池加注之后的全押再加注。"}}, {"@type": "Question", "name": "应该用多少个大盲来全押？", "acceptedAnswer": {"@type": "Answer", "text": "没有适用于所有位置和所有牌桌的界线。筹码深度、身后的玩家和锦标赛结构，决定了全押、最小加注还是弃牌更好。"}}, {"@type": "Question", "name": "短筹码时，open shove 总是更好吗？", "acceptedAnswer": {"@type": "Answer", "text": "不是。短筹码通常让 push-fold 打法更重要，但有些局面仍有其他选择，这取决于你的位置和对手。"}}, {"@type": "Question", "name": "为什么位置会改变全押范围？", "acceptedAnswer": {"@type": "Answer", "text": "你越晚行动，需要说服弃牌的玩家就越少。从前位出发，还有更多对手可能跟注，这改变了这个动作的风险。"}}, {"@type": "Question", "name": "导师计划能帮助我更好地选择全押时机吗？", "acceptedAnswer": {"@type": "Answer", "text": "时光屋提供一对一指导，以及针对每位玩家的赛制和薄弱环节的训练。需要申请，从免费诊断开始。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/zh/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/my-story/">我的故事</a></li>
+      <li><a href="/zh/poker-coaching/">时光屋</a></li>
+      <li><a href="/zh/testimonials/">学员见证</a></li>
+      <li><a href="/zh/blog/">博客</a></li>
+      <li><a class="btn" href="/zh/diagnostic/">免费诊断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="语言 : 简体中文"><span data-flag="cn">ZH</span></summary><span class="lang-list"><a href="/blog/open-shove-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/open-shove-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/open-shove-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/open-shove-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/open-shove-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><span lang="zh-Hans" data-flag="cn" aria-current="true">简体中文</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">发布于2026年12月22日</span>
+      <h1>德州扑克全押：翻牌前什么时候该全押？</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="多名玩家在室内的几张扑克桌旁摆弄牌和筹码。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>摘要：</strong>德州扑克中的 open shove，是指在前面玩家都弃牌、轮到你时，于翻牌前直接推上全部筹码。当筹码深度、位置、身后还未行动的玩家以及弃牌收益足以抵消风险时，这个选择才有意义。在中等深度下，最小加注或弃牌也是需要比较的选项，而泡沫期还可能改变计算结果。</div>
+<p>翻牌前是该全押，还是用小额加注开池？答案首先取决于局面，而不只是你手里的两张牌。想核对你的起手参考，可以看我们的<a href="/blog/tableau-de-range-poker/" hreflang="fr">德州扑克范围表</a>，并留意不同位置之间的差异。</p>
+<p><strong>德州扑克 open shove</strong>是一个翻牌前的决定：只要有对手跟注，你的整场锦标赛就立刻押上了。它可以不经摊牌就赢下盲注和前注，但对手一旦跟注，你的回旋余地就小了。要做出正确的选择，请估算有效筹码、身后的玩家人数，以及被跟注的概率。</p>
+
+<h2>德州扑克中的 open shove 是什么意思？</h2>
+<p>你是第一个主动入池的玩家，并押上全部筹码，这就是 open shove。它不同于 resteal，后者是指对手开池加注之后，你以全押进行再加注。</p>
+<p>在锦标赛中，这个动作用你的筹码去博取盲注、前注，以及已经投入底池的筹码。它的价值来自两种可能：让所有人弃牌，或者在对手跟注时仍保有足够的<strong>摊牌胜率</strong>。</p>
+
+<h2>筹码深度如何影响全押？</h2>
+<p>设想你在按钮位，有 12 个大盲，所有人都弃牌了。你只需面对两个盲注，但你的手牌和他们的倾向仍然起决定作用。</p>
+<p>在 2026 年发布的一份策略指南中，888poker 常把约 10 个大盲及以下的翻牌前全押列为主要选项之一。这个参考描述的是一种趋势，而不是通用的界线：<a href="https://www.888poker.com/magazine/poker-tournament-beginner-strategy-tips" rel="noopener noreferrer" target="_blank">这篇关于短筹码打法的指南</a>也提醒，筹码更深并不意味着可以随便推任何牌。</p>
+<p>在中等深度下，请把全押与最小加注和弃牌做比较。较小的加注为赢下盲注而冒的筹码更少，但会让对手有机会跟注或再加注。你的筹码越深，全押就越需要证明多冒的风险值得。</p>
+<p>请比较<strong>有效筹码</strong>，也就是你对每一位可能跟注的玩家实际可能输掉的数额。如果某位对手的筹码比你少，他最多只能和你拼到他自己的筹码量。这个差别很重要，尤其是在淘汰和奖金阶梯进入计算的时候。</p>
+
+<h2>为什么位置和身后的玩家很重要？</h2>
+<p>从按钮位出发，需要说服弃牌的对手通常比在前位少。每一位还没有行动的玩家，都意味着一次可能的跟注，这会降低你不战而胜的机会。</p>
+<p><strong>弃牌收益</strong>（fold equity）指的是对手弃牌时所创造的价值。它不只取决于你的形象，还随对手的位置、倾向以及他们需要付出的代价而变化。想研究不同座位的起手差异，可以对照我们的<a href="/blog/range-poker-6-max/" hreflang="fr">翻牌前范围</a>。</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="一个人坐在牌桌前，手里拿着粉色筹码，背景是模糊的室内。" loading="lazy" />
+<p>也要根据对手的类型调整选择。面对经常弃牌的对手，较小的开池有时能以更少的风险得到同样的结果。面对跟注过宽的对手，应优先选择被跟注后更能站得住的手牌。</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/8XDqHPAH5bg?rel=0&amp;playsinline=1" title="Un spot de bluff facile ? #cashgamepoker #poker #pokerstrategy #pokerlife #cashgame #pokerlive" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Un spot de bluff facile ? #cashgamepoker #poker #pokerstrategy #pokerlife #cashgame #pokerlive</figcaption></figure>
+
+<h2>open shove、最小加注还是弃牌：怎么选？</h2>
+<p>如果一手牌更适合让对手弃牌，而不是打到翻牌之后，全押就可能合适。当你的筹码量使小额加注在面对再加注时很难打下去，全押也可能合适。</p><p><a href="/blog/faut-il-toujours-aller-a-tapis-avec-as-roi/" hreflang="fr">A-K 这手牌</a>依然很强，但一对 A 和一对 K 在翻牌前压制它。因此对手跟注时，你的胜率也取决于他范围的构成。</p>
+<p><strong>最小加注</strong>在对手弃牌时能保留更多筹码，也给翻牌后的打法留出空间。这个选项更适合翻牌后好打的手牌，或者你想让较弱的牌来跟注的时候。</p>
+<p>当身后的玩家很可能跟注过多，而你的手牌面对他们的跟注范围表现不够好时，就该弃牌。2020 年一篇关于锦标赛模拟的博士论文，专门研究了筹码量和比赛级别对全押或弃牌策略的影响。<a href="https://era.ed.ac.uk/server/api/core/bitstreams/35e1ec7d-9c56-4a60-9e13-9bedf977bbe1/content" rel="noopener noreferrer" target="_blank">这项模拟研究</a>提醒我们，要评估具体局面，而不是死守某一条孤立的规则。</p>
+<p>做决定之前，先核对四个要素：有效筹码、你的位置、被跟注的概率，以及奖金阶梯带来的压力。想练习选牌，避免把看起来强的牌和有利可图的决定混为一谈，也可以复习我们的<a href="/blog/quizz-1-selection-des-mains-preflop/" hreflang="fr">翻牌前选牌</a>。</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-302b1c57-b301-4324-b23b-9e24a9fb137f-img-2.webp" alt="决定翻牌前是否全押的四点清单：有效筹码、位置、被跟注风险和 ICM。" loading="lazy" />
+
+<p>这份清单有助于梳理决策，但它不能取代对比赛结构和对手可能反应的分析。</p>
+
+<h2>如何把 ICM 纳入考虑并练习范围？</h2>
+<p>在泡沫期或奖金跳档附近，筹码的价值不再等同于它们在比赛中的面值。一次冒险的全押，可能输掉的比赢到的更多，尤其是当你很可能因此出局的时候。888poker 在 2026 年发布的一份锦标赛策略指南提醒，<a href="/blog/tableau-push-or-fold/" hreflang="fr">push-fold 表</a>只是一个起点框架，并非唯一选择，在某些局面中 raise-fold 仍然有一席之地。<a href="https://www.888poker.com/magazine/strategy/late-stage-poker-tournament-strategy" rel="noopener noreferrer" target="_blank">这篇关于锦标赛后期的指南</a>也强调了奖金阶梯和场上各家筹码量的重要性。</p>
+<p>每次打完一场之后，请记下位置、盲注、前注、各家筹码，以及有可能跟注你的玩家。2026 年 2 月发表在<a href="https://www.cardplayer.com/wp-content/uploads/2026/02/39_03_web.pdf" rel="noopener noreferrer" target="_blank">Card Player 策略专栏</a>的一篇分析，说明了一个有用的原则：评判一次诈唬，不仅要看它让对手弃牌的能力，也要看被跟注时的胜率。</p>
+<p>想把翻牌前的决定与锦标赛的整体背景联系起来，可以深入阅读我们的<a href="/zh/blog/poker-tournament-strategy/">德州扑克锦标赛策略</a>。目标是弄明白一手牌的价值为什么会随位置、筹码和还未行动的玩家而变化，而不是背一张表却不加调整。</p>
+
+<section class="article-conclusion"><h2>关于 open shove 的要点</h2><p>翻牌前的<strong>全押</strong>取决于有效深度、位置、预期的跟注情况和 ICM。把范围当作起点，再根据还未行动的玩家，比较全押、最小加注和弃牌。在泡沫期，还要核实被淘汰会让你损失什么。</p></section>
+<section class="brand-cta"><h2>让你的锦标赛决策更有条理</h2><p>范围给出参考，但要运用它们，还需要评估对手并弄清自己的错误。想在翻牌前决策及其与整手牌其他环节的联系上取得进步，一份针对你赛制的指导可以补充你自己的练习。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>时光屋结合了一对一指导、结构化的方法内容、社群和心理层面的训练。3D方程式把漏洞诊断、对对手模式的解读，以及从翻牌前到河牌的决策矩阵联系在一起。导师计划涵盖锦标赛、现金桌和其他赛制。需要申请，从免费诊断开始。你可以<a href="/zh/poker-coaching/">了解导师计划</a>，看看它是否适合你的学习方式。</p></section>
+<section class="article-faq"><h2>常见问题</h2><h3>open shove 和 resteal 有什么区别？</h3><p>open shove 发生在前面玩家都弃牌、你是第一个主动投入筹码的时候。resteal 则是对手开池加注之后的全押再加注。</p><h3>应该用多少个大盲来全押？</h3><p>没有适用于所有位置和所有牌桌的界线。筹码深度、身后的玩家和锦标赛结构，决定了全押、最小加注还是弃牌更好。</p><h3>短筹码时，open shove 总是更好吗？</h3><p>不是。短筹码通常让 push-fold 打法更重要，但有些局面仍有其他选择，这取决于你的位置和对手。</p><h3>为什么位置会改变全押范围？</h3><p>你越晚行动，需要说服弃牌的玩家就越少。从前位出发，还有更多对手可能跟注，这改变了这个动作的风险。</p><h3>导师计划能帮助我更好地选择全押时机吗？</h3><p>时光屋提供一对一指导，以及针对每位玩家的赛制和薄弱环节的训练。需要申请，从免费诊断开始。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">哪个漏洞让你亏得最多？</p>
+        <p>9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/zh/diagnostic/">开始免费诊断</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/zh/">Vincent Coach Poker</a>
+        <p>我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。</p>
+      </div>
+      <div>
+        <h3>社交媒体</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>链接</h3>
+        <ul>
+          <li><a href="/zh/">首页</a></li>
+          <li><a href="/zh/my-story/">我的故事</a></li>
+          <li><a href="/zh/poker-coaching/">时光屋</a></li>
+          <li><a href="/zh/poker-coaching/" data-seo="coaching">扑克培训</a></li>
+          <li><a href="/zh/testimonials/">学员见证</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+          <li><a href="/zh/poker-leaks-guide/">7大漏洞指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">销售条款（法语）</a> · <a href="/mentions-legales/" hreflang="fr">法律声明（法语）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/zh/diagnostic/">开始免费诊断</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

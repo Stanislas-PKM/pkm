@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>德州扑克卡顺听牌：定义、赔率与跟注判断 · Vincent Coach Poker</title>
+<meta name="description" content="了解德州扑克中的卡顺（中间听顺）、outs与概率，判断翻牌圈跟注是否划算。">
+<link rel="canonical" href="https://vincentcoachpoker.com/zh/blog/gutshot-draw-odds/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/zh/blog/gutshot-draw-odds/">
+<meta property="og:title" content="德州扑克卡顺听牌：定义、赔率与跟注判断">
+<meta property="og:description" content="了解德州扑克中的卡顺（中间听顺）、outs与概率，判断翻牌圈跟注是否划算。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "德州扑克卡顺听牌：定义、赔率与跟注判断", "description": "了解德州扑克中的卡顺（中间听顺）、outs与概率，判断翻牌圈跟注是否划算。", "url": "https://vincentcoachpoker.com/zh/blog/gutshot-draw-odds/", "mainEntityOfPage": "https://vincentcoachpoker.com/zh/blog/gutshot-draw-odds/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "zh", "datePublished": "2026-12-22T14:32:53Z", "dateModified": "2026-12-22T14:32:53Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/zh/my-story/", "jobTitle": "扑克教练", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/gutshot/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://vincentcoachpoker.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "博客", "item": "https://vincentcoachpoker.com/zh/blog/"}, {"@type": "ListItem", "position": 3, "name": "德州扑克卡顺听牌：定义、赔率与跟注判断", "item": "https://vincentcoachpoker.com/zh/blog/gutshot-draw-odds/"}]}]}</script>
+<script src="/assets/i18n/zh.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/gutshot/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/gutshot-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/gutshot-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/gutshot-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/gutshot-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/gutshot-draw-odds/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/gutshot/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "德州扑克中的卡顺是什么？", "acceptedAnswer": {"@type": "Answer", "text": "这是一种中间听顺：五个点数的顺子中间缺了一个点数。任何一张该点数的牌都能补成顺子。"}}, {"@type": "Question", "name": "卡顺和两头听顺有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "卡顺只等中间的一个点数，而两头听顺可以由两端的两个点数补成。所以两头听顺通常有更多outs。"}}, {"@type": "Question", "name": "卡顺是不是总是有四张outs？", "acceptedAnswer": {"@type": "Answer", "text": "单纯的卡顺通常有四张缺失点数的牌。如果其中有些已经出现，或者补中后也赢不了，有效outs的数量就会减少。"}}, {"@type": "Question", "name": "翻牌圈拿着卡顺要跟注吗？", "acceptedAnswer": {"@type": "Answer", "text": "不一定。把跟注价格与你命中的机会对比，确认outs的质量，并考虑之后可能面对的下注。"}}, {"@type": "Question", "name": "如何练习听牌时的决策？", "acceptedAnswer": {"@type": "Answer", "text": "练习识别outs、计算底池赔率，并预判之后的行动。时光屋为想让自己的进步更有条理的玩家提供个性化的导师计划。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/zh/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/my-story/">我的故事</a></li>
+      <li><a href="/zh/poker-coaching/">时光屋</a></li>
+      <li><a href="/zh/testimonials/">学员见证</a></li>
+      <li><a href="/zh/blog/">博客</a></li>
+      <li><a class="btn" href="/zh/diagnostic/">免费诊断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="语言 : 简体中文"><span data-flag="cn">ZH</span></summary><span class="lang-list"><a href="/blog/gutshot/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/gutshot-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/gutshot-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/gutshot-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/gutshot-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><span lang="zh-Hans" data-flag="cn" aria-current="true">简体中文</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">发布于2026年12月22日</span>
+      <h1>德州扑克卡顺听牌：定义、赔率与跟注判断</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="热闹的扑克室，前景有一位玩家坐着，背景还有其他牌桌。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>摘要：</strong>卡顺（gutshot）是一种中间缺牌的顺子听牌：只有一个点数的牌能补成顺子，通常有四张outs。翻牌后，转牌命中的概率约为8.5%，如果两张牌都发出，到河牌命中的概率约为16.5%。决定是否跟注时，要把这些概率与跟注价格对比，并确认你的outs真的能赢。</div>
+<p>手握四张通往顺子的牌，就足以跟注了吗？不一定。<strong>卡顺</strong>，也叫中间听顺，能改善牌力的牌比两头听顺少。要<a href="/blog/comment-prendre-des-decisions-grace-aux-probabilites-au-poker/" hreflang="fr">用概率来做扑克决策</a>，先数出你的outs，再把它们的价值与对手要你付出的价格以及牌局情况对比。</p>
+<p>在德州扑克中，当你的底牌和翻牌凑成五个点数中的四个，并且中间只缺一个点数时，就会出现这种听牌。补顺子时，牌的花色无关紧要。但是，补中这张牌并不保证能赢下底池：对手可能有更大的牌，或者公共牌可能带来新的危险。</p>
+<h2>德州扑克中的卡顺是什么？</h2>
+<p>假设你拿着9和8，翻牌是J、7和2。一张10就能补成7、8、9、10、J的顺子。由于缺的点数在顺子序列的中间，你就有了一个<strong>卡顺听牌</strong>，也就是英文所说的gutshot听牌。</p>
+<p>在一副标准牌中，缺失点数的四张牌通常都还在牌堆里。它们就是你的<strong>outs</strong>，即能改善你牌力的牌。PokerTracking在2026年11月7日发布的指南给出了这个<a href="https://www.pokertracking.com/resources/gutshot-odds" target="_blank" rel="noopener noreferrer">卡顺的定义</a>，并指出这类典型听牌有四张outs，前提是这些牌仍然可用。</p>
+<p>它与两头听顺的区别很容易想象。手握9和8，翻牌为7、6、K时，一张5或一张10都能补成顺子：两端都是开放的，通常有八张outs。典型的卡顺只等中间的一个点数，所以命中的机会更小。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="一位玩家坐在扑克桌前，手里拿着粉色筹码，身处室内牌室。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>如何识别中间听顺？</h2>
+<p>首先找出你的手牌和公共牌能组成的最佳五个点数的顺子。如果其中有四个点数，并且只缺中间的一个点数，那你就是卡顺。例如，手握6、8，翻牌为5、9、K，需要一张7才能凑成5、6、7、8、9。</p>
+<p>不要把看得见的牌数和outs数混为一谈。单纯的卡顺通常有四张outs，但缺的那张牌可能已经出现或在对手手里。反过来，双卡顺有两个可能的中间点数。如果每个点数都还剩四张牌，它就有八张不重复的outs，与两头听顺一样。</p>
+<p>接着要确认这些牌真的能改善你的牌力。如果一张10补成了你的顺子，却同时让对手有机会凑成同花，它就不一定是能赢的out。那些补成了你的牌、却仍让对手牌力更大的outs，常被称为“脏”outs。</p>
+<h2>卡顺听牌的概率是多少？</h2>
+<p>翻牌后，对于知道自己两张底牌和三张公共牌的玩家来说，有47张牌是看不到的。有四张outs时，下一张牌命中其中之一的概率是47分之4，约为8.5%。如果转牌没有帮到你，河牌命中的机会相近，约为8.7%。</p>
+<p>如果转牌和河牌你都能看到，至少命中四张outs中一张的概率约为16.5%。World Poker Federation的指南（计算日期为2026年10月）汇总了德州扑克中<a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" target="_blank" rel="noopener noreferrer">常见听牌的赔率</a>。</p>
+<table>
+<li></li>
+</table>
+<table>
+<li></li>
+</table>
+<table>
+<li></li>
+</table>
+<p>这些参考数字假设你的outs都还在，并且补中后能让你赢。它们并不意味着你恰好每六次就会命中一次：这只是大量类似情形下的理论频率。英语玩家常把这类计算称为<em>gutshot odds</em>。</p>
+<h2>概率什么时候足以支持跟注？</h2>
+<p>把命中的机会与底池赔率对比，也就是你要付出的金额与跟注后最终底池的比值。如果底池有100个筹码，对手下注25，你要付25，跟注后最终底池为150。这时不计未来收益，你大约需要16.7%的胜率才能跟注。</p>
+<p>典型的卡顺在两张牌都发出的情况下，到河牌命中的概率约为16.5%。这个数字略低于例子中的门槛，而且在翻牌圈跟注之后，你也不一定能免费看到河牌。如果转牌没有补成你的听牌，对手又继续下注，你就要再做一次决定。</p>
+<p>仅靠底池赔率是不够的。还要考虑你的位置、之后的下注大小，以及你的outs是“脏”outs的风险。如果你在翻牌圈跟注只是为了看一张牌，就把你的价格与立即命中的约8.5%概率对比，然后在转牌圈重新评估局面。</p>
+<p>要把这些计算与对对手手牌的判断结合起来，请阅读我们关于<a href="/zh/blog/gto-poker/">GTO扑克策略</a>的文章。快速的经验法则可以帮助估算概率，但它代替不了对有效outs的计算，也代替不了对下注的分析。</p>
+<h2>还有哪些因素会改变卡顺的价值？</h2>
+<p>当中间听顺还伴有其他改善牌力的可能时，它会变得更有价值。一张高张、一个同花听牌，或者让你能够诈唬的牌，都可以提高你的整体胜率。但只有在确认这些outs互不重复、而且不会同时让对手拿到赢牌之后，才能把它们加在一起。</p>
+<p>Card Player在2026年2月发布的一张概率表显示，在有12张outs的情况下，到河牌命中的概率约为45%。这个数值说明的是补成一手牌的概率，并不自动等于对阵某个具体对手牌型的胜率。阻挡牌、公共牌以及平分底池的可能性，都会改变这个胜率。</p>
+<p>你的决定还取决于翻牌之后可能出现的行动。在有位置时，如果对手过牌，你有时可以不用再付一次下注就看到下一张牌。没有位置时，你更有可能不得不在转牌圈投入更多。要进一步了解这些概念在不同情形中的应用，我们还详细介绍了其他<a href="/blog/strategies-de-poker-avancees/" hreflang="fr">高级扑克策略</a>。</p>
+<section class="article-conclusion"><h2>关于卡顺的要点</h2><p>典型的卡顺是一种中间听顺，所有outs都可用时有四张outs。翻牌后，记住这两个数字：转牌命中约8.5%，如果两张牌都能看到，到河牌命中约16.5%。跟注之前，确认你的outs能赢，把跟注价格与你的胜率对比，并预判转牌圈可能出现的行动。</p></section>
+<section class="brand-cta"><h2>让你在牌桌上的决策更有条理</h2><p>数outs只是第一步，扎实的决策还要考虑下注大小、位置和对手的类型。如果你想在真人教练的指导下练习这些内容，我们的导师计划面向有上进心的玩家，从下定决心的新手到停滞不前的玩家都适合。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>时光屋把一对一指导、成体系的内容和社区结合在一起，学习内容会根据你的游戏形式和薄弱环节来调整。加入需要提交申请。想进一步了解<a href="https://vincentcoachpoker.com">我们的个性化扑克导师计划</a>，请访问我们的网站，看看是否符合你的目标。</p></section>
+<section class="article-faq"><h2>常见问题</h2><h3>德州扑克中的卡顺是什么？</h3><p>这是一种中间听顺：五个点数的顺子中间缺了一个点数。任何一张该点数的牌都能补成顺子。</p><h3>卡顺和两头听顺有什么区别？</h3><p>卡顺只等中间的一个点数，而两头听顺可以由两端的两个点数补成。所以两头听顺通常有更多outs。</p><h3>卡顺是不是总是有四张outs？</h3><p>单纯的卡顺通常有四张缺失点数的牌。如果其中有些已经出现，或者补中后也赢不了，有效outs的数量就会减少。</p><h3>翻牌圈拿着卡顺要跟注吗？</h3><p>不一定。把跟注价格与你命中的机会对比，确认outs的质量，并考虑之后可能面对的下注。</p><h3>如何练习听牌时的决策？</h3><p>练习识别outs、计算底池赔率，并预判之后的行动。时光屋为想让自己的进步更有条理的玩家提供个性化的导师计划。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">哪个漏洞让你亏得最多？</p>
+        <p>9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/zh/diagnostic/">开始免费诊断</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/zh/">Vincent Coach Poker</a>
+        <p>我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。</p>
+      </div>
+      <div>
+        <h3>社交媒体</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>链接</h3>
+        <ul>
+          <li><a href="/zh/">首页</a></li>
+          <li><a href="/zh/my-story/">我的故事</a></li>
+          <li><a href="/zh/poker-coaching/">时光屋</a></li>
+          <li><a href="/zh/poker-coaching/" data-seo="coaching">扑克培训</a></li>
+          <li><a href="/zh/testimonials/">学员见证</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+          <li><a href="/zh/poker-leaks-guide/">7大漏洞指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">销售条款（法语）</a> · <a href="/mentions-legales/" hreflang="fr">法律声明（法语）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/zh/diagnostic/">开始免费诊断</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

@@ -1,4 +1,12 @@
 {
+  "10f6dcde-7f27-46e5-8d0d-5d1dfd5e1345": {
+    "image_alt": "热闹的扑克室里，前景中的一名玩家。",
+    "meta_description": "MTT同时开几张桌，取决于你的专注力、比赛阶段和决策质量。一步一步测试自己的上限，找到最适合你的德州扑克多桌节奏。",
+    "published_at": "2026-12-22T14:32:53.170472Z",
+    "slug": "mtt-number-of-tables",
+    "source_revision": "1797897538336762",
+    "title": "MTT多桌：开几张桌最合适？找到你的节奏"
+  },
   "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
     "image_alt": "一间热闹的室内扑克室，人们围坐在多张牌桌旁。",
     "meta_description": "德州扑克多桌要讲方法：先评估自己的专注力、决策质量和每小时收益，再决定增加牌量。附逐步加桌的实用步骤。",
@@ -14,6 +22,38 @@
     "slug": "gto-poker",
     "source_revision": "1791837535255173",
     "title": "GTO扑克：理解均衡，做出更好的决策"
+  },
+  "302b1c57-b301-4324-b23b-9e24a9fb137f": {
+    "image_alt": "多名玩家在室内的几张扑克桌旁摆弄牌和筹码。",
+    "meta_description": "掌握锦标赛中的德州扑克 open shove：评估筹码、位置、弃牌收益和 ICM，在全押、加注与弃牌之间做出选择。",
+    "published_at": "2026-12-22T14:32:53.171658Z",
+    "slug": "open-shove-poker",
+    "source_revision": "1797419115182500",
+    "title": "德州扑克全押：翻牌前什么时候该全押？"
+  },
+  "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
+    "image_alt": "一个人在室内牌室的扑克桌前拿着粉色筹码。",
+    "meta_description": "CO对按钮位的3bet防守：翻牌前范围、跟注还是4-bet的选择，以及根据翻牌和有效筹码做出的翻牌后调整。",
+    "published_at": "2026-12-22T14:32:53.172152Z",
+    "slug": "cutoff-vs-button-3bet-defense",
+    "source_revision": "1797837583159306",
+    "title": "德州扑克3bet防守：CO对按钮位的范围与打法"
+  },
+  "62578187-8abb-495c-aabd-0d3b59b2595d": {
+    "image_alt": "热闹的扑克室，前景有一位玩家坐着，背景还有其他牌桌。",
+    "meta_description": "了解德州扑克中的卡顺（中间听顺）、outs与概率，判断翻牌圈跟注是否划算。",
+    "published_at": "2026-12-22T14:32:53.172819Z",
+    "slug": "gutshot-draw-odds",
+    "source_revision": "1795079378370458",
+    "title": "德州扑克卡顺听牌：定义、赔率与跟注判断"
+  },
+  "7f832c2e-a890-44e2-87b2-cbb28645db73": {
+    "image_alt": "热闹的扑克室，前景是一个人，背景是几张牌桌。",
+    "meta_description": "德州扑克overbet（超池下注）是什么？了解它的计算方法、策略用法，以及下注超过底池之前要避免的错误，帮助你做出更好的决策。",
+    "published_at": "2026-12-22T14:32:53.173347Z",
+    "slug": "poker-overbet",
+    "source_revision": "1797348105727620",
+    "title": "德州扑克Overbet是什么：定义、计算与策略用法"
   },
   "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
     "image_alt": "德州扑克室里，玩家们围坐在牌桌旁摆弄筹码和扑克牌",
