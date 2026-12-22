@@ -1,4 +1,12 @@
 {
+  "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
+    "image_alt": "Uma sala de poker movimentada, com pessoas ao redor de várias mesas.",
+    "meta_description": "Multitabling no poker exige método: avalie sua concentração, a qualidade das decisões e o rendimento por hora antes de aumentar o volume de mesas.",
+    "published_at": "2026-12-22T08:32:39.949433Z",
+    "slug": "multitabling-poker",
+    "source_revision": "1797808753221883",
+    "title": "Multitabling no poker: quantas mesas jogar de verdade"
+  },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
     "image_alt": "Cartas e fichas em uma mesa de poker, evocando uma decisão estratégica equilibrada.",
     "meta_description": "GTO no poker: entenda o equilíbrio de Nash, o papel dos solvers e quando adaptar sua estratégia para tomar decisões mais bem fundamentadas.",
@@ -6,5 +14,37 @@
     "slug": "gto-poker",
     "source_revision": "1791837535255173",
     "title": "GTO no poker: entenda o equilíbrio e decida melhor"
+  },
+  "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
+    "image_alt": "Uma pessoa segura fichas rosa em uma mesa de poker, em uma sala de jogos fechada.",
+    "meta_description": "Defesa de 3-bet no poker: como o cutoff escolhe entre fold, call e 4-bet contra o botão e ajusta o jogo no flop e no turn, com stacks e sizing.",
+    "published_at": "2026-12-22T08:32:39.950362Z",
+    "slug": "defesa-3bet-cutoff-vs-botao",
+    "source_revision": "1797837583159306",
+    "title": "Defesa de 3-bet: cutoff contra botão no poker"
+  },
+  "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
+    "image_alt": "Sala de poker lotada, com uma pessoa em primeiro plano sentada à mesa.",
+    "meta_description": "Variância no poker: aprenda a proteger sua bankroll, analisar suas decisões e manter o foco nas fases ruins, sem confundir resultado com erro.",
+    "published_at": "2026-12-22T08:32:39.951601Z",
+    "slug": "variancia-poker",
+    "source_revision": "1797347826755876",
+    "title": "Variância no poker: como lidar e proteger a bankroll"
+  },
+  "c4576c25-ed2d-49c0-97f2-46118bd3ccac": {
+    "image_alt": "Salão de poker lotado, com um jogador em primeiro plano levantando a mão enquanto outras pessoas cercam as mesas.",
+    "meta_description": "Estratégia de torneio de poker: ajuste seu jogo aos blinds, ao tamanho do stack, aos perfis dos adversários e à pressão das faixas de premiação.",
+    "published_at": "2026-12-22T08:32:39.952632Z",
+    "slug": "estrategia-de-torneio-de-poker",
+    "source_revision": "1797419142339433",
+    "title": "Estratégia de torneio de poker: adapte seu jogo a cada fase"
+  },
+  "d65ab0e1-e483-4464-a174-0ca73406e828": {
+    "image_alt": "Sala de poker movimentada, com um jogador sentado em primeiro plano e outras mesas ao fundo.",
+    "meta_description": "Tilt no poker: identifique os gatilhos e monte uma rotina para manter a cabeça fria e evitar decisões por impulso na mesa.",
+    "published_at": "2026-12-22T08:32:39.953371Z",
+    "slug": "tilt-no-poker",
+    "source_revision": "1797348129002365",
+    "title": "Tilt no poker: como manter a cabeça fria na mesa"
   }
 }

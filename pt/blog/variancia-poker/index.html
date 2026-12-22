@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Variância no poker: como lidar e proteger a bankroll · Vincent Coach Poker</title>
+<meta name="description" content="Variância no poker: aprenda a proteger sua bankroll, analisar suas decisões e manter o foco nas fases ruins, sem confundir resultado com erro.">
+<link rel="canonical" href="https://vincentcoachpoker.com/pt/blog/variancia-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/pt/blog/variancia-poker/">
+<meta property="og:title" content="Variância no poker: como lidar e proteger a bankroll">
+<meta property="og:description" content="Variância no poker: aprenda a proteger sua bankroll, analisar suas decisões e manter o foco nas fases ruins, sem confundir resultado com erro.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Variância no poker: como lidar e proteger a bankroll", "description": "Variância no poker: aprenda a proteger sua bankroll, analisar suas decisões e manter o foco nas fases ruins, sem confundir resultado com erro.", "url": "https://vincentcoachpoker.com/pt/blog/variancia-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/pt/blog/variancia-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "pt-BR", "datePublished": "2026-12-22T08:32:39Z", "dateModified": "2026-12-22T08:32:39Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/pt/minha-historia/", "jobTitle": "Coach de poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-gerer-la-variance/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://vincentcoachpoker.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "Variância no poker: como lidar e proteger a bankroll", "item": "https://vincentcoachpoker.com/pt/blog/variancia-poker/"}]}]}</script>
+<script src="/assets/i18n/pt.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-gerer-la-variance/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/how-to-manage-poker-variance/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/gestionar-varianza-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/variancia-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/wariancja-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/how-to-manage-poker-variance/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/poker-variance-bankroll/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-gerer-la-variance/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "A variância no poker pode ser eliminada?", "acceptedAnswer": {"@type": "Answer", "text": "Não, ela faz parte das oscilações inerentes aos resultados do jogo. Você pode absorver melhor seus efeitos protegendo sua bankroll e seguindo sua estratégia."}}, {"@type": "Question", "name": "Uma sequência de derrotas significa que estou jogando mal?", "acceptedAnswer": {"@type": "Answer", "text": "Não necessariamente, porque um resultado negativo não basta para julgar uma decisão. Revise as mãos em questão e veja se o seu raciocínio era coerente na hora de jogar."}}, {"@type": "Question", "name": "Como saber se estou em tilt?", "acceptedAnswer": {"@type": "Answer", "text": "Observe mudanças de comportamento, como querer recuperar as perdas imediatamente ou correr riscos incomuns. Se você não está mais seguindo seu plano, interrompa a sessão."}}, {"@type": "Question", "name": "A gestão da variância é diferente nos torneios?", "acceptedAnswer": {"@type": "Answer", "text": "O formato muda a forma como os resultados se distribuem, principalmente porque a eliminação encerra o torneio. Adapte sua bankroll e a análise das suas decisões ao que está em jogo no formato."}}, {"@type": "Question", "name": "Um coaching pode ajudar a lidar melhor com a variância?", "acceptedAnswer": {"@type": "Answer", "text": "Um acompanhamento pode oferecer um método para examinar suas decisões, seus leaks e sua preparação mental. Nosso programa de mentoria, a Sala do Tempo, trabalha essas dimensões de acordo com o formato e as necessidades do jogador."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/pt/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir o menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/pt/">Início</a></li>
+      <li><a href="/pt/minha-historia/">Minha história</a></li>
+      <li><a href="/pt/coaching-poker/">A Sala do Tempo</a></li>
+      <li><a href="/pt/depoimentos/">Depoimentos</a></li>
+      <li><a href="/pt/blog/">Artigos</a></li>
+      <li><a class="btn" href="/pt/diagnostico/">Diagnóstico grátis</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Conhecer o canal do YouTube (em francês)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Idioma : Português"><span data-flag="br">PT</span></summary><span class="lang-list"><a href="/blog/comment-gerer-la-variance/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/how-to-manage-poker-variance/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/gestionar-varianza-poker/" hreflang="es" lang="es" data-flag="es">Español</a><span lang="pt-BR" data-flag="br" aria-current="true">Português</span><a href="/pl/blog/wariancja-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/how-to-manage-poker-variance/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/poker-variance-bankroll/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publicado em 22 de dezembro de 2026</span>
+      <h1>Variância no poker: como lidar e proteger a bankroll</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Sala de poker lotada, com uma pessoa em primeiro plano sentada à mesa." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Resumo:</strong> Lidar com a variância é aceitar que os resultados de curto prazo nem sempre refletem a qualidade das suas decisões. Proteja sua bankroll, avalie cada mão pelas probabilidades e analise suas sessões sem confundir um resultado ruim com um erro de jogo. Um método regular ajuda a limitar os efeitos do tilt e a evoluir.</div>
+<p>Você pode jogar corretamente e perder um pote grande, ou ganhar depois de uma decisão discutível. É justamente essa diferença que torna o poker difícil de avaliar em poucas mãos. Para visualizar melhor essas oscilações, você pode usar nosso <a href="/blog/poker-variance-simulator/" hreflang="fr">Simulador de variância no poker</a>. O objetivo não é eliminar o acaso, e sim evitar que um resultado isolado dite sua estratégia, seus limites ou sua próxima decisão.</p>
+<p><strong>Lidar com a variância no poker</strong> significa, portanto, separar três coisas: a qualidade das suas decisões, os resultados observados e a sua capacidade de continuar jogando em boas condições. A variância atinge tanto o cash game quanto os torneios, mas seus efeitos nem sempre aparecem da mesma forma. Sua bankroll, o acompanhamento das suas mãos e uma rotina de jogo estável são referências concretas quando os resultados ficam frustrantes.</p>
+<h2>O que significa variância no poker?</h2>
+<p>Imagine que você coloca suas fichas no meio com a melhor mão e perde na última carta. O resultado é negativo, mas isso não prova que sua decisão foi ruim. No poker, uma decisão se avalia com as informações disponíveis no momento em que você a toma: as cartas, as apostas e as probabilidades.</p>
+<p>A <strong>variância no poker</strong> é a oscilação dos resultados em torno do que você pode esperar numa longa sequência de decisões. Uma boa decisão não gera ganho imediato automaticamente. Do mesmo modo, uma decisão arriscada pode ser premiada pelo resultado da mão. Por isso, evite julgar seu jogo apenas pelo pote ganho ou perdido.</p>
+<p>A variância não é uma sequência que você consegue prever. Uma série de derrotas não torna a próxima mão mais favorável. Reconhecê-la ajuda a manter a atenção no que você controla: suas decisões, o tamanho das suas apostas e sua disciplina.</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Vários jogadores sentados à mesa mexem em cartas e fichas em uma sala de poker." loading="lazy" />
+
+<h2>Como distinguir um resultado ruim de uma decisão ruim?</h2>
+<p>Depois de perder uma mão, reconstrua primeiro o raciocínio que levou você a agir. Pergunte-se o que você sabia em cada etapa, quais opções estavam disponíveis e se a sua aposta era coerente com a sua leitura da situação. Em seguida, separe essa análise do resultado final.</p>
+<p>Um estudo publicado em 2024 examina a redução de variância no Texas hold’em e no vídeo poker. Ele trata de abordagens matemáticas da variância, e não de um método para apagar as oscilações da sua bankroll.</p>
+<p>Para fazer uma boa revisão, anote as mãos importantes e formule uma pergunta precisa para cada uma: “Minha escolha foi razoável com as informações disponíveis?”. Se a resposta continuar incerta, peça uma opinião ou compare várias linhas possíveis. A <strong>revisão de mãos</strong> transforma um resultado frustrante em aprendizado, sem pretender que uma única mão baste para diagnosticar o seu nível.</p>
+<p>Quando quiser estruturar a análise das suas decisões, nosso artigo <a href="/blog/strategies-de-poker-avancees/" hreflang="fr">Estratégias avançadas de poker</a> pode complementar esse trabalho, sem substituir o exame concreto das suas mãos.</p>
+<h2>Como proteger a bankroll durante um downswing?</h2>
+<p>A primeira regra é separar sua bankroll do dinheiro reservado para as despesas do dia a dia. Não financie suas sessões com uma quantia cuja perda colocaria em risco sua moradia, suas contas ou seus outros compromissos. Um artigo publicado em 30 de julho de 2026 pela <a href="https://www.statology.org/variance-bankroll-management-and-the-law-of-large-numbers-in-texas-hold-em/" target="_blank" rel="noopener noreferrer">Statology sobre bankroll</a> lembra essa distinção entre o dinheiro dedicado ao poker e as despesas pessoais.</p><p>Se você joga <a href="/blog/arrondir-ses-fins-de-mois-au-poker-quand-on-a-un-travail/" hreflang="fr">poker em paralelo a um emprego</a>, trate os ganhos como variáveis e não os inclua nas despesas necessárias. Essa separação evita que você dependa do resultado de uma sessão para pagar suas contas.</p>
+<p><a href="https://www.anj.fr/jouer-en-toute-securite/je-maitrise-mon-jeu" target="_blank" rel="noopener noreferrer">Defina limites adequados</a> à sua situação antes de jogar e respeite-os mesmo que você perca várias sessões seguidas. Se o seu capital cair abaixo do limite que você determinou, reduzir os stakes ou interromper o jogo por um tempo preserva sua margem de manobra. É melhor ajustar seus limites de forma planejada do que tentar recuperar as perdas subindo de stake.</p>
+<p>A <strong>gestão de bankroll</strong> também depende do formato e da sua tolerância às oscilações. Os torneios podem concentrar grande parte dos resultados em poucas posições premiadas, enquanto o cash game permite observar os resultados em sessões distintas. Nos dois casos, registre as entradas e saídas de dinheiro em vez de confiar na memória depois de uma fase ruim.</p>
+<h2>É preciso lidar com a variância de outro jeito nos torneios?</h2>
+<p>Num torneio, a eliminação encerra sua participação na competição, mesmo que você tenha tomado uma decisão favorável pelas probabilidades. O resultado de um torneio pode, então, ser muito influenciado por algumas situações decisivas. Isso não justifica jogar cada mão com cautela excessiva, nem correr riscos sem considerar o contexto.</p>
+<p>Antes de uma sessão, confira se os buy-ins previstos cabem no seu orçamento e se você tem o tempo necessário para jogar sem pressa. Durante o torneio, adapte suas decisões aos stacks, às posições e ao que está em jogo na fase atual. Depois da eliminação, avalie as mãos-chave sem reduzir toda a sua performance à posição final.</p>
+<p>Se você joga principalmente torneios, nosso artigo sobre a <a href="/pt/blog/estrategia-de-torneio-de-poker/">Estratégia de torneio no poker</a> aborda as decisões próprias desse formato. Uma abordagem estruturada ajuda a examinar as escolhas de jogo sem confundir a eliminação com a qualidade de cada decisão.</p>
+<h2>Que rotina adotar para manter a calma?</h2>
+<p>Um plano simples para antes, durante e depois da sessão limita as decisões tomadas no calor da emoção. Antes de jogar, defina a duração, seus limites e as condições que fazem você parar para uma pausa. Durante a sessão, observe os sinais de tilt, como a vontade de recuperar uma perda na hora ou de jogar mãos que você normalmente descartaria.</p>
+<p>Depois da sessão, registre os resultados e escolha algumas mãos para revisar. Um relatório de pesquisa sobre os hábitos dos jogadores de poker aborda, entre outros pontos, o acompanhamento de lucros e perdas para gerir a bankroll. Manter um registro regular facilita comparar seu resultado financeiro com a sua avaliação do jogo.</p>
+<p>Para avaliar uma fase difícil, examine vários elementos: as decisões repetidas, os resultados por formato, os stakes jogados e o seu estado mental. O <strong>acompanhamento das sessões</strong> não elimina a variância, mas deixa suas escolhas mais claras e ajuda a identificar um erro recorrente. Se você perceber que as emoções estão prejudicando seu jogo, encerre a sessão em vez de prolongar uma espiral de decisões precipitadas.</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-a9b6ac1d-8c38-4173-adfe-a50e3f492fcd-img-2.webp" alt="Checklist ilustrada em quatro etapas: definir seus limites, seguir seu plano, perceber o tilt e revisar suas mãos." loading="lazy" />
+
+<section class="article-conclusion"><h2>O essencial sobre a variância</h2><p>Para <strong>lidar com a variância no poker</strong>, avalie suas decisões com base nas informações disponíveis, proteja sua bankroll e faça um acompanhamento regular das suas sessões. Não tente prever o fim de uma fase ruim: ajuste seus limites com regras definidas de antemão e faça uma pausa se as emoções tomarem conta. Esses hábitos ajudam você a manter o foco na qualidade do jogo.</p></section>
+<section class="brand-cta"><h2>Estruture suas decisões no poker</h2><p>Quando os resultados oscilam, revisar algumas mãos nem sempre basta para entender os erros técnicos ou emocionais que se repetem. Um método que une probabilidades, leitura dos adversários e decisões de jogo oferece uma base de trabalho concreta, aplicável ao formato que você joga.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>No nosso programa de mentoria, a Sala do Tempo, trabalhamos os leaks, os padrões dos adversários e uma matriz de decisão que acompanha o jogador do preflop ao river. Ele inclui acompanhamento individual e é voltado a jogadores motivados, somente por candidatura. Para saber mais sobre essa abordagem e ver se ela combina com você, <a href="/pt/coaching-poker/">conheça o programa de mentoria de poker</a>.</p></section>
+<section class="article-faq"><h2>Perguntas frequentes</h2><h3>A variância no poker pode ser eliminada?</h3><p>Não, ela faz parte das oscilações inerentes aos resultados do jogo. Você pode absorver melhor seus efeitos protegendo sua bankroll e seguindo sua estratégia.</p><h3>Uma sequência de derrotas significa que estou jogando mal?</h3><p>Não necessariamente, porque um resultado negativo não basta para julgar uma decisão. Revise as mãos em questão e veja se o seu raciocínio era coerente na hora de jogar.</p><h3>Como saber se estou em tilt?</h3><p>Observe mudanças de comportamento, como querer recuperar as perdas imediatamente ou correr riscos incomuns. Se você não está mais seguindo seu plano, interrompa a sessão.</p><h3>A gestão da variância é diferente nos torneios?</h3><p>O formato muda a forma como os resultados se distribuem, principalmente porque a eliminação encerra o torneio. Adapte sua bankroll e a análise das suas decisões ao que está em jogo no formato.</p><h3>Um coaching pode ajudar a lidar melhor com a variância?</h3><p>Um acompanhamento pode oferecer um método para examinar suas decisões, seus leaks e sua preparação mental. Nosso programa de mentoria, a Sala do Tempo, trabalha essas dimensões de acordo com o formato e as necessidades do jogador.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Qual leak mais te custa dinheiro?</p>
+        <p>O diagnóstico grátis em 9 perguntas: seu leak nº 1 na hora, depois sua classificação completa e o guia dos 7 leaks.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/pt/diagnostico/">Fazer o diagnóstico grátis</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Conhecer o canal do YouTube (em francês)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/pt/">Vincent Coach Poker</a>
+        <p>Minha missão: ajudar jogadores de poker a ter uma renda regular e duradoura nas mesas com o método da Equação 3D.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/pt/">Início</a></li>
+          <li><a href="/pt/minha-historia/">Minha história</a></li>
+          <li><a href="/pt/coaching-poker/">A Sala do Tempo</a></li>
+          <li><a href="/pt/coaching-poker/" data-seo="coaching">Coaching de poker</a></li>
+          <li><a href="/pt/depoimentos/">Depoimentos</a></li>
+          <li><a href="/pt/blog/">Artigos</a></li>
+          <li><a href="/pt/guia-leaks-poker/">Guia dos 7 leaks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Termos de venda (em francês)</a> · <a href="/mentions-legales/" hreflang="fr">Aviso legal (em francês)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/pt/diagnostico/">Fazer o diagnóstico grátis</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

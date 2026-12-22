@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Tilt no poker: como manter a cabeça fria na mesa · Vincent Coach Poker</title>
+<meta name="description" content="Tilt no poker: identifique os gatilhos e monte uma rotina para manter a cabeça fria e evitar decisões por impulso na mesa.">
+<link rel="canonical" href="https://vincentcoachpoker.com/pt/blog/tilt-no-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/pt/blog/tilt-no-poker/">
+<meta property="og:title" content="Tilt no poker: como manter a cabeça fria na mesa">
+<meta property="og:description" content="Tilt no poker: identifique os gatilhos e monte uma rotina para manter a cabeça fria e evitar decisões por impulso na mesa.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Tilt no poker: como manter a cabeça fria na mesa", "description": "Tilt no poker: identifique os gatilhos e monte uma rotina para manter a cabeça fria e evitar decisões por impulso na mesa.", "url": "https://vincentcoachpoker.com/pt/blog/tilt-no-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/pt/blog/tilt-no-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "pt-BR", "datePublished": "2026-12-22T08:32:39Z", "dateModified": "2026-12-22T08:32:39Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/pt/minha-historia/", "jobTitle": "Coach de poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/le-tilt-comment-garder-son-sang-froid/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://vincentcoachpoker.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "Tilt no poker: como manter a cabeça fria na mesa", "item": "https://vincentcoachpoker.com/pt/blog/tilt-no-poker/"}]}]}</script>
+<script src="/assets/i18n/pt.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/le-tilt-comment-garder-son-sang-froid/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-tilt/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/tilt-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/tilt-no-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/tilt-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-tilt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/poker-tilt/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/le-tilt-comment-garder-son-sang-froid/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Um bad beat significa que estou em tilt?", "acceptedAnswer": {"@type": "Answer", "text": "Não, um bad beat descreve um resultado desfavorável, não o seu estado mental. O tilt aparece quando a emoção começa a mudar suas decisões ou o seu comportamento no jogo."}}, {"@type": "Question", "name": "Como saber se estou entrando em tilt?", "acceptedAnswer": {"@type": "Answer", "text": "Observe os desvios em relação ao seu jogo habitual: pressa, mãos jogadas largas demais ou vontade de recuperar as perdas. Se esses sinais se repetirem, interrompa a sessão assim que possível."}}, {"@type": "Question", "name": "É preciso parar de jogar assim que ficamos frustrados?", "acceptedAnswer": {"@type": "Answer", "text": "Não necessariamente, mas uma frustração que atrapalha sua concentração pede uma pausa. Se você não consegue voltar aos seus critérios de decisão, encerre a sessão."}}, {"@type": "Question", "name": "É possível evitar totalmente o tilt no poker?", "acceptedAnswer": {"@type": "Answer", "text": "Uma rotina e regras de parada ajudam a limitar as decisões impulsivas, mas não eliminam todas as emoções. O mais útil é reconhecer seus sinais e agir antes que sua estratégia saia do rumo."}}, {"@type": "Question", "name": "Um acompanhamento pode ajudar a trabalhar o tilt?", "acceptedAnswer": {"@type": "Answer", "text": "Um acompanhamento pode ajudar a examinar seus gatilhos, seus leaks psicológicos e suas decisões. A Sala do Tempo inclui preparação mental e acompanhamento individual, sem um protocolo específico para o tilt detalhado na apresentação."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/pt/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir o menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/pt/">Início</a></li>
+      <li><a href="/pt/minha-historia/">Minha história</a></li>
+      <li><a href="/pt/coaching-poker/">A Sala do Tempo</a></li>
+      <li><a href="/pt/depoimentos/">Depoimentos</a></li>
+      <li><a href="/pt/blog/">Artigos</a></li>
+      <li><a class="btn" href="/pt/diagnostico/">Diagnóstico grátis</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Conhecer o canal do YouTube (em francês)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Idioma : Português"><span data-flag="br">PT</span></summary><span class="lang-list"><a href="/blog/le-tilt-comment-garder-son-sang-froid/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/poker-tilt/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/tilt-poker/" hreflang="es" lang="es" data-flag="es">Español</a><span lang="pt-BR" data-flag="br" aria-current="true">Português</span><a href="/pl/blog/tilt-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/poker-tilt/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/poker-tilt/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publicado em 22 de dezembro de 2026</span>
+      <h1>Tilt no poker: como manter a cabeça fria na mesa</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Sala de poker movimentada, com um jogador sentado em primeiro plano e outras mesas ao fundo." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Resumo:</strong> O tilt se controla identificando seus sinais iniciais, interrompendo a sessão quando suas decisões se afastam da sua estratégia e analisando o gatilho depois, com a cabeça fria. Uma rotina antes, durante e depois do jogo protege sua disciplina e evita que você confunda uma carta ruim com um erro de decisão.</div>
+<p>Uma river ruim é suficiente para você dar raise largo demais, pagar uma aposta que normalmente foldaria ou abrir outra sessão para recuperar o prejuízo? O <strong>tilt no poker</strong> começa quando a emoção muda o seu plano. Para ter mais clareza nas decisões em momentos difíceis, <a href="/blog/le-coaching-poker-aide-t-il-a-mieux-gerer-le-tilt-et-les-decisions-difficiles/" hreflang="fr">lidar com o tilt e com as decisões difíceis</a> também é um eixo de trabalho do nosso acompanhamento.</p>
+<p>O tilt não se resume à raiva: ele também pode aparecer como impaciência, riscos fora do normal ou vontade de recuperar uma perda na hora. Um estudo publicado em 2020 com 291 jogadores de poker online examinou a relação entre episódios de tilt e jogo excessivo. Ele destaca a importância de identificar esses episódios, sem estabelecer que o tilt, sozinho, leve a um problema com jogo. (<a href="https://pubmed.ncbi.nlm.nih.gov/32668576/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov</a>)</p>
+<h2>O que é o tilt no poker?</h2>
+<p>Um jogador pode perder um pote grande sem estar em tilt. A diferença está menos no resultado e mais na decisão seguinte: você continua escolhendo uma ação adequada à situação ou reage para se vingar, se tranquilizar ou apagar a perda?</p>
+<p>O tilt é uma <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7400001/" target="_blank" rel="noopener noreferrer">perda de controle emocional</a> que atrapalha o raciocínio e faz o jogador sair da sua estratégia. Os sinais costumam ser concretos: você joga mais mãos do que planejava, aumenta as apostas sem motivo estratégico, pensa menos antes de agir ou se fixa no resultado em vez de usar as informações disponíveis.</p>
+<p>Para detectá-lo, compare suas decisões com o seu jeito habitual de jogar. Uma mão isolada não basta para concluir nada. Já vários desvios seguidos, junto com sensação de urgência ou frustração, justificam uma pausa.</p>
+<h2>Por que você perde a cabeça na mesa?</h2>
+<p>Um <strong>bad beat</strong>, um erro caro, uma sequência de perdas ou um comentário de um adversário podem disparar o tilt. O cansaço e o estresse fora do jogo também dificultam manter a atenção. O gatilho varia, mas a reação aparece na mudança de comportamento.</p>
+<p>Os trabalhos de uma tese da Universidade de Helsinque, publicada em 2013, ligam a sensibilidade emocional às perdas a um tilt mais severo. Eles também relativizam a ideia de que a experiência protegeria automaticamente: ela pode ajudar a perceber melhor as próprias reações, mas não impede episódios de tilt.</p>
+<p>A variância explica por que uma boa decisão nem sempre ganha a mão. Ela não justifica mudar seu jogo para correr atrás de uma perda. Se resultados ruins disparam essa reação com frequência, vale a pena <a href="/blog/gerer-les-swings-au-poker/" hreflang="fr">lidar com os swings no poker</a> para distinguir flutuações de decisões.</p>
+<h2>O que fazer aos primeiros sinais de tilt?</h2>
+<p>Quando você notar uma reação fora do normal, não tente &laquo;&nbsp;ganhar a próxima mão&nbsp;&raquo; para se acalmar. Interrompa a ação na primeira oportunidade razoável, afaste-se das mesas e deixe a tensão baixar antes de decidir se volta a jogar.</p>
+<ol>
+<li><strong>Dê nome ao sinal</strong>: frustração, pressa, vontade de recuperar ou perda de concentração.</li>
+<li><strong>Faça uma pausa</strong>: levante-se, respire devagar e não entre em uma mão só para se recuperar.</li>
+<li><strong>Retome a decisão</strong>: pergunte-se se você agiria do mesmo jeito sem a perda ou a mão anterior.</li>
+</ol>
+<p>Se você está em um torneio e não pode sair da mesa, desacelere a decisão e volte aos elementos da mão: posições, ações anteriores e opções disponíveis. O objetivo imediato não é eliminar a emoção, e sim impedir que ela escolha a sua ação no seu lugar.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Vários jogadores sentados a uma mesa de poker manuseiam fichas e cartas em uma sala fechada." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Como reduzir o risco antes de uma sessão?</h2>
+<p>O <strong><a href="/blog/comment-gerer-ses-emotions-au-poker/" hreflang="fr">controle das emoções</a></strong> começa antes da primeira mão. Defina de antemão a duração do jogo e as condições para parar, por exemplo cansaço evidente, perda de concentração ou vontade persistente de recuperar o prejuízo. Uma regra decidida com a cabeça fria é mais fácil de aplicar sob pressão.</p>
+<p>Verifique também seu estado antes de sentar: você dormiu o suficiente, está preocupado com outra coisa, tem tempo para jogar sem pressa? Se você já está irritado ou distraído, adiar a sessão às vezes é a decisão mais disciplinada.</p>
+<p>Por fim, prepare um lembrete simples da sua estratégia, como &laquo;&nbsp;escolho a ação com base nas informações da mão, não no resultado anterior&nbsp;&raquo;. Se perdas repetidas te abalam, nossas dicas para <a href="/pt/blog/variancia-poker/">lidar com a variância no poker</a> recolocam essas flutuações no contexto do jogo.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-d65ab0e1-e483-4464-a174-0ca73406e828-img-2.webp" alt="Checklist ilustrada em três etapas: identificar o sinal, fazer uma pausa e retomar com a cabeça fria." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Como analisar uma sessão depois de um episódio de tilt?</h2>
+<p>Quando a sessão terminar, anote o contexto, o gatilho e as decisões que vieram depois. Separe os fatos observáveis da sua interpretação: &laquo;&nbsp;perdi com uma mão favorita&nbsp;&raquo; descreve um resultado; &laquo;&nbsp;preciso aumentar as apostas para recuperar&nbsp;&raquo; é uma conclusão emocional.</p>
+<p>Depois volte às mãos em questão e pergunte-se se sua decisão era coerente com a sua estratégia no momento em que você a tomou. Uma tese de Princeton publicada em 2025 explorou a detecção de tilt a partir de históricos de mãos online, o que mostra o valor de observar sequências de jogo, e não apenas o resultado de uma mão.</p>
+<p>Se os episódios voltarem, procure o padrão em comum: o mesmo tipo de perda, o mesmo momento da sessão ou a mesma reação impulsiva. Para examinar o que diferencia uma fase ruim de um problema de método, você também pode consultar nossas referências para <a href="/blog/comment-gerer-les-bad-runs/" hreflang="fr">lidar com os bad runs</a>.</p>
+<section class="article-conclusion"><h2>Voltar a jogar com mais lucidez</h2><p>Manter a calma no poker não significa não sentir nada. Trata-se de reconhecer os sinais do tilt, parar antes que suas decisões saiam do rumo e analisar depois o que as provocou. Uma regra de parada definida de antemão e uma revisão regular das mãos ajudam a proteger sua estratégia, mesmo depois de uma mão frustrante.</p></section>
+<section class="brand-cta"><h2>Um acompanhamento para estruturar sua evolução</h2><p>Quando o tilt volta com frequência, identificar seus gatilhos e entender suas decisões exige um método seguido ao longo do tempo. Nosso programa de mentoria combina preparação mental, acompanhamento individual e trabalho sobre as decisões de jogo, com uma abordagem adaptada ao formato e às dificuldades de cada jogador.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>A Sala do Tempo é um programa de mentoria com conteúdo estruturado e comunidade, acessível apenas por candidatura. O método trabalha, em especial, o diagnóstico dos leaks psicológicos e técnicos e a tomada de decisão do preflop à river. Os resultados dependem do seu comprometimento e de colocar o trabalho em prática. Para saber mais, <a href="/pt/coaching-poker/">conheça o programa de mentoria de poker</a>.</p></section>
+<section class="article-faq"><h2>Perguntas frequentes</h2><h3>Um bad beat significa que estou em tilt?</h3><p>Não, um bad beat descreve um resultado desfavorável, não o seu estado mental. O tilt aparece quando a emoção começa a mudar suas decisões ou o seu comportamento no jogo.</p><h3>Como saber se estou entrando em tilt?</h3><p>Observe os desvios em relação ao seu jogo habitual: pressa, mãos jogadas largas demais ou vontade de recuperar as perdas. Se esses sinais se repetirem, interrompa a sessão assim que possível.</p><h3>É preciso parar de jogar assim que ficamos frustrados?</h3><p>Não necessariamente, mas uma frustração que atrapalha sua concentração pede uma pausa. Se você não consegue voltar aos seus critérios de decisão, encerre a sessão.</p><h3>É possível evitar totalmente o tilt no poker?</h3><p>Uma rotina e regras de parada ajudam a limitar as decisões impulsivas, mas não eliminam todas as emoções. O mais útil é reconhecer seus sinais e agir antes que sua estratégia saia do rumo.</p><h3>Um acompanhamento pode ajudar a trabalhar o tilt?</h3><p>Um acompanhamento pode ajudar a examinar seus gatilhos, seus leaks psicológicos e suas decisões. A Sala do Tempo inclui preparação mental e acompanhamento individual, sem um protocolo específico para o tilt detalhado na apresentação.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Qual leak mais te custa dinheiro?</p>
+        <p>O diagnóstico grátis em 9 perguntas: seu leak nº 1 na hora, depois sua classificação completa e o guia dos 7 leaks.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/pt/diagnostico/">Fazer o diagnóstico grátis</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Conhecer o canal do YouTube (em francês)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/pt/">Vincent Coach Poker</a>
+        <p>Minha missão: ajudar jogadores de poker a ter uma renda regular e duradoura nas mesas com o método da Equação 3D.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/pt/">Início</a></li>
+          <li><a href="/pt/minha-historia/">Minha história</a></li>
+          <li><a href="/pt/coaching-poker/">A Sala do Tempo</a></li>
+          <li><a href="/pt/coaching-poker/" data-seo="coaching">Coaching de poker</a></li>
+          <li><a href="/pt/depoimentos/">Depoimentos</a></li>
+          <li><a href="/pt/blog/">Artigos</a></li>
+          <li><a href="/pt/guia-leaks-poker/">Guia dos 7 leaks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Termos de venda (em francês)</a> · <a href="/mentions-legales/" hreflang="fr">Aviso legal (em francês)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/pt/diagnostico/">Fazer o diagnóstico grátis</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
