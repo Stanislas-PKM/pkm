@@ -1,19 +1,29 @@
 {
+  "10f6dcde-7f27-46e5-8d0d-5d1dfd5e1345": {
+    "image_alt": "Um jogador em primeiro plano numa sala de poker movimentada.",
+    "meta_description": "Quantas mesas jogar no MTT? Veja como testar seu limite de atenção e adaptar o número de mesas às fases do torneio, passo a passo.",
+    "published_at": "2026-12-23T08:32:35.475407Z",
+    "slug": "numero-de-mesas-mtt",
+    "source_revision": "1797897538336762",
+    "title": "Quantas mesas jogar no MTT: ache o seu ritmo no torneio"
+  },
   "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
-    "image_alt": "Uma sala de poker movimentada, com pessoas ao redor de várias mesas.",
-    "meta_description": "Multitabling no poker exige método: avalie sua concentração, a qualidade das decisões e o rendimento por hora antes de aumentar o volume de mesas.",
+    "image_alt": "Uma sala de poker interna movimentada, com pessoas ao redor de várias mesas.",
+    "meta_description": "Multitabling no poker exige método: avalie sua concentração, a qualidade das decisões e o retorno por hora antes de aumentar o volume de mesas.",
     "published_at": "2026-12-22T08:32:39.949433Z",
     "slug": "multitabling-poker",
-    "source_revision": "1797808753221883",
-    "title": "Multitabling no poker: quantas mesas jogar de verdade"
+    "source_revision": "1797970754405592",
+    "title": "Multitabling no poker: como achar o ritmo ideal",
+    "updated_at": "2026-12-23T08:32:35.476511Z"
   },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
     "image_alt": "Cartas e fichas em uma mesa de poker, evocando uma decisão estratégica equilibrada.",
     "meta_description": "GTO no poker: entenda o equilíbrio de Nash, o papel dos solvers e quando adaptar sua estratégia para tomar decisões mais bem fundamentadas.",
     "published_at": "2026-12-21T11:25:20.053072Z",
     "slug": "gto-poker",
-    "source_revision": "1791837535255173",
-    "title": "GTO no poker: entenda o equilíbrio e decida melhor"
+    "source_revision": "1797970847338167",
+    "title": "GTO no poker: entenda o equilíbrio e decida melhor",
+    "updated_at": "2026-12-23T08:32:35.477016Z"
   },
   "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
     "image_alt": "Uma pessoa segura fichas rosa em uma mesa de poker, em uma sala de jogos fechada.",
@@ -22,6 +32,22 @@
     "slug": "defesa-3bet-cutoff-vs-botao",
     "source_revision": "1797837583159306",
     "title": "Defesa de 3-bet: cutoff contra botão no poker"
+  },
+  "7f832c2e-a890-44e2-87b2-cbb28645db73": {
+    "image_alt": "Sala de poker movimentada, uma pessoa em primeiro plano e várias mesas ao fundo.",
+    "meta_description": "Overbet no poker: entenda como calcular, quando usar e os erros a evitar antes de apostar mais que o pote, para decidir melhor.",
+    "published_at": "2026-12-23T08:32:35.477447Z",
+    "slug": "overbet-poker",
+    "source_revision": "1797348105727620",
+    "title": "Overbet no poker: o que é, como calcular e usar"
+  },
+  "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
+    "image_alt": "Mesa de poker em uma sala com jogadores sentados, fichas e cartas, representando a decisão de blefar",
+    "meta_description": "Como blefar no poker: observe o adversário, o board e a equity para escolher uma linha coerente e evitar blefes caros.",
+    "published_at": "2026-12-23T08:32:35.477764Z",
+    "slug": "como-blefar-no-poker",
+    "source_revision": "1797348177614728",
+    "title": "Como blefar no poker: quando e qual linha escolher"
   },
   "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
     "image_alt": "Sala de poker lotada, com uma pessoa em primeiro plano sentada à mesa.",
