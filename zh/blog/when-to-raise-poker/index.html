@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>德州扑克加注时机：从翻牌前到河牌的清晰判断 · Vincent Coach Poker</title>
+<meta name="description" content="德州扑克加注时机：根据位置、对手行动、底池和筹码决定何时加注，从翻牌前到河牌一次讲清。">
+<link rel="canonical" href="https://vincentcoachpoker.com/zh/blog/when-to-raise-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/zh/blog/when-to-raise-poker/">
+<meta property="og:title" content="德州扑克加注时机：从翻牌前到河牌的清晰判断">
+<meta property="og:description" content="德州扑克加注时机：根据位置、对手行动、底池和筹码决定何时加注，从翻牌前到河牌一次讲清。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "德州扑克加注时机：从翻牌前到河牌的清晰判断", "description": "德州扑克加注时机：根据位置、对手行动、底池和筹码决定何时加注，从翻牌前到河牌一次讲清。", "url": "https://vincentcoachpoker.com/zh/blog/when-to-raise-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/zh/blog/when-to-raise-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "zh", "datePublished": "2026-12-23T14:31:57Z", "dateModified": "2026-12-23T14:31:57Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/zh/my-story/", "jobTitle": "扑克教练", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/quand-relancer-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://vincentcoachpoker.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "博客", "item": "https://vincentcoachpoker.com/zh/blog/"}, {"@type": "ListItem", "position": 3, "name": "德州扑克加注时机：从翻牌前到河牌的清晰判断", "item": "https://vincentcoachpoker.com/zh/blog/when-to-raise-poker/"}]}]}</script>
+<script src="/assets/i18n/zh.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/when-to-raise-in-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/cuando-subir-apuesta-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kiedy-podbijac-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/when-to-raise-in-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/when-to-raise-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "过牌之后还能加注吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，前提是在你过牌之后有玩家下注，并且行动回到了你这里。这时你可以跟注、弃牌或加注。"}}, {"@type": "Question", "name": "下注和加注有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "下注是在这一轮还没有人下注时开启行动。加注则是加大已经存在的下注。"}}, {"@type": "Question", "name": "翻牌前什么时候该加注？", "acceptedAnswer": {"@type": "Answer", "text": "考虑你的手牌、你的位置，以及你前面玩家的行动。加注应当与你对这手牌后续的计划相符。"}}, {"@type": "Question", "name": "为什么要打过牌加注？", "acceptedAnswer": {"@type": "Answer", "text": "这个打法可以用强牌把底池做大，或施加经过考虑的压力。只有在你过牌后对手下注，才有可能做到。"}}, {"@type": "Question", "name": "怎样才能学会更好地选择加注？", "acceptedAnswer": {"@type": "Answer", "text": "每次决策之前，记下之前的行动、你的位置、你的目标和筹码。时光屋是我们的导师计划，帮助想要理顺扑克决策的玩家。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/zh/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/my-story/">我的故事</a></li>
+      <li><a href="/zh/poker-coaching/">时光屋</a></li>
+      <li><a href="/zh/testimonials/">学员见证</a></li>
+      <li><a href="/zh/blog/">博客</a></li>
+      <li><a class="btn" href="/zh/diagnostic/">免费诊断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="语言 : 简体中文"><span data-flag="cn">ZH</span></summary><span class="lang-list"><a href="/blog/quand-relancer-au-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/when-to-raise-in-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/cuando-subir-apuesta-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/kiedy-podbijac-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/when-to-raise-in-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><span lang="zh-Hans" data-flag="cn" aria-current="true">简体中文</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">发布于2026年12月23日</span>
+      <h1>德州扑克加注时机：从翻牌前到河牌的清晰判断</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="多名玩家坐着或站在热闹牌室的牌桌周围。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>摘要：</strong>当你的手牌、位置和之前的行动都支持加大下注时，就可以加注。翻牌前要考虑已经入池的玩家人数和筹码深度。翻牌后，加注是为了榨取价值、逼走部分手牌，或保护你的胜率。对手下注之前你已经过牌的话，只有在之后有人下注时才能加注。</div>
+<p>只要手牌看起来很强，就应该加注吗？不一定。想弄清<strong>德州扑克加注时机</strong>，要看整个局面，而不只是你的两张牌。想打好翻牌前的基础，可以看看<a href="/blog/les-5-raisons-de-relancer-une-main-preflop/" hreflang="fr">翻牌前加注的理由</a>。目标是选出一个与你的位置、已投入的下注以及你想要的后续走向相符的行动。</p>
+<p>加注会提高继续下去的代价，也会让底池变大。它还能孤立某个对手，或逼他放弃底池。但如果加注太频繁或尺度不对，你就可能在没有清晰<a href="/blog/quiz-le-plan-de-jeu-au-poker/" hreflang="fr">游戏计划</a>的情况下把筹码投进去。下面的要点主要针对无限注德州扑克，加注额取决于已有的下注和剩余筹码。</p>
+<h2>德州扑克加注规则：什么时候可以加注？</h2>
+<p>一轮下注开始时，如果没有人下注，你可以过牌，也可以下注开池。对手下注之后，你可以<a href="/blog/quand-se-coucher-au-poker/" hreflang="fr">弃牌</a>、跟注或加注。加注是在当前下注的基础上继续加大，跟注则是与它持平。<strong>过牌加注</strong>（check-raise）在大多数玩法中都被允许，不过各地的本地规则可能不同。</p>
+<p>过牌并不意味着你可以马上加注：你是把行动让出去，只有在后面有人下注时才能加注。如果之后有玩家下注，行动会回到你这里，这时你可以跟注、弃牌或加注。<a href="https://www.wsoponline.com/pa/learn-to-play-poker/poker-rules/" rel="noopener noreferrer" target="_blank">WSOP规则</a>描述了这种做法，并提醒每一次下注都必须达到该牌局适用的最小额。</p>
+<h2>翻牌前，位置和行动决定加注</h2>
+<p>假设所有人都弃牌，轮到你。一手适合你所在位置的牌，可以支撑一次<strong>翻牌前加注</strong>，目的是掌握主动权并尝试赢下盲注。你离按钮位越近，翻牌后就越晚行动。在前位，后面还有更多玩家没有行动，通常需要更谨慎地选择起手牌。</p>
+<p>如果已经有对手加注，你的决定就变了：你可以跟注、弃牌或3-bet。要3-bet，请用能承受后续压力的手牌，或者把它当作经过计划的诈唬。不要仅仅因为已经投了一个盲注就跟注。想把起手牌选择和位置联系起来，可以看看我们关于<a href="/blog/un-conseil-sur-les-ranges-dopen-en-nl2-highlights-159/" hreflang="fr">NL2开池范围</a>的建议。</p>
+<p>加注尺度也要与行动相符。在无限注中，最小加注至少要加上前一次下注或加注的大小。例如，面对10的下注，最小加注是加到总共20。<a href="https://www.pokerstars.fr/exit/" rel="noopener noreferrer" target="_blank">德州扑克规则</a>里有计算示例，有助于区分你新增的金额和你宣布的总额。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="一个人坐在牌桌前，手里拿着粉色筹码，背景是虚化的牌室。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>翻牌后，加注要有明确的理由</h2>
+<p>在翻牌圈，<strong>价值</strong>加注的目的，是从能够跟注的较弱手牌那里拿到筹码。当你的手牌足够强，而对手可能用被压制的手牌或听牌继续时，这种加注最合理。反过来，拿中等强度的牌在多人底池里加注，会把底池撑大，而面对再一次下注时你却不知道该怎么打。</p>
+<p>诈唬加注是想逼走对手范围中的一部分牌。使用之前，先问自己哪些更强的牌真的会弃牌，以及你的打法线路是否可信。“想看看自己的牌处在什么位置”并不是足够的理由：更好的牌可能会跟注，而且这样做也不能保证得到清晰的信息。</p>
+<h2>过牌加注只有在对手下注之后才行得通</h2>
+<p>你没有位置，手里是强牌：你先过牌，然后对手下注。行动回到你这里时，你就可以加注。这条线路叫<strong>过牌加注</strong>，既可以用价值牌把底池做大，也可以用精心选择的诈唬施加压力。如果对手过牌后很少下注，或者你的加注逼不走任何有用的手牌，它就没那么合适。</p>
+<p>使用之前，想一想对手可能持有的手牌、公共牌面的结构，以及底池里已有的金额。大额加注容易逼走弱牌，也可能让你只剩下与很强的手牌对抗。小一点的加注成本更低，但往往会给听牌更好的赔率。</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/t8wLLDA3SSM?rel=0&amp;playsinline=1" title="今日牌例：诱导对手诈唬！🙌 #cashgamepoker #poker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>今日牌例：诱导对手诈唬！🙌 #cashgamepoker #poker</figcaption></figure>
+<h2>投入筹码之前，先检查五件事</h2>
+<p>加注之前，花一秒钟检查你的决定：你面对的是什么行动，你的位置如何，你的目标是什么，你在打多大的底池，身后还剩多少筹码？这种<strong>对局面的判断</strong>能帮你避免自动加注，也能让你提前想好被跟注或被3-bet时怎么应对。</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-21587c0f-3262-4394-a811-61ae9be00d60-img-2.webp" alt="竖版五步信息图，用于在加注前检查行动、位置、目标、底池和筹码。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<ol>
+<li><strong>行动</strong>：还没有人下注，还是你正面对一次下注或加注？</li>
+<li><strong>位置</strong>：你之后还有多少玩家要行动？</li>
+<li><strong>目标</strong>：你是想要价值、想逼对手弃牌，还是想保护手牌？</li>
+<li><strong>底池</strong>：你的加注与已有的下注成比例吗？</li>
+<li><strong>筹码</strong>：如果对手跟注或3-bet，你打算怎么办？</li>
+</ol>
+<p>在锦标赛中，行动顺序和口头宣告同样重要。<a href="https://wsop.gg-global-cdn.com/wsop/pdfs/2026-WSOP-Tournament-Rules.pdf" rel="noopener noreferrer" target="_blank">2026年WSOP规则</a>规定玩家必须按顺序行动，并对“加注”之类的宣告作出了规范。在线下牌局中，请清楚地宣告你的行动，并确认该牌桌的具体规则。</p>
+<p>如果剩余筹码让常规加注显得别扭，你还需要考虑全下。我们这篇关于<a href="/zh/blog/open-shove-poker/">开池全下</a>的文章，介绍了适用这一决定的场景。</p>
+<section class="article-conclusion"><h2>加注之前，先想清楚目标</h2><p>一次好的加注背后有明确的理由：掌握主动权、获取价值、逼走手牌，或保护你的胜率。行动之前，把这个目标与你的位置、之前的行动、底池和筹码联系起来。过牌之后，要等对手下注，才能考虑加注。</p></section>
+<section class="brand-cta"><h2>让你在牌桌上的决策更有条理</h2><p>如果你常常在跟注、加注和弃牌之间犹豫，用一套方法来打磨决策，可以帮你找出思路中缺失的部分。时光屋是我们个性化的一对一导师计划，面向希望在现金局、锦标赛或其他赛制中把自己的打法理顺的玩家。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>我们的方法是3D方程式，把技术和心理漏洞的诊断、对手类型的观察，以及从翻牌前到河牌的决策矩阵结合在一起。该计划包含一对一指导和一个玩家社群。加入需要申请，并从免费诊断开始。想看看这套框架是否适合你的情况，可以<a href="/zh/poker-coaching/">了解这个导师计划</a>。</p></section>
+<section class="article-faq"><h2>常见问题</h2><h3>过牌之后还能加注吗？</h3><p>可以，前提是在你过牌之后有玩家下注，并且行动回到了你这里。这时你可以跟注、弃牌或加注。</p><h3>下注和加注有什么区别？</h3><p>下注是在这一轮还没有人下注时开启行动。加注则是加大已经存在的下注。</p><h3>翻牌前什么时候该加注？</h3><p>考虑你的手牌、你的位置，以及你前面玩家的行动。加注应当与你对这手牌后续的计划相符。</p><h3>为什么要打过牌加注？</h3><p>这个打法可以用强牌把底池做大，或施加经过考虑的压力。只有在你过牌后对手下注，才有可能做到。</p><h3>怎样才能学会更好地选择加注？</h3><p>每次决策之前，记下之前的行动、你的位置、你的目标和筹码。时光屋是我们的导师计划，帮助想要理顺扑克决策的玩家。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">哪个漏洞让你亏得最多？</p>
+        <p>9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/zh/diagnostic/">开始免费诊断</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/zh/">Vincent Coach Poker</a>
+        <p>我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。</p>
+      </div>
+      <div>
+        <h3>社交媒体</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>链接</h3>
+        <ul>
+          <li><a href="/zh/">首页</a></li>
+          <li><a href="/zh/my-story/">我的故事</a></li>
+          <li><a href="/zh/poker-coaching/">时光屋</a></li>
+          <li><a href="/zh/poker-coaching/" data-seo="coaching">扑克培训</a></li>
+          <li><a href="/zh/testimonials/">学员见证</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+          <li><a href="/zh/poker-leaks-guide/">7大漏洞指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">销售条款（法语）</a> · <a href="/mentions-legales/" hreflang="fr">法律声明（法语）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/zh/diagnostic/">开始免费诊断</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

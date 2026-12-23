@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>德州扑克资金管理：不同赛制该准备多少本金？ · Vincent Coach Poker</title>
+<meta name="description" content="德州扑克资金管理怎么做？按买入数给出现金桌、锦标赛和坐满即玩（sit and go）的本金参考，帮你控制风险，避免因波动被迫降级。">
+<link rel="canonical" href="https://vincentcoachpoker.com/zh/blog/poker-bankroll-management/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/zh/blog/poker-bankroll-management/">
+<meta property="og:title" content="德州扑克资金管理：不同赛制该准备多少本金？">
+<meta property="og:description" content="德州扑克资金管理怎么做？按买入数给出现金桌、锦标赛和坐满即玩（sit and go）的本金参考，帮你控制风险，避免因波动被迫降级。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "德州扑克资金管理：不同赛制该准备多少本金？", "description": "德州扑克资金管理怎么做？按买入数给出现金桌、锦标赛和坐满即玩（sit and go）的本金参考，帮你控制风险，避免因波动被迫降级。", "url": "https://vincentcoachpoker.com/zh/blog/poker-bankroll-management/", "mainEntityOfPage": "https://vincentcoachpoker.com/zh/blog/poker-bankroll-management/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "zh", "datePublished": "2026-12-23T14:31:57Z", "dateModified": "2026-12-23T14:31:57Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/zh/my-story/", "jobTitle": "扑克教练", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/quelle-bankroll-pour-chaque-format/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://vincentcoachpoker.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "博客", "item": "https://vincentcoachpoker.com/zh/blog/"}, {"@type": "ListItem", "position": 3, "name": "德州扑克资金管理：不同赛制该准备多少本金？", "item": "https://vincentcoachpoker.com/zh/blog/poker-bankroll-management/"}]}]}</script>
+<script src="/assets/i18n/zh.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/quelle-bankroll-pour-chaque-format/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-bankroll-management/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/bankroll-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/bankroll-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-bankroll-by-format/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/poker-bankroll-management/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/quelle-bankroll-pour-chaque-format/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "本金需要和个人预算分开吗？", "acceptedAnswer": {"@type": "Answer", "text": "需要。请为打牌留出一笔独立的钱，与日常开销的钱分开。不要用一旦输掉就会危及财务状况的资金去打牌。"}}, {"@type": "Question", "name": "为什么锦标赛比现金桌需要更多买入？", "acceptedAnswer": {"@type": "Answer", "text": "锦标赛的收益更依赖最终名次，成绩因此更不稳定。你的储备应当能让你在这些没有成绩的阶段继续打下去。"}}, {"@type": "Question", "name": "坐满即玩的本金适用于多桌锦标赛吗？", "acceptedAnswer": {"@type": "Answer", "text": "不一定，因为两种赛制在结构、规模和波动上都不同。如果你经常在不同赛制之间切换，请分别计算各自的储备。"}}, {"@type": "Question", "name": "什么时候应该降低级别？", "acceptedAnswer": {"@type": "Answer", "text": "开打前先设定一个底线，如果资金跌破就严格执行。只有当本金和成绩都允许时，才重新回到较高级别。"}}, {"@type": "Question", "name": "时光屋如何帮助我选择赛制？", "acceptedAnswer": {"@type": "Answer", "text": "我们的导师计划会根据你所打的赛制和你的薄弱环节来调整指导。它结合一对一指导、结构化内容和社群，采用申请制，从免费诊断开始。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/zh/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/my-story/">我的故事</a></li>
+      <li><a href="/zh/poker-coaching/">时光屋</a></li>
+      <li><a href="/zh/testimonials/">学员见证</a></li>
+      <li><a href="/zh/blog/">博客</a></li>
+      <li><a class="btn" href="/zh/diagnostic/">免费诊断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="语言 : 简体中文"><span data-flag="cn">ZH</span></summary><span class="lang-list"><a href="/blog/quelle-bankroll-pour-chaque-format/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/poker-bankroll-management/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/bankroll-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/bankroll-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/poker-bankroll-by-format/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><span lang="zh-Hans" data-flag="cn" aria-current="true">简体中文</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">发布于2026年12月23日</span>
+      <h1>德州扑克资金管理：不同赛制该准备多少本金？</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="热闹的扑克室，前景是一位玩家，背景是坐满人的牌桌。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>摘要：</strong>资金按买入数（buy-in）计算，但具体数量取决于赛制及其方差。现金桌建议准备约50个买入或更多，多桌锦标赛100至300个，普通单桌坐满即玩（sit and go）约50至60个。快速结构或大型赛事需要更多储备，并且要与个人开销分开。</div>
+<p>为什么在现金桌看起来绰绰有余的一笔钱，到了锦标赛却消耗得更快？因为同样一个买入，在不同结构下承担的风险并不一样。<strong>德州扑克资金管理</strong>中，不同赛制所需的本金以买入为单位计算，再根据你估计的优势和对亏损的承受能力来调整。想了解<a href="/blog/comment-monter-sa-roll-rapidement-et-sans-swings/" hreflang="fr">如何积累德州扑克本金</a>，先把牌桌资金和个人资金分开，并在开局前定好降级的底线。</p>
+<p>本金不能保证收入或进步。它的作用是避免一段不利的走势迫使你离开某个赛制，或在压力下打牌。<a href="/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/" hreflang="fr">合适的资金管理（BRM）</a>还取决于参赛人数、赛事速度、对手水平，以及你同时打几张桌子。千万不要把日常开销所需的钱算进去。</p>
+
+<h2>如何按买入数计算本金？</h2>
+<p>假设两位玩家手里的钱一样多，一位打现金桌，另一位打多桌锦标赛。即使起始投入看起来差不多，他们面对的波动也完全不同。因此计算要从对应赛制的<strong>完整买入</strong>出发，而不是孤立地看一个总金额。</p>
+<p>在2023年发表的一篇文章中，Poker.org给出的<a href="https://www.poker.org/poker-strategy/bankroll-management/mastering-poker-bankroll-management-for-cash-games-and-tournaments-azNLQ2O8h4yF/" rel="noopener noreferrer" target="_blank">本金参考值</a>，从现金桌的50个以上买入，到多桌锦标赛的100至300个买入不等。这些数量级只是起点，并不是通用规则。你的水平、过往战绩，以及补充本金的能力，都会改变你所承担的风险。</p>
+<p>要把参考值换算成欧元，用平均买入乘以目标买入数即可。入场费20欧元时，50个买入是1000欧元，100个买入则是2000欧元。把这笔钱放在与生活预算分开的账户或信封里。</p>
+
+<h2>德州扑克现金桌该准备多少本金？</h2>
+<p>假设你打最高买入100欧元的现金桌。按稳健的50个买入来算，就是5000欧元的专用资金。2026年的今天，请把这个数字当作保守管理的基准，而不是绝对安全的承诺。</p>
+<p>现金桌可以随时离桌、稍后再来，但几手牌之内就可能输掉一个完整买入。因此你的<strong>现金桌本金</strong>应当能覆盖多次买入，尤其是在你的优势尚不确定，或者同时打多张桌子的时候。如果输掉几个买入就让你改变决策，就增加储备，或者降一档级别。</p>
+<p>换级别之前，先看看<a href="/blog/les-differents-niveaux-de-buy-in-au-poker/" hreflang="fr">德州扑克的各种买入级别</a>。选择<a href="/blog/stake-poker/" hreflang="fr">最高买入</a>与你的资金相匹配的牌局，不要把账户里的可用余额，与你真正划出来用于打牌的本金混为一谈。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="坐在德州扑克牌桌前的人手握粉色筹码。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>锦标赛需要多少个买入？</h2>
+<p>假设你打10欧元的锦标赛。100个买入的本金是1000欧元，300个买入则是3000欧元。100至300个买入的参考值适用于多桌锦标赛，因为即使你打得很扎实，成绩也可能起伏不定。</p>
+<p>计算你的<strong>锦标赛本金</strong>时，还要考虑参赛人数和赛事结构。大型锦标赛往往比小型赛事更需要耐心，因为奖金集中在名次靠前的位置。快速赛、重复买入（re-entry），以及一天打很多场比赛，也都会增加你暴露在风险中的资金。</p>
+<p>按你的平均买入来计算储备，并把你允许自己重复买入的次数算进去。例如，如果你打算在同一场锦标赛里多次进场，就把每一次入场都计入预算。降低平均买入，往往比把过大比例的资金押在单场赛事上更稳妥。</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/AwpkyLVq1iE?rel=0&amp;playsinline=1" title="我用3750欧元本金疯狂诈唬……差点出大事 😥 (100欧元 ➝ 10万欧元)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>我用3750欧元本金疯狂诈唬……差点出大事 😥 (100欧元 ➝ 10万欧元)</figcaption></figure>
+
+<h2>坐满即玩（sit and go）需要多少本金？</h2>
+<p>设想一场买入固定的普通单桌坐满即玩。2016年发表的一项关于坐满即玩资金管理的大学研究，针对某一特定情形算出了约53个买入。请把<a href="https://publications.lib.chalmers.se/records/fulltext/244547/local_244547.pdf" rel="noopener noreferrer" target="_blank">这项坐满即玩研究</a>当作一个参考模型，而不是适用于每位玩家的门槛。</p>
+<p>对于<strong>普通坐满即玩</strong>，以约50至60个买入作为起点，与这个例子是吻合的。快速结构、jackpot类赛制，或人数更多的坐满即玩，波动都会不同。遇到这些情况，应当增加储备，而不是机械地套用同一个门槛。</p>
+<p>赛制之间的差别，与名称同样重要。Pokerfuse在2026年发表的一份指南提醒，单桌坐满即玩、多桌赛事和jackpot类赛制，对本金的要求不一定相同。所以在确定你的<strong>坐满即玩本金</strong>之前，必须先看清具体的赛事结构。</p>
+
+<h2>如何调整储备并控制风险？</h2>
+<p>连续输钱之后该怎么办？执行一条事先定好的降级规则，而不是等到资金快见底才行动。设定一个会让你回到较低级别的底线，等储备重新补足后再升级。</p>
+<p>如果你打多种赛制，也要分开管理资金。适合现金桌的本金，并不会自动覆盖锦标赛的波动。要在这些选择之间做决定，可以对照你的游戏时间和适合你的结构，比较<a href="/blog/quel-type-de-poker-est-fait-pour-vous/" hreflang="fr">不同类型的德州扑克</a>。</p>
+<p>最后，要把方差和策略失误区分开。想更好地<a href="/zh/blog/poker-variance-bankroll/">应对德州扑克的方差</a>，我们除了看可用资金的多少，也会训练决策质量和对战绩的解读。记录你打过的买入、成绩和级别，就能看出什么时候该降低级别，或重新审视自己的打法。</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-8eb52c05-58f1-4f5a-9190-a77bfd1b2621-img-2.webp" alt="信息图：现金桌、普通坐满即玩和多桌锦标赛以买入数表示的本金参考值。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<section class="article-conclusion"><h2>为你的赛制选定合适的本金</h2><p><strong>每种赛制合适的本金</strong>以买入数计算，再根据参赛人数、游戏速度和你的优势来调整。现金桌以50个买入或更多为起点，多桌锦标赛100至300个，普通坐满即玩约50至60个。把这笔资金与个人开销分开，记录你的成绩，并在亏损开始影响决策之前降低级别。</p></section>
+
+<section class="brand-cta"><h2>让你的德州扑克进步更有章法</h2><p>如果不知道如何让级别与自己的打法相匹配，光是选定一笔本金是不够的。在时光屋里，我们陪伴现金桌、锦标赛等不同赛制的玩家，提供一对一指导、策略训练和社群。Vincent Bellepaume打过NL2和NL5的微小级别，也在蒙特利尔、拉斯维加斯和马耳他打过现场。他在2025年于牌桌上获利超过100000欧元，这是他个人的成绩，既不是本金规则，也不是任何保证。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>如果你想理清自己的决策，并针对自己的薄弱环节下功夫，<a href="https://vincentcoachpoker.com">了解我们的德州扑克个性化导师计划</a>。时光屋采用申请制，从免费诊断开始。我们会根据你所打的赛制和你的需求来调整指导，让你切实练习策略、决策和方差管理。</p></section>
+
+<section class="article-faq"><h2>常见问题</h2><h3>本金需要和个人预算分开吗？</h3><p>需要。请为打牌留出一笔独立的钱，与日常开销的钱分开。不要用一旦输掉就会危及财务状况的资金去打牌。</p><h3>为什么锦标赛比现金桌需要更多买入？</h3><p>锦标赛的收益更依赖最终名次，成绩因此更不稳定。你的储备应当能让你在这些没有成绩的阶段继续打下去。</p><h3>坐满即玩的本金适用于多桌锦标赛吗？</h3><p>不一定，因为两种赛制在结构、规模和波动上都不同。如果你经常在不同赛制之间切换，请分别计算各自的储备。</p><h3>什么时候应该降低级别？</h3><p>开打前先设定一个底线，如果资金跌破就严格执行。只有当本金和成绩都允许时，才重新回到较高级别。</p><h3>时光屋如何帮助我选择赛制？</h3><p>我们的导师计划会根据你所打的赛制和你的薄弱环节来调整指导。它结合一对一指导、结构化内容和社群，采用申请制，从免费诊断开始。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">哪个漏洞让你亏得最多？</p>
+        <p>9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/zh/diagnostic/">开始免费诊断</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/zh/">Vincent Coach Poker</a>
+        <p>我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。</p>
+      </div>
+      <div>
+        <h3>社交媒体</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>链接</h3>
+        <ul>
+          <li><a href="/zh/">首页</a></li>
+          <li><a href="/zh/my-story/">我的故事</a></li>
+          <li><a href="/zh/poker-coaching/">时光屋</a></li>
+          <li><a href="/zh/poker-coaching/" data-seo="coaching">扑克培训</a></li>
+          <li><a href="/zh/testimonials/">学员见证</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+          <li><a href="/zh/poker-leaks-guide/">7大漏洞指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">销售条款（法语）</a> · <a href="/mentions-legales/" hreflang="fr">法律声明（法语）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/zh/diagnostic/">开始免费诊断</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
