@@ -8,20 +8,30 @@
     "title": "Multitabling w MTT: ile stołów grać w pokerze?"
   },
   "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
-    "image_alt": "Skupiony gracz śledzi kilka stołów pokera online na ekranie.",
-    "meta_description": "Multitabling w pokerze wymaga metody: sprawdź koncentrację, jakość decyzji i zysk na godzinę, zanim dodasz kolejny stół. Zacznij od wygodnej liczby.",
+    "image_alt": "Zatłoczona sala pokerowa, w której ludzie siedzą przy kilku stołach.",
+    "meta_description": "Multitabling w pokerze wymaga metody: oceń koncentrację, jakość decyzji i zarobek na godzinę, zanim dodasz kolejny stół. Sprawdź, jak zwiększać wolumen.",
     "published_at": "2026-12-21T12:33:31.400163Z",
     "slug": "multitabling-poker",
-    "source_revision": "1797808753221883",
-    "title": "Multitabling w pokerze: ile stołów to dobra liczba?"
+    "source_revision": "1797970754405592",
+    "title": "Multitabling w pokerze: ile stołów grać naraz?",
+    "updated_at": "2026-12-23T12:32:34.585683Z"
   },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
-    "image_alt": "Karta i żetony na stole pokerowym, symbolizujące zrównoważoną decyzję strategiczną.",
-    "meta_description": "GTO w pokerze: poznaj równowagę Nasha, rolę solverów i sytuacje, w których warto dostosować strategię, by podejmować świadome decyzje.",
+    "image_alt": "Karty i żetony na stole pokerowym, symbol zrównoważonej decyzji strategicznej.",
+    "meta_description": "GTO poker: poznaj równowagę Nasha, rolę solverów i sytuacje, w których warto dostosować strategię, by podejmować przemyślane decyzje.",
     "published_at": "2026-12-21T11:55:11.680871Z",
     "slug": "gto-poker",
-    "source_revision": "1791837535255173",
-    "title": "GTO w pokerze: zrozum równowagę i lepiej decyduj"
+    "source_revision": "1797970847338167",
+    "title": "GTO w pokerze: czym jest i jak lepiej decydować",
+    "updated_at": "2026-12-23T12:32:34.587355Z"
+  },
+  "21587c0f-3262-4394-a811-61ae9be00d60": {
+    "image_alt": "Kilku graczy siedzących i stojących przy stołach w ruchliwej sali pokerowej.",
+    "meta_description": "Kiedy podbijać w pokerze? Od preflopu do rivera oceń pozycję, akcję rywali, pulę i stacki, zanim zwiększysz stawkę. Praktyczne wskazówki dla graczy.",
+    "published_at": "2026-12-23T12:32:34.587928Z",
+    "slug": "kiedy-podbijac-w-pokerze",
+    "source_revision": "1797505391812191",
+    "title": "Kiedy podbijać w pokerze: jasne zasady od preflopu do rivera"
   },
   "302b1c57-b301-4324-b23b-9e24a9fb137f": {
     "image_alt": "Kilku graczy trzyma karty i żetony przy stołach pokerowych w sali wewnątrz budynku.",
@@ -63,6 +73,14 @@
     "source_revision": "1797348177614728",
     "title": "Jak blefować w pokerze: kiedy i jaką linią"
   },
+  "8eb52c05-58f1-4f5a-9190-a77bfd1b2621": {
+    "image_alt": "Ożywiona sala pokerowa z graczem na pierwszym planie i zajętymi stołami w tle.",
+    "meta_description": "Bankroll w pokerze: ile buy-inów potrzeba w cash game, turniejach i sit and go. Orientacyjne progi, które pomagają ograniczyć ryzyko.",
+    "published_at": "2026-12-23T12:32:34.588535Z",
+    "slug": "bankroll-poker",
+    "source_revision": "1797970813094660",
+    "title": "Bankroll w pokerze: ile buy-inów na każdy format"
+  },
   "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
     "image_alt": "Zatłoczona sala pokerowa, na pierwszym planie osoba siedząca przy stole.",
     "meta_description": "Wariancja w pokerze: jak odróżnić zły wynik od złej decyzji, chronić bankroll w downswingu i zachować spokój. Praktyczne zasady dla graczy cash i MTT.",
@@ -86,5 +104,13 @@
     "slug": "tilt-w-pokerze",
     "source_revision": "1797348129002365",
     "title": "Tilt w pokerze: jak zachować zimną krew przy stole"
+  },
+  "ffe30d7b-fada-452c-a7c7-12056d86afcd": {
+    "image_alt": "Kilku graczy przy stole w sali pokerowej rozdaje karty i obsługuje żetony.",
+    "meta_description": "Kradzież blindów w pokerze No Limit Hold’em: zakres otwarcia, wielkość podbicia i reakcja na obronę blindów w cash game i turnieju.",
+    "published_at": "2026-12-23T12:32:34.588997Z",
+    "slug": "kradziez-blindow-poker",
+    "source_revision": "1797982644529970",
+    "title": "Kradzież blindów w pokerze: kiedy i jak otwierać"
   }
 }
