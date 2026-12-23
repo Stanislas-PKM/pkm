@@ -1,19 +1,29 @@
 {
+  "10f6dcde-7f27-46e5-8d0d-5d1dfd5e1345": {
+    "image_alt": "Un giocatore in primo piano in una sala da poker affollata.",
+    "meta_description": "Quanti tavoli giocare negli MTT dipende da concentrazione, fasi del torneo e qualità delle decisioni. Trova il tuo limite passo dopo passo.",
+    "published_at": "2026-12-23T10:32:10.715781Z",
+    "slug": "numero-tavoli-mtt",
+    "source_revision": "1797897538336762",
+    "title": "Quanti tavoli giocare negli MTT: trova il tuo ritmo"
+  },
   "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
-    "image_alt": "Una sala da poker interna animata, con persone sedute intorno a più tavoli.",
-    "meta_description": "Multitabling poker: scopri quanti tavoli giocare valutando concentrazione, qualità delle decisioni e guadagno orario prima di aumentare il volume.",
+    "image_alt": "Una sala da poker interna animata, con persone intorno a più tavoli.",
+    "meta_description": "Multitabling poker: valuta concentrazione, qualità delle decisioni e rendimento orario prima di aggiungere un tavolo e aumentare il volume.",
     "published_at": "2026-12-22T10:32:33.892314Z",
     "slug": "multitabling-poker",
-    "source_revision": "1797808753221883",
-    "title": "Multitabling poker: quanti tavoli giocare davvero"
+    "source_revision": "1797970754405592",
+    "title": "Multitabling poker: quanti tavoli giocare davvero",
+    "updated_at": "2026-12-23T10:32:10.716658Z"
   },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
     "image_alt": "Carte e chip su un tavolo da poker, a evocare una decisione strategica bilanciata.",
     "meta_description": "GTO nel poker: capisci l’equilibrio di Nash, il ruolo dei solver e quando adattare la tua strategia per prendere decisioni più consapevoli.",
     "published_at": "2026-12-21T11:39:00.999899Z",
     "slug": "gto-poker",
-    "source_revision": "1791837535255173",
-    "title": "GTO nel poker: capire l’equilibrio e decidere meglio"
+    "source_revision": "1797970847338167",
+    "title": "GTO nel poker: capire l’equilibrio e decidere meglio",
+    "updated_at": "2026-12-23T10:32:10.718379Z"
   },
   "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
     "image_alt": "Una persona tiene in mano chip rosa a un tavolo da poker, in una sala da gioco al chiuso.",
@@ -22,6 +32,22 @@
     "slug": "difesa-3bet-poker",
     "source_revision": "1797837583159306",
     "title": "Difesa nei pot 3bet: cutoff contro bottone nel poker"
+  },
+  "7f832c2e-a890-44e2-87b2-cbb28645db73": {
+    "image_alt": "Sala da poker animata, una persona in primo piano e diversi tavoli sullo sfondo.",
+    "meta_description": "Overbet nel poker: scopri come si calcola, quando usarlo e gli errori da evitare prima di puntare più del piatto, per decidere meglio.",
+    "published_at": "2026-12-23T10:32:10.719042Z",
+    "slug": "overbet-poker",
+    "source_revision": "1797348105727620",
+    "title": "Overbet nel poker: cos’è, come calcolarlo e quando usarlo"
+  },
+  "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
+    "image_alt": "",
+    "meta_description": "Come bluffare a poker: osserva avversario, board ed equity per scegliere una linea coerente e limitare i bluff costosi.",
+    "published_at": "2026-12-23T10:32:10.719634Z",
+    "slug": "come-bluffare-a-poker",
+    "source_revision": "1797348177614728",
+    "title": "Come bluffare a poker: quando e con quale linea"
   },
   "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
     "image_alt": "Sala da poker affollata, con una persona in primo piano seduta a un tavolo.",

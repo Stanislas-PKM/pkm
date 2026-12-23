@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Come bluffare a poker: quando e con quale linea · Vincent Coach Poker</title>
+<meta name="description" content="Come bluffare a poker: osserva avversario, board ed equity per scegliere una linea coerente e limitare i bluff costosi.">
+<link rel="canonical" href="https://vincentcoachpoker.com/it/blog/come-bluffare-a-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/it/blog/come-bluffare-a-poker/">
+<meta property="og:title" content="Come bluffare a poker: quando e con quale linea">
+<meta property="og:description" content="Come bluffare a poker: osserva avversario, board ed equity per scegliere una linea coerente e limitare i bluff costosi.">
+<meta property="og:image" content="https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Come bluffare a poker: quando e con quale linea", "description": "Come bluffare a poker: osserva avversario, board ed equity per scegliere una linea coerente e limitare i bluff costosi.", "url": "https://vincentcoachpoker.com/it/blog/come-bluffare-a-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/it/blog/come-bluffare-a-poker/", "image": "https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg", "inLanguage": "it", "datePublished": "2026-12-23T10:32:10Z", "dateModified": "2026-12-23T10:32:10Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/it/la-mia-storia/", "jobTitle": "Coach di poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-bluffer-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/it/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/it/blog/"}, {"@type": "ListItem", "position": 3, "name": "Come bluffare a poker: quando e con quale linea", "item": "https://vincentcoachpoker.com/it/blog/come-bluffare-a-poker/"}]}]}</script>
+<script src="/assets/i18n/it.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-bluffer-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/how-to-bluff-in-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/como-hacer-farol-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/como-blefar-no-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/bluffen-beim-poker/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/come-bluffare-a-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/jak-blefowac-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/how-to-bluff-in-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/how-to-bluff-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-bluffer-au-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quando ha senso tentare un bluff?", "acceptedAnswer": {"@type": "Answer", "text": "Quando l'avversario ha mostrato di poter foldare, la tua linea rappresenta una mano credibile e il piatto giustifica il rischio. Se la tua puntata fa foldare solo mani già più deboli, scegli un'altra giocata."}}, {"@type": "Question", "name": "Qual è la differenza tra bluff puro e semi-bluff?", "acceptedAnswer": {"@type": "Answer", "text": "Un bluff puro punta soprattutto sul fold dell'avversario. Un semi-bluff punta anche sulla possibilità di migliorare la mano se l'avversario paga."}}, {"@type": "Question", "name": "Bisogna bluffare un giocatore che paga spesso?", "acceptedAnswer": {"@type": "Answer", "text": "Riduci i bluff puri contro un giocatore che paga spesso con mani deboli. Punta piuttosto per valore quando hai una mano che può essere pagata da mani peggiori."}}, {"@type": "Question", "name": "I blocker bastano a giustificare un bluff?", "acceptedAnswer": {"@type": "Answer", "text": "No, possono rendere meno probabili alcune mani forti, ma non sostituiscono una linea coerente. Considera anche il board, l'importo della puntata e il profilo dell'avversario."}}, {"@type": "Question", "name": "Come migliorare le proprie decisioni di bluff?", "acceptedAnswer": {"@type": "Answer", "text": "Rivedi le mani dopo le sessioni e annota gli elementi che giustificavano ogni tentativo. Se cerchi un affiancamento personalizzato, il nostro programma di mentoring La Stanza del Tempo adatta il lavoro al tuo formato e alle tue difficoltà, su candidatura."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/it/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Apri il menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/it/">Home</a></li>
+      <li><a href="/it/la-mia-storia/">La mia storia</a></li>
+      <li><a href="/it/coaching-poker/">La Stanza del Tempo</a></li>
+      <li><a href="/it/testimonianze/">Testimonianze</a></li>
+      <li><a href="/it/blog/">Blog</a></li>
+      <li><a class="btn" href="/it/diagnosi/">Diagnosi gratuita</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Scopri il canale YouTube (in francese)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Lingua : Italiano"><span data-flag="it">IT</span></summary><span class="lang-list"><a href="/blog/comment-bluffer-au-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/how-to-bluff-in-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/como-hacer-farol-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/como-blefar-no-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/bluffen-beim-poker/" hreflang="de" lang="de" data-flag="de">Deutsch</a><span lang="it" data-flag="it" aria-current="true">Italiano</span><a href="/pl/blog/jak-blefowac-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/how-to-bluff-in-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/how-to-bluff-poker/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Pubblicato il 23 dicembre 2026</span>
+      <h1>Come bluffare a poker: quando e con quale linea</h1>
+    </div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Riepilogo:</strong> Per bluffare a poker, scegli un avversario capace di foldare, un board che sostenga la tua storia e una puntata coerente con il piatto. Distingui il bluff puro dal semi-bluff, in cui la tua mano ha ancora margine di miglioramento. Posizione, profilo dell'avversario, blocker e frequenza dei tuoi tentativi decidono se l'aggressività è difendibile.</div>
+<p>Un bluff non è una puntata lanciata per compensare una mano debole. È una decisione che deve raccontare una storia credibile e puntare a un avversario in grado di foldare. Per inserire questa scelta in un metodo di gioco più ampio, leggi le nostre <a href="/blog/strategies-de-poker-avancees/" hreflang="fr">strategie avanzate di poker</a>. L'obiettivo non è bluffare di più, ma riconoscere le situazioni in cui la pressione ha una logica vera.</p>
+<p>Se vuoi capire <strong>come bluffare a poker</strong>, valuta più elementi insieme: le tendenze dell'avversario, le carte comuni, la tua posizione e l'importo da rischiare. Una puntata isolata non basta a convincere. La tua linea deve restare coerente con le mani forti che potresti avere, tenendo conto di cosa succede se ti pagano.</p>
+<h2>Che cos'è un bluff e in cosa si differenzia da un semi-bluff?</h2>
+<p>A poker, bluffare significa puntare con una mano che probabilmente non vince allo showdown, nella speranza di far foldare una mano migliore. Lo scopo è quindi ottenere un fold, non semplicemente mostrarsi aggressivi. Se l'avversario paga sempre con una coppia debole, una puntata grossa senza equity rischia di costarti cara.</p>
+<p>Un <strong>bluff puro</strong> ha poche o nessuna possibilità di migliorare quando l'avversario paga. Il <strong>semi-bluff</strong>, invece, unisce due possibilità: vincere subito il piatto oppure migliorare la mano più avanti. Un progetto di colore o di scala, per esempio, può dare un motivo per puntare anche se la mano non è ancora fatta.</p>
+<p>Nel 1971 uno studio di Lawrence Friedman analizza il bluff come un problema di teoria dei giochi e mostra, in un modello semplificato, che le decisioni di puntare e di pagare sono collegate. Non ne esce una frequenza universale valida per ogni situazione, ma ricorda che un bluff dipende anche dalla probabile risposta dell'avversario. Puoi consultare <a href="https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.17.12.b764" rel="noopener noreferrer" target="_blank">lo studio di Friedman</a>.</p>
+<h2>Quale avversario è in grado di foldare?</h2>
+<p>Sei al bottone e un avversario paga spesso fino al river: un bluff importante richiede allora una ragione particolarmente solida. Parti dalle azioni concrete invece di fidarti di un'impressione generale. Ha già foldato di fronte a una seconda puntata? Paga con mani deboli allo showdown? Le sue decisioni precedenti ti dicono come reagisce alla pressione.</p>
+<p>Contro un giocatore che paga spesso, riduci i bluff puri e preferisci le puntate di valore quando hai una mano abbastanza forte. All'opposto, un avversario che folda appena la puntata diventa importante può essere preso di mira più spesso, a patto che la tua storia regga. Per organizzare queste osservazioni e trasformarle in decisioni ripetibili, puoi consultare la nostra risorsa per <a href="/blog/elaborer-un-plan-de-jeu-au-poker/" hreflang="fr">elaborare un piano di gioco a poker</a>.</p>
+
+<!-- [IMAGE_PROMPT] Photographie éditoriale réaliste d’une salle intérieure de poker vue depuis le bord d’une table. Plusieurs joueurs assis manipulent des jetons et des cartes, tandis que d’autres personnes et tables apparaissent à proximité. Éclairage intérieur, écrans muraux visibles. Représenter uniquement les éléments décrits par la ressource de galerie, sans marques ni détails inventés. -->
+<p>Conta anche il formato della partita. Nei tornei, gli stack e la pressione dell'eliminazione cambiano le decisioni; nei cash game, i giocatori possono reagire in modo diverso alla stessa puntata. Non trasferire quindi in automatico un bluff riuscito da un tavolo all'altro.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/GELaFOhwU0Y?rel=0&amp;playsinline=1" title="Spot del Giorno: bluff contro profilo passivo a poker #poker #cashgame" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot del Giorno: bluff contro profilo passivo a poker #poker #cashgame</figcaption></figure>
+<h2>Il board e la tua linea raccontano la stessa storia?</h2>
+<p>Immagina di rilanciare preflop e che al flop esca un asso. Se punti, la tua azione può rappresentare una coppia di assi, perché quella mano è compatibile con il tuo rilancio iniziale. Ma se continui a puntare su carte che non migliorano la tua storia, l'avversario può notare l'incoerenza e pagare con una mano media.</p>
+<p>Valuta il board street dopo street. Le carte che completano un colore o una scala possono cambiare le mani plausibili di entrambi i giocatori. Chiediti quali mani forti rappresenta la tua linea, poi se le puntate precedenti corrispondono a quelle mani. Una grossa puntata al river non diventa credibile solo perché è grossa.</p><p>All'opposto, <a href="/blog/poker-slow-play/" hreflang="fr">giocare piano una mano forte</a> checkando può a volte spingere l'avversario a puntare o a restare in gioco con mani peggiori. Questa linea però gli concede una carta gratis e può ridurre il valore incassato.</p>
+<p>Anche la posizione aiuta a scegliere il momento. Agire dopo l'avversario ti permette di vedere se punta, paga o mostra debolezza prima di decidere. Questa informazione non rende il bluff automatico, ma migliora la lettura della situazione e ti evita di puntare nel vuoto.</p>
+<h2>Quanto puntare e quanta equity conservare?</h2>
+<p>Supponiamo che il piatto sia di 100 unità e che tu punti 50 al river con un bluff puro. Rischi 50 per vincere i 100 già al centro. Trascurando qualsiasi equity se vieni pagato, l'avversario deve foldare più di una volta su tre perché la puntata raggiunga il pareggio. Questa stima non tiene conto delle puntate precedenti, già impegnate, né degli altri giocatori coinvolti nella mano.</p>
+<p>Questo calcolo aiuta a evitare due errori: puntare troppo poco per far foldare una mano che non lascerà mai, oppure rischiare un importo sproporzionato per vincere un piatto modesto. La taglia giusta dipende dalla mano che vuoi far foldare e dalla probabile risposta dell'avversario. In posizione, un check dell'avversario può offrire un'occasione; un rilancio dell'avversario indica spesso che conviene rivalutare invece di proseguire in modo meccanico.</p>
+<p>Gli approcci teorici esaminano le decisioni sull'insieme delle mani, non come una serie di giocate isolate. Per approfondire questa logica, la nostra risorsa ti aiuta a <a href="/it/blog/gto-poker/">capire il GTO a poker</a>. Nel 2015 un corso del MIT sul processo decisionale affrontava, tra l'altro, i legami tra bluff, valore delle mani e strategie exploitative; il <a href="https://ocw.mit.edu/courses/15-s50-poker-theory-and-analytics-january-iap-2015/resources/decision-making/" rel="noopener noreferrer" target="_blank">corso di decisione del MIT</a> permette di collocare queste nozioni in una riflessione strategica più ampia.</p>
+<h2>Bluff puro o semi-bluff: quale mano scegliere?</h2>
+<p>Se punti con una mano debole, preferisci spesso quelle che mantengono un potenziale di miglioramento quando l'avversario paga. Hai così due modi per vincere: il fold immediato oppure una mano migliore alla carta successiva. Un bluff puro dipende di più dalla capacità dell'avversario di foldare.</p>
+<p>Anche i <strong>blocker</strong> possono affinare la scelta. Una carta nella tua mano può ridurre il numero di combinazioni forti che l'avversario può avere. Ma questo elemento da solo non giustifica una puntata: la tua linea, la struttura del board e il profilo dell'avversario devono sostenere lo stesso scenario.</p>
+<p>Una ricerca depositata all'Università di Oxford nel 2012 descrive il bluff come una strategia mista, in cui un giocatore può variare le proprie azioni invece di puntare sempre con gli stessi tipi di mano. Questa idea aiuta a capire perché l'equilibrio dipende dall'insieme della situazione e non da una carta isolata. Il documento è consultabile negli archivi dell'<a href="https://ora.ox.ac.uk/objects/uuid%3A33b4d993-b563-42bf-b38a-8b8a1951396b" rel="noopener noreferrer" target="_blank">Università di Oxford</a>.</p>
+<h2>Con che frequenza bluffare senza diventare prevedibili?</h2>
+<p>Se punti ogni volta che non colpisci il board, gli altri giocatori possono finire per pagarti più spesso. Se non bluffi mai, rischiano invece di foldare troppo facilmente contro le tue puntate di valore. In pratica, la sfida è non scegliere sistematicamente la stessa azione nelle stesse situazioni.</p>
+<p>Prima di puntare, verifica questi tre punti: l'avversario può foldare, la tua linea rappresenta una mano credibile e l'importo richiesto è adeguato al piatto e al tuo obiettivo? Se manca anche solo un elemento, rallenta o rinuncia al bluff. Per inserire queste decisioni nella tua strategia complessiva, trattiamo anche <a href="/blog/comment-gagner-au-poker/" hreflang="fr">come vincere a poker</a>.</p>
+
+<!-- [IMAGE_PROMPT] Infographie éditoriale en illustration vectorielle plate, rendu professionnel et sobre, sur fond clair uni avec beaucoup d’espace blanc. Construire une seule liste verticale de trois étapes, avec de grands chiffres, une case à cocher et une icône simple par ligne. Libellés courts et lisibles, exclusivement en français : « Adversaire », « Histoire », « Équité ». Utiliser #C8A55F comme accent principal pour les badges, cases et icônes, avec du gris foncé pour le texte et des couleurs secondaires discrètes. Aucun logo, aucune marque, aucun texte supplémentaire, aucun tableau de bord ni décoration dense. -->
+<p>Dopo la sessione, rivedi i bluff che sono stati pagati o che hanno fatto foldare l'avversario. Annota posizione, board, puntate precedenti e profilo dell'avversario. Un'analisi regolare permette di distinguere un tentativo coerente da una puntata dettata solo dalla frustrazione o dalla voglia di recuperare un piatto perso.</p>
+<section class="article-conclusion"><h2>Tieni a mente i criteri giusti prima di bluffare</h2><p>Per <strong>bluffare a poker</strong> con criterio, parti dal profilo dell'avversario, verifica che board e linea sostengano la stessa storia, poi confronta l'importo da rischiare con il piatto da vincere. Un semi-bluff conserva una possibilità di miglioramento; un bluff puro richiede più fold. Se gli elementi non si allineano, rinunciare alla puntata resta una decisione strategica.</p></section>
+<section class="brand-cta"><h2>Dai una struttura ai tuoi progressi a poker</h2><p>Se i tuoi bluff si basano ancora sull'istinto, un quadro decisionale può aiutarti a rivedere le tue abitudini e a capire dove il tuo ragionamento si indebolisce. Il nostro programma di mentoring unisce affiancamento individuale, un metodo basato sulle probabilità e un lavoro adatto al tuo formato, sia nei cash game sia nei tornei.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Stanza del Tempo comprende anche una community di giocatori e un lavoro sui leak tecnici e mentali, sulla lettura degli avversari e sulle decisioni dal preflop al river. L'accesso avviene solo su candidatura, per verificare che il programma sia adatto alla tua situazione. <a href="/it/coaching-poker/">Scopri il programma di mentoring</a>.</p></section>
+<section class="article-faq"><h2>Domande frequenti</h2><h3>Quando ha senso tentare un bluff?</h3><p>Quando l'avversario ha mostrato di poter foldare, la tua linea rappresenta una mano credibile e il piatto giustifica il rischio. Se la tua puntata fa foldare solo mani già più deboli, scegli un'altra giocata.</p><h3>Qual è la differenza tra bluff puro e semi-bluff?</h3><p>Un bluff puro punta soprattutto sul fold dell'avversario. Un semi-bluff punta anche sulla possibilità di migliorare la mano se l'avversario paga.</p><h3>Bisogna bluffare un giocatore che paga spesso?</h3><p>Riduci i bluff puri contro un giocatore che paga spesso con mani deboli. Punta piuttosto per valore quando hai una mano che può essere pagata da mani peggiori.</p><h3>I blocker bastano a giustificare un bluff?</h3><p>No, possono rendere meno probabili alcune mani forti, ma non sostituiscono una linea coerente. Considera anche il board, l'importo della puntata e il profilo dell'avversario.</p><h3>Come migliorare le proprie decisioni di bluff?</h3><p>Rivedi le mani dopo le sessioni e annota gli elementi che giustificavano ogni tentativo. Se cerchi un affiancamento personalizzato, il nostro programma di mentoring La Stanza del Tempo adatta il lavoro al tuo formato e alle tue difficoltà, su candidatura.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quale leak ti costa di più?</p>
+        <p>La diagnosi gratuita in 9 domande: subito il tuo leak n. 1, poi la classifica completa e la guida ai 7 leak.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/it/diagnosi/">Fai la diagnosi gratuita</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Scopri il canale YouTube (in francese)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/it/">Vincent Coach Poker</a>
+        <p>La mia missione: aiutare i giocatori di poker a generare un reddito regolare e duraturo ai tavoli con il metodo dell'Equazione 3D.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Link</h3>
+        <ul>
+          <li><a href="/it/">Home</a></li>
+          <li><a href="/it/la-mia-storia/">La mia storia</a></li>
+          <li><a href="/it/coaching-poker/">La Stanza del Tempo</a></li>
+          <li><a href="/it/coaching-poker/" data-seo="coaching">Coaching poker</a></li>
+          <li><a href="/it/testimonianze/">Testimonianze</a></li>
+          <li><a href="/it/blog/">Blog</a></li>
+          <li><a href="/it/guida-leak-poker/">Guida ai 7 leak</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condizioni di vendita</a> · <a href="/mentions-legales/" hreflang="fr">Note legali</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/it/diagnosi/">Fai la diagnosi gratuita</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
