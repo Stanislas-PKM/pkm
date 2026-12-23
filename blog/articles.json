@@ -2121,5 +2121,17 @@
     },
     "revision": "1797982644529970",
     "operation_id": "944b76e3c30fce375a01d1acf917f997bd30e1e142f7d0135fcba3322a13fc41"
+  },
+  "ff392c70-28bb-4101-96af-7b8810b64641": {
+    "slug": "la-force-dune-paire-de-valets-preflop",
+    "published_at": "2026-12-23T19:00:45.449Z",
+    "title": "Paire de Valets préflop : évaluer JJ selon le contexte",
+    "meta_description": "Comprenez la force dune paire de valets preflop et adaptez JJ à votre position, aux tapis, aux relances et aux profils adverses.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Salle de poker intérieure animée, avec une personne assise au premier plan et plusieurs tables occupées."
+    },
+    "revision": "1798009894343917",
+    "operation_id": "16f8b9f226302d1232038ba917fdf15d71d612e012d03e029563e5f809da9d61"
   }
 }
