@@ -1,19 +1,29 @@
 {
+  "10f6dcde-7f27-46e5-8d0d-5d1dfd5e1345": {
+    "image_alt": "Ein Spieler im Vordergrund eines belebten Pokerraums.",
+    "meta_description": "Multitabling beim Poker: Wie viele Tische passen zu deiner Konzentration und zur Turnierphase? So findest du Schritt für Schritt dein Limit.",
+    "published_at": "2026-12-23T09:32:55.140019Z",
+    "slug": "multitabling-poker-turnier-tische",
+    "source_revision": "1797897538336762",
+    "title": "Multitabling im Turnier: Wie viele Tische sind richtig?"
+  },
   "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
-    "image_alt": "Ein belebter Pokerraum in einer Halle, mit Menschen an mehreren Tischen.",
-    "meta_description": "Multitabling beim Poker: So findest du deine Tischanzahl. Prüfe Konzentration, Entscheidungsqualität und Stundenverdienst, bevor du mehr Volumen spielst.",
+    "image_alt": "Ein Pokerraum mit vielen Menschen an mehreren Tischen.",
+    "meta_description": "Multitabling Poker: So findest du die richtige Tischzahl. Prüfe Konzentration, Entscheidungsqualität und Stundengewinn, bevor du mehr Volumen spielst.",
     "published_at": "2026-12-22T09:32:53.958304Z",
     "slug": "multitabling-poker",
-    "source_revision": "1797808753221883",
-    "title": "Multitabling Poker: Wie viele Tische sind richtig für dich?"
+    "source_revision": "1797970754405592",
+    "title": "Multitabling Poker: Wie viele Tische passen zu dir?",
+    "updated_at": "2026-12-23T09:32:55.140670Z"
   },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
-    "image_alt": "Karten und Chips auf einem Pokertisch, Sinnbild für eine ausbalancierte strategische Entscheidung.",
-    "meta_description": "GTO im Poker verstehen: Nash-Gleichgewicht, Rolle der Solver und die Situationen, in denen du deine Strategie anpassen solltest, um klüger zu entscheiden.",
+    "image_alt": "Karten und Jetons auf einem Pokertisch, die eine ausgewogene strategische Entscheidung symbolisieren.",
+    "meta_description": "GTO Poker verstehen: Nash-Gleichgewicht, Rolle der Solver und wann du deine Strategie anpassen solltest, um bessere Entscheidungen zu treffen.",
     "published_at": "2026-12-21T11:39:00.998266Z",
     "slug": "gto-poker",
-    "source_revision": "1791837535255173",
-    "title": "GTO im Poker: Gleichgewicht verstehen, besser entscheiden"
+    "source_revision": "1797970847338167",
+    "title": "GTO Poker: Gleichgewicht verstehen, besser entscheiden",
+    "updated_at": "2026-12-23T09:32:55.141354Z"
   },
   "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
     "image_alt": "Eine Person hält rosa Chips an einem Pokertisch in einem Spielsaal.",
@@ -22,6 +32,22 @@
     "slug": "3bet-pot-cutoff-button",
     "source_revision": "1797837583159306",
     "title": "3-Bet-Pot im Poker: Cutoff gegen Button verteidigen"
+  },
+  "7f832c2e-a890-44e2-87b2-cbb28645db73": {
+    "image_alt": "Belebter Pokerraum mit einer Person im Vordergrund und mehreren Tischen im Hintergrund.",
+    "meta_description": "Overbet im Poker erklärt: Berechnung, strategischer Einsatz und typische Fehler, bevor du mehr als den Pot setzt. So triffst du bessere Entscheidungen.",
+    "published_at": "2026-12-23T09:32:55.141910Z",
+    "slug": "overbet-poker",
+    "source_revision": "1797348105727620",
+    "title": "Overbet im Poker: Definition, Berechnung und Einsatz"
+  },
+  "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
+    "image_alt": "",
+    "meta_description": "Bluffen beim Poker: Beobachte Gegner, Board und Equity, wähle eine stimmige Linie und vermeide teure Bluffs. So triffst du bessere Entscheidungen.",
+    "published_at": "2026-12-23T09:32:55.142344Z",
+    "slug": "bluffen-beim-poker",
+    "source_revision": "1797348177614728",
+    "title": "Bluffen beim Poker: Zeitpunkt und Linie richtig wählen"
   },
   "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
     "image_alt": "Volles Pokerzimmer, im Vordergrund sitzt eine Person an einem Tisch.",
