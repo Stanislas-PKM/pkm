@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ポーカーのレイズのタイミング：プリフロップからリバーまで · Vincent Coach Poker</title>
+<meta name="description" content="ポーカーのレイズのタイミングを、プリフロップからリバーまで解説。ポジション、相手のアクション、ポット、スタックを確認してから判断しましょう。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/when-to-raise-in-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/when-to-raise-in-poker/">
+<meta property="og:title" content="ポーカーのレイズのタイミング：プリフロップからリバーまで">
+<meta property="og:description" content="ポーカーのレイズのタイミングを、プリフロップからリバーまで解説。ポジション、相手のアクション、ポット、スタックを確認してから判断しましょう。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ポーカーのレイズのタイミング：プリフロップからリバーまで", "description": "ポーカーのレイズのタイミングを、プリフロップからリバーまで解説。ポジション、相手のアクション、ポット、スタックを確認してから判断しましょう。", "url": "https://vincentcoachpoker.com/ja/blog/when-to-raise-in-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/when-to-raise-in-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "ja", "datePublished": "2026-12-23T13:32:31Z", "dateModified": "2026-12-23T13:32:31Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/quand-relancer-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ポーカーのレイズのタイミング：プリフロップからリバーまで", "item": "https://vincentcoachpoker.com/ja/blog/when-to-raise-in-poker/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/when-to-raise-in-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/cuando-subir-apuesta-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kiedy-podbijac-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/when-to-raise-in-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "チェックした後にレイズできますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。チェックの後に他のプレイヤーがベットし、アクションが自分に戻ってきた場合は、コール、フォールド、レイズを選べます。"}}, {"@type": "Question", "name": "ベットとレイズの違いは何ですか。", "acceptedAnswer": {"@type": "Answer", "text": "ベットは、そのラウンドでまだ誰もベットしていないときにアクションを開始する行為です。レイズは、すでに行われているベットを引き上げる行為です。"}}, {"@type": "Question", "name": "プリフロップではいつレイズすればよいですか。", "acceptedAnswer": {"@type": "Answer", "text": "自分のハンド、ポジション、前にいるプレイヤーのアクションを考慮します。レイズは、そのハンドをその後どう進めるかというプランに合っている必要があります。"}}, {"@type": "Question", "name": "なぜチェックレイズをするのですか。", "acceptedAnswer": {"@type": "Answer", "text": "強いハンドでポットを育てたり、よく考えたプレッシャーをかけたりできるからです。ただし、チェックの後に相手がベットした場合にしかできません。"}}, {"@type": "Question", "name": "レイズの選び方を上達させるにはどうすればよいですか。", "acceptedAnswer": {"@type": "Answer", "text": "判断の前に、直前のアクション、自分のポジション、目的、スタックを書き出してみましょう。時の部屋は、判断を整理したいプレイヤーを支えるメンタリングプログラムです。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/quand-relancer-au-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/when-to-raise-in-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/cuando-subir-apuesta-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/kiedy-podbijac-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月23日公開</span>
+      <h1>ポーカーのレイズのタイミング：プリフロップからリバーまで</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="賑やかなポーカールームで、テーブルを囲んで座ったり立ったりしている複数のプレイヤー。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>ハンド、ポジション、直前のアクションがベットを引き上げる理由になるときにレイズします。プリフロップでは、すでにポットに参加しているプレイヤーとスタックを考慮します。フロップ以降は、バリューを取る、弱いハンドを降ろす、エクイティを守るといった目的があるときにレイズします。チェックした後にレイズできるのは、相手がその後にベットした場合だけです。</div>
+<p>強いハンドが来たら、すぐにレイズすべきでしょうか。必ずしもそうではありません。<strong>ポーカーでレイズするタイミング</strong>を見極めるには、手札だけでなく状況全体を見る必要があります。プリフロップの基本を固めたい方は、<a href="/blog/les-5-raisons-de-relancer-une-main-preflop/" hreflang="fr">プリフロップでレイズする理由</a>もあわせてご覧ください。大切なのは、自分のポジション、すでに入っているベット、そしてそのハンドをどう進めたいかに合ったアクションを選ぶことです。</p>
+<p>レイズは、続けるために払う額を引き上げ、ポットを大きくします。相手を孤立させたり、フォールドに追い込んだりもできます。ただし頻度が多すぎたりサイズが合っていなかったりすると、明確な<a href="/blog/quiz-le-plan-de-jeu-au-poker/" hreflang="fr">ゲームプラン</a>がないままチップを失うことになります。以下の目安は主にノーリミットのテキサスホールデムを想定しており、金額はベットとスタックによって決まります。</p>
+<h2>レイズはいつ可能か</h2>
+<p>ベッティングラウンドの最初で誰もベットしていなければ、チェックするか、ベットしてポットをオープンできます。相手がベットした後は、<a href="/blog/quand-se-coucher-au-poker/" hreflang="fr">フォールド</a>、コール、レイズのいずれかを選べます。レイズは現在のベットを引き上げる行為で、コールはそれに合わせる行為です。ルール上、<strong>チェックレイズ</strong>はほとんどのバリエーションで認められていますが、ローカルルールで異なる場合があります。</p>
+<p>チェックしたからといって、すぐにレイズできるわけではありません。チェックは、自分にベットが回ってこない限りパスするという意味です。その後、他のプレイヤーがベットすればアクションが自分に戻り、コール、フォールド、レイズを選べます。<a href="https://www.wsoponline.com/pa/learn-to-play-poker/poker-rules/" rel="noopener noreferrer" target="_blank">WSOPのルール</a>にもこの点が説明されており、ベットはそのゲームで定められた最小額を満たす必要があるとされています。</p>
+<h2>プリフロップでは、ポジションとアクションで決まる</h2>
+<p>自分の手前まで全員がフォールドしたとします。ポジションに合ったハンドなら、<strong>プリフロップのレイズ</strong>でイニシアチブを握り、ブラインドを獲りにいく価値があります。ボタンに近いほど、フロップ以降に後から動けます。アクション順が早い位置では、後ろに残っているプレイヤーが多いため、ハンドの選び方はより慎重になります。</p>
+<p>すでに誰かがレイズしている場合は、判断が変わります。コール、フォールド、3ベット（再レイズ）のどれかです。再レイズは、予想されるプレッシャーに耐えられるハンドで行うか、よく考えたブラフの戦略の一部として行いましょう。すでにブラインドを払ったからという理由だけでコールするのは避けてください。ハンドの選び方とポジションを結びつけるには、<a href="/blog/un-conseil-sur-les-ranges-dopen-en-nl2-highlights-159/" hreflang="fr">NL2のオープンレンジ</a>の解説が参考になります。</p>
+<p>金額もアクションと整合している必要があります。ノーリミットでは、最小レイズは直前のベットまたはレイズの幅以上を上乗せした額です。たとえば10のベットに対しては、合計20へのレイズが最小になります。<a href="https://www.pokerstars.fr/exit/" rel="noopener noreferrer" target="_blank">テキサスホールデムのルール</a>には計算例があり、上乗せする額と宣言する合計額の違いを理解するのに役立ちます。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="ポーカールームのテーブルでピンクのチップを手にする人物。背景には賑やかな店内がぼんやり見える。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>フロップ以降は、はっきりした理由があってレイズする</h2>
+<p>フロップでの<strong>バリューレイズ</strong>は、コールできる弱いハンドからチップを引き出すことが狙いです。自分のハンドが十分に強く、相手が支配されているハンドやドローで続けられる場合に成り立ちます。逆に、複数人を相手に中程度のハンドでレイズすると、さらにベットを返されたときの対応が決まらないまま、ポットだけが大きくなってしまいます。</p>
+<p>ブラフのレイズは、相手のハンドの一部を降ろすことが目的です。使う前に、どの強いハンドが実際にフォールドしうるのか、自分のラインに説得力があるのかを考えましょう。「相手の強さを探るため」のレイズは目的として不十分です。より強いハンドにコールされる可能性があり、はっきりした情報が得られる保証もありません。</p>
+<h2>チェックレイズは、相手がベットした後にだけ成り立つ</h2>
+<p>アウトオブポジションで強いハンドを持っているとします。チェックし、相手がベットしました。アクションが戻ってきたところでレイズできます。この<strong>チェックレイズ</strong>は、バリューハンドでポットを育てたり、選んだブラフでプレッシャーをかけたりするのに使えます。相手がチェック後にあまりベットしない場合や、レイズで降りる有効なハンドがない場合は、効果が薄くなります。</p>
+<p>使う前に、相手が持ちうるハンド、ボードのテクスチャ、すでにポットにある額を考えてください。大きなレイズは弱いハンドを降ろせますが、非常に強いハンドに対して自分だけが孤立するおそれもあります。小さめのレイズはコストが低い反面、ドローに良いオッズを与えやすくなります。</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/t8wLLDA3SSM?rel=0&amp;playsinline=1" title="Spot du jour : provoquer des bluffs chez nos adversaires ! 🙌 #cashgamepoker #poker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot du jour : provoquer des bluffs chez nos adversaires ! 🙌 #cashgamepoker #poker</figcaption></figure>
+<h2>チップを入れる前に確認したい5つのポイント</h2>
+<p>レイズする前に、1秒だけ判断を見直しましょう。目の前のアクションは何か、自分のポジションはどこか、目的は何か、どのくらいのポットか、後ろにどのスタックが残っているか。この<strong>状況の読み取り</strong>が、反射的なレイズを防ぎ、コールや再レイズをされたときの対応を準備するのに役立ちます。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-21587c0f-3262-4394-a811-61ae9be00d60-img-2.webp" alt="レイズの前にアクション、ポジション、目的、ポット、スタックを確認する5つのステップを示した縦型インフォグラフィック。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<ol>
+<li><strong>アクション</strong>：まだ誰もベットしていないか、それともベットやレイズに直面しているか。</li>
+<li><strong>ポジション</strong>：自分の後に何人が動くか。</li>
+<li><strong>目的</strong>：バリューを狙うのか、フォールドを取りたいのか、ハンドを守りたいのか。</li>
+<li><strong>ポット</strong>：レイズの額は、すでに入っているベットに見合っているか。</li>
+<li><strong>スタック</strong>：相手がコールまたは再レイズしてきたらどうするか。</li>
+</ol>
+<p>トーナメントでは、アクションの順番と口頭での宣言も重要です。<a href="https://wsop.gg-global-cdn.com/wsop/pdfs/2026-WSOP-Tournament-Rules.pdf" rel="noopener noreferrer" target="_blank">2026年のWSOPトーナメントルール</a>では、プレイヤーは自分の順番で動かなければならないとされ、「レイズ」といった宣言についても定められています。ライブでは、アクションをはっきり宣言し、そのテーブル独自のルールも確認しましょう。</p>
+<p>残りスタックの関係で通常のレイズでは噛み合わない場合は、オールインの可能性も検討する必要があります。<a href="/ja/blog/open-shove-poker/">オープンシャブ</a>の記事で、この判断が当てはまる状況を紹介しています。</p>
+<section class="article-conclusion"><h2>レイズする前に目的を決めよう</h2><p>意味のあるレイズには、はっきりした理由があります。イニシアチブを握る、バリューを取る、ハンドを降ろす、エクイティを守る、のいずれかです。動く前に、その目的をポジション、直前のアクション、ポット、スタックと結びつけましょう。チェックした後は、相手がベットするのを待ってからレイズを考えます。</p></section>
+<section class="brand-cta"><h2>テーブルでの判断を整理する</h2><p>コール、レイズ、フォールドで迷うことが多いなら、方法を持って判断を磨くことで、考え方に足りない部分が見えてきます。時の部屋は、人が一人ひとりに合わせて行うメンタリングプログラムで、キャッシュゲームやトーナメントなどのフォーマットでプレーを整理したい方のためのものです。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>私たちのメソッド「3D方程式」は、技術面とメンタル面のリークの診断、相手のプレイスタイルの観察、プリフロップからリバーまでの判断マトリクスを組み合わせたものです。プログラムにはマンツーマン指導とプレイヤーのコミュニティが含まれます。参加は申込制で、まず無料診断から始まります。この枠組みが自分の状況に合うか確かめたい方は、<a href="/ja/poker-coaching/">メンタリングプログラムの詳細</a>をご覧ください。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>チェックした後にレイズできますか。</h3><p>はい。チェックの後に他のプレイヤーがベットし、アクションが自分に戻ってきた場合は、コール、フォールド、レイズを選べます。</p><h3>ベットとレイズの違いは何ですか。</h3><p>ベットは、そのラウンドでまだ誰もベットしていないときにアクションを開始する行為です。レイズは、すでに行われているベットを引き上げる行為です。</p><h3>プリフロップではいつレイズすればよいですか。</h3><p>自分のハンド、ポジション、前にいるプレイヤーのアクションを考慮します。レイズは、そのハンドをその後どう進めるかというプランに合っている必要があります。</p><h3>なぜチェックレイズをするのですか。</h3><p>強いハンドでポットを育てたり、よく考えたプレッシャーをかけたりできるからです。ただし、チェックの後に相手がベットした場合にしかできません。</p><h3>レイズの選び方を上達させるにはどうすればよいですか。</h3><p>判断の前に、直前のアクション、自分のポジション、目的、スタックを書き出してみましょう。時の部屋は、判断を整理したいプレイヤーを支えるメンタリングプログラムです。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

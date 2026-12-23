@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ブラインドスチールとは？ポーカーで狙う判断の基準 · Vincent Coach Poker</title>
+<meta name="description" content="ブラインドスチールの基本を解説。ポジション別のレンジ、レイズサイズ、ディフェンスされたときの対応を、キャッシュゲームとトーナメントの両方で紹介します。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/blind-steal-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/blind-steal-poker/">
+<meta property="og:title" content="ブラインドスチールとは？ポーカーで狙う判断の基準">
+<meta property="og:description" content="ブラインドスチールの基本を解説。ポジション別のレンジ、レイズサイズ、ディフェンスされたときの対応を、キャッシュゲームとトーナメントの両方で紹介します。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ブラインドスチールとは？ポーカーで狙う判断の基準", "description": "ブラインドスチールの基本を解説。ポジション別のレンジ、レイズサイズ、ディフェンスされたときの対応を、キャッシュゲームとトーナメントの両方で紹介します。", "url": "https://vincentcoachpoker.com/ja/blog/blind-steal-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/blind-steal-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "ja", "datePublished": "2026-12-23T13:32:31Z", "dateModified": "2026-12-23T13:32:31Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ブラインドスチールとは？ポーカーで狙う判断の基準", "item": "https://vincentcoachpoker.com/ja/blog/blind-steal-poker/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/stil-blaindov-v-pokere/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kradziez-blindow-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/blind-steal-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どのポジションからブラインドスチールを狙うべきですか", "acceptedAnswer": {"@type": "Answer", "text": "誰もポットに入っていないときは、ボタンとカットオフがオープンの多いポジションです。順番が早いほど、レンジは絞る必要があります。"}}, {"@type": "Question", "name": "どんなカードでもブラインドをスチールしてよいですか", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。プレイしやすいハンドのほうが、ブラインドにコールされたときの可能性が多く残ります。後ろに残っているプレイヤーと、そのディフェンス傾向も考慮しましょう。"}}, {"@type": "Question", "name": "スチールのレイズサイズはどれくらいが適切ですか", "acceptedAnswer": {"@type": "Answer", "text": "自分の戦略に合った一貫したサイズを選び、強いハンドでもスチールでも同じように保ちます。威圧するためにサイズを上げるのではなく、有効スタックと形式に合わせて計画を調整しましょう。"}}, {"@type": "Question", "name": "ビッグブラインドがコールしたらどうしますか", "acceptedAnswer": {"@type": "Answer", "text": "ベットする前に、フロップ、自分のエクイティ、相手のディフェンスレンジを評価します。コンティニュエーションベットは自動ではなく、その後の展開が不利になれば降りることもできます。"}}, {"@type": "Question", "name": "コーチとブラインドスチールを練習するには", "acceptedAnswer": {"@type": "Answer", "text": "時の部屋では個別のメンタリングを通じて、プリフロップとポストフロップの判断を整理して分析できます。まずは応募制で、無料診断から始まります。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/voler-les-blinds-au-no-limit-holdem/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/ru/blog/stil-blaindov-v-pokere/" hreflang="ru" lang="ru" data-flag="ru">Русский</a><a href="/pl/blog/kradziez-blindow-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月23日公開</span>
+      <h1>ブラインドスチールとは？ポーカーで狙う判断の基準</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="ポーカールームのテーブルを囲み、チップとカードを扱う複数のプレイヤー" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>ノーリミットホールデムでのブラインドスチールとは、自分までアクションが回ってきたときにプリフロップでオープンし、ブラインドを狙う動きです。ポジション、相手がディフェンスする頻度、有効スタック、ゲーム形式によって、オープンの頻度とサイズが決まります。コールされた場合は、2回目のブラフを自動的に打つのではなく、フロップと相手のタイプに合わせて続けましょう。</div>
+<p>プレミアムハンドがなくても、レイトポジションからのレイズは利益になるのでしょうか。答えはイエスです。ブラインドのプレイヤーが十分な頻度でフォールドし、ディフェンスされたときの対応も決まっているなら、利益になります。ディフェンスされた後の展開をより的確に判断するために、<a href="/blog/la-defense-en-bb-en-cash-game-hautes-limites-highlights-63/" hreflang="fr">キャッシュゲームでのビッグブラインドのディフェンス</a>の目安もあわせてご覧ください。</p>
+<p><strong>ノーリミットホールデムでブラインドスチールをする</strong>とは、どんな2枚でも機械的にレイズすることではありません。自分のポジション、ハンド、相手のタイプがそろってオープンに価値がある場面を選ぶことです。ゲーム形式も重要です。トーナメントではブラインドとアンティがスタックに対して大きな比重を占めやすく、キャッシュゲームではフロップ以降の判断が重みを持つことが多くなります。</p>
+<h2>どんなときにオープンがブラインドスチールになるのか</h2>
+<p>カットオフまでの全員がフォールドしたとします。ここでのレイズは、フロップを見ずにブラインドを取りに行く動きで、これが<strong>ポーカーのブラインドスチール</strong>です。すでに誰かがポットに参加している場合は話が変わります。狙いはブラインドだけではなくなり、相手にするハンドも違ってきます。</p>
+<p>判断の軸は、まだアクションの残っているプレイヤーがフォールドする確率です。さらに、コールされたときに自分のハンドがどれだけ価値を持つかも大切です。スーテッドでコネクトしたハンドは、極端に弱いオフスートのハンドよりフロップ以降の可能性が多くなります。ただし、どちらも毎回大きなポットを戦うためのハンドではありません。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-ffe30d7b-fada-452c-a7c7-12056d86afcd-img-1.webp" alt="ポーカーの対戦で、プレイヤーたちが場の動きを見てから判断する場面" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p><strong>フォールドエクイティ</strong>とは、レイズに対して相手が降りる可能性のことです。これがオープンの魅力を高めますが、それだけでは十分ではありません。レイズをコールされた場合に、自分のエクイティとフロップを戦う力も問われます。スチールが失敗しても無理のないハンドを選ぶことが目的です。</p>
+<h2>なぜポジションで頻度が変わるのか</h2>
+<p>ボタンからなら、アクションが残っているのは2人のブラインドだけです。カットオフからだと、ボタンがまだポットに入ってくる可能性があります。早い順番でオープンするほど、コールや3ベットができるプレイヤーが多く残ります。ですから、早いポジションではレンジを絞り、ボタンに近づくにつれて少しずつ広げていきましょう。</p>
+<p><a href="https://www.pokerstars.com/poker/learn/strategies/what-is-positional-awareness-and-how-to-master-it/" target="_blank" rel="noopener noreferrer">レイトポジション</a>には、ブラインドがコールしたときにフロップで後から動けるという利点もあります。相手のアクションを見てから、ベットするか、フリーカードをもらうか、降りるかを決められます。ポジションの順番とその影響をおさらいするなら、<a href="/blog/les-positions-et-leur-importance-dans-le-poker/" hreflang="fr">ポーカーのポジションを理解する</a>ことから始めるとよいでしょう。</p>
+<p>相手のタイプによっても目安は変わります。ブラインドがよくフォールドするなら、オープンの頻度を上げられます。ディフェンスが多い相手には、最も弱いハンドでのスチールを減らし、フロップ以降もプレイしやすいハンドを選びます。自分のイメージにも注意してください。オープンを繰り返すと、注意深い相手はより広くディフェンスしてくるかもしれません。</p>
+<h2>レンジとレイズサイズをどう決めるか</h2>
+<p>まずはポジションごとに異なる<strong>オープンレンジ</strong>を決めましょう。その状況でレイズするハンドの集まりです。すべてのテーブルに同じ頻度を当てはめるのではなく、後ろのプレイヤー、相手のディフェンス傾向、使えるスタックを考慮して選びます。</p>
+<p>レイズサイズを一定にすると、自分の判断が読まれにくくなります。強いハンドでは大きく、ブラフでは小さくするような打ち分けは避けましょう。サイズの目安は、全体の戦略とスタックの深さに合ったものにします。レイズのタイミングとサイズを練習したい方は、<a href="/ja/blog/when-to-raise-in-poker/">ポーカーでいつレイズするか</a>もご覧ください。</p>
+<p>次に<strong>有効スタック</strong>を確認します。これは、相手に対して実際にかけられる一番小さいスタックのことです。スタックの大きな部分を占めるレイズをすると、フロップ以降に取れる選択肢が少なくなります。トーナメントでショートスタックなら、通常のオープンに意味があるのか、それともオールインかフォールドかの判断になるのかを確かめてください。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="ポーカーテーブルに座り、ピンクのチップを手にしている人" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>ブラインドがディフェンスしてきたらどうするか</h2>
+<p>コールされたからといって、スチールが失敗したとは限りません。これからポストフロップのポットを戦うことになり、多くの場合はイニシアチブとポジションを持っています。ただし、自動的なコンティニュエーションベットが万能の答えではありません。ベットする前に、ボード、相手の推定レンジ、ディフェンスの仕方を確認しましょう。</p>
+<p>自分のレンジに有利なフロップなら、ベットで何も当たっていないハンドを降ろせます。ビッグブラインドのハンドに有利なコネクトしたボードでは、弱いハンドのときはペースを落としましょう。相手が強くベットやレイズをしてきたら、スチールのたびに長い戦いにしてはいけません。降りるのが最善の判断になることもあります。</p>
+<p>一貫した<strong>ブラインドスチール戦略</strong>は、プリフロップのアグレッションとポストフロップの規律を組み合わせたものです。ベット、プレッシャー、スポット選びの関係を深く学ぶには、<a href="/blog/strategie-de-poker-agressif/" hreflang="fr">ポーカーでアグレッシブな戦略を取る</a>方法もご覧ください。ただし、すべてのストリートで理由なくベットするのは避けましょう。</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/WXpinB8Em0o?rel=0&amp;playsinline=1" title="Bluff 2x pot qui passe ?! #poker #cashgame #stratégiepoker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>ポットの2倍のブラフが通る？！ #poker #cashgame #stratégiepoker</figcaption></figure>
+<h2>キャッシュゲームとトーナメントでの調整</h2>
+<p>トーナメントではレベルが上がるごとにブラインドが増え、アンティによってアクションの前からポットが大きくなります。そのため、スチールで得られるものがスタックに対して大きな意味を持ちます。ビッグブラインド単位で測り、レイズがコールや3ベットされたときのコストも考えましょう。特にスタックが短いときは重要です。</p>
+<p>キャッシュゲームではブラインドはゲーム中ずっと固定で、スタックも深いことが多くなります。純粋なスチールよりも、ポストフロップのポットを戦う力のほうが重要になる場合があります。有利なボードで続けられるハンドでオープンし、すでにチップを入れたからという理由だけで3ベットにコールするのは避けましょう。</p>
+<h2>自分のスチールを長い目でどう評価するか</h2>
+<p>1回のスチールだけでは、戦略の良し悪しは判断できません。ポジション、ハンド、オープンサイズ、スタック、ブラインドのタイプ、返ってきた反応を記録しましょう。判断の質と目先の結果は分けて考えます。適切なレイズがコールされることもあれば、無謀なレイズがたまたまポットを取ることもあるからです。</p>
+<p>2015年に発表された研究では、ノーリミットホールデムのキャッシュゲームで4億5,600万件のプレイヤーとハンドの観測データを分析し、成績の持続性が調べられました。この規模は、1回のハンドではなくサンプルで自分のプレイを評価することの大切さを教えてくれます。<a href="https://repub.eur.nl/pub/77472/Modeling-Non-Standard-Financial-Decision-Making-RJD-Potter-van-Loon.pdf#page=112" rel="noopener noreferrer" target="_blank">ポーカーの成績に関する研究</a>です。</p>
+<p>レイトポジションからオープンしたハンドをいくつか、定期的に見直してみましょう。後ろの相手はディフェンスできたか、レイズサイズに一貫性があったか、ポストフロップの計画はボードに合っていたかを自問します。この見直しで、頻度の高すぎるオープン、遅すぎるフォールド、狙いのないコンティニュエーションベットに気づきやすくなります。</p>
+<section class="article-conclusion"><h2>ブラインドスチールの要点</h2><p>ブラインドスチールは、まずポジションから考え、次に相手のタイプとスタックに合わせてレンジを調整します。レイズサイズは一貫させ、ブラインドがコールしたときの判断をあらかじめ準備しておきましょう。トーナメントではブラインドとアンティを自分のスタックと比べて評価し、キャッシュゲームではポストフロップのプレイを特に重視します。そして、1つのハンドの結果ではなく、複数の場面で自分の判断を評価してください。</p></section>
+<section class="brand-cta"><h2>プリフロップの戦略を磨きませんか</h2><p>レイトポジションからのオープンに一貫性がないと感じるなら、セッション後にハンドを見直すことで、レンジ、相手のタイプ、スタックの深さを結びつけやすくなります。私たちは、プレイしている形式と抱えている課題に合わせた方法で、これらの判断を実際の場面の中で練習します。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>時の部屋は、個別のメンタリング、体系化されたコンテンツ、プレイヤーのコミュニティを組み合わせたプログラムです。参加は応募制で、まずは無料診断から始まり、サポートがあなたの目標に合っているかを見極めます。<a href="/ja/diagnostic/">ポーカー戦略の現在地と上達に必要なことを無料診断で確認</a>してみてください。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>どのポジションからブラインドスチールを狙うべきですか</h3><p>誰もポットに入っていないときは、ボタンとカットオフがオープンの多いポジションです。順番が早いほど、レンジは絞る必要があります。</p><h3>どんなカードでもブラインドをスチールしてよいですか</h3><p>いいえ。プレイしやすいハンドのほうが、ブラインドにコールされたときの可能性が多く残ります。後ろに残っているプレイヤーと、そのディフェンス傾向も考慮しましょう。</p><h3>スチールのレイズサイズはどれくらいが適切ですか</h3><p>自分の戦略に合った一貫したサイズを選び、強いハンドでもスチールでも同じように保ちます。威圧するためにサイズを上げるのではなく、有効スタックと形式に合わせて計画を調整しましょう。</p><h3>ビッグブラインドがコールしたらどうしますか</h3><p>ベットする前に、フロップ、自分のエクイティ、相手のディフェンスレンジを評価します。コンティニュエーションベットは自動ではなく、その後の展開が不利になれば降りることもできます。</p><h3>コーチとブラインドスチールを練習するには</h3><p>時の部屋では個別のメンタリングを通じて、プリフロップとポストフロップの判断を整理して分析できます。まずは応募制で、無料診断から始まります。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
