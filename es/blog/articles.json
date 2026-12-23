@@ -1,19 +1,37 @@
 {
+  "10f6dcde-7f27-46e5-8d0d-5d1dfd5e1345": {
+    "image_alt": "Un jugador en primer plano en una sala de póker concurrida.",
+    "meta_description": "Descubre cuántas mesas jugar en torneos de póker según tu concentración y la fase del MTT. Prueba tu límite paso a paso, sin perder calidad de decisión.",
+    "published_at": "2026-12-23T07:33:27.071744Z",
+    "slug": "multitabling-poker-mtt",
+    "source_revision": "1797897538336762",
+    "title": "Multitabling en MTT: cuántas mesas jugar de póker"
+  },
   "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
     "image_alt": "Una sala de póker interior animada, con personas alrededor de varias mesas.",
-    "meta_description": "Multitabling en póker: evalúa tu concentración, la calidad de tus decisiones y tu rendimiento por hora antes de añadir más mesas a tu sesión.",
+    "meta_description": "Multitabling en póker: cuántas mesas jugar sin perder calidad. Método para subir el volumen poco a poco y comparar tu rendimiento por hora.",
     "published_at": "2026-12-21T12:19:07.238577Z",
     "slug": "multitabling-poker",
-    "source_revision": "1797808753221883",
-    "title": "Multitabling en póker: cuántas mesas jugar"
+    "source_revision": "1797970754405592",
+    "title": "Multitabling en póker: cómo encontrar tu ritmo ideal",
+    "updated_at": "2026-12-23T07:33:27.072370Z"
   },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
     "image_alt": "Cartas y fichas sobre una mesa de póker, que evocan una decisión estratégica equilibrada.",
-    "meta_description": "GTO en el póker: entiende el equilibrio de Nash, qué calcula un solver y cuándo adaptar tu estrategia para tomar decisiones más informadas.",
+    "meta_description": "Estrategia GTO en el póker: equilibrio de Nash, qué calcula un solver y cuándo adaptarte al rival para decidir mejor.",
     "published_at": "2026-12-21T11:25:20.052244Z",
     "slug": "gto-poker",
-    "source_revision": "1791837535255173",
-    "title": "GTO en el póker: entiende el equilibrio y decide mejor"
+    "source_revision": "1797970847338167",
+    "title": "GTO en el póker: qué es y cómo aplicarlo",
+    "updated_at": "2026-12-23T07:33:27.072993Z"
+  },
+  "21587c0f-3262-4394-a811-61ae9be00d60": {
+    "image_alt": "Varios jugadores sentados o de pie alrededor de mesas en una animada sala de póker.",
+    "meta_description": "Cuándo subir la apuesta en el póker, del preflop al river: evalúa posición, acción rival, bote y stacks antes de apostar más.",
+    "published_at": "2026-12-23T07:33:27.073577Z",
+    "slug": "cuando-subir-apuesta-poker",
+    "source_revision": "1797505391812191",
+    "title": "Cuándo subir la apuesta en el póker: guía preflop a river"
   },
   "302b1c57-b301-4324-b23b-9e24a9fb137f": {
     "image_alt": "Varios jugadores manejan cartas y fichas alrededor de mesas de póker en una sala interior.",
@@ -57,11 +75,12 @@
   },
   "8eb52c05-58f1-4f5a-9190-a77bfd1b2621": {
     "image_alt": "Sala de póker animada, con un jugador en primer plano y mesas ocupadas al fondo.",
-    "meta_description": "Descubre cuánta bankroll de póker necesitas en cash game, torneos y sit and go: referencias en buy-ins para jugar con menos riesgo.",
+    "meta_description": "Bankroll de póker según el formato: referencias en buy-ins para cash game, torneos y sit and go, para limitar los riesgos y proteger tu capital.",
     "published_at": "2026-12-22T07:33:05.368441Z",
     "slug": "bankroll-poker",
-    "source_revision": "1797347822076837",
-    "title": "Bankroll de póker: cuánta necesitas según el formato"
+    "source_revision": "1797970813094660",
+    "title": "Bankroll de póker: cuánto necesitas según el formato",
+    "updated_at": "2026-12-23T07:33:27.073894Z"
   },
   "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
     "image_alt": "Sala de póker interior llena de gente, con una persona en primer plano sentada a una mesa.",

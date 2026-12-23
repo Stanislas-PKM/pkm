@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Cuándo subir la apuesta en el póker: guía preflop a river · Vincent Coach Poker</title>
+<meta name="description" content="Cuándo subir la apuesta en el póker, del preflop al river: evalúa posición, acción rival, bote y stacks antes de apostar más.">
+<link rel="canonical" href="https://vincentcoachpoker.com/es/blog/cuando-subir-apuesta-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/es/blog/cuando-subir-apuesta-poker/">
+<meta property="og:title" content="Cuándo subir la apuesta en el póker: guía preflop a river">
+<meta property="og:description" content="Cuándo subir la apuesta en el póker, del preflop al river: evalúa posición, acción rival, bote y stacks antes de apostar más.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Cuándo subir la apuesta en el póker: guía preflop a river", "description": "Cuándo subir la apuesta en el póker, del preflop al river: evalúa posición, acción rival, bote y stacks antes de apostar más.", "url": "https://vincentcoachpoker.com/es/blog/cuando-subir-apuesta-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/es/blog/cuando-subir-apuesta-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "es", "datePublished": "2026-12-23T07:33:27Z", "dateModified": "2026-12-23T07:33:27Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/es/mi-historia/", "jobTitle": "Coach de póker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/quand-relancer-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://vincentcoachpoker.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Cuándo subir la apuesta en el póker: guía preflop a river", "item": "https://vincentcoachpoker.com/es/blog/cuando-subir-apuesta-poker/"}]}]}</script>
+<script src="/assets/i18n/es.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/when-to-raise-in-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/cuando-subir-apuesta-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Se puede subir después de hacer check?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, si un jugador apuesta después de tu check y la acción vuelve a ti. Entonces puedes pagar, tirarte o hacer raise."}}, {"@type": "Question", "name": "¿Cuál es la diferencia entre una apuesta y un raise?", "acceptedAnswer": {"@type": "Answer", "text": "Una apuesta abre la acción cuando todavía nadie ha apostado en la ronda. Un raise aumenta una apuesta ya hecha."}}, {"@type": "Question", "name": "¿Cuándo subir preflop?", "acceptedAnswer": {"@type": "Answer", "text": "Considera tu mano, tu posición y las acciones de los jugadores anteriores. Un raise debe corresponder a tu plan para el resto de la mano."}}, {"@type": "Question", "name": "¿Por qué hacer un check-raise?", "acceptedAnswer": {"@type": "Answer", "text": "Esta jugada puede construir el bote con una mano fuerte o ejercer una presión pensada. Solo es posible si un rival apuesta después de tu check."}}, {"@type": "Question", "name": "¿Cómo aprender a elegir mejor tus raises?", "acceptedAnswer": {"@type": "Answer", "text": "Anota la acción previa, tu posición, tu objetivo y los stacks antes de cada decisión. La Sala del Tiempo, nuestro programa de mentoría, acompaña a los jugadores que quieren estructurar su toma de decisiones en el póker."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/es/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir el menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/es/">Inicio</a></li>
+      <li><a href="/es/mi-historia/">Mi historia</a></li>
+      <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+      <li><a href="/es/testimonios/">Testimonios</a></li>
+      <li><a href="/es/blog/">Artículos</a></li>
+      <li><a class="btn" href="/es/diagnostico/">Diagnóstico gratis</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Idioma : Español"><span data-flag="es">ES</span></summary><span class="lang-list"><a href="/blog/quand-relancer-au-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/when-to-raise-in-poker/" hreflang="en" lang="en" data-flag="gb">English</a><span lang="es" data-flag="es" aria-current="true">Español</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publicado el 23 de diciembre de 2026</span>
+      <h1>Cuándo subir la apuesta en el póker: guía preflop a river</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Varios jugadores sentados o de pie alrededor de mesas en una animada sala de póker." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Resumen:</strong> Sube la apuesta cuando tu mano, tu posición y la acción previa justifican aumentar. Preflop, ten en cuenta a los jugadores que ya entraron en la mano y los stacks. Después del flop, haz raise para sacar valor, hacer que ciertas manos se tiren o defender tu equity. Después de un check, solo puedes hacer raise si un rival apuesta antes que tú.</div>
+<p>¿Hay que subir la apuesta en cuanto tu mano parece fuerte? No necesariamente. Saber <strong>cuándo subir en el póker</strong> exige considerar toda la situación, y no solo tus cartas. Para sentar buenas bases preflop, puedes consultar <a href="/blog/les-5-raisons-de-relancer-une-main-preflop/" hreflang="fr">las razones para subir preflop</a>. El objetivo es elegir una acción coherente con tu posición, las apuestas ya puestas y lo que quieres hacer en el resto de la mano.</p>
+<p>Un raise aumenta el precio que hay que pagar para continuar y puede hacer crecer el bote. También puede aislar a un rival o empujarlo a abandonar. Pero si lo haces con demasiada frecuencia o con un tamaño inadecuado, corres el riesgo de meter fichas sin un <a href="/blog/quiz-le-plan-de-jeu-au-poker/" hreflang="fr">plan de juego</a> claro. Las pautas de abajo se refieren sobre todo al Texas Hold’em sin límite, donde el monto depende de las apuestas y de los stacks disponibles.</p>
+<h2>¿Cuándo es posible hacer un raise según las reglas?</h2>
+<p>Al comienzo de una ronda de apuestas, si nadie ha apostado, puedes hacer check o abrir el bote con una apuesta. Después de una apuesta rival, puedes <a href="/blog/quand-se-coucher-au-poker/" hreflang="fr">tirarte</a>, pagar o subir. Un raise aumenta la apuesta en curso, mientras que pagar la iguala. Las reglas del juego precisan además que el <strong>check-raise</strong> está permitido en la mayoría de las variantes, aunque las reglas locales pueden diferir.</p>
+<p>Un check no te autoriza a subir de inmediato: significa que pasas tu turno mientras no te llegue ninguna apuesta. Si después un jugador apuesta, la acción vuelve a ti y entonces puedes pagar, tirarte o hacer raise. Las <a href="https://www.wsoponline.com/pa/learn-to-play-poker/poker-rules/" rel="noopener noreferrer" target="_blank">reglas de la WSOP</a> describen esta posibilidad y recuerdan que las apuestas deben respetar el mínimo aplicable a la partida.</p>
+<h2>Preflop, la posición y la acción dictan el raise</h2>
+<p>Imagina que todos se tiran hasta llegar a ti. Una mano adecuada para tu posición puede justificar un <strong>raise preflop</strong> para tomar la iniciativa e intentar llevarte las ciegas. Cuanto más cerca estés del botón, más tarde actúas después del flop. En posición temprana quedan más jugadores por hablar, lo que suele exigir una selección de manos más prudente.</p>
+<p>Si un rival ya subió, tu decisión cambia: puedes pagar, tirarte o resubir. Hazlo con una mano que aguante la presión esperada, o dentro de una estrategia de farol bien pensada. Evita pagar simplemente porque ya pusiste una ciega. Consulta nuestras indicaciones sobre <a href="/blog/un-conseil-sur-les-ranges-dopen-en-nl2-highlights-159/" hreflang="fr">los rangos de open en NL2</a> para relacionar la selección de manos con la posición.</p>
+<p>El monto también debe ser coherente con la acción. En No Limit, un raise mínimo suma al menos el tamaño de la apuesta o del raise anterior. Por ejemplo, frente a una apuesta de 10, el mínimo es subir a 20 en total. Las <a href="https://www.pokerstars.fr/exit/" rel="noopener noreferrer" target="_blank">reglas del Texas Hold’em</a> dan ejemplos de cálculo, útiles para distinguir el monto añadido del monto total anunciado.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Una persona sentada a una mesa de póker sostiene fichas rosas, con una sala de juego desenfocada al fondo." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Después del flop, sube por una razón identificable</h2>
+<p>En el flop, un raise de <strong>valor</strong> busca sacar fichas de manos más débiles que pueden pagar. Se justifica sobre todo cuando tu mano es lo bastante sólida y el rival puede continuar con manos dominadas o proyectos. En cambio, subir con una mano mediana contra varios jugadores puede inflar el bote sin que sepas qué hacer frente a una nueva apuesta.</p>
+<p>Un raise como farol busca hacer que se tire una parte de las manos rivales. Antes de usarlo, pregúntate qué manos más fuertes podrían tirarse de verdad y si tu línea de juego es creíble. Un raise «para ver dónde estás» no es un objetivo suficiente: puede recibir el pago de manos mejores y no garantiza una información clara.</p>
+<h2>El check-raise funciona solo después de una apuesta rival</h2>
+<p>Estás fuera de posición y tienes una mano fuerte: haces check y luego el rival apuesta. Entonces puedes subir cuando la acción vuelve a ti. Esta línea, llamada <strong>check-raise</strong>, puede construir el bote con una mano de valor o presionar con un farol bien elegido. Es menos pertinente si el rival apuesta pocas veces después de un check o si tu raise no puede hacer que se tire ninguna mano útil.</p>
+<p>Antes de usarlo, piensa en las manos que puede tener tu rival, en la textura del board y en el monto que ya hay en el bote. Un raise grande puede hacer que las manos débiles se tiren, pero también aislarte contra manos muy fuertes. Un raise más modesto cuesta menos, pero a menudo deja mejores cuotas a un proyecto.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/t8wLLDA3SSM?rel=0&amp;playsinline=1" title="Spot del día: ¡provocar faroles en nuestros rivales! 🙌 #cashgamepoker #poker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot del día: ¡provocar faroles en nuestros rivales! 🙌 #cashgamepoker #poker</figcaption></figure>
+<h2>Antes de meter fichas, verifica cinco elementos</h2>
+<p>Antes de subir, tómate un segundo para revisar tu decisión: ¿qué acción tienes enfrente, cuál es tu posición, cuál es tu objetivo, qué tamaño de bote estás jugando y qué stacks quedan detrás? Esta <strong>lectura de la situación</strong> ayuda a evitar los raises automáticos y a prever tu reacción si te pagan o te resuben.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-21587c0f-3262-4394-a811-61ae9be00d60-img-2.webp" alt="Infografía vertical en cinco pasos para verificar la acción, la posición, el objetivo, el bote y los stacks antes de un raise." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<ol>
+<li><strong>Acción</strong>: ¿nadie ha apostado, o te enfrentas a una apuesta o a un raise?</li>
+<li><strong>Posición</strong>: ¿cuántos jugadores hablarán después de ti?</li>
+<li><strong>Objetivo</strong>: ¿buscas valor, que tus rivales se tiren o proteger tu mano?</li>
+<li><strong>Bote</strong>: ¿tu raise es proporcional a las apuestas ya puestas?</li>
+<li><strong>Stacks</strong>: ¿qué harás si un rival paga o resube?</li>
+</ol>
+<p>En torneo, el orden de acción y los anuncios verbales también cuentan. El <a href="https://wsop.gg-global-cdn.com/wsop/pdfs/2026-WSOP-Tournament-Rules.pdf" rel="noopener noreferrer" target="_blank">reglamento de la WSOP 2026</a> precisa que los jugadores deben actuar en su turno y regula declaraciones como «raise». En una partida en vivo, anuncia con claridad tu acción y verifica las reglas propias de la mesa.</p>
+<p>Si el stack restante hace poco coherente un raise clásico, también hay que evaluar la posibilidad de ir all-in. Nuestro artículo sobre <a href="/es/blog/open-shove-poker/">el open shove en el póker</a> presenta esta decisión en las situaciones en que se aplica.</p>
+<section class="article-conclusion"><h2>Ten claro el objetivo antes de subir</h2><p>Un raise pertinente responde a una razón precisa: tomar la iniciativa, sacar valor, hacer que se tiren manos o defender tu equity. Antes de actuar, relaciona ese objetivo con tu posición, la acción previa, el bote y los stacks. Después de un check, espera a que un rival apueste para plantearte un raise.</p></section>
+<section class="brand-cta"><h2>Estructura tus decisiones en la mesa</h2><p>Si dudas a menudo entre pagar, subir o abandonar, trabajar tus decisiones con un método puede ayudarte a detectar qué le falta a tu razonamiento. La Sala del Tiempo es nuestro programa de mentoría humano y personalizado, pensado para jugadores que quieren estructurar su juego en cash game, torneos u otros formatos.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Nuestro método, la Ecuación 3D, combina el diagnóstico de los leaks técnicos y psicológicos, la observación de los perfiles rivales y una matriz de decisión del preflop al river. El programa incluye acompañamiento individual y una comunidad de jugadores. El acceso es por solicitud, empezando por el diagnóstico gratis. Para ver si este marco encaja con tu situación, puedes <a href="/es/coaching-poker/">conocer el programa de mentoría</a>.</p></section>
+<section class="article-faq"><h2>Preguntas frecuentes</h2><h3>¿Se puede subir después de hacer check?</h3><p>Sí, si un jugador apuesta después de tu check y la acción vuelve a ti. Entonces puedes pagar, tirarte o hacer raise.</p><h3>¿Cuál es la diferencia entre una apuesta y un raise?</h3><p>Una apuesta abre la acción cuando todavía nadie ha apostado en la ronda. Un raise aumenta una apuesta ya hecha.</p><h3>¿Cuándo subir preflop?</h3><p>Considera tu mano, tu posición y las acciones de los jugadores anteriores. Un raise debe corresponder a tu plan para el resto de la mano.</p><h3>¿Por qué hacer un check-raise?</h3><p>Esta jugada puede construir el bote con una mano fuerte o ejercer una presión pensada. Solo es posible si un rival apuesta después de tu check.</p><h3>¿Cómo aprender a elegir mejor tus raises?</h3><p>Anota la acción previa, tu posición, tu objetivo y los stacks antes de cada decisión. La Sala del Tiempo, nuestro programa de mentoría, acompaña a los jugadores que quieren estructurar su toma de decisiones en el póker.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">¿Qué fuga te cuesta más dinero?</p>
+        <p>El diagnóstico gratis en 9 preguntas: tu fuga n.º 1 al instante, y después tu clasificación completa y la guía de las 7 fugas.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/es/">Vincent Coach Poker</a>
+        <p>Mi misión: ayudar a los jugadores de póker a generar un ingreso regular y duradero en las mesas con el método de la Ecuación 3D.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/mi-historia/">Mi historia</a></li>
+          <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+          <li><a href="/es/coaching-poker/" data-seo="coaching">Coaching de póker</a></li>
+          <li><a href="/es/testimonios/">Testimonios</a></li>
+          <li><a href="/es/blog/">Artículos</a></li>
+          <li><a href="/es/guia-fugas-poker/">Guía de las 7 fugas</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condiciones de venta (en francés)</a> · <a href="/mentions-legales/" hreflang="fr">Aviso legal (en francés)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
