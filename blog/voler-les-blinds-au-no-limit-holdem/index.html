@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Voler les blinds au No Limit Hold’em : méthode et repères · Vincent Coach Poker</title>
+<meta name="description" content="Apprenez à voler les blinds au no limit holdem avec une range adaptée, le bon sizing et une lecture des tapis en cash game comme en tournoi.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/">
+<meta name="sorank-operation-id" content="944b76e3c30fce375a01d1acf917f997bd30e1e142f7d0135fcba3322a13fc41">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<!-- seo:head -->
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/">
+<meta property="og:title" content="Voler les blinds au No Limit Hold’em : méthode et repères">
+<meta property="og:description" content="Apprenez à voler les blinds au no limit holdem avec une range adaptée, le bon sizing et une lecture des tapis en cash game comme en tournoi.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Voler les blinds au No Limit Hold’em : méthode et repères", "description": "Apprenez à voler les blinds au no limit holdem avec une range adaptée, le bon sizing et une lecture des tapis en cash game comme en tournoi.", "url": "https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/", "mainEntityOfPage": "https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "fr-FR", "datePublished": "2026-12-23T11:01:01Z", "dateModified": "2026-12-23T11:01:01Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/mon-parcours/", "jobTitle": "Coach poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://vincentcoachpoker.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Voler les blinds au No Limit Hold’em : méthode et repères", "item": "https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/"}]}]}</script>
+<!-- /seo:head -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Depuis quelles positions tenter un vol de blinds ?", "acceptedAnswer": {"@type": "Answer", "text": "Le bouton et le cutoff sont des positions fréquentes pour ouvrir lorsque personne n’est entré dans le coup. Plus vous êtes tôt dans l’ordre de parole, plus votre range doit être resserrée."}}, {"@type": "Question", "name": "Faut-il voler les blinds avec n’importe quelles cartes ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Une main jouable conserve davantage de possibilités si une blinde vous paie. Tenez également compte des joueurs qui restent à parler et de leur tendance à défendre."}}, {"@type": "Question", "name": "Quelle taille de relance utiliser pour voler ?", "acceptedAnswer": {"@type": "Answer", "text": "Choisissez une taille cohérente avec votre stratégie et gardez-la similaire avec vos mains fortes et vos tentatives de vol. Ajustez votre plan selon les tapis effectifs et le format plutôt que d’augmenter la mise pour intimider."}}, {"@type": "Question", "name": "Que faire si la grosse blinde paie ?", "acceptedAnswer": {"@type": "Answer", "text": "Évaluez le flop, votre équité et la range de défense de votre adversaire avant de miser. Une mise de continuation n’est pas automatique, et vous pouvez abandonner si la suite du coup devient défavorable."}}, {"@type": "Question", "name": "Comment travailler ses vols de blinds avec un coach ?", "acceptedAnswer": {"@type": "Answer", "text": "La Salle du Temps propose un mentorat personnalisé qui peut aider à structurer l’analyse de vos décisions préflop et postflop. L’accompagnement commence par une candidature et un entretien."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 23 décembre 2026</span>
+      <h1>Voler les blinds au No Limit Hold’em&nbsp;: méthode et repères</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Plusieurs joueurs manipulent des jetons et des cartes autour d’une table dans une salle de poker." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Voler les blinds au No Limit Hold’em consiste à ouvrir préflop lorsque l’action arrive jusqu’à vous, en visant les blindes avec une main jouable. La position, la propension des adversaires à défendre, les tapis effectifs et le format déterminent la fréquence et la taille de l’ouverture. Si vous êtes payé, adaptez la suite au flop et au profil adverse plutôt que d’automatiser un second bluff.</div>
+<p>Une relance en position tardive peut-elle être rentable sans main premium ? Oui, si les joueurs dans les blindes passent assez souvent et si vous savez quoi faire lorsqu’ils défendent. Pour mieux évaluer cette seconde partie du coup, consultez aussi nos repères pour <a href="https://vincentcoachpoker.com/blog/la-defense-en-bb-en-cash-game-hautes-limites-highlights-63/">défendre la grosse blind en cash game</a>.</p>
+<p><strong>Voler les blinds au No Limit Hold’em</strong>, ce n’est pas relancer mécaniquement avec deux cartes quelconques. Il s’agit de choisir un spot où votre position, votre main et les profils adverses rendent l’ouverture intéressante. Le format compte également : en tournoi, les blindes et les antes peuvent peser davantage sur les tapis ; en cash game, les décisions après le flop gardent souvent une place importante.</p>
+<h2>Quand une ouverture devient-elle un vol de blinds ?</h2>
+<p>Imaginez que tous les joueurs se couchent jusqu’au cutoff. Une relance de votre part peut chercher à prendre les blindes sans voir de flop : c’est un <strong>vol de blinds poker</strong>. La situation est différente si des joueurs sont déjà entrés dans le coup. Vous ne tentez plus de gagner uniquement les blindes, et les mains à affronter changent.</p>
+<p>La décision dépend d’abord de la probabilité que les joueurs encore à parler passent. Elle dépend aussi de la valeur de votre main lorsque vous êtes payé. Une main assortie avec des cartes connectées a davantage de possibilités postflop qu’une main dépareillée très faible, même si aucune n’est destinée à jouer un gros pot à chaque fois.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-ffe30d7b-fada-452c-a7c7-12056d86afcd-img-1.webp" alt="Illustrer le contexte concret d’une partie de poker où les joueurs observent l’action avant de décider" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>La <strong>fold equity</strong>, c’est la chance que l’adversaire abandonne face à votre relance. Elle rend l’ouverture attractive, mais ne suffit pas à elle seule : si votre relance est payée, votre équité et votre capacité à jouer le flop comptent aussi. L’objectif est de choisir une main qui reste raisonnable lorsque le vol échoue.</p>
+<h2>Pourquoi la position change-t-elle votre fréquence ?</h2>
+<p>Au bouton, il ne reste que les deux joueurs dans les blindes à parler. Depuis le cutoff, le bouton peut encore entrer dans le coup. Plus vous ouvrez tôt, plus il reste de joueurs capables de suivre ou de surrelancer ; resserrez donc votre éventail en début de parole et élargissez-le progressivement lorsque vous approchez du bouton.</p>
+<p>La <a href="https://www.pokerstars.com/poker/learn/strategies/what-is-positional-awareness-and-how-to-master-it/" target="_blank" rel="noopener noreferrer">position tardive</a> vous donne aussi l’avantage d’agir après les blindes au flop si elles paient. Vous pouvez alors observer leurs actions avant de décider de miser, de prendre une carte gratuite ou d’abandonner. Pour revoir l’ordre des places et leur effet sur les décisions, prenez le temps de <a href="https://vincentcoachpoker.com/blog/les-positions-et-leur-importance-dans-le-poker/">comprendre les positions au poker</a>.</p>
+<p>Les profils adverses modifient ces repères. Face à des blindes qui se couchent souvent, vous pouvez ouvrir plus fréquemment. Si elles défendent beaucoup, réduisez les vols avec les mains les plus fragiles et privilégiez celles qui conservent une bonne jouabilité après le flop. Observez aussi votre image : des ouvertures répétées peuvent inciter un adversaire attentif à défendre plus large.</p>
+<h2>Comment choisir votre range et votre taille de relance ?</h2>
+<p>Commencez par définir une <strong>range d’ouverture</strong> différente selon la position. Elle regroupe les mains avec lesquelles vous décidez de relancer dans cette situation. Votre sélection doit tenir compte des joueurs derrière vous, de leur tendance à défendre et des tapis disponibles, plutôt que d’une fréquence fixe appliquée à toutes les tables.</p>
+<p>Une relance de taille constante rend votre décision moins lisible. Évitez de miser plus cher uniquement avec vos mains fortes et moins cher avec vos bluffs. Les repères de mise doivent rester cohérents avec votre stratégie générale et avec les profondeurs de tapis. Pour travailler le choix du moment et de la taille de relance, voyez aussi <a href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">quand relancer au poker</a>.</p>
+<p>Regardez ensuite le <strong>tapis effectif</strong>, c’est-à-dire le plus petit tapis que vous pouvez réellement engager contre un adversaire. Une relance qui représente une part importante de votre tapis peut vous laisser peu d’options après le flop. En tournoi, avec un petit tapis, vérifiez si une ouverture classique garde du sens ou si la situation appelle plutôt une décision de tapis ou de passe.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Une personne assise à une table de poker tient des jetons roses." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Que faire si une blinde défend ?</h2>
+<p>Être payé ne signifie pas que le vol a nécessairement échoué : vous jouerez maintenant un pot postflop, souvent avec l’initiative et la position. Mais une mise de continuation automatique n’est pas une solution universelle. Examinez le tableau, la range probable de votre adversaire et la façon dont il a défendu avant de miser.</p>
+<p>Sur un flop favorable à votre range, une mise peut faire passer des mains qui n’ont rien touché. Sur un tableau connecté qui avantage les mains de la grosse blinde, ralentissez avec vos mains faibles. Si l’adversaire mise ou relance fortement, ne transformez pas chaque tentative de vol en bataille prolongée : la meilleure décision est parfois de passer.</p>
+<p>Une <strong>stratégie vol de blinds</strong> cohérente associe agressivité préflop et discipline postflop. Pour approfondir cette relation entre mises, pression et sélection des spots, vous pouvez <a href="https://vincentcoachpoker.com/blog/strategie-de-poker-agressif/">adopter une stratégie agressive au poker</a> sans miser sans raison à chaque street.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/WXpinB8Em0o?rel=0&amp;playsinline=1" title="Bluff 2x pot qui passe ?! #poker #cashgame #stratégiepoker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Bluff 2x pot qui passe ?! #poker #cashgame #stratégiepoker</figcaption></figure>
+<h2>Cash game et tournoi : quels ajustements prévoir ?</h2>
+<p>En tournoi, les blindes augmentent au fil des niveaux et les antes peuvent grossir le pot avant même l’action. Le gain potentiel d’un vol prend alors davantage de poids par rapport à votre tapis. Mesurez-le en grosses blindes et tenez compte du coût d’une relance payée ou surrelancée, surtout lorsque votre tapis est court.</p>
+<p>En cash game, les blindes restent fixes pendant la partie et les tapis sont souvent plus profonds. Le vol pur peut être moins important que la capacité à jouer les coups postflop. Ouvrez avec des mains qui peuvent poursuivre sur des tableaux favorables, et évitez de payer une surrelance simplement parce que vous avez déjà engagé des jetons.</p>
+<h2>Comment évaluer vos tentatives sur la durée ?</h2>
+<p>Un vol isolé ne permet pas de juger votre stratégie. Notez la position, votre main, la taille de l’ouverture, les tapis, les profils dans les blindes et la réponse obtenue. Distinguez la qualité de la décision du résultat immédiat : une relance pertinente peut être payée, tandis qu’une relance hasardeuse peut gagner le pot cette fois-ci.</p>
+<p>Une étude publiée en 2015 a analysé 456 millions d’observations de joueurs-mains en cash game No Limit Hold’em et s’est intéressée à la persistance des performances. Cette échelle rappelle l’intérêt d’évaluer son jeu sur un échantillon plutôt qu’à partir d’un coup isolé : <a href="https://repub.eur.nl/pub/77472/Modeling-Non-Standard-Financial-Decision-Making-RJD-Potter-van-Loon.pdf#page=112" rel="noopener noreferrer" target="_blank">l’étude sur les performances au poker</a>.</p>
+<p>Reprenez régulièrement quelques mains où vous avez ouvert en position tardive. Demandez-vous si les joueurs derrière pouvaient défendre, si votre taille de relance était cohérente et si votre plan postflop correspondait au tableau. Cette revue vous aide à repérer les ouvertures trop fréquentes, les abandons tardifs et les mises de continuation sans cible claire.</p>
+<section class="article-conclusion"><h2>À retenir pour voler les blinds</h2><p>Pour voler les blinds, partez de la position, puis ajustez votre range aux profils et aux tapis. Gardez une taille de relance cohérente et préparez votre décision si une blinde paie. En tournoi, évaluez les blindes et les antes par rapport à votre tapis ; en cash game, accordez une place particulière au jeu postflop. Enfin, jugez vos décisions sur plusieurs situations, pas sur le résultat d’une seule main.</p></section>
+<section class="brand-cta"><h2>Faites progresser votre stratégie préflop</h2><p>Si vos ouvertures en position tardive manquent de cohérence, revoir les mains après la session peut vous aider à mieux relier ranges, profils et profondeurs de tapis. Nous travaillons ces décisions dans leur contexte, avec une méthode adaptée au format joué et aux difficultés rencontrées.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Salle du Temps associe mentorat personnalisé, contenu structurant et communauté de joueurs. L’accès se fait sur candidature et après un entretien, afin d’évaluer si l’accompagnement correspond à vos objectifs. Vous pouvez <a href="https://vincentcoachpoker.com/diagnostic/">faire le point sur votre stratégie au poker</a> et vos besoins de progression.</p></section>
+<section class="article-faq"><h2>Questions fréquemment posées</h2><h3>Depuis quelles positions tenter un vol de blinds ?</h3><p>Le bouton et le cutoff sont des positions fréquentes pour ouvrir lorsque personne n’est entré dans le coup. Plus vous êtes tôt dans l’ordre de parole, plus votre range doit être resserrée.</p><h3>Faut-il voler les blinds avec n’importe quelles cartes ?</h3><p>Non. Une main jouable conserve davantage de possibilités si une blinde vous paie. Tenez également compte des joueurs qui restent à parler et de leur tendance à défendre.</p><h3>Quelle taille de relance utiliser pour voler ?</h3><p>Choisissez une taille cohérente avec votre stratégie et gardez-la similaire avec vos mains fortes et vos tentatives de vol. Ajustez votre plan selon les tapis effectifs et le format plutôt que d’augmenter la mise pour intimider.</p><h3>Que faire si la grosse blinde paie ?</h3><p>Évaluez le flop, votre équité et la range de défense de votre adversaire avant de miser. Une mise de continuation n’est pas automatique, et vous pouvez abandonner si la suite du coup devient défavorable.</p><h3>Comment travailler ses vols de blinds avec un coach ?</h3><p>La Salle du Temps propose un mentorat personnalisé qui peut aider à structurer l’analyse de vos décisions préflop et postflop. L’accompagnement commence par une candidature et un entretien.</p></section>
+<!-- seo:fin -->
+<nav class="seo-lire" aria-label="Lire aussi"><h2>Lire aussi</h2><ul><li><a href="/blog/le-jeu-serre-aggressif-en-holdem-nl-shorthanded/">Jeu serré-agressif en Hold’em NL shorthanded : méthode</a></li><li><a href="/blog/cours-de-poker/">Cours de poker : choisir une méthode pour progresser</a></li><li><a href="/blog/le-check-raise-light-en-plo/">Le check-raise léger au PLO : quand bluffer avec méthode</a></li></ul></nav>
+<!-- /seo:fin -->
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/la-salle-du-temps/" data-seo="coaching">Coaching poker</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
