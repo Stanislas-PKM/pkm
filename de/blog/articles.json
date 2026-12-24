@@ -25,6 +25,14 @@
     "title": "GTO Poker: Gleichgewicht verstehen, besser entscheiden",
     "updated_at": "2026-12-23T09:32:55.141354Z"
   },
+  "302b1c57-b301-4324-b23b-9e24a9fb137f": {
+    "image_alt": "Mehrere Spieler halten Karten und Chips an Pokertischen in einem Innenraum.",
+    "meta_description": "Open Shove im Poker: Wann lohnt sich das Preflop-All-in? Stacktiefe, Position, Fold Equity und ICM im Turnier richtig einschätzen.",
+    "published_at": "2026-12-24T09:33:03.388362Z",
+    "slug": "open-shove-poker",
+    "source_revision": "1797419115182500",
+    "title": "Open Shove im Poker: Wann du preflop All-in gehst"
+  },
   "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
     "image_alt": "Eine Person hält rosa Chips an einem Pokertisch in einem Spielsaal.",
     "meta_description": "3-Bet-Pot im Poker: So verteidigst du als Cutoff gegen den Button. Preflop-Ranges, Call oder 4-Bet und die richtigen Anpassungen nach dem Flop.",
@@ -32,6 +40,14 @@
     "slug": "3bet-pot-cutoff-button",
     "source_revision": "1797837583159306",
     "title": "3-Bet-Pot im Poker: Cutoff gegen Button verteidigen"
+  },
+  "62578187-8abb-495c-aabd-0d3b59b2595d": {
+    "image_alt": "Belebter Pokerraum mit einem Spieler im Vordergrund und weiteren Tischen im Hintergrund.",
+    "meta_description": "Gutshot Poker erklärt: Outs, Wahrscheinlichkeiten und Pot Odds eines inneren Straight Draws, damit du auf dem Flop richtig über den Call entscheidest.",
+    "published_at": "2026-12-24T09:33:03.389448Z",
+    "slug": "gutshot-poker",
+    "source_revision": "1795079378370458",
+    "title": "Gutshot Poker: Outs, Odds und wann sich ein Call lohnt"
   },
   "7f832c2e-a890-44e2-87b2-cbb28645db73": {
     "image_alt": "Belebter Pokerraum mit einer Person im Vordergrund und mehreren Tischen im Hintergrund.",
@@ -48,6 +64,14 @@
     "slug": "bluffen-beim-poker",
     "source_revision": "1797348177614728",
     "title": "Bluffen beim Poker: Zeitpunkt und Linie richtig wählen"
+  },
+  "8eb52c05-58f1-4f5a-9190-a77bfd1b2621": {
+    "image_alt": "Belebter Pokerraum mit einem Spieler im Vordergrund und besetzten Tischen im Hintergrund.",
+    "meta_description": "Bankroll Management im Poker: Richtwerte in Buy-ins für Cash Game, Turniere und Sit and Gos, damit du dein Risiko begrenzt und ruhig spielst.",
+    "published_at": "2026-12-24T09:33:03.390067Z",
+    "slug": "bankroll-management-poker",
+    "source_revision": "1797970813094660",
+    "title": "Bankroll Management Poker: Wie viel Bankroll pro Format?"
   },
   "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
     "image_alt": "Volles Pokerzimmer, im Vordergrund sitzt eine Person an einem Tisch.",
@@ -72,5 +96,21 @@
     "slug": "tilt-poker-vermeiden",
     "source_revision": "1797348129002365",
     "title": "Tilt im Poker vermeiden: So behältst du die Nerven"
+  },
+  "ff392c70-28bb-4101-96af-7b8810b64641": {
+    "image_alt": "Belebter Pokersaal in einer Halle, im Vordergrund sitzt eine Person, dahinter mehrere besetzte Tische.",
+    "meta_description": "Pocket Jacks preflop spielen: So passt du JJ an Position, Stacks, Raises und Gegnerprofile an und vermeidest teure Fehler.",
+    "published_at": "2026-12-24T09:33:03.393029Z",
+    "slug": "pocket-jacks-preflop",
+    "source_revision": "1798009894343917",
+    "title": "Pocket Jacks spielen: JJ preflop richtig einschätzen"
+  },
+  "ffe30d7b-fada-452c-a7c7-12056d86afcd": {
+    "image_alt": "Mehrere Spieler hantieren in einem Pokerraum mit Chips und Karten rund um einen Tisch.",
+    "meta_description": "Blind Steal im Poker: So stiehlst du die Blinds im No Limit Hold’em mit der passenden Range, der richtigen Größe und Blick auf Position und Stacks.",
+    "published_at": "2026-12-24T09:33:03.394984Z",
+    "slug": "blind-steal-poker",
+    "source_revision": "1797982644529970",
+    "title": "Blind Steal im Poker: Blinds stehlen im No Limit Hold’em"
   }
 }

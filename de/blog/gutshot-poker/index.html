@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Gutshot Poker: Outs, Odds und wann sich ein Call lohnt · Vincent Coach Poker</title>
+<meta name="description" content="Gutshot Poker erklärt: Outs, Wahrscheinlichkeiten und Pot Odds eines inneren Straight Draws, damit du auf dem Flop richtig über den Call entscheidest.">
+<link rel="canonical" href="https://vincentcoachpoker.com/de/blog/gutshot-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/de/blog/gutshot-poker/">
+<meta property="og:title" content="Gutshot Poker: Outs, Odds und wann sich ein Call lohnt">
+<meta property="og:description" content="Gutshot Poker erklärt: Outs, Wahrscheinlichkeiten und Pot Odds eines inneren Straight Draws, damit du auf dem Flop richtig über den Call entscheidest.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Gutshot Poker: Outs, Odds und wann sich ein Call lohnt", "description": "Gutshot Poker erklärt: Outs, Wahrscheinlichkeiten und Pot Odds eines inneren Straight Draws, damit du auf dem Flop richtig über den Call entscheidest.", "url": "https://vincentcoachpoker.com/de/blog/gutshot-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/de/blog/gutshot-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "de", "datePublished": "2026-12-24T09:33:03Z", "dateModified": "2026-12-24T09:33:03Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/de/mein-weg/", "jobTitle": "Poker Coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/gutshot/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://vincentcoachpoker.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Gutshot Poker: Outs, Odds und wann sich ein Call lohnt", "item": "https://vincentcoachpoker.com/de/blog/gutshot-poker/"}]}]}</script>
+<script src="/assets/i18n/de.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/gutshot/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/gutshot-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/gutshot-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/gutshot-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/gutshot-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/gutshot-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/gutshot-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/gutshot-draw-odds/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/gutshot/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ist ein Gutshot im Poker?", "acceptedAnswer": {"@type": "Answer", "text": "Das ist ein innerer Straight Draw: In der Mitte einer Folge aus fünf Rängen fehlt ein Wert. Jede Karte dieses Wertes komplettiert die Straße."}}, {"@type": "Question", "name": "Was ist der Unterschied zwischen einem Gutshot und einem offenen Draw?", "acceptedAnswer": {"@type": "Answer", "text": "Der Gutshot wartet auf einen einzigen inneren Wert, während ein offener Draw von zwei Werten an den Enden komplettiert werden kann. Der offene Draw hat deshalb in der Regel mehr Outs."}}, {"@type": "Question", "name": "Hat ein Gutshot immer vier Outs?", "acceptedAnswer": {"@type": "Answer", "text": "Ein einfacher Gutshot hat in der Regel vier Karten des fehlenden Wertes. Sind einige davon schon bekannt oder bringen sie dir keinen Sieg, sinkt die Zahl der nutzbaren Outs."}}, {"@type": "Question", "name": "Solltest du mit einem Gutshot auf dem Flop callen?", "acceptedAnswer": {"@type": "Answer", "text": "Nicht grundsätzlich. Vergleiche den Preis des Calls mit deinen Trefferchancen, prüfe die Qualität deiner Outs und denke an die Einsätze, denen du danach begegnen könntest."}}, {"@type": "Question", "name": "Wie trainierst du Entscheidungen bei Draws?", "acceptedAnswer": {"@type": "Answer", "text": "Übe, Outs zu erkennen, Pot Odds zu berechnen und die weitere Action vorwegzunehmen. Der Raum der Zeit bietet ein persönliches Mentoring für Spieler, die ihre Entwicklung strukturieren möchten."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/de/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/de/">Startseite</a></li>
+      <li><a href="/de/mein-weg/">Mein Weg</a></li>
+      <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+      <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+      <li><a href="/de/blog/">Blog</a></li>
+      <li><a class="btn" href="/de/diagnose/">Kostenlose Diagnose</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Sprache : Deutsch"><span data-flag="de">DE</span></summary><span class="lang-list"><a href="/blog/gutshot/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/gutshot-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/gutshot-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/gutshot-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><span lang="de" data-flag="de" aria-current="true">Deutsch</span><a href="/pl/blog/gutshot-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/gutshot-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/gutshot-draw-odds/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Veröffentlicht am 24. Dezember 2026</span>
+      <h1>Gutshot Poker: Outs, Odds und wann sich ein Call lohnt</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Belebter Pokerraum mit einem Spieler im Vordergrund und weiteren Tischen im Hintergrund." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Zusammenfassung:</strong> Ein Gutshot ist ein innerer Straight Draw: Nur ein einziger Kartenwert kann die Straße vervollständigen, was in der Regel vier Outs ergibt. Auf dem Flop sind das etwa 8,5 % Chance, den Treffer auf dem Turn zu landen, und 16,5 % bis zum River, wenn beide Karten ausgeteilt werden. Um zu entscheiden, ob du callst, vergleichst du diese Chancen mit dem Preis des Calls und prüfst, ob deine Outs wirklich gewinnen.</div>
+<p>Reichen vier Karten zu einer Straße, um einen Call zu rechtfertigen? Nicht automatisch. Ein <strong>Gutshot</strong>, auch innerer Straight Draw genannt, bietet weniger Karten zur Verbesserung als ein offener Draw. Um <a href="/blog/comment-prendre-des-decisions-grace-aux-probabilites-au-poker/" hreflang="fr">im Poker Entscheidungen mit Wahrscheinlichkeiten zu treffen</a>, zählst du deine Outs und vergleichst dann ihren Wert mit dem geforderten Preis und der Spielsituation.</p>
+<p>Im Texas Hold’em entsteht dieser Draw, wenn deine Karten und der Flop vier von fünf Rängen bilden und in der Mitte genau ein Wert fehlt. Die Farbe der Karte spielt für die Straße keine Rolle. Allerdings garantiert dir der Treffer nicht den Pot: Ein Gegner kann eine stärkere Hand haben, oder das Board bringt neue Gefahren mit sich.</p>
+<h2>Was ist ein Gutshot im Poker?</h2>
+<p>Stell dir vor, du hältst 9 und 8 und der Flop zeigt J, 7 und 2. Eine 10 würde die Straße 7, 8, 9, 10, J vervollständigen. Da dieser Wert mitten in der Folge fehlt, hast du einen <strong>Gutshot Draw</strong>, im Deutschen auch „Bauchschuss“ genannt.</p>
+<p>In einem normalen Deck sind in der Regel noch vier Karten des fehlenden Wertes verfügbar. Sie sind deine <strong>Outs</strong>, also die Karten, die deine Hand verbessern können. Der Leitfaden von PokerTracking vom 7. November 2026 liefert diese <a href="https://www.pokertracking.com/resources/gutshot-odds" target="_blank" rel="noopener noreferrer">Definition des Gutshots</a> und weist darauf hin, dass ein klassischer Draw dieser Art vier Outs hat, sofern sie noch verfügbar sind.</p>
+<p>Der Unterschied zu einem offenen Draw ist leicht zu veranschaulichen. Mit 9 und 8 auf einem Flop 7, 6, K kann eine 5 oder eine 10 die Straße komplettieren: Beide Enden sind offen, was in der Regel acht Outs ergibt. Ein klassischer Gutshot wartet dagegen auf einen einzigen Wert in der Mitte und trifft deshalb seltener.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Eine Person sitzt an einem Pokertisch und hält rosa Chips in der Hand, in einem Spielraum." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Wie erkennst du einen inneren Draw?</h2>
+<p>Suche zuerst die beste Straße aus fünf Rängen, die du mit deinen Karten und dem Board bilden könntest. Sind vier Ränge vorhanden und fehlt nur ein mittlerer Rang, hast du einen Gutshot. Zum Beispiel: Mit 6 und 8 auf der Hand und einem Flop 5, 9, König brauchst du eine 7, um 5, 6, 7, 8, 9 zu bilden.</p>
+<p>Verwechsle nicht die Zahl der sichtbaren Karten mit der Zahl der Outs. Ein einfacher Gutshot hat in der Regel vier Outs, aber eine fehlende Karte kann bereits bekannt oder blockiert sein. Ein Double Gutshot dagegen hat zwei mögliche innere Werte. Sind von jedem Wert noch vier Karten übrig, ergibt das acht verschiedene Outs, genau wie bei einem offenen Draw.</p>
+<p>Prüfe danach, ob diese Karten deine Hand wirklich verbessern. Wenn eine 10 deine Straße komplettiert, dem Gegner aber zugleich einen möglichen Flush bringt, ist sie nicht immer ein gewinnbringender Out. Outs, die deine Hand vervollständigen, aber eine bessere gegnerische Kombination zulassen, nennt man oft „dirty Outs“.</p>
+<h2>Wie hoch sind die Wahrscheinlichkeiten bei einem Gutshot?</h2>
+<p>Nach dem Flop sind für einen Spieler, der seine zwei verdeckten Karten und die drei Gemeinschaftskarten kennt, 47 Karten unbekannt. Bei vier verfügbaren Outs liegt die Wahrscheinlichkeit, mit der nächsten Karte einen davon zu treffen, bei 4 zu 47, also rund 8,5 %. Hilft dir der Turn nicht, liegt die Chance auf dem River ähnlich hoch, bei etwa 8,7 %.</p>
+<p>Siehst du sowohl Turn als auch River, steigt die Wahrscheinlichkeit, mindestens einen deiner vier Outs zu treffen, auf etwa 16,5 %. Der Leitfaden der World Poker Federation, dessen Berechnung vom Oktober 2026 stammt, fasst die <a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" target="_blank" rel="noopener noreferrer">Odds gängiger Draws</a> im Texas Hold’em zusammen.</p>
+<table>
+<li></li>
+</table>
+<table>
+<li></li>
+</table>
+<table>
+<li></li>
+</table>
+<p>Diese Richtwerte setzen voraus, dass deine Outs verfügbar sind und dir den Sieg bringen. Sie bedeuten nicht, dass du die Hand genau in einem von sechs Fällen triffst: Es ist eine theoretische Häufigkeit über eine große Zahl vergleichbarer Situationen. Englischsprachige Spieler nennen diese Berechnungen oft <em>Gutshot Odds</em>.</p>
+<h2>Wann rechtfertigen die Wahrscheinlichkeiten einen Call?</h2>
+<p>Vergleiche deine Trefferchance mit den Pot Odds, also dem Betrag, den du zahlen musst, im Verhältnis zum finalen Pot nach deinem Call. Enthält der Pot 100 Chips und dein Gegner setzt 25, zahlst du 25 für einen finalen Pot von 150. Du brauchst dann ohne Berücksichtigung künftiger Gewinne etwa 16,7 % Equity, um zu callen.</p>
+<p>Ein klassischer Gutshot hat bis zum River etwa 16,5 % Trefferchance, wenn beide Karten ausgeteilt werden. Dieser Wert liegt knapp unter der Schwelle des Beispiels, und du siehst den River nach einem Call auf dem Flop nicht unbedingt kostenlos. Komplettiert der Turn deinen Draw nicht und der Gegner setzt erneut, steht eine neue Entscheidung an.</p>
+<p>Die Pot Odds allein reichen nicht aus. Berücksichtige deine Position, die Größe künftiger Einsätze und das Risiko, dass deine Outs „dirty“ sind. Wenn du auf dem Flop für nur eine Karte zahlst, vergleichst du deinen Preis besser mit den rund 8,5 % Chance, sofort zu treffen, und bewertest die Situation auf dem Turn neu.</p>
+<p>Wie du diese Berechnungen mit dem Lesen der gegnerischen Hand verbindest, erfährst du in unserem Artikel zur <a href="/de/blog/gto-poker/">GTO-Strategie im Poker</a>. Eine schnelle Faustregel kann helfen, die Chancen abzuschätzen, ersetzt aber weder das Zählen der lebenden Outs noch die Analyse des Einsatzes.</p>
+<h2>Welche weiteren Faktoren verändern den Wert eines Gutshots?</h2>
+<p>Ein innerer Draw kann interessanter werden, wenn er mit weiteren Verbesserungsmöglichkeiten einhergeht. Eine Overcard, ein Flush Draw oder Karten, die einen Bluff ermöglichen, können deine Gesamt-Equity erhöhen. Addiere die Outs aber erst, nachdem du geprüft hast, dass sie sich nicht überschneiden und dem Gegner nicht gleichzeitig eine gewinnende Hand geben.</p>
+<p>Eine von Card Player im Februar 2026 veröffentlichte Wahrscheinlichkeitstabelle nennt etwa 45 % Trefferchance bis zum River in einer Situation mit 12 Outs. Dieser Wert beschreibt die Wahrscheinlichkeit, eine Hand zu komplettieren, nicht automatisch die Equity gegen eine bestimmte gegnerische Kombination. Blocker, Gemeinschaftskarten und mögliche Split Pots können diese Equity verändern.</p>
+<p>Deine Entscheidung hängt außerdem von der möglichen Action nach dem Flop ab. In Position kannst du manchmal die nächste Karte sehen, ohne einen weiteren Einsatz zu zahlen, wenn der Gegner checkt. Ohne Position musst du eher auf dem Turn nachlegen. Wie sich diese Konzepte in verschiedenen Szenarien anwenden lassen, vertiefen wir in weiteren <a href="/blog/strategies-de-poker-avancees/" hreflang="fr">fortgeschrittenen Poker-Strategien</a>.</p>
+<section class="article-conclusion"><h2>Das Wichtigste zum Gutshot</h2><p>Ein klassischer Gutshot ist ein innerer Straight Draw mit vier Outs, sofern alle verfügbar sind. Auf dem Flop merkst du dir etwa 8,5 % Trefferchance auf dem Turn und 16,5 % bis zum River, wenn du beide Karten siehst. Bevor du callst, prüfst du, ob deine Outs gewinnen, vergleichst den Preis des Calls mit deiner Equity und denkst an die mögliche Action auf dem Turn.</p></section>
+<section class="brand-cta"><h2>Gib deinen Entscheidungen am Tisch Struktur</h2><p>Outs zu zählen ist ein erster Schritt, aber eine solide Entscheidung berücksichtigt auch Einsätze, Position und das Profil des Gegners. Wenn du diese Punkte mit einem echten Coach erarbeiten möchtest: Unser Mentoring-Programm richtet sich an motivierte Spieler, vom entschlossenen Einsteiger bis zum Spieler, der auf der Stelle tritt.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Der Raum der Zeit verbindet persönliche Betreuung, methodische Inhalte und eine Community, mit einer Arbeit, die auf dein Format und deine Schwachstellen zugeschnitten ist. Der Zugang erfolgt auf Bewerbung, beginnend mit der kostenlosen Diagnose. Wenn du mehr über <a href="https://vincentcoachpoker.com">unser persönliches Poker-Mentoring</a> erfahren möchtest, besuche unsere Seite und prüfe, ob es zu deinen Zielen passt.</p></section>
+<section class="article-faq"><h2>Häufig gestellte Fragen</h2><h3>Was ist ein Gutshot im Poker?</h3><p>Das ist ein innerer Straight Draw: In der Mitte einer Folge aus fünf Rängen fehlt ein Wert. Jede Karte dieses Wertes komplettiert die Straße.</p><h3>Was ist der Unterschied zwischen einem Gutshot und einem offenen Draw?</h3><p>Der Gutshot wartet auf einen einzigen inneren Wert, während ein offener Draw von zwei Werten an den Enden komplettiert werden kann. Der offene Draw hat deshalb in der Regel mehr Outs.</p><h3>Hat ein Gutshot immer vier Outs?</h3><p>Ein einfacher Gutshot hat in der Regel vier Karten des fehlenden Wertes. Sind einige davon schon bekannt oder bringen sie dir keinen Sieg, sinkt die Zahl der nutzbaren Outs.</p><h3>Solltest du mit einem Gutshot auf dem Flop callen?</h3><p>Nicht grundsätzlich. Vergleiche den Preis des Calls mit deinen Trefferchancen, prüfe die Qualität deiner Outs und denke an die Einsätze, denen du danach begegnen könntest.</p><h3>Wie trainierst du Entscheidungen bei Draws?</h3><p>Übe, Outs zu erkennen, Pot Odds zu berechnen und die weitere Action vorwegzunehmen. Der Raum der Zeit bietet ein persönliches Mentoring für Spieler, die ihre Entwicklung strukturieren möchten.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Welcher Leak kostet dich am meisten?</p>
+        <p>Die kostenlose Diagnose in 9 Fragen: sofort dein Leak Nr. 1, danach deine vollständige Rangliste und der Guide zu den 7 Leaks.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/de/">Vincent Coach Poker</a>
+        <p>Meine Mission: Pokerspielern zu helfen, mit der Methode der 3D-Gleichung ein regelmäßiges, dauerhaftes Einkommen am Tisch aufzubauen.</p>
+      </div>
+      <div>
+        <h3>Netzwerke</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/de/">Startseite</a></li>
+          <li><a href="/de/mein-weg/">Mein Weg</a></li>
+          <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+          <li><a href="/de/poker-coaching/" data-seo="coaching">Poker Coaching</a></li>
+          <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+          <li><a href="/de/blog/">Blog</a></li>
+          <li><a href="/de/poker-leaks-ratgeber/">Guide zu den 7 Leaks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">AGB (auf Französisch)</a> · <a href="/mentions-legales/" hreflang="fr">Impressum (auf Französisch)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

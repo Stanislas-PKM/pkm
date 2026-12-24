@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Bankroll Management Poker: Wie viel Bankroll pro Format? · Vincent Coach Poker</title>
+<meta name="description" content="Bankroll Management im Poker: Richtwerte in Buy-ins für Cash Game, Turniere und Sit and Gos, damit du dein Risiko begrenzt und ruhig spielst.">
+<link rel="canonical" href="https://vincentcoachpoker.com/de/blog/bankroll-management-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/de/blog/bankroll-management-poker/">
+<meta property="og:title" content="Bankroll Management Poker: Wie viel Bankroll pro Format?">
+<meta property="og:description" content="Bankroll Management im Poker: Richtwerte in Buy-ins für Cash Game, Turniere und Sit and Gos, damit du dein Risiko begrenzt und ruhig spielst.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Bankroll Management Poker: Wie viel Bankroll pro Format?", "description": "Bankroll Management im Poker: Richtwerte in Buy-ins für Cash Game, Turniere und Sit and Gos, damit du dein Risiko begrenzt und ruhig spielst.", "url": "https://vincentcoachpoker.com/de/blog/bankroll-management-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/de/blog/bankroll-management-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "de", "datePublished": "2026-12-24T09:33:03Z", "dateModified": "2026-12-24T09:33:03Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/de/mein-weg/", "jobTitle": "Poker Coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/quelle-bankroll-pour-chaque-format/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://vincentcoachpoker.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Bankroll Management Poker: Wie viel Bankroll pro Format?", "item": "https://vincentcoachpoker.com/de/blog/bankroll-management-poker/"}]}]}</script>
+<script src="/assets/i18n/de.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/quelle-bankroll-pour-chaque-format/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-bankroll-management/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/bankroll-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/bankroll-poker-por-formato/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/bankroll-management-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/bankroll-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-bankroll-by-format/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/poker-bankroll-management/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/quelle-bankroll-pour-chaque-format/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Sollte man die Bankroll vom privaten Budget trennen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, reserviere für Poker eine Summe, die getrennt ist vom Geld für laufende Ausgaben. Spiele nie mit Kapital, dessen Verlust deine finanzielle Lage gefährden würde."}}, {"@type": "Question", "name": "Warum brauchen Turniere mehr Buy-ins als das Cash Game?", "acceptedAnswer": {"@type": "Answer", "text": "Turniergewinne hängen stärker von den Endplatzierungen ab, was zu unregelmäßigeren Ergebnissen führt. Die Reserve muss es dir erlauben, auch in diesen Phasen ohne Erfolg weiterzuspielen."}}, {"@type": "Question", "name": "Eignet sich eine Sit-and-Go-Bankroll auch für Multi-Table-Turniere?", "acceptedAnswer": {"@type": "Answer", "text": "Nicht unbedingt, denn die Formate unterscheiden sich in Struktur, Größe und Schwankungen. Berechne eine eigene Reserve, wenn du regelmäßig zwischen den Formaten wechselst."}}, {"@type": "Question", "name": "Wann solltest du das Limit senken?", "acceptedAnswer": {"@type": "Answer", "text": "Lege vor dem Spielen eine Schwelle fest und wende sie an, wenn dein Kapital darunter fällt. Steige erst wieder auf, wenn Bankroll und Ergebnisse es erlauben."}}, {"@type": "Question", "name": "Wie kann dir der Raum der Zeit bei der Wahl eines Formats helfen?", "acceptedAnswer": {"@type": "Answer", "text": "Unser Mentoring passt die Betreuung an das gespielte Format und an die Schwierigkeiten des Spielers an. Es verbindet persönliche Begleitung, strukturierte Inhalte und Community, mit Zugang über Bewerbung und die kostenlose Diagnose."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/de/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/de/">Startseite</a></li>
+      <li><a href="/de/mein-weg/">Mein Weg</a></li>
+      <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+      <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+      <li><a href="/de/blog/">Blog</a></li>
+      <li><a class="btn" href="/de/diagnose/">Kostenlose Diagnose</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Sprache : Deutsch"><span data-flag="de">DE</span></summary><span class="lang-list"><a href="/blog/quelle-bankroll-pour-chaque-format/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/poker-bankroll-management/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/bankroll-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/bankroll-poker-por-formato/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><span lang="de" data-flag="de" aria-current="true">Deutsch</span><a href="/pl/blog/bankroll-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/poker-bankroll-by-format/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/poker-bankroll-management/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Veröffentlicht am 24. Dezember 2026</span>
+      <h1>Bankroll Management Poker: Wie viel Bankroll pro Format?</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Belebter Pokerraum mit einem Spieler im Vordergrund und besetzten Tischen im Hintergrund." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Zusammenfassung:</strong> Eine Bankroll rechnest du in Buy-ins, aber die Anzahl hängt vom Format und seiner Varianz ab. Plane etwa 50 Buy-ins oder mehr im Cash Game, 100 bis 300 im Multi-Table-Turnier und rund 50 bis 60 für ein klassisches Sit and Go. Schnelle Strukturen oder große Felder verlangen mehr Reserve, getrennt von deinem privaten Budget.</div>
+<p>Warum ist ein Betrag, der im Cash Game bequem wirkt, im Turnier so schnell aufgebraucht? Weil ein Buy-in je nach Struktur nicht dasselbe Risiko bedeutet. Das <strong>Bankroll-Management im Poker je nach Format</strong> rechnest du in Buy-in-Einheiten und passt es dann an deinen geschätzten Vorteil und deine Verlusttoleranz an. Wenn du lernen willst, <a href="/blog/comment-monter-sa-roll-rapidement-et-sans-swings/" hreflang="fr">wie du deine Poker-Bankroll aufbaust</a>, trenne zuerst dein Spielkapital von deinem privaten Geld und lege vor der Session ein Downswing-Limit fest.</p>
+<p>Eine Bankroll garantiert weder Einkommen noch Fortschritt. Sie sorgt dafür, dass dich eine Downswing-Phase nicht zwingt, ein Format zu verlassen oder unter Druck zu spielen. Das <a href="/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/" hreflang="fr">richtige BRM</a> hängt auch von der Feldgröße, vom Tempo der Turniere, vom Niveau der Gegner und von der Zahl der gleichzeitig gespielten Tische ab. Rechne niemals Geld ein, das du für laufende Ausgaben brauchst.</p>
+
+<h2>Wie berechnest du eine Bankroll in Buy-ins?</h2>
+<p>Nehmen wir zwei Spieler mit derselben Summe. Der eine spielt Cash Game, der andere Multi-Table-Turniere. Sie erleben nicht dieselben Schwankungen, auch wenn ihre Einsätze ähnlich aussehen. Die Rechnung muss deshalb vom <strong>vollen Buy-in</strong> des jeweiligen Formats ausgehen und nicht von einem Gesamtbetrag für sich genommen.</p>
+<p>In einem Artikel von 2023 reichen <a href="https://www.poker.org/poker-strategy/bankroll-management/mastering-poker-bankroll-management-for-cash-games-and-tournaments-azNLQ2O8h4yF/" rel="noopener noreferrer" target="_blank">die Bankroll-Richtwerte</a> von Poker.org von mehr als 50 Buy-ins im Cash Game bis zu 100 bis 300 Buy-ins im Multi-Table-Turnier. Diese Größenordnungen sind ein Ausgangspunkt, keine allgemeingültige Regel. Dein Niveau, deine bisherigen Ergebnisse und deine Möglichkeit, die Bankroll wieder aufzufüllen, verändern das Risiko, das du eingehst.</p>
+<p>Um den Richtwert in Euro umzurechnen, multiplizierst du das durchschnittliche Buy-in mit der angestrebten Zahl an Buy-ins. Bei einem Buy-in von 20 € sind 50 Buy-ins 1.000 €, 100 Buy-ins sind 2.000 €. Bewahre diese Summe auf einem eigenen Konto oder in einem eigenen Umschlag auf, getrennt von deinem Lebensbudget.</p>
+
+<h2>Welche Bankroll brauchst du im Cash Game?</h2>
+<p>Du spielst Cash Game mit einem maximalen Buy-in von 100 €. Ein vorsichtiger Richtwert von 50 Buy-ins entspricht dann 5.000 € Spielkapital. Nimm diese Schwelle im Jahr 2026 als konservative Grundlage für dein Management, nicht als Versprechen absoluter Sicherheit.</p>
+<p>Im Cash Game kannst du den Tisch verlassen und später zurückkehren, aber ein Verlust kann in wenigen Händen ein ganzes Buy-in erreichen. Deine <strong>Cash-Game-Bankroll</strong> muss deshalb mehrere Buy-ins abdecken, vor allem wenn dein Vorteil noch unsicher ist oder du mehrere Tische spielst. Wenn dich der Verlust einiger Buy-ins dazu bringt, deine Entscheidungen zu ändern, erhöhe die Reserve oder spiele ein niedrigeres Limit.</p>
+<p>Bevor du das Limit wechselst, schau dir <a href="/blog/les-differents-niveaux-de-buy-in-au-poker/" hreflang="fr">die verschiedenen Buy-in-Stufen im Poker</a> an. Wähle ein Spiel, dessen <a href="/blog/stake-poker/" hreflang="fr">maximales Buy-in</a> zu deinem Kapital passt, und verwechsle das Geld auf deinem Konto nicht mit der Bankroll, die du tatsächlich zum Spielen vorgesehen hast.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Eine Person sitzt an einem Pokertisch und hält rosa Chips in der Hand." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Wie viele Buy-ins brauchst du für Turniere?</h2>
+<p>Angenommen, du spielst Turniere mit 10 € Buy-in. Eine Bankroll von 100 Buy-ins sind 1.000 €, 300 Buy-ins sind 3.000 €. Der Richtwert von 100 bis 300 Buy-ins passt zu Multi-Table-Turnieren, bei denen die Ergebnisse trotz solidem Spiel unregelmäßig bleiben können.</p>
+<p>Für deine <strong>Turnier-Bankroll</strong> zählen außerdem Feldgröße und Struktur. Große Turniere verlangen oft mehr Geduld als kleine Events, weil sich die Gewinne auf die obersten Plätze konzentrieren. Schnelle Turniere, Re-Entries und Tage, an denen du viele Events spielst, erhöhen ebenfalls das riskierte Kapital.</p>
+<p>Berechne die Reserve auf Basis deines durchschnittlichen Buy-ins und zähle die Re-Entries mit, die du dir erlaubst. Wenn du zum Beispiel vorhast, in einem Turnier mehrere Kugeln zu schießen, rechne jeden Einstieg in dein Budget ein. Ein niedrigeres durchschnittliches Buy-in kann vorsichtiger sein, als einen zu großen Teil deines Kapitals in ein einziges Event zu stecken.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/AwpkyLVq1iE?rel=0&amp;playsinline=1" title="Je Multiplie les Bluffs à 3750€ de Bankroll… Et Ça a Faillit Mal Tourner 😥 (100€ ➝ 100K€)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Je Multiplie les Bluffs à 3750€ de Bankroll… Et Ça a Faillit Mal Tourner 😥 (100€ ➝ 100K€)</figcaption></figure>
+
+<h2>Welche Bankroll brauchst du für Sit and Gos?</h2>
+<p>Stell dir ein klassisches Single-Table-Sit-and-Go mit festem Buy-in vor. Eine 2016 veröffentlichte Universitätsstudie zum Bankroll-Management im Sit and Go errechnet für ein bestimmtes Szenario etwa 53 Buy-ins. Lies <a href="https://publications.lib.chalmers.se/records/fulltext/244547/local_244547.pdf" rel="noopener noreferrer" target="_blank">die Studie zu Sit and Gos</a> als Beispiel für ein Modell und nicht als Schwelle, die für jeden Spieler gilt.</p>
+<p>Für ein <strong>klassisches Sit and Go</strong> sind etwa 50 bis 60 Buy-ins ein sinnvoller Startwert, der zu diesem Beispiel passt. Eine Turbo-Struktur, ein Jackpot-Format oder ein Sit and Go mit mehr Spielern bringt andere Schwankungen mit sich. Erhöhe in diesen Fällen die Reserve, statt mechanisch dieselbe Schwelle anzuwenden.</p>
+<p>Der Unterschied zwischen den Formaten zählt genauso wie ihr Name. Ein Pokerfuse-Leitfaden von 2026 weist darauf hin, dass Single-Table-Sit-and-Gos, Multi-Table-Events und Jackpot-Formate nicht unbedingt dieselben Bankroll-Anforderungen haben. Deshalb solltest du die genaue Struktur prüfen, bevor du deine <strong>Sit-and-Go-Bankroll</strong> festlegst.</p>
+
+<h2>Wie passt du die Reserve an und begrenzt das Risiko?</h2>
+<p>Was tust du nach einer Verlustserie? Wende eine vorab festgelegte Regel für den Abstieg an, statt zu warten, bis dein Kapital aufgebraucht ist. Lege eine Schwelle fest, ab der du auf ein niedrigeres Limit zurückgehst, und steige erst wieder auf, wenn deine Reserve aufgefüllt ist.</p>
+<p>Führe außerdem getrennte Konten, wenn du mehrere Formate spielst. Eine Bankroll, die zum Cash Game passt, deckt nicht automatisch die Schwankungen von Turnieren ab. Um zwischen diesen Optionen zu wählen, vergleiche <a href="/blog/quel-type-de-poker-est-fait-pour-vous/" hreflang="fr">die verschiedenen Pokerarten</a> nach deiner Spielzeit und der Struktur, die zu dir passt.</p>
+<p>Unterscheide schließlich zwischen Varianz und strategischem Fehler. Um besser <a href="/de/blog/varianz-poker/">mit der Varianz im Poker umzugehen</a>, arbeiten wir auch an der Qualität deiner Entscheidungen und daran, wie du Ergebnisse liest, nicht nur an der verfügbaren Summe. Wenn du gespielte Buy-ins, Ergebnisse und Limits festhältst, siehst du, wann du den Einsatz senken oder deinen Ansatz überprüfen solltest.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-8eb52c05-58f1-4f5a-9190-a77bfd1b2621-img-2.webp" alt="Infografik mit Bankroll-Richtwerten in Buy-ins für Cash Game, klassische Sit and Gos und Multi-Table-Turniere." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<section class="article-conclusion"><h2>Die passende Bankroll für dein Format festlegen</h2><p>Die <strong>Bankroll für jedes Format</strong> rechnest du in Buy-ins und passt sie dann an Feldgröße, Spieltempo und deinen Vorteil an. Nimm 50 Buy-ins oder mehr als Startwert im Cash Game, 100 bis 300 im Multi-Table-Turnier und etwa 50 bis 60 für ein klassisches Sit and Go. Trenne dieses Kapital von deinen privaten Ausgaben, halte deine Ergebnisse fest und geh im Limit runter, bevor die Verluste deine Entscheidungen belasten.</p></section>
+
+<section class="brand-cta"><h2>Strukturiere deinen Fortschritt im Poker</h2><p>Eine Bankroll zu wählen reicht nicht, wenn du nicht weißt, wie du deine Limits an dein Spiel anpasst. Im Raum der Zeit begleiten wir Cash-Game-Spieler, Turnierspieler und andere Formate mit persönlicher Betreuung, strategischer Arbeit und einer Community. Vincent Bellepaume hat Mikrolimits wie NL2 und NL5 sowie in Montreal, Las Vegas und Malta gespielt. Er hat 2025 über 100.000 € Gewinn an den Tischen erzielt, ein persönliches Ergebnis, das weder eine Bankroll-Regel noch eine Garantie ist.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Wenn du deine Entscheidungen strukturieren und an deinen eigenen Schwächen arbeiten willst, <a href="https://vincentcoachpoker.com">entdecke unser persönliches Poker-Mentoring-Programm</a>. Der Zugang zum Raum der Zeit läuft über eine Bewerbung, die mit der kostenlosen Diagnose beginnt. Wir passen die Betreuung an das Format an, das du spielst, und an deine Bedürfnisse, damit du konkret an Strategie, Entscheidungsfindung und am Umgang mit der Varianz arbeiten kannst.</p></section>
+
+<section class="article-faq"><h2>Häufig gestellte Fragen</h2><h3>Sollte man die Bankroll vom privaten Budget trennen?</h3><p>Ja, reserviere für Poker eine Summe, die getrennt ist vom Geld für laufende Ausgaben. Spiele nie mit Kapital, dessen Verlust deine finanzielle Lage gefährden würde.</p><h3>Warum brauchen Turniere mehr Buy-ins als das Cash Game?</h3><p>Turniergewinne hängen stärker von den Endplatzierungen ab, was zu unregelmäßigeren Ergebnissen führt. Die Reserve muss es dir erlauben, auch in diesen Phasen ohne Erfolg weiterzuspielen.</p><h3>Eignet sich eine Sit-and-Go-Bankroll auch für Multi-Table-Turniere?</h3><p>Nicht unbedingt, denn die Formate unterscheiden sich in Struktur, Größe und Schwankungen. Berechne eine eigene Reserve, wenn du regelmäßig zwischen den Formaten wechselst.</p><h3>Wann solltest du das Limit senken?</h3><p>Lege vor dem Spielen eine Schwelle fest und wende sie an, wenn dein Kapital darunter fällt. Steige erst wieder auf, wenn Bankroll und Ergebnisse es erlauben.</p><h3>Wie kann dir der Raum der Zeit bei der Wahl eines Formats helfen?</h3><p>Unser Mentoring passt die Betreuung an das gespielte Format und an die Schwierigkeiten des Spielers an. Es verbindet persönliche Begleitung, strukturierte Inhalte und Community, mit Zugang über Bewerbung und die kostenlose Diagnose.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Welcher Leak kostet dich am meisten?</p>
+        <p>Die kostenlose Diagnose in 9 Fragen: sofort dein Leak Nr. 1, danach deine vollständige Rangliste und der Guide zu den 7 Leaks.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/de/">Vincent Coach Poker</a>
+        <p>Meine Mission: Pokerspielern zu helfen, mit der Methode der 3D-Gleichung ein regelmäßiges, dauerhaftes Einkommen am Tisch aufzubauen.</p>
+      </div>
+      <div>
+        <h3>Netzwerke</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/de/">Startseite</a></li>
+          <li><a href="/de/mein-weg/">Mein Weg</a></li>
+          <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+          <li><a href="/de/poker-coaching/" data-seo="coaching">Poker Coaching</a></li>
+          <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+          <li><a href="/de/blog/">Blog</a></li>
+          <li><a href="/de/poker-leaks-ratgeber/">Guide zu den 7 Leaks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">AGB (auf Französisch)</a> · <a href="/mentions-legales/" hreflang="fr">Impressum (auf Französisch)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
