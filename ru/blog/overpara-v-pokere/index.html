@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Оверпара в покере: что это, примеры и решения на постфлопе · Vincent Coach Poker</title>
+<meta name="description" content="Оверпара в покере: что это такое, как распознать её на флопе и как подстроить ставки под текстуру борда и действия соперника.">
+<link rel="canonical" href="https://vincentcoachpoker.com/ru/blog/overpara-v-pokere/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ru/blog/overpara-v-pokere/">
+<meta property="og:title" content="Оверпара в покере: что это, примеры и решения на постфлопе">
+<meta property="og:description" content="Оверпара в покере: что это такое, как распознать её на флопе и как подстроить ставки под текстуру борда и действия соперника.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Оверпара в покере: что это, примеры и решения на постфлопе", "description": "Оверпара в покере: что это такое, как распознать её на флопе и как подстроить ставки под текстуру борда и действия соперника.", "url": "https://vincentcoachpoker.com/ru/blog/overpara-v-pokere/", "mainEntityOfPage": "https://vincentcoachpoker.com/ru/blog/overpara-v-pokere/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "ru", "datePublished": "2026-12-24T11:33:00Z", "dateModified": "2026-12-24T11:33:00Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ru/moya-istoriya/", "jobTitle": "Покерный тренер", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/overpair/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vincentcoachpoker.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://vincentcoachpoker.com/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Оверпара в покере: что это, примеры и решения на постфлопе", "item": "https://vincentcoachpoker.com/ru/blog/overpara-v-pokere/"}]}]}</script>
+<script src="/assets/i18n/ru.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/overpair/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/overpara-v-pokere/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/overpair/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Всегда ли оверпара лучшая рука на флопе?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Она старше всех карт борда, но у соперника уже могут быть две пары или сет. Решающими остаются текстура и ход раздачи."}}, {"@type": "Question", "name": "Становится ли карманная пара оверпарой на тёрне?", "acceptedAnswer": {"@type": "Answer", "text": "Она сохраняет этот статус, если её номинал остаётся выше всех общих карт. Карта старше вашей пары его отнимает."}}, {"@type": "Question", "name": "В чём разница между оверпарой и топ-парой?", "acceptedAnswer": {"@type": "Answer", "text": "Оверпара использует пару, уже лежащую в ваших закрытых картах и старшую за борд. Топ-пара соединяет одну вашу карту с самой старшей картой борда."}}, {"@type": "Question", "name": "Нужно ли всегда ставить с оверпарой?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Ставка зависит от более слабых рук, которые могут заплатить, от возможных дро и от действий соперника. На опасном борде замедлиться может быть лучше, чем строить слишком большой банк."}}, {"@type": "Question", "name": "Как улучшить решения с оверпарой?", "acceptedAnswer": {"@type": "Answer", "text": "Разбирайте раздачи, записывая борд, действия, стеки и рассмотренные варианты на каждой улице. «Комната времени» предлагает персональное менторство с упором на диагностику ликов и принятие решений."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ru/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ru/">Главная</a></li>
+      <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+      <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+      <li><a href="/ru/otzyvy/">Отзывы</a></li>
+      <li><a href="/ru/blog/">Блог</a></li>
+      <li><a class="btn" href="/ru/diagnostika/">Бесплатная диагностика</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Язык : Русский"><span data-flag="ru">RU</span></summary><span class="lang-list"><a href="/blog/overpair/" hreflang="fr" lang="fr" data-flag="fr">Français</a><span lang="ru" data-flag="ru" aria-current="true">Русский</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Опубликовано 24 декабря 2026</span>
+      <h1>Оверпара в покере: что это, примеры и решения на постфлопе</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Игроки сидят за столами в покерном зале." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Кратко:</strong> оверпара (overpair) это карманная пара, номинал которой выше всех карт на борде. С двумя дамами на флопе валет, 8, 3 у вас именно она. Но её сила зависит от борда, действий соперника и стеков: старшая пара не означает, что вы обязательно выиграете раздачу.</div>
+<p>Всегда ли пара дам остаётся сильнейшей после флопа валет, 8, 3? Это <strong>оверпара в покере</strong>, но одного названия недостаточно, чтобы решить, какую ставку делать. Анализ начинается ещё до флопа: в нашей статье мы разбираем, как <a href="/ru/blog/para-valetov-preflop/">играть пару валетов префлоп в зависимости от ситуации</a>.</p>
+<p>Оверпара, по-русски ещё «старшая пара» или «пара выше борда», это карманная пара, которая старше каждой общей карты. Это рука уровня одной пары, часто лидирующая на низком флопе, но она может обесцениться, когда борд меняется или соперник проявляет сильное сопротивление. Поэтому нужно отделять определение от решения, которое вы принимаете в раздаче.</p>
+<h2>Что такое оверпара в покере?</h2>
+<p>Правило простое: две ваши закрытые карты образуют пару, и её номинал выше самой старшей общей карты. С Q♠ Q♦ на флопе валет, 8, 3 ваши дамы старше каждой из трёх карт борда. Значит, у вас оверпара.</p>
+<p>Стратегический глоссарий <a href="https://www.pokerstars.fr/poker/learn/strategies/spr-au-poker/" target="_blank" rel="noopener noreferrer">PokerStars France</a> использует то же определение, чтобы отличать карманную пару от других рук, собранных с бордом. Термин описывает вашу руку относительно видимых общих карт, а не гарантию победы на вскрытии.</p>
+<p>Это различие важно, как только борд меняется. Если на тёрне с вашими дамами выходит король, пара остаётся парой, но уже не старше всех общих карт. Зато низкая карта статуса оверпары не отнимает.</p>
+<h2>Как распознать оверпару на борде?</h2>
+<p>Допустим, у вас 9♠ 9♦, а флоп 7, 4, 2. Сравните номинал вашей пары с самой старшей картой: девятка старше семёрки, значит, у вас оверпара. Масть карт это определение не меняет.</p>
+<p>Повторяйте проверку после каждой общей карты. На тёрне король девятки перестают быть оверпарой, потому что король их старше. На тёрне тройка они ею остаются. Карманная пара становится <strong>андерпарой</strong> (underpair), когда на борде есть карта старше неё.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-4847ef91-1571-442a-b789-daae0313bef5-img-1.webp" alt="Пара дам против флопа валет, 8 и 3 за покерным столом." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+ 
+<h2>Чем оверпара отличается от топ-пары и сета?</h2>
+<p>С A♠ J♦ на флопе валет, 8, 3 у вас <strong>топ-пара</strong>: одна из ваших карт образует пару с самой старшей картой флопа. С Q♠ Q♦ на том же флопе у вас оверпара, потому что ваша карманная пара старше валета.</p>
+<p><strong>Сет</strong> (тройка) это другая комбинация. Если у вас две дамы и дама выходит на флопе, у вас сет, а не просто оверпара. Чтобы расставить эти руки по порядку, загляните в наш материал о <a href="/blog/les-regles-du-jeu-la-valeur-des-mains-au-poker-debutant/" hreflang="fr">старшинстве комбинаций в покере</a>.</p>
+<p>Так оверпара может опережать топ-пару и всё равно оставаться уязвимой перед двумя парами, сетом или уже собранным стритом. Её название описывает преимущество в номинале, а не итоговое место среди всех возможных комбинаций.</p>
+<h2>Почему сила оверпары зависит от текстуры борда?</h2>
+<p>Сравните два флопа с вашими дамами: валет, 8, 3 без немедленных дро и валет, 10, 9 с картами одной масти. Первый борд относительно сухой, второй открывает больше возможностей для стрита и флеша. Ваша пара та же, но руки, с которыми соперник может продолжать, разные.</p>
+<p>Стратегическая статья <a href="https://somuchpoker.com/poker-term/what-is-an-overpair-in-poker" target="_blank" rel="noopener noreferrer">So Much Poker</a> тоже связывает силу оверпары с текстурой борда, действиями соперников и глубиной стеков. На практике смотрите и на число игроков, оставшихся в раздаче: чем больше соперников, тем больше комбинаций может быть против вашей пары.</p>
+<p>Ставка соперника, чек-рейз или рейз на связанном борде несёт информацию, которую нужно учесть, но сама по себе не доказывает, что вы проигрываете. Позиция, история раздачи и профиль соперника помогают истолковать это действие. Чем больше дро на борде, тем важнее пересматривать оценку своей руки на каждой улице.</p>
+<h2>Как решить: ставить, замедляться или сбрасывать?</h2>
+<p>Прежде чем отправлять в банк больше фишек, оцените ситуацию в таком порядке:</p>
+<ol>
+<li><strong>Борд</strong>: найдите карты, которые завершают стрит, флеш или две пары.</li>
+<li><strong>Действие соперника</strong>: отличайте простой колл от настойчивого рейза с учётом наблюдаемого профиля.</li>
+<li><strong>Стеки</strong>: оцените оставшуюся сумму относительно банка и число возможных ставок.</li>
+<li><strong>Ваша цель</strong>: набирайте вэлью против более слабых рук или замедляйтесь, если продолжение раздувает банк без ясной причины.</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-4847ef91-1571-442a-b789-daae0313bef5-img-2.webp" alt="Чек-лист из трёх шагов: прочитать борд, оценить действие и подстроиться под банк." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+ 
+<p>На сухом флопе против одного соперника ставка может заставить платить более слабые пары. На насыщенном борде или после сильного рейза чек либо осторожный колл лучше сохранят ваши варианты. Анализ, опубликованный <a href="https://media.cardplayer.com/assets/magazines/000/066/469/pdf/34_18_web.pdf#page=14" target="_blank" rel="noopener noreferrer">Card Player</a>, также описывает стратегии, которые подстраивают ставки под сухие или связанные текстуры, а не играют каждую оверпару одинаково.</p>
+<p>Если вы хотите выстроить эти решения в своей игре, наша программа менторства «Комната времени» объединяет диагностику ликов, чтение профилей соперников и матрицу решений. А для конкретной ситуации <a href="/blog/pot-control/" hreflang="fr">контроль банка с сильной рукой</a> тоже может войти в число вариантов, которые стоит оценить.</p>
+<h2>Какие ошибки чаще всего делают с оверпарой?</h2>
+<p>Первая ошибка: играть оверпару как «несокрушимую» руку и закидывать стек, не глядя на борд и действия соперника. Вторая, обратная: слишком пассивно играть её на сухом флопе и не брать вэлью, которое она вполне может дать.</p>
+<p>Третья ошибка: не пересматривать оценку руки на тёрне и ривере. Пара, бывшая оверпарой на флопе, после старшей карты на борде превращается в обычную пару, и план раздачи должен меняться вместе с ней. Полезная привычка: после каждой новой карты задавать себе три вопроса. Что изменилось на борде? Какие руки соперника теперь выигрывают у меня? Какие более слабые руки ещё готовы платить?</p>
+<section class="article-conclusion"><h2>Главное об оверпаре</h2><p>Оверпара это карманная пара, старшая за всеми видимыми общими картами. Проверяйте этот статус с каждой новой картой, затем оценивайте текстуру борда, действия соперника и стеки, прежде чем выбирать между вэлью, контролем банка и фолдом. Старшая пара это полезная информация, а не автоматический повод поставить весь стек.</p></section>
+<section class="brand-cta"><h2>Выстройте свои решения за столом</h2><p>Знать определение оверпары это только первый ориентир. Чтобы понимать, когда ставить, замедляться или сбрасывать, нужно ещё связывать борд с действиями соперника и с вашей собственной стратегией. Если вы хотите разобрать эти решения в своей игре, наше сопровождение рассчитано на мотивированных игроков, которые хотят прогрессировать по чёткой методике.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>«Комната времени» это персональное менторство с живым сопровождением, рабочими материалами и сообществом игроков. Оно подстраивается под ваш формат и ваши трудности, от диагностики ликов до построения префлоп и постфлоп решений. Начать можно с бесплатной диагностики: <a href="/ru/diagnostika/">оцените свою игру в покер</a> и поймите, подходит ли вам такой путь.</p></section>
+<section class="article-faq"><h2>Часто задаваемые вопросы</h2><h3>Всегда ли оверпара лучшая рука на флопе?</h3><p>Нет. Она старше всех карт борда, но у соперника уже могут быть две пары или сет. Решающими остаются текстура и ход раздачи.</p><h3>Становится ли карманная пара оверпарой на тёрне?</h3><p>Она сохраняет этот статус, если её номинал остаётся выше всех общих карт. Карта старше вашей пары его отнимает.</p><h3>В чём разница между оверпарой и топ-парой?</h3><p>Оверпара использует пару, уже лежащую в ваших закрытых картах и старшую за борд. Топ-пара соединяет одну вашу карту с самой старшей картой борда.</p><h3>Нужно ли всегда ставить с оверпарой?</h3><p>Нет. Ставка зависит от более слабых рук, которые могут заплатить, от возможных дро и от действий соперника. На опасном борде замедлиться может быть лучше, чем строить слишком большой банк.</p><h3>Как улучшить решения с оверпарой?</h3><p>Разбирайте раздачи, записывая борд, действия, стеки и рассмотренные варианты на каждой улице. «Комната времени» предлагает персональное менторство с упором на диагностику ликов и принятие решений.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Какой лик обходится вам дороже всего?</p>
+        <p>Бесплатная диагностика из 9 вопросов: сразу ваш лик №1, затем полный рейтинг и руководство по 7 ликам.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ru/">Vincent Coach Poker</a>
+        <p>Моя миссия: помогать игрокам в покер выстроить стабильный, долгосрочный доход за столами с помощью метода «Уравнение 3D».</p>
+      </div>
+      <div>
+        <h3>Соцсети</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ссылки</h3>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+          <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+          <li><a href="/ru/trener-po-pokeru/" data-seo="coaching">Коучинг по покеру</a></li>
+          <li><a href="/ru/otzyvy/">Отзывы</a></li>
+          <li><a href="/ru/blog/">Блог</a></li>
+          <li><a href="/ru/gid-po-likam/">Руководство по 7 ликам</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Условия продажи (на французском)</a> · <a href="/mentions-legales/" hreflang="fr">Юридическая информация (на французском)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

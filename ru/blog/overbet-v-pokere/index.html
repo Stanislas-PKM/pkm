@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Овербет в покере: что это и как рассчитать · Vincent Coach Poker</title>
+<meta name="description" content="Овербет в покере: как рассчитать ставку больше банка, когда она оправдана и каких ошибок избегать, чтобы принимать решения увереннее.">
+<link rel="canonical" href="https://vincentcoachpoker.com/ru/blog/overbet-v-pokere/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ru/blog/overbet-v-pokere/">
+<meta property="og:title" content="Овербет в покере: что это и как рассчитать">
+<meta property="og:description" content="Овербет в покере: как рассчитать ставку больше банка, когда она оправдана и каких ошибок избегать, чтобы принимать решения увереннее.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Овербет в покере: что это и как рассчитать", "description": "Овербет в покере: как рассчитать ставку больше банка, когда она оправдана и каких ошибок избегать, чтобы принимать решения увереннее.", "url": "https://vincentcoachpoker.com/ru/blog/overbet-v-pokere/", "mainEntityOfPage": "https://vincentcoachpoker.com/ru/blog/overbet-v-pokere/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "ru", "datePublished": "2026-12-24T11:33:00Z", "dateModified": "2026-12-24T11:33:00Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ru/moya-istoriya/", "jobTitle": "Покерный тренер", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/overbet/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vincentcoachpoker.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://vincentcoachpoker.com/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Овербет в покере: что это и как рассчитать", "item": "https://vincentcoachpoker.com/ru/blog/overbet-v-pokere/"}]}]}</script>
+<script src="/assets/i18n/ru.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/overbet/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-overbet/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/overbet-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/overbet-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/overbet-poker/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/overbet-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/overbet-v-pokere/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/overbet-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-overbet/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/poker-overbet/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/overbet/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Овербет всегда больше банка?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Поставленная сумма должна превышать размер банка перед вашим действием. Ставка, равная банку, овербетом не является."}}, {"@type": "Question", "name": "Можно ли делать овербет в блеф?", "acceptedAnswer": {"@type": "Answer", "text": "Да, если ваша линия представляет сильную руку, а соперник способен сбросить достаточно рук. Оцените также цену блефа и его эквити, когда вам платят."}}, {"@type": "Question", "name": "Делают ли овербет только на ривере?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Его можно рассматривать на разных улицах постфлопа в зависимости от диапазонов, борда и оставшихся стеков. Сумма должна оставаться согласованной с возможным продолжением раздачи."}}, {"@type": "Question", "name": "Зачем ставить больше банка с сильной рукой?", "acceptedAnswer": {"@type": "Answer", "text": "Крупная ставка может принести больше фишек, когда более слабые руки готовы платить. Если все они сфолдят, ставка поменьше иногда приносила бы больше."}}, {"@type": "Question", "name": "Как лучше научиться выбирать овербет?", "acceptedAnswer": {"@type": "Answer", "text": "Запишите диапазоны, размер банка, свою цель и ожидаемую реакцию, прежде чем ставить. После сессии сравните свои рассуждения с возможными действиями соперника и исправьте свои предположения."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ru/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ru/">Главная</a></li>
+      <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+      <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+      <li><a href="/ru/otzyvy/">Отзывы</a></li>
+      <li><a href="/ru/blog/">Блог</a></li>
+      <li><a class="btn" href="/ru/diagnostika/">Бесплатная диагностика</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Язык : Русский"><span data-flag="ru">RU</span></summary><span class="lang-list"><a href="/blog/overbet/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/poker-overbet/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/overbet-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/overbet-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/overbet-poker/" hreflang="de" lang="de" data-flag="de">Deutsch</a><a href="/it/blog/overbet-poker/" hreflang="it" lang="it" data-flag="it">Italiano</a><span lang="ru" data-flag="ru" aria-current="true">Русский</span><a href="/pl/blog/overbet-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/poker-overbet/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/poker-overbet/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Опубликовано 24 декабря 2026</span>
+      <h1>Овербет в покере: что это и как рассчитать</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Оживлённый покерный зал: человек на переднем плане и несколько столов на заднем плане." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Кратко:</strong> овербет в покере это ставка, размер которой превышает банк перед действием. Она предлагает сопернику более высокую цену колла и подходит, в частности, для ставки на вэлью или для блефа, когда ситуация к этому располагает. Её польза зависит от диапазонов, общих карт и ожидаемой реакции соперника.</div>
+<p>Зачем вкладывать фишек больше, чем лежит в банке, если хватило бы обычной ставки? <strong>Овербет в покере</strong> это выбор размера, а не эффектный жест: он меняет цену, которую вы предлагаете сопернику, и давление на его диапазон. Чтобы это решение работало на ваш план, связывайте сумму с относительной силой диапазонов, с общими картами и с действием, которое вы хотите получить в ответ. Продуманный подход к ставке помогает и <a href="/blog/le-bon-sizing-pour-se-faire-caller-highlights-133/" hreflang="fr">подобрать сайзинг, чтобы вам заплатили</a>, вместо того чтобы выбирать сумму в отрыве от раздачи.</p>
+<p>Принцип простой, но на практике нужно отличать очень крупную ставку от по-настоящему обоснованной. Большая ставка может заставить сильные руки сфолдить, но при этом отпугнуть руки, которые вы обыгрываете. В блефе она тоже стоит дорого, если соперник фолдит недостаточно часто. Поэтому ориентир такой: оценить банк, правдоподобные руки каждого игрока и цель вашей ставки.</p>
+<h2>Что именно означает овербет в покере?</h2>
+<p>Овербет это <strong>ставка больше банка</strong>: её размер превышает банк на момент, когда вы ставите. Если в банке 100 фишек, а вы ставите 120, ваша ставка равна 120 % банка. Ставка 100 равна банку, а ставка 50 это половина банка.</p>
+<p><a href="https://worldpokerfederation.org/fr/poker/comment-jouer-a-poker/termes-dargot-poker/" target="_blank" rel="noopener noreferrer">Определение WPF</a> поясняет термин на примере ставки 150 в банк 100. Значит, различие определяется сравнением вложенной суммы с банком до ставки, а не размером банка после того, как соперник заплатил. Этот ориентир применим к ставкам постфлопа в безлимитном холдеме.</p><p>Важен и порядок действий: ставка вне позиции раньше агрессора предыдущей улицы может оказаться <a href="/blog/donk-bet/" hreflang="fr">донк-бетом</a>. От овербета он отличается последовательностью действий, а не суммой ставки.</p>
+<p>Ставка больше банка не обязательно означает «олл-ин». Если ваш оставшийся стек больше банка, можно выбрать промежуточную сумму. Если вы вкладываете все фишки, это олл-ин, который тоже может быть больше банка.</p>
+<h2>Как рассчитать размер ставки и давление?</h2>
+<p>Допустим, в банке 100 фишек, а вы ставите 150. Ваша ставка равна 1,5 банка, то есть 150 %. Если соперник платит, он тоже вкладывает 150. Итоговый банк составляет 400, не считая прежних ставок, которые в этом примере не учитываются.</p>
+<p>Чтобы заплатить, соперник вкладывает 150 ради борьбы за итоговый банк 400. Ему нужно примерно 37,5 % эквити, чтобы колл был прибыльным в этом упрощённом расчёте. Более крупная сумма повышает цену колла, но не гарантирует фолд: всё зависит от рук, с которыми соперник продолжает, и от его дро.</p><p>Понятие <a href="/blog/lart-de-rendre-son-adversaire-pot-comitted/" hreflang="fr">pot committed</a> оценивают по цене колла и необходимому эквити, а не только по уже вложенным фишкам. Даже когда вы уже вложили много, нужно сравнить эквити своей руки с запрашиваемой ценой, чтобы решить, можно ли колл защитить.</p>
+<p>В чистом блефе, без эквити при колле, ставка 150 в банк 100 должна заставлять соперника фолдить чаще 60 % случаев, чтобы сразу быть прибыльной. В расчёте сопоставляются ваш риск 150, банк 100 и ваша ставка 150, которую вы забираете, если соперник пасует. Если у вашей руки остаётся шанс выиграть после колла, её эквити улучшает результат. Этот порог не заменяет чтение ситуации.</p>
+<h2>Когда овербет бывает логичным?</h2>
+<p>Представьте ривер, где в вашем диапазоне много очень сильных рук, а соперник чаще приходит со средними. Ставка больше банка заставляет эти руки принимать дорогое решение. Чтобы она была логичной, в ваш диапазон ставок должны входить сильные руки для вэлью и отобранные блефы, а не череда крупных ставок наугад.</p>
+<p>В статье 2025 года <a href="https://www.pokerstars.fr/poker/learn/strategies/overbet-poker-strategie/" target="_blank" rel="noopener noreferrer">PokerStars разбирает овербет</a> как ставку поляризованной стратегии: очень сильные руки и блефы, меньше средних рук. Эта логика помогает выбрать сумму, но её одной недостаточно. Нужно ещё убедиться, что текстура борда и предыдущие действия делают такой образ правдоподобным.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-7f832c2e-a890-44e2-87b2-cbb28645db73-img-1.webp" alt="Ситуация принятия решения за покерным столом в момент оценки крупной ставки." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>На некоторых картах тёрна или ривера изменение борда может усиливать сильные руки вашего диапазона. И наоборот, если оно собирает дро, которые могут быть у соперника, крупная ставка рискует упереться в сильные руки. Прежде чем действовать, спросите себя, какие более слабые руки могут заплатить ради вэлью и какие блефы могут заставить сфолдить руки получше.</p><p><a href="/ru/blog/overpara-v-pokere/">Оверпара</a> это карманная пара старше любой из общих карт, но её сила может меняться вместе с бордом. Карта старше вашей пары на тёрне или ривере может дать сопернику пару получше, поэтому стоит пересмотреть вэлью, а не считать руку автоматически очень сильной.</p>
+<p>Если ваша цель заставить сфолдить более сильную руку, овербет становится <a href="/ru/blog/kak-blefovat-v-pokere/">блефом в покере</a> и должен рассказывать убедительную историю. Если вы ставите сильную руку, чтобы получить колл, подумайте, какие более слабые руки способны заплатить такую сумму. В обоих случаях размер должен соответствовать цели, а не просто желанию надавить.</p>
+<h2>Что проверить, прежде чем ставить больше банка?</h2>
+<p>Прежде чем толкать фишки, выполните несколько конкретных проверок:</p>
+<ul>
+<li><strong>Ваша цель</strong>: вы хотите получить колл более слабых рук или заставить сфолдить руки получше?</li>
+<li><strong>Ваш диапазон</strong>: можете ли вы представить сильные руки той линией, которую вели с префлопа?</li>
+<li><strong>Реакция соперника</strong>: какими руками он платит, рейзит или фолдит против такого размера?</li>
+<li><strong>Цена блефа</strong>: правдоподобно ли необходимое число фолдов в этой ситуации?</li>
+</ul>
+<p>Стратегия GTO даёт теоретическую основу для анализа решений через диапазоны, а не только через свою руку. В статье PokerNews 2026 года изложены эти основы теории игр в покере. На практике сверяйте эту основу с тенденциями, которые вы реально наблюдаете у соперника, а не исходите из того, что любой игрок реагирует как теоретическая модель.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Человек за покерным столом держит розовые фишки." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Против игрока, который часто платит, очень дорогой блеф теряет смысл. Против игрока, который слишком легко сбрасывает, некоторые блефы становятся правдоподобнее, если ваша линия представляет сильную руку. Чтобы глубже разобраться в таких реакциях, можно также изучить, как <a href="/blog/comment-jouer-contre-un-joueur-agressif/" hreflang="fr">играть против агрессивного игрока</a>.</p>
+<section class="article-conclusion"><h2>Что запомнить перед выбором сайзинга</h2><p>Овербет это ставка, превышающая банк перед действием. Её размер повышает цену колла и давление на диапазон соперника, но ей нужна чёткая причина: получить вэлью или заставить сфолдить определённые руки. Прежде чем ставить, убедитесь, что ваша линия представляет сильные руки, что ваш блеф может достичь нужного порога фолдов и что тенденции соперника делают ваш план правдоподобным. <strong>Ставка больше банка</strong> остаётся инструментом принятия решений, а не автоматической стратегией.</p></section>
+<section class="brand-cta"><h2>Выстройте свои решения на постфлопе</h2><p>Чтобы выбрать овербет, нужно связать вероятности, диапазоны и профиль соперника, а затем оценить решение после раздачи. Если вы хотите перестать играть на ощущениях, структурное сопровождение поможет разобрать эти элементы в рамках вашего формата игры.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Наша Комната времени это менторство с индивидуальным сопровождением, материалами для выстраивания вашего метода и сообществом игроков. Оно рассчитано на мотивированных игроков, включая решительных новичков, а доступ предоставляется по заявке, начиная с бесплатной диагностики. Сопровождение работает над принятием решений, ликами и чтением соперников. <a href="/ru/trener-po-pokeru/">Узнайте больше о программе менторства</a>, чтобы понять, как она устроена и как получить доступ.</p></section>
+<section class="article-faq"><h2>Часто задаваемые вопросы</h2><h3>Овербет всегда больше банка?</h3><p>Да. Поставленная сумма должна превышать размер банка перед вашим действием. Ставка, равная банку, овербетом не является.</p><h3>Можно ли делать овербет в блеф?</h3><p>Да, если ваша линия представляет сильную руку, а соперник способен сбросить достаточно рук. Оцените также цену блефа и его эквити, когда вам платят.</p><h3>Делают ли овербет только на ривере?</h3><p>Нет. Его можно рассматривать на разных улицах постфлопа в зависимости от диапазонов, борда и оставшихся стеков. Сумма должна оставаться согласованной с возможным продолжением раздачи.</p><h3>Зачем ставить больше банка с сильной рукой?</h3><p>Крупная ставка может принести больше фишек, когда более слабые руки готовы платить. Если все они сфолдят, ставка поменьше иногда приносила бы больше.</p><h3>Как лучше научиться выбирать овербет?</h3><p>Запишите диапазоны, размер банка, свою цель и ожидаемую реакцию, прежде чем ставить. После сессии сравните свои рассуждения с возможными действиями соперника и исправьте свои предположения.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Какой лик обходится вам дороже всего?</p>
+        <p>Бесплатная диагностика из 9 вопросов: сразу ваш лик №1, затем полный рейтинг и руководство по 7 ликам.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ru/">Vincent Coach Poker</a>
+        <p>Моя миссия: помогать игрокам в покер выстроить стабильный, долгосрочный доход за столами с помощью метода «Уравнение 3D».</p>
+      </div>
+      <div>
+        <h3>Соцсети</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ссылки</h3>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+          <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+          <li><a href="/ru/trener-po-pokeru/" data-seo="coaching">Коучинг по покеру</a></li>
+          <li><a href="/ru/otzyvy/">Отзывы</a></li>
+          <li><a href="/ru/blog/">Блог</a></li>
+          <li><a href="/ru/gid-po-likam/">Руководство по 7 ликам</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Условия продажи (на французском)</a> · <a href="/mentions-legales/" hreflang="fr">Юридическая информация (на французском)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
