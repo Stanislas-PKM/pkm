@@ -2147,5 +2147,17 @@
     },
     "revision": "1798069795630330",
     "operation_id": "be59a65e6cfa43b897f268c331148ceda7402dbdf7cb3fd5ded7b52edf9f2111"
+  },
+  "7a87819a-022c-4476-90a0-f7c9201df33b": {
+    "slug": "poker-academie-ou-pokercoaching-com",
+    "published_at": "2026-12-24T19:04:17.495Z",
+    "title": "Poker Académie ou PokerCoaching.com : quelle formation choisir ?",
+    "meta_description": "Poker Académie ou PokerCoaching.com : comparez cours, tarifs et coaching pour choisir selon votre format et votre rythme.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Un joueur assis en premier plan lève une main dans une salle de poker fréquentée."
+    },
+    "revision": "1798097179686403",
+    "operation_id": "8e8d9ce5fc981b83d7d420cb076288db1cf0e194bcedb3a82d625dcd6b394a0f"
   }
 }
