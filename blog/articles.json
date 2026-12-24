@@ -2133,5 +2133,17 @@
     },
     "revision": "1798009894343917",
     "operation_id": "16f8b9f226302d1232038ba917fdf15d71d612e012d03e029563e5f809da9d61"
+  },
+  "4847ef91-1571-442a-b789-daae0313bef5": {
+    "slug": "overpair",
+    "published_at": "2026-12-24T11:04:17.486Z",
+    "title": "Overpair au poker : définition, exemples et décisions postflop",
+    "meta_description": "Apprenez ce qu’est une overpair au poker, identifiez-la sur le flop et adaptez vos mises à la texture du tableau et à l’action adverse.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Joueurs assis autour de tables dans une salle de poker intérieure."
+    },
+    "revision": "1798069795630330",
+    "operation_id": "be59a65e6cfa43b897f268c331148ceda7402dbdf7cb3fd5ded7b52edf9f2111"
   }
 }
