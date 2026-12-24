@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>德州扑克资金管理：不存在绝对好坏的BRM · Vincent Coach Poker</title>
+<meta name="description" content="德州扑克资金管理没有唯一正确答案：根据赛制、方差和你能承受的风险调整门槛，把本金与日常开销分开，并写下升级与降级规则。">
+<link rel="canonical" href="https://vincentcoachpoker.com/zh/blog/poker-bankroll-management-2/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/zh/blog/poker-bankroll-management-2/">
+<meta property="og:title" content="德州扑克资金管理：不存在绝对好坏的BRM">
+<meta property="og:description" content="德州扑克资金管理没有唯一正确答案：根据赛制、方差和你能承受的风险调整门槛，把本金与日常开销分开，并写下升级与降级规则。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "德州扑克资金管理：不存在绝对好坏的BRM", "description": "德州扑克资金管理没有唯一正确答案：根据赛制、方差和你能承受的风险调整门槛，把本金与日常开销分开，并写下升级与降级规则。", "url": "https://vincentcoachpoker.com/zh/blog/poker-bankroll-management-2/", "mainEntityOfPage": "https://vincentcoachpoker.com/zh/blog/poker-bankroll-management-2/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "zh", "datePublished": "2026-12-24T14:31:56Z", "dateModified": "2026-12-24T14:31:56Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/zh/my-story/", "jobTitle": "扑克教练", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://vincentcoachpoker.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "博客", "item": "https://vincentcoachpoker.com/zh/blog/"}, {"@type": "ListItem", "position": 3, "name": "德州扑克资金管理：不存在绝对好坏的BRM", "item": "https://vincentcoachpoker.com/zh/blog/poker-bankroll-management-2/"}]}]}</script>
+<script src="/assets/i18n/zh.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-bankroll-management-brm/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/brm-poker-bankroll/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/zarzadzanie-bankrollem-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-bankroll-management/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/poker-bankroll-management-2/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "是否存在对所有玩家都客观上好的BRM？", "acceptedAnswer": {"@type": "Answer", "text": "不存在，因为赛制、优势、目标和风险承受度各不相同。合适的BRM要与你的预算和你能够遵守的规则保持一致。"}}, {"@type": "Question", "name": "怎样选择本金对应的买入数量？", "acceptedAnswer": {"@type": "Answer", "text": "先看赛制和你实际投入的平均买入，再选一个你的预算能承受的余量，然后定好升级和降级的门槛。"}}, {"@type": "Question", "name": "娱乐玩家要和常规玩家遵守同样的规则吗？", "acceptedAnswer": {"@type": "Answer", "text": "不一定，因为他们的目标、牌量和重新攒本金的能力都不同。但无论如何，本金都应该与日常生活所需的钱分开。"}}, {"@type": "Question", "name": "什么时候应该降级？", "acceptedAnswer": {"@type": "Answer", "text": "当你的储备触及计划中设定的门槛时就降级，不要等到再输一次。提前定好的降级是一种管理手段，不是对你水平的评判。"}}, {"@type": "Question", "name": "指导能帮助我建立BRM方法吗？", "acceptedAnswer": {"@type": "Answer", "text": "在时光屋，我们会围绕概率、决策、赛制和心理准备开展训练，并根据每位玩家的难点提供一对一指导。这种指导可以让你的进步更有条理，但控制预算依然是你自己的责任。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/zh/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/my-story/">我的故事</a></li>
+      <li><a href="/zh/poker-coaching/">时光屋</a></li>
+      <li><a href="/zh/testimonials/">学员见证</a></li>
+      <li><a href="/zh/blog/">博客</a></li>
+      <li><a class="btn" href="/zh/diagnostic/">免费诊断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="语言 : 简体中文"><span data-flag="cn">ZH</span></summary><span class="lang-list"><a href="/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/poker-bankroll-management-brm/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/brm-poker-bankroll/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/zarzadzanie-bankrollem-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/poker-bankroll-management/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><span lang="zh-Hans" data-flag="cn" aria-current="true">简体中文</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">发布于2026年12月24日</span>
+      <h1>德州扑克资金管理：不存在绝对好坏的BRM</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="几位玩家在扑克室的牌桌旁摆弄筹码和扑克牌。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>摘要：</strong>不存在放之四海而皆准的好或坏的资金管理（BRM）：合适的框架取决于赛制、方差、你的优势、你的牌量，以及你愿意承担的财务风险。把打牌的钱和日常开销分开，提前定好升级和降级的门槛，条件变化时再调整。</div>
+<p>30个买入的规则，有人觉得很稳，有人觉得太冒险。<strong>德州扑克资金管理</strong>不是一个可以照抄的数字，而是一个取决于你的打法、目标和承受下坡能力的框架。在设定门槛之前，你可以先<a href="/zh/blog/poker-bankroll-management/">按扑克赛制选择自己的本金</a>，比较不同赛制的要求。</p>
+<p>说不存在好或坏的BRM，并不意味着所有决定都一样好。独立的本金、一致的下注额和降级规则依然必不可少，只是具体校准因人而异。<strong>扑克本金管理</strong>要在晋级速度和对<strong>扑克方差</strong>的保护之间取得平衡。做好<strong>德州扑克资金管理</strong>，关键是建立一个能长期执行的框架，而不是追着亏损打。</p>
+<h2>为什么没有一种BRM适合所有人</h2>
+<p>两个玩家可以选同一个级别，却需要不同的储备。一个人只是娱乐，随时可以停下而没有任何后果，也愿意重新攒本金。另一个人更依赖牌桌收入，或者承受不起一笔大的亏损。同一条规则，未必能满足两个人的需求。</p>
+<p>BRM管理的是用于打牌的资金、投入的买入，以及升级或降级的决定。它不衡量你的水平，也不会创造策略上的优势。2015年发表的一项关于锦标赛本金管理的理论研究得出结论：仅凭估算的投资回报率，不足以确定最优策略，奖金结构同样重要，见这篇<a href="https://publications.lib.chalmers.se/records/fulltext/223058/local_223058.pdf#page=1" target="_blank" rel="noopener noreferrer">锦标赛研究</a>。</p>
+<p>谨慎的框架可以限制财务风险，但会拖慢升级的速度。更激进的框架让你有更多机会打更高的级别，同时也增加了被迫降级或输光本金的风险。合适的选择取决于你愿意接受怎样的取舍，而不是什么神奇的公式。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="一个人坐在扑克桌前，手里拿着粉色筹码，背景中还有其他人。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>哪些参数会改变风险水平？</h2>
+<p>首先要区分你的优势（edge，即你相对对手的估计优势）和赛制本身的方差。优势影响你的期望收益，而短期结果会围绕这个期望上下波动。所以一段顺风的成绩，本身并不能证明你能长期战胜某个级别。</p>
+<p>赛制同样重要。大型锦标赛的奖金往往集中在前几名，而现金桌可以随时离桌，也可以换一个买入金额。快速赛制和浮动奖励也会让结果更不稳定。这些差异需要不同的储备和不同的规则。</p>
+<p>最后，你的牌量、降级的能力和对亏损的承受度，也会改变真正适用的框架。愿意快速降级的玩家，和想留在某个固定级别的玩家，制定计划的方式并不相同。如果你的水平还很难估计，留出更宽的余量，可以减轻逆风时的压力。</p>
+<h2>不同赛制可以参考哪些标准？</h2>
+<p>2026年，Pokerfuse给出的大致区间是：现金桌约20到50个买入或更多，Sit &amp; Go为40到100个买入或更多，MTT或Jackpot类赛制为100到300个买入或更多。这些参考并不是通用门槛：该指南把它们与本金、胜率、方差以及降级的可能性联系在一起。可以把<a href="https://pokerfuse.com/learn-poker/basics/bankroll-management/" target="_blank" rel="noopener noreferrer">Pokerfuse的参考标准</a>当作起点，而不是自动执行的规则。</p>
+<p>比较两种赛制时，要看实际投入的平均买入，而不只是标出来的报名费。在锦标赛中，重新入场（re-entry）和加购（add-on）会增加总风险敞口。在现金桌上，则按你带上桌的筹码相当于多少个买入来计算。如果你同时打多种赛制，可以把储备分开，或者按所需余量最大的那种赛制来计算预算。</p>
+<p>接下来，把这些参考与你的实际情况对照。如果更高的级别要求的储备会让你动用日常预算，那它就不适合你的打牌资金。如果你的目标是为每种赛制定出门槛，那么<a href="/zh/blog/poker-variance-bankroll/">让本金抵御方差</a>，要从让下注额和储备匹配你能承受的波动开始。</p>
+<h2>把你的偏好变成书面规则</h2>
+<p>想象一下：几场赢钱之后你很想升级，输了一场之后又想马上追回来。冷静时制定的计划，可以用事先定好的决定取代这些冲动反应。记下你用于扑克的资金、平均买入，以及触发升级或降级的门槛。</p>
+<ol>
+<li><strong>把预算分开。</strong>只使用即使亏掉也不会影响基本开销的那笔钱。</li>
+<li><strong>选择级别。</strong>计算你的储备在每种赛制下能覆盖多少个买入。</li>
+<li><strong>定好门槛。</strong>提前决定什么时候升级、什么时候降级，以及测试更高级别时你最多接受亏多少。</li>
+<li><strong>冷静复盘。</strong>分析你的决定和结果，不要把下坡（downswing）当成打得差的证据。</li>
+</ol>
+<p>一条有用的规则，必须能在一场牌打得不舒服的时候执行。想练习自律和晋级的各个步骤，你也可以<a href="/blog/comment-monter-sa-roll-rapidement-et-sans-swings/" hreflang="fr">让本金增长而不被波动拖累</a>。如果亏损让你想换级别来更快回本，请先休息一下，不要在情绪驱使下修改计划。</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cdeef3a1-1101-4ea7-abf9-d95ff3b836aa-img-2.webp" alt="四步信息图：分开扑克预算、让BRM适应赛制、设定门槛、重新评估计划。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>把BRM和对自己打牌的控制分开</h2>
+<p>在法国，ANJ（国家博彩管理局）规定运营商必须要求玩家设定存款和下注的限额。对扑克来说，游戏时间限制也属于相关的措施。这些保护机制为打牌设定了边界，但不能取代你个人的预算和BRM规则。详细内容见<a href="https://anj.fr/foire-aux-questions/gestion-du-compte-joueur/quest-ce-que-les-limites-de-jeux-dargent-comment-les" target="_blank" rel="noopener noreferrer">ANJ说明的博彩限额</a>。</p>
+<p>如果你发现自己是为了追回亏损而打牌，超出了设定的预算，或者很难停下来，请暂停游戏并寻求帮助。为了更好地分析面对波动时的反应以及随之而来的决定，我们在<a href="/blog/gerer-les-swings-au-poker/" hreflang="fr">扑克波动管理</a>的内容中也谈到了心理层面。</p>
+<section class="article-conclusion"><h2>总结</h2><p>好的BRM，是符合你的赛制、估计的优势、财务能力和所能接受风险的BRM。把本金和日常开销分开，写下升级和降级的规则，即使在逆风期也要遵守。带数字的参考可以帮你做选择，但不能代替适合你自身情况的决定。</p></section>
+<section class="brand-cta"><h2>评估一下你在扑克上的进步</h2><p>定下BRM是一回事，在执行它的同时修正影响你打法的决定，又是另一回事。在时光屋，我们提供导师计划，包含一对一指导、结构化的方法，以及针对你的赛制、技术难点和心理准备的训练。加入需要申请，第一步是免费诊断。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>训练的重点是你的决定和你的进步，不承诺任何结果。你可以通过免费诊断来<a href="/zh/diagnostic/">评估你在扑克上的进步</a>，并确定下一步怎样最适合你。</p></section>
+<section class="article-faq"><h2>常见问题</h2><h3>是否存在对所有玩家都客观上好的BRM？</h3><p>不存在，因为赛制、优势、目标和风险承受度各不相同。合适的BRM要与你的预算和你能够遵守的规则保持一致。</p><h3>怎样选择本金对应的买入数量？</h3><p>先看赛制和你实际投入的平均买入，再选一个你的预算能承受的余量，然后定好升级和降级的门槛。</p><h3>娱乐玩家要和常规玩家遵守同样的规则吗？</h3><p>不一定，因为他们的目标、牌量和重新攒本金的能力都不同。但无论如何，本金都应该与日常生活所需的钱分开。</p><h3>什么时候应该降级？</h3><p>当你的储备触及计划中设定的门槛时就降级，不要等到再输一次。提前定好的降级是一种管理手段，不是对你水平的评判。</p><h3>指导能帮助我建立BRM方法吗？</h3><p>在时光屋，我们会围绕概率、决策、赛制和心理准备开展训练，并根据每位玩家的难点提供一对一指导。这种指导可以让你的进步更有条理，但控制预算依然是你自己的责任。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">哪个漏洞让你亏得最多？</p>
+        <p>9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/zh/diagnostic/">开始免费诊断</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/zh/">Vincent Coach Poker</a>
+        <p>我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。</p>
+      </div>
+      <div>
+        <h3>社交媒体</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>链接</h3>
+        <ul>
+          <li><a href="/zh/">首页</a></li>
+          <li><a href="/zh/my-story/">我的故事</a></li>
+          <li><a href="/zh/poker-coaching/">时光屋</a></li>
+          <li><a href="/zh/poker-coaching/" data-seo="coaching">扑克培训</a></li>
+          <li><a href="/zh/testimonials/">学员见证</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+          <li><a href="/zh/poker-leaks-guide/">7大漏洞指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">销售条款（法语）</a> · <a href="/mentions-legales/" hreflang="fr">法律声明（法语）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/zh/diagnostic/">开始免费诊断</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
