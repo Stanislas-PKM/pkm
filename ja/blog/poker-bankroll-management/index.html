@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ポーカーのバンクロール管理：良いBRMと悪いBRMはある？ · Vincent Coach Poker</title>
+<meta name="description" content="ポーカーのバンクロール管理に万人向けの正解はありません。フォーマット、バリアンス、リスクに合わせてBRMの基準を決める方法を解説します。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/poker-bankroll-management/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/poker-bankroll-management/">
+<meta property="og:title" content="ポーカーのバンクロール管理：良いBRMと悪いBRMはある？">
+<meta property="og:description" content="ポーカーのバンクロール管理に万人向けの正解はありません。フォーマット、バリアンス、リスクに合わせてBRMの基準を決める方法を解説します。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ポーカーのバンクロール管理：良いBRMと悪いBRMはある？", "description": "ポーカーのバンクロール管理に万人向けの正解はありません。フォーマット、バリアンス、リスクに合わせてBRMの基準を決める方法を解説します。", "url": "https://vincentcoachpoker.com/ja/blog/poker-bankroll-management/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/poker-bankroll-management/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "ja", "datePublished": "2026-12-24T13:31:56Z", "dateModified": "2026-12-24T13:31:56Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ポーカーのバンクロール管理：良いBRMと悪いBRMはある？", "item": "https://vincentcoachpoker.com/ja/blog/poker-bankroll-management/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-bankroll-management-brm/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/brm-poker-bankroll/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/zarzadzanie-bankrollem-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-bankroll-management/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "すべてのプレイヤーにとって客観的に良いBRMはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "ありません。フォーマット、エッジ、目標、リスク許容度が人によって違うからです。適切なBRMは、あなたの予算と、実際に守れるルールに合っています。"}}, {"@type": "Question", "name": "バンクロールのバイイン数はどう決めればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "まずフォーマットと、実際に使う平均バイインを考えます。予算で耐えられる余裕を選び、次にステークスを上げる基準と下げる基準を決めます。"}}, {"@type": "Question", "name": "レクリエーションプレイヤーも、レギュラーと同じルールに従うべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "必ずしもそうではありません。目標、プレイ量、資金を貯め直す力が違うからです。どの場合でも、バンクロールは生活に必要なお金と分けておきましょう。"}}, {"@type": "Question", "name": "いつステークスを下げるべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "次の負けを待つのではなく、資金が計画で決めた基準に達したときに下げます。事前に決めた降格は管理上の判断であり、あなたの実力への評価ではありません。"}}, {"@type": "Question", "name": "指導を受けるとBRMの運用方法をつくる助けになりますか？", "acceptedAnswer": {"@type": "Answer", "text": "時の部屋では、確率、判断、プレイするフォーマット、メンタルの準備に取り組み、プレイヤーの課題に合わせたマンツーマン指導を行います。上達の道筋を整える助けにはなりますが、予算の管理はあなた自身の責任です。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/poker-bankroll-management-brm/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/brm-poker-bankroll/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/zarzadzanie-bankrollem-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月24日公開</span>
+      <h1>ポーカーのバンクロール管理：良いBRMと悪いBRMはある？</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="ポーカールームのテーブルでチップとカードを扱う複数のプレイヤー。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>万人に共通する「良いBRM」や「悪いBRM」はありません。適切な枠組みは、フォーマット、バリアンス、あなたのエッジ、プレイ量、そして受け入れられる金銭的リスクによって変わります。ポーカー用の資金を日常の支出から切り離し、ステークスを上げる基準と下げる基準を事前に決め、状況が変わったら見直しましょう。</div>
+<p>30バイインというルールは、ある人には慎重に見え、別の人には危険すぎることもあります。<strong>ポーカーのBRM</strong>はそのまま真似する数字ではなく、あなたのプレイスタイル、目標、ダウンスイングに耐える力によって決まる枠組みです。基準を決める前にフォーマットごとの違いを比べたい方は、<a href="/ja/blog/poker-bankroll-by-format/">フォーマット別のバンクロールの選び方</a>も参考にしてください。</p>
+<p>BRMに良い悪いはないと言っても、どんな判断でも同じ価値だという意味ではありません。資金を分けて管理すること、一貫したバイインで遊ぶこと、ステークスを下げるルールを持つことは、調整の仕方が違っても欠かせません。<strong>ポーカーのバンクロール管理</strong>は、上達と<strong>バリアンス</strong>からの保護のバランスを取る作業です。<strong>バンクロール管理</strong>の目的は、負けを取り戻そうとすることではなく、続けられる枠組みをつくることです。</p>
+<h2>すべてのプレイヤーに合うBRMがない理由</h2>
+<p>同じステークスを選んだ2人でも、必要な資金は違うことがあります。一人は趣味で遊び、いつでも止められ、資金を貯め直すことも受け入れています。もう一人は成績への依存度が高いか、大きな負けを吸収できません。同じルールが両方に合うとは限りません。</p>
+<p>BRMは、ポーカーに充てる資金、使うバイイン、ステークスを上げ下げする判断を整理するものです。あなたの実力を測るものではなく、戦略上の優位を生むものでもありません。2015年に発表されたトーナメントのバンクロール管理に関する理論研究は、推定ROIだけでは最適な方針を決められないと結論づけています。賞金構造も重要であることは、この<a href="https://publications.lib.chalmers.se/records/fulltext/223058/local_223058.pdf#page=1" target="_blank" rel="noopener noreferrer">トーナメントに関する研究</a>が示しています。</p>
+<p>慎重な枠組みは金銭的な負担を抑えられますが、ステークスを上げるペースは遅くなります。積極的な枠組みは上のステークスで遊ぶ機会を増やしますが、ステークスを下げる、あるいは資金を失うリスクも高まります。正しい選択は魔法の公式ではなく、あなたが受け入れられるトレードオフで決まります。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="ポーカーテーブルでピンクのチップを持つ人と、背景に見える他のプレイヤー。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>リスクの水準を左右する要素</h2>
+<p>まず、対戦相手に対する推定上の優位であるエッジと、フォーマットのバリアンスを分けて考えましょう。エッジは期待値に影響しますが、短期の結果はその期待値の周りで上下します。つまり、好調が続いたというだけでは、そのステークスに安定して勝てている証拠にはなりません。</p>
+<p>フォーマットも重要です。参加者の多いトーナメントは、上位の順位に賞金が集中しがちです。一方、キャッシュゲームではテーブルを離れて別のバイインを選べます。スピードの速いフォーマットや変動する賞金も、結果の波を大きくします。こうした違いには、それぞれ別の資金とルールが必要です。</p>
+<p>最後に、プレイ量、ステークスを下げられるかどうか、負けへの耐性によっても、適した枠組みは変わります。早めにステークスを下げることを受け入れられる人と、特定のステークスにとどまりたい人とでは、計画の立て方が違います。自分のレベルをまだ見極めにくいなら、余裕を大きく取ると、不調が続いたときの重圧を和らげられます。</p>
+<h2>フォーマット別に考える目安</h2>
+<p>2026年時点で、Pokerfuseはおおまかな範囲として、キャッシュゲームで約20から50バイイン以上、Sit &amp; Goで40から100バイイン以上、MTTやジャックポット形式で100から300バイイン以上を挙げています。これらは万人向けの基準ではありません。このガイドでは、バンクロール、ウィンレート、バリアンス、ステークスを下げられるかどうかと関連づけて説明されています。<a href="https://pokerfuse.com/learn-poker/basics/bankroll-management/" target="_blank" rel="noopener noreferrer">Pokerfuseの目安</a>は出発点として使い、自動的に従うルールとは考えないでください。</p>
+<p>2つのフォーマットを比べるときは、表示された参加費だけでなく、実際に使う平均バイインを見ましょう。トーナメントでは、リエントリーやアドオンで総額が増えます。キャッシュゲームでは、テーブルに持ち込むスタックが何バイインに当たるかで考えます。複数のフォーマットを遊ぶなら、資金をフォーマットごとに分けるか、最も余裕が必要なフォーマットに合わせて予算を組みます。</p>
+<p>次に、これらの目安を自分の状況と照らし合わせます。上のステークスに必要な資金のために生活費に手をつけることになるなら、そのステークスはあなたのポーカー資金に合っていません。フォーマットごとの基準を決めたいなら、<a href="/ja/blog/how-to-manage-poker-variance/">バリアンスからバンクロールを守る方法</a>が参考になります。まず、受け入れられる波に合わせてバイインと資金を調整するところから始まります。</p>
+<h2>希望を書面のルールにする</h2>
+<p>数回のセッションで勝った後にステークスを上げたくなり、負けた後に取り返したくなる場面を想像してください。冷静なときに立てた計画があれば、こうした反応を、事前に決めた判断に置き換えられます。ポーカーに充てる資金、平均バイイン、ステークスを上げ下げする基準を書き出しましょう。</p>
+<ol>
+<li><strong>予算を分ける。</strong>失っても生活に必要な支出が脅かされない金額だけを使います。</li>
+<li><strong>ステークスを選ぶ。</strong>それぞれのフォーマットで、資金が何バイイン分に当たるかを計算します。</li>
+<li><strong>基準を決める。</strong>いつ上げるか、いつ下げるか、上のステークスを試すときに許容する最大の損失はいくらかを、事前に決めます。</li>
+<li><strong>落ち着いて見直す。</strong>ダウンスイングを下手なプレイの証拠と取り違えず、判断と結果を分析します。</li>
+</ol>
+<p>役に立つルールは、セッションが苦しくなったときにも実行できるものです。規律や上達の段階を磨くには、<a href="/blog/comment-monter-sa-roll-rapidement-et-sans-swings/" hreflang="fr">スイングに振り回されずにバンクロールを増やす方法</a>も役立ちます。負けのせいで早く取り返そうとステークスを変えたくなったら、感情に任せて計画を変えず、いったん休みましょう。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cdeef3a1-1101-4ea7-abf9-d95ff3b836aa-img-2.webp" alt="ポーカー用の資金を分け、フォーマットに合わせてBRMを調整し、基準を決めて見直す4つのステップを示した図。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>BRMとプレイのコントロールを分ける</h2>
+<p>フランスでは、ANJ（フランスのオンラインゲーム規制機関）が、事業者はプレイヤーに入金とベットの上限を設定するよう求めなければならないとしています。ポーカーでは、プレイ時間の上限もその対象に含まれます。こうした安全策はプレイの枠を与えますが、あなた自身の予算やBRMのルールの代わりにはなりません。詳細は<a href="https://anj.fr/foire-aux-questions/gestion-du-compte-joueur/quest-ce-que-les-limites-de-jeux-dargent-comment-les" target="_blank" rel="noopener noreferrer">ANJが説明するゲームの上限</a>に載っています。</p>
+<p>負けを取り返すために遊んでいる、決めた予算を超えてしまう、やめるのが難しいと感じたら、プレイを中断して助けを求めてください。スイングへの反応とそれに伴う判断をより深く分析するために、メンタル面についても<a href="/blog/gerer-les-swings-au-poker/" hreflang="fr">ポーカーでのスイングへの対処</a>のコンテンツで取り上げています。</p>
+<section class="article-conclusion"><h2>まとめ</h2><p>良いBRMとは、あなたのフォーマット、推定エッジ、経済的な余力、そして受け入れられるリスクに合ったものです。バンクロールを日常の支出から切り離し、ステークスを上げ下げするルールを書き出し、不調が続く間も守りましょう。数字の目安は選択の参考にはなりますが、あなたの状況に合った判断の代わりにはなりません。</p></section>
+<section class="brand-cta"><h2>ポーカーの上達度を確認しましょう</h2><p>BRMを決めることと、プレイに影響する判断を直しながらそれを実行することは別の話です。時の部屋では、マンツーマン指導、体系的なメソッド、そしてフォーマット、技術面の課題、メンタルの準備に合わせた内容を備えたメンタリングプログラムを提供しています。参加は申込制で、まず無料診断から始まります。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>取り組むのはあなたの判断と上達であり、結果の保証はありません。無料診断で<a href="/ja/diagnostic/">ポーカーの上達度を確認</a>し、次のステップがあなたに合うかどうかを見極められます。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>すべてのプレイヤーにとって客観的に良いBRMはありますか？</h3><p>ありません。フォーマット、エッジ、目標、リスク許容度が人によって違うからです。適切なBRMは、あなたの予算と、実際に守れるルールに合っています。</p><h3>バンクロールのバイイン数はどう決めればよいですか？</h3><p>まずフォーマットと、実際に使う平均バイインを考えます。予算で耐えられる余裕を選び、次にステークスを上げる基準と下げる基準を決めます。</p><h3>レクリエーションプレイヤーも、レギュラーと同じルールに従うべきですか？</h3><p>必ずしもそうではありません。目標、プレイ量、資金を貯め直す力が違うからです。どの場合でも、バンクロールは生活に必要なお金と分けておきましょう。</p><h3>いつステークスを下げるべきですか？</h3><p>次の負けを待つのではなく、資金が計画で決めた基準に達したときに下げます。事前に決めた降格は管理上の判断であり、あなたの実力への評価ではありません。</p><h3>指導を受けるとBRMの運用方法をつくる助けになりますか？</h3><p>時の部屋では、確率、判断、プレイするフォーマット、メンタルの準備に取り組み、プレイヤーの課題に合わせたマンツーマン指導を行います。上達の道筋を整える助けにはなりますが、予算の管理はあなた自身の責任です。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

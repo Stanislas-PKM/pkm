@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>LAGポーカーとは？意味・戦略・TAGとの違い · Vincent Coach Poker</title>
+<meta name="description" content="LAGポーカーの意味、TAGとの違い、リスク、規律をもって打つための目安をわかりやすく解説します。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/lag-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/lag-poker/">
+<meta property="og:title" content="LAGポーカーとは？意味・戦略・TAGとの違い">
+<meta property="og:description" content="LAGポーカーの意味、TAGとの違い、リスク、規律をもって打つための目安をわかりやすく解説します。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "LAGポーカーとは？意味・戦略・TAGとの違い", "description": "LAGポーカーの意味、TAGとの違い、リスク、規律をもって打つための目安をわかりやすく解説します。", "url": "https://vincentcoachpoker.com/ja/blog/lag-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/lag-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "ja", "datePublished": "2026-12-24T13:31:56Z", "dateModified": "2026-12-24T13:31:56Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/lag/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "LAGポーカーとは？意味・戦略・TAGとの違い", "item": "https://vincentcoachpoker.com/ja/blog/lag-poker/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/lag/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/lag-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/lag-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/lag-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/lag-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/lag/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "LAGとは何の略ですか？", "acceptedAnswer": {"@type": "Answer", "text": "LAGは「ルーズアグレッシブ」の略です。より多くのポットに参加し、頻繁にベットやレイズをするプレイヤーを指します。"}}, {"@type": "Question", "name": "LAGとTAGの違いは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "どちらのスタイルもアグレッションを重視します。TAGはより狭いレンジをプレイし、LAGはポジションや相手に応じてレンジを広げます。"}}, {"@type": "Question", "name": "LAGプレイヤーは毎回ブラフをしますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。規律のあるLAGは、バリューハンド、ドロー、そしてボードや相手に応じて選んだブラフを組み合わせます。状況を考えずにあらゆる機会でベットするのは、制御のきかない攻撃性です。"}}, {"@type": "Question", "name": "初心者にLAGスタイルは向いていますか？", "acceptedAnswer": {"@type": "Answer", "text": "まずは基本を固め、しっかりしたTAGのプレイを身につけるほうが簡単なことが多いです。時の部屋のメンタリングプログラムでは、意欲のある初心者も歓迎しており、フォーマットとニーズに合わせた指導を行っています。"}}, {"@type": "Question", "name": "LAGプレイヤーにはどう対抗しますか？", "acceptedAnswer": {"@type": "Answer", "text": "ポジションがないときはレンジを絞り、よくコールする相手にはブラフを減らして、強いハンドでバリューを取りましょう。すべての勝負をエスカレートさせないことが大切です。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/lag/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/lag-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/lag-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/lag-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月24日公開</span>
+      <h1>LAGポーカーとは？意味・戦略・TAGとの違い</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="混み合ったポーカールームで、手前のプレイヤーが片手を上げている。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>LAG（ルーズアグレッシブ）は、より多くのハンドでポットに参加し、ベットやレイズを頻繁に使うスタイルです。TAGとの違いは、制御のきかない攻撃性ではなく、プレイするレンジの広さにあります。有効かどうかはポジション、相手、そして状況が悪くなったときに降りられるかどうかで決まります。</div>
+<p>ハンドをたくさんプレイするだけで、テーブルにプレッシャーをかけられるのでしょうか。<strong>LAGポーカー</strong>は「ルーズアグレッシブ」の略で、スタートハンドの選択を広げ、ベットとレイズを中心に組み立てるスタイルです。ただし、計画のないまま頻繁にポットへ入ると、コストは大きくなります。少額のステークスでこのアプローチを練習したい方は、まず<a href="/blog/comment-jouer-tres-lag-en-micro-efficacement/" hreflang="fr">マイクロステークスでLAGスタイルを打つ方法</a>を、手順を踏んで試してみてください。</p>
+<p>このスタイルは、毎ストリートでブラフを打つことでも、すべてのハンドをプレイすることでもありません。「より多くのポットに参加する」ことと「主導権を頻繁に握る」ことという、2つの別々の選択を組み合わせたものです。LAGプレイヤーかどうかを見極めるには、さまざまな場面での習慣、ポジション、そしてフロップ後の進め方を観察します。</p>
+<h2>LAGポーカーとは何を意味するのか</h2>
+<p>カットオフにいるプレイヤーが、タイトなプレイヤーよりも広い選択でレイズするところを想像してください。フロップ後は、強いハンドを表現できるときや、相手のレンジにプレッシャーをかけられるときに、よくベットします。この組み合わせが、<strong>ルーズアグレッシブなプレイヤー</strong>を、単に無謀なプレイヤーやパッシブなプレイヤーから区別します。</p>
+<p><a href="https://www.pokernews.com/pokerterms/lag.htm" target="_blank" rel="noopener noreferrer">PokerNewsのポーカー用語集</a>は、LAGを2つの軸で定義しています。より広いハンドレンジと、より多いベットまたはレイズです。頻繁にポットに入っても、コールするだけのプレイヤーは、むしろルーズパッシブです。逆に、よくベットしてもプレイするハンドが少ないプレイヤーは、LAGとは言えません。</p>
+<p>レンジの広さには、どのテーブルにも通用する基準はありません。プレイヤーの人数、ポジション、相手の傾向などによって変わります。大切なのは、毎回「広くプレイする」ことではなく、状況が正当化するときにハンドを加えることです。</p>
+<h2>LAGとTAGの違いは何か</h2>
+<p>一見すると、LAGとTAGはどちらもベットとレイズを重視するので、よく似ています。主な違いは<strong>プリフロップのハンド選択</strong>にあります。TAGプレイヤーはプレイするハンドが少なく、LAGプレイヤーはレンジを広げます。</p>
+<table>
+<li><strong>項目</strong> | <strong>LAG</strong> | <strong>TAG</strong></li>
+<li>ハンド選択 | 状況に応じて広い | より絞られている</li>
+<li>主導権 | 頻繁なレイズとベット | より狭いレンジでのレイズとベット</li>
+<li>注意点 | 増えるポストフロップの判断をうまく扱う | 読まれやすくなりすぎないようにする</li>
+</table>
+<p>この区別は、PokerStars Learnの<a href="https://www.pokerstars.com/poker/learn/news/aggressive-poker-plays-and-when-to-use-them/" target="_blank" rel="noopener noreferrer">ポーカーにおけるアグレッションの解説</a>でも触れられています。TAGもアグレッシブですが、より狭い選択でハンドに参加します。つまり、LAGとTAGの比較は、攻撃性と慎重さの対立ではありません。どれだけ多くのハンドでその攻撃性を使うかを決める話です。</p>
+<p>実力のあるプレイヤーは、状況に応じてリズムを変えることもできます。ボタンでは多めにオープンし、頻繁にレイズを受ける相手にはレンジを絞る、といった具合です。ベットとレイズの判断をさらに掘り下げたい方は、機械的なルールではなく状況に基づいて<a href="/blog/strategie-de-poker-agressif/" hreflang="fr">アグレッシブなポーカー戦略を身につける</a>ことをおすすめします。</p>
+<h2>ルーズアグレッシブなプレイヤーを見分けるには</h2>
+<p>派手なハンドが1回あっただけでは、相手にLAGというラベルを貼る根拠にはなりません。繰り返される習慣を見てください。定期的にポットに参加し、プレイしたハンドの多くでレイズし、フロップ後も攻撃を続けることが多いかどうかです。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="ポーカーテーブルでピンクのチップを持って座る人物。屋内のゲームルーム。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>オンラインでは、VPIPやPFRといったスタッツが、自発的にプレイしたハンドやプリフロップのレイズの手がかりになります。ただし、状況の観察やショーダウンの確認の代わりにはなりません。ライブでは、1回の大きなベットよりも、オープンするポジションや見せられたハンドに注目しましょう。</p>
+<p>また、規律のあるLAGと、計画なしに頻繁にベットするプレイヤーは区別する必要があります。上手なプレイヤーは場面を選び、手ごたえのある抵抗に遭えばペースを落とし、ボードのテクスチャーも考慮します。繰り返される攻撃だけでは、一貫した戦略の証明にはなりません。</p>
+<h2>ルーズアグレッシブなアプローチはいつ取るべきか</h2>
+<p>フォールドしすぎる相手に対しては、ポジションがあるときにレンジを広げることで、ショーダウンまで行かずにポットを獲得できる場合があります。ボタンに近い席は得られる情報が多く、ポストフロップの判断がしやすくなります。反対に、ポジションなしで多くのポットに入ると、ハンドの難易度が上がります。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-661cb3da-da2d-41c0-86e1-161d50def6de-img-2.webp" alt="チェックリストの図解：レンジを広げる前に、ポジション、相手のプロファイル、ポストフロップのプランを確認する。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>プレイを広げる前に、3つの点を確認しましょう。ポジション、相手が降りる傾向、そして後のストリートに向けたプランです。複数のプレイヤーがフロップまで頻繁についてくるなら、ブラフの価値は下がることが多くなります。このようなテーブルでの調整を学ぶには、<a href="/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/" hreflang="fr">ルーズなテーブルに合わせて戦略を調整する</a>方法が参考になります。</p>
+<p>私たちの指導では、確率、プリフロップのレンジ、ポストフロップのプレイ、相手のプロファイルの読み、そしてメンタル面のリークの管理に取り組みます。目的は、LAGスタイルを当てはめるために自動的にレイズする方法を探すことではなく、一つひとつの判断をその状況の中で検討することです。</p>
+<h2>LAGプレイヤーにはどう対応するか</h2>
+<p>頻繁にプレッシャーをかけてくる相手に対しては、すべてのハンドをレイズ合戦にしないようにしましょう。2026年9月19日公開のガイドで、<a href="https://www.888poker.com/magazine/strategy/how-to-play-loose-aggressive-poker" target="_blank" rel="noopener noreferrer">888pokerは、構造のあるLAGと無謀なプレイの違いを説明しています</a>。この攻撃性に対して検討すべき調整についても触れています。</p>
+<p>ポジションがないときは、ディフェンドするレンジを絞り、フロップ後にプレイしにくくなる境界線上のハンドは避けましょう。強いハンドを持っているときは、特にボードにわかりやすいドローがなければ、相手にベットを続けさせるのも一つの手です。ドローの多いボードでは、いつもスローダウンするのではなく、ハンドを守ってください。</p>
+<p>ブラフも慎重に選びましょう。相手がよくコールすることを見せているなら、プレッシャーだけではワンペアを降ろせません。相手がむしろルーズパッシブなら、プランは変わります。<a href="/blog/comment-exploiter-les-fish/" hreflang="fr">フィッシュを攻略する</a>には、強いハンドでバリューを取るためにより多くベットし、ブラフを減らします。</p>
+<p>最後に、相手がブラフだと結論づける前に、ポジション、ベットサイズ、コミュニティカードを観察してください。広いレンジには弱いハンドも含まれますが、強いハンドも含まれます。LAGというラベルだけでなく、相手のゲームプランに対応しましょう。</p>
+<section class="article-conclusion"><h2>LAGスタイルのまとめ</h2><p><strong>ルーズアグレッシブなスタイル</strong>は、広いプリフロップレンジと、頻繁なベットおよびレイズを組み合わせたものです。TAGとの違いはハンド選択にあり、際限のない攻撃性にはありません。取り入れる前に、ポジション、テーブルの傾向、ポストフロップのプランを評価してください。LAGと対戦するときは、選択的に、バリューを重視し、機械的な勝負は避けましょう。</p></section>
+<section class="brand-cta"><h2>ポーカーの上達を体系化する</h2><p>より広いレンジに移行するには、攻撃性を上げるだけでなく、判断そのものを鍛える必要があります。時の部屋では、キャッシュゲーム、トーナメント、その他のフォーマットのプレイヤーを、マンツーマン指導、判断の方法論、そして一緒に学ぶコミュニティでサポートしています。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>メンタリングプログラムは、リークの診断、相手の読み、そしてプリフロップからリバーまでの判断マトリクスをつなぎます。参加は申請制で、最初のステップは無料診断です。優先順位と取り組むべき課題を整理するには、<a href="/ja/diagnostic/">ポーカー診断で自分のプレイを見直して</a>みてください。</p></section>
+<section class="article-faq"><h2>よくある質問</h2>
+<h3>LAGとは何の略ですか？</h3><p>LAGは「ルーズアグレッシブ」の略です。より多くのポットに参加し、頻繁にベットやレイズをするプレイヤーを指します。</p>
+<h3>LAGとTAGの違いは何ですか？</h3><p>どちらのスタイルもアグレッションを重視します。TAGはより狭いレンジをプレイし、LAGはポジションや相手に応じてレンジを広げます。</p>
+<h3>LAGプレイヤーは毎回ブラフをしますか？</h3><p>いいえ。規律のあるLAGは、バリューハンド、ドロー、そしてボードや相手に応じて選んだブラフを組み合わせます。状況を考えずにあらゆる機会でベットするのは、制御のきかない攻撃性です。</p>
+<h3>初心者にLAGスタイルは向いていますか？</h3><p>まずは基本を固め、しっかりしたTAGのプレイを身につけるほうが簡単なことが多いです。時の部屋のメンタリングプログラムでは、意欲のある初心者も歓迎しており、フォーマットとニーズに合わせた指導を行っています。</p>
+<h3>LAGプレイヤーにはどう対抗しますか？</h3><p>ポジションがないときはレンジを絞り、よくコールする相手にはブラフを減らして、強いハンドでバリューを取りましょう。すべての勝負をエスカレートさせないことが大切です。</p>
+</section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
