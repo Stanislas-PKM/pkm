@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Gutshot nel poker: out, probabilità e quando chiamare · Vincent Coach Poker</title>
+<meta name="description" content="Gutshot nel poker: che cos’è, quanti out ha e che probabilità ci sono di prendere. Scopri quando conviene chiamare con un progetto di scala interno.">
+<link rel="canonical" href="https://vincentcoachpoker.com/it/blog/gutshot-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/it/blog/gutshot-poker/">
+<meta property="og:title" content="Gutshot nel poker: out, probabilità e quando chiamare">
+<meta property="og:description" content="Gutshot nel poker: che cos’è, quanti out ha e che probabilità ci sono di prendere. Scopri quando conviene chiamare con un progetto di scala interno.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Gutshot nel poker: out, probabilità e quando chiamare", "description": "Gutshot nel poker: che cos’è, quanti out ha e che probabilità ci sono di prendere. Scopri quando conviene chiamare con un progetto di scala interno.", "url": "https://vincentcoachpoker.com/it/blog/gutshot-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/it/blog/gutshot-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "it", "datePublished": "2026-12-24T10:32:05Z", "dateModified": "2026-12-24T10:32:05Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/it/la-mia-storia/", "jobTitle": "Coach di poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/gutshot/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/it/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/it/blog/"}, {"@type": "ListItem", "position": 3, "name": "Gutshot nel poker: out, probabilità e quando chiamare", "item": "https://vincentcoachpoker.com/it/blog/gutshot-poker/"}]}]}</script>
+<script src="/assets/i18n/it.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/gutshot/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/gutshot-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/gutshot-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/gutshot-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/gutshot-poker/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/gutshot-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/gutshot-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/gutshot-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/gutshot-draw-odds/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/gutshot/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Che cos’è un gutshot nel poker?", "acceptedAnswer": {"@type": "Answer", "text": "È un progetto di scala interno: manca un valore in mezzo a una sequenza di cinque. Una carta di quel valore completa la scala."}}, {"@type": "Question", "name": "Qual è la differenza tra un gutshot e un progetto aperto?", "acceptedAnswer": {"@type": "Answer", "text": "Il gutshot aspetta un solo valore interno, mentre un progetto aperto si completa con due valori alle estremità. Il progetto aperto ha quindi di solito più out."}}, {"@type": "Question", "name": "Un gutshot dà sempre quattro out?", "acceptedAnswer": {"@type": "Answer", "text": "Un gutshot semplice ha di solito quattro carte del valore mancante. Se alcune sono già note o non ti fanno vincere, il numero di out utili diminuisce."}}, {"@type": "Question", "name": "Conviene chiamare con un gutshot al flop?", "acceptedAnswer": {"@type": "Answer", "text": "Non sempre. Confronta il prezzo della chiamata con le tue probabilità di prendere, verifica la qualità degli out e considera le puntate che potresti affrontare dopo."}}, {"@type": "Question", "name": "Come si lavora sulle decisioni con i progetti?", "acceptedAnswer": {"@type": "Answer", "text": "Allenati a individuare gli out, a calcolare le pot odds e ad anticipare il resto dell’azione. La Stanza del Tempo offre un mentoring personalizzato ai giocatori che vogliono strutturare la propria crescita."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/it/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Apri il menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/it/">Home</a></li>
+      <li><a href="/it/la-mia-storia/">La mia storia</a></li>
+      <li><a href="/it/coaching-poker/">La Stanza del Tempo</a></li>
+      <li><a href="/it/testimonianze/">Testimonianze</a></li>
+      <li><a href="/it/blog/">Blog</a></li>
+      <li><a class="btn" href="/it/diagnosi/">Diagnosi gratuita</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Scopri il canale YouTube (in francese)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Lingua : Italiano"><span data-flag="it">IT</span></summary><span class="lang-list"><a href="/blog/gutshot/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/gutshot-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/gutshot-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/gutshot-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/gutshot-poker/" hreflang="de" lang="de" data-flag="de">Deutsch</a><span lang="it" data-flag="it" aria-current="true">Italiano</span><a href="/pl/blog/gutshot-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/gutshot-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/gutshot-draw-odds/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Pubblicato il 24 dicembre 2026</span>
+      <h1>Gutshot nel poker: out, probabilità e quando chiamare</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Sala da poker animata, con un giocatore seduto in primo piano e altri tavoli sullo sfondo." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Riepilogo:</strong> Un gutshot è un progetto di scala interno: una sola carta può completare la scala, quindi di solito hai quattro out. Al flop questo significa circa l’8,5% di probabilità di prendere al turn e il 16,5% entro il river se vedi entrambe le carte. Per decidere se pagare, confronta queste probabilità con il prezzo della chiamata e controlla che i tuoi out siano davvero vincenti.</div>
+<p>Quattro carte verso una scala bastano per giustificare una chiamata? Non automaticamente. Un <strong>gutshot</strong>, detto anche progetto di scala interno, ti offre meno carte utili di un progetto aperto. Per <a href="/blog/comment-prendre-des-decisions-grace-aux-probabilites-au-poker/" hreflang="fr">prendere decisioni grazie alle probabilità nel poker</a>, conta i tuoi out, poi confrontane il valore con il prezzo richiesto e con la situazione di gioco.</p>
+<p>Nel Texas Hold’em questo progetto compare quando le tue carte e il flop formano quattro valori su cinque, con un solo valore mancante in mezzo. Il seme della carta non conta per completare la scala. Prendere quella carta, però, non garantisce di vincere il piatto: un avversario può avere una mano migliore, oppure il board può diventare pericoloso.</p>
+<h2>Che cos’è un gutshot nel poker?</h2>
+<p>Immagina di avere 9 e 8 e che il flop sia J, 7, 2. Un 10 completerebbe la scala 7, 8, 9, 10, J. Poiché quel valore manca all’interno della sequenza, hai un <strong>gutshot</strong>, chiamato anche <strong>belly buster</strong>.</p>
+<p>In un mazzo standard restano normalmente disponibili quattro carte del valore mancante. Sono i tuoi <strong>out</strong>, cioè le carte che possono migliorare la tua mano. La guida di PokerTracking del 7 novembre 2026 offre questa <a href="https://www.pokertracking.com/resources/gutshot-odds" target="_blank" rel="noopener noreferrer">definizione di gutshot</a> e ricorda che un progetto classico di questo tipo ha quattro out, a patto che siano ancora disponibili.</p>
+<p>La differenza con un progetto aperto è facile da visualizzare. Con 9 e 8 su un flop 7, 6, K, un 5 o un 10 completa la scala: entrambe le estremità sono aperte, il che di solito dà otto out. Un gutshot classico aspetta un solo valore in mezzo e quindi ha meno possibilità di arrivare.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Una persona seduta a un tavolo da poker tiene in mano dei chip rosa, in una sala da gioco al chiuso." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Come riconoscere un progetto di scala interno?</h2>
+<p>Per prima cosa individua la migliore scala di cinque valori che puoi formare con le tue carte e il board. Se sono presenti quattro valori e ne manca uno solo, in mezzo, hai un gutshot. Per esempio, 6 e 8 in mano su un flop 5, 9, K hanno bisogno di un 7 per formare 5, 6, 7, 8, 9.</p>
+<p>Non confondere il numero di carte visibili con il numero di out. Un gutshot semplice ha di solito quattro out, ma una carta mancante può essere già nota o bloccata. Al contrario, un doppio gutshot ha due valori interni possibili. Se restano quattro carte per ogni valore, ha otto out distinti, come un progetto aperto.</p>
+<p>Verifica poi che queste carte migliorino davvero la tua mano. Se un 10 completa la tua scala ma dà anche un colore possibile all’avversario, non è sempre un out vincente. Gli out che completano la tua mano lasciando però all’avversario una combinazione migliore sono spesso chiamati out «sporchi».</p>
+<h2>Quali sono le probabilità di un gutshot?</h2>
+<p>Dopo il flop, per un giocatore che conosce le sue due carte coperte e le tre carte comuni, 47 carte non sono visibili. Con quattro out disponibili, la probabilità di prenderne uno alla carta successiva è di 4 su 47, cioè circa l’8,5%. Se il turn non ti aiuta, la probabilità di prendere al river è simile, circa l’8,7%.</p>
+<p>Se vedi sia il turn sia il river, la probabilità di prendere almeno uno dei tuoi quattro out arriva a circa il 16,5%. La guida della World Poker Federation, con calcoli datati ottobre 2026, riassume le <a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" target="_blank" rel="noopener noreferrer">probabilità dei progetti più comuni</a> nel Texas Hold’em.</p>
+<table>
+<li></li>
+</table>
+<table>
+<li></li>
+</table>
+<table>
+<li></li>
+</table>
+<p>Questi riferimenti presuppongono che i tuoi out siano disponibili e che ti facciano vincere. Non significano che prenderai la mano esattamente una volta su sei: è una frequenza teorica su un gran numero di situazioni comparabili. I giocatori anglofoni chiamano spesso questi calcoli <em>gutshot odds</em>.</p>
+<h2>Quando le probabilità giustificano una chiamata?</h2>
+<p>Confronta la probabilità di prendere con le pot odds, cioè l’importo da pagare rapportato al piatto finale dopo la tua chiamata. Se il piatto contiene 100 chip e il tuo avversario punta 25, devi pagare 25 per un piatto finale di 150. Ti serve quindi circa il 16,7% di equity per chiamare, senza contare i guadagni futuri.</p>
+<p>Un gutshot classico ha circa il 16,5% di probabilità di prendere entro il river se vengono distribuite entrambe le carte. Il valore è leggermente inferiore alla soglia dell’esempio, e non è detto che vedrai il river gratis dopo aver pagato la puntata al flop. Se il turn non completa il tuo progetto e l’avversario punta ancora, dovrai prendere una nuova decisione.</p>
+<p>Le pot odds da sole non bastano. Considera la tua posizione, la dimensione delle puntate future e il rischio che i tuoi out siano «sporchi». Se paghi al flop per una sola carta, confronta piuttosto il tuo prezzo con l’8,5% circa di probabilità di prendere subito, poi rivaluta la situazione al turn.</p>
+<p>Per strutturare questi calcoli insieme alla lettura della mano avversaria, leggi il nostro articolo sulla <a href="/it/blog/gto-poker/">strategia GTO nel poker</a>. Una regola rapida può aiutarti a stimare le probabilità, ma non sostituisce il conteggio degli out vivi né l’analisi della puntata.</p>
+<h2>Quali altri fattori cambiano il valore del gutshot?</h2>
+<p>Un progetto interno può diventare più interessante quando si accompagna ad altre possibilità di miglioramento. Una overcard, un progetto di colore o carte che permettono un bluff possono aumentare la tua equity complessiva. Ma somma gli out solo dopo aver verificato che siano distinti e che non diano contemporaneamente una mano vincente all’avversario.</p>
+<p>Una tabella di probabilità pubblicata da Card Player a febbraio 2026 indica circa il 45% di probabilità di prendere entro il river in una situazione con 12 out. Questo valore descrive la probabilità di completare una mano, non automaticamente l’equity contro una combinazione avversaria precisa. I blocker, le carte comuni e la possibilità di dividere il piatto possono cambiare questa equity.</p>
+<p>La tua decisione dipende anche dall’azione possibile dopo il flop. In posizione puoi a volte vedere la carta successiva senza pagare una nuova puntata se l’avversario passa. Fuori posizione rischi più spesso di dover investire al turn. Per approfondire l’applicazione di questi concetti a scenari diversi, trovi altre <a href="/blog/strategies-de-poker-avancees/" hreflang="fr">strategie di poker avanzate</a>.</p>
+<section class="article-conclusion"><h2>Gutshot: da ricordare</h2><p>Un gutshot classico è un progetto di scala interno con quattro out quando sono tutti disponibili. Al flop ricorda circa l’8,5% di probabilità di prendere al turn e il 16,5% entro il river se vedi entrambe le carte. Prima di chiamare, verifica che i tuoi out siano vincenti, confronta il prezzo della chiamata con la tua equity e anticipa l’azione possibile al turn.</p></section>
+<section class="brand-cta"><h2>Struttura le tue decisioni al tavolo</h2><p>Contare gli out è un primo passo, ma una decisione solida tiene conto anche delle puntate, della posizione e del profilo dell’avversario. Se vuoi lavorare su questi elementi con un coach in carne e ossa, il nostro programma di mentoring è pensato per giocatori motivati, dai principianti determinati ai giocatori che non riescono più a crescere.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Stanza del Tempo unisce affiancamento individuale, contenuti strutturati e community, con un lavoro adatto al tuo formato e alle tue difficoltà. L’accesso avviene su candidatura, a partire dalla diagnosi gratuita. Per saperne di più sul <a href="https://vincentcoachpoker.com">nostro programma di mentoring di poker personalizzato</a>, visita il sito e valuta se è adatto ai tuoi obiettivi.</p></section>
+<section class="article-faq"><h2>Domande frequenti</h2><h3>Che cos’è un gutshot nel poker?</h3><p>È un progetto di scala interno: manca un valore in mezzo a una sequenza di cinque. Una carta di quel valore completa la scala.</p><h3>Qual è la differenza tra un gutshot e un progetto aperto?</h3><p>Il gutshot aspetta un solo valore interno, mentre un progetto aperto si completa con due valori alle estremità. Il progetto aperto ha quindi di solito più out.</p><h3>Un gutshot dà sempre quattro out?</h3><p>Un gutshot semplice ha di solito quattro carte del valore mancante. Se alcune sono già note o non ti fanno vincere, il numero di out utili diminuisce.</p><h3>Conviene chiamare con un gutshot al flop?</h3><p>Non sempre. Confronta il prezzo della chiamata con le tue probabilità di prendere, verifica la qualità degli out e considera le puntate che potresti affrontare dopo.</p><h3>Come si lavora sulle decisioni con i progetti?</h3><p>Allenati a individuare gli out, a calcolare le pot odds e ad anticipare il resto dell’azione. La Stanza del Tempo offre un mentoring personalizzato ai giocatori che vogliono strutturare la propria crescita.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quale leak ti costa di più?</p>
+        <p>La diagnosi gratuita in 9 domande: subito il tuo leak n. 1, poi la classifica completa e la guida ai 7 leak.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/it/diagnosi/">Fai la diagnosi gratuita</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Scopri il canale YouTube (in francese)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/it/">Vincent Coach Poker</a>
+        <p>La mia missione: aiutare i giocatori di poker a generare un reddito regolare e duraturo ai tavoli con il metodo dell'Equazione 3D.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Link</h3>
+        <ul>
+          <li><a href="/it/">Home</a></li>
+          <li><a href="/it/la-mia-storia/">La mia storia</a></li>
+          <li><a href="/it/coaching-poker/">La Stanza del Tempo</a></li>
+          <li><a href="/it/coaching-poker/" data-seo="coaching">Coaching poker</a></li>
+          <li><a href="/it/testimonianze/">Testimonianze</a></li>
+          <li><a href="/it/blog/">Blog</a></li>
+          <li><a href="/it/guida-leak-poker/">Guida ai 7 leak</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condizioni di vendita</a> · <a href="/mentions-legales/" hreflang="fr">Note legali</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/it/diagnosi/">Fai la diagnosi gratuita</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

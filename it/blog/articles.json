@@ -25,6 +25,14 @@
     "title": "GTO nel poker: capire l’equilibrio e decidere meglio",
     "updated_at": "2026-12-23T10:32:10.718379Z"
   },
+  "302b1c57-b301-4324-b23b-9e24a9fb137f": {
+    "image_alt": "Diversi giocatori maneggiano carte e fiche attorno a dei tavoli da poker in una sala interna.",
+    "meta_description": "Open shove poker nei tornei: valuta stack, posizione, fold equity e ICM per scegliere tra all-in, min-raise o fold preflop.",
+    "published_at": "2026-12-24T10:32:05.274683Z",
+    "slug": "open-shove-poker",
+    "source_revision": "1797419115182500",
+    "title": "Open shove poker: quando andare all-in preflop"
+  },
   "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
     "image_alt": "Una persona tiene in mano chip rosa a un tavolo da poker, in una sala da gioco al chiuso.",
     "meta_description": "Difesa nei pot 3bet poker tra cutoff e bottone: range preflop, scelta tra call e 4bet e aggiustamenti postflop in base a flop e stack.",
@@ -32,6 +40,14 @@
     "slug": "difesa-3bet-poker",
     "source_revision": "1797837583159306",
     "title": "Difesa nei pot 3bet: cutoff contro bottone nel poker"
+  },
+  "62578187-8abb-495c-aabd-0d3b59b2595d": {
+    "image_alt": "Sala da poker animata, con un giocatore seduto in primo piano e altri tavoli sullo sfondo.",
+    "meta_description": "Gutshot nel poker: che cos’è, quanti out ha e che probabilità ci sono di prendere. Scopri quando conviene chiamare con un progetto di scala interno.",
+    "published_at": "2026-12-24T10:32:05.275704Z",
+    "slug": "gutshot-poker",
+    "source_revision": "1795079378370458",
+    "title": "Gutshot nel poker: out, probabilità e quando chiamare"
   },
   "7f832c2e-a890-44e2-87b2-cbb28645db73": {
     "image_alt": "Sala da poker animata, una persona in primo piano e diversi tavoli sullo sfondo.",
@@ -48,6 +64,14 @@
     "slug": "come-bluffare-a-poker",
     "source_revision": "1797348177614728",
     "title": "Come bluffare a poker: quando e con quale linea"
+  },
+  "8eb52c05-58f1-4f5a-9190-a77bfd1b2621": {
+    "image_alt": "Sala da poker affollata, con un giocatore in primo piano e tavoli occupati sullo sfondo.",
+    "meta_description": "Gestione bankroll poker: quanti buy-in servono nel cash game, nei tornei e nei sit and go per limitare i rischi e giocare senza pressione.",
+    "published_at": "2026-12-24T10:32:05.276577Z",
+    "slug": "gestione-bankroll-poker",
+    "source_revision": "1797970813094660",
+    "title": "Gestione bankroll poker: quanti buy-in per formato"
   },
   "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
     "image_alt": "Sala da poker affollata, con una persona in primo piano seduta a un tavolo.",
@@ -72,5 +96,21 @@
     "slug": "tilt-poker",
     "source_revision": "1797348129002365",
     "title": "Tilt nel poker: come mantenere la calma al tavolo"
+  },
+  "ff392c70-28bb-4101-96af-7b8810b64641": {
+    "image_alt": "Sala da poker interna affollata, con una persona seduta in primo piano e diversi tavoli occupati.",
+    "meta_description": "Coppia di jack preflop: come valutare JJ in base a posizione, stack, rilanci e profili degli avversari, per decidere meglio al tavolo.",
+    "published_at": "2026-12-24T10:32:05.279373Z",
+    "slug": "coppia-di-jack-preflop",
+    "source_revision": "1798009894343917",
+    "title": "Coppia di jack preflop: come giocare JJ nel contesto"
+  },
+  "ffe30d7b-fada-452c-a7c7-12056d86afcd": {
+    "image_alt": "Diversi giocatori maneggiano chip e carte attorno a un tavolo in una sala da poker.",
+    "meta_description": "Steal dei blinds a poker: scopri come rubare i bui a No Limit Hold’em con il range giusto, la size corretta e le letture degli stack nel cash e nei tornei.",
+    "published_at": "2026-12-24T10:32:05.280519Z",
+    "slug": "steal-blinds-poker",
+    "source_revision": "1797982644529970",
+    "title": "Steal dei blinds a poker: come rubare i bui al NLHE"
   }
 }
