@@ -1060,12 +1060,36 @@
   </url>
   <url>
     <loc>https://vincentcoachpoker.com/blog/la-force-dune-paire-de-valets-preflop/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/la-force-dune-paire-de-valets-preflop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/par-de-jotas-poker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/la-force-dune-paire-de-valets-preflop/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/es/blog/par-de-jotas-poker/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/la-force-dune-paire-de-valets-preflop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/par-de-jotas-poker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/la-force-dune-paire-de-valets-preflop/"/>
     <lastmod>2026-12-23</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/robar-ciegas-poker/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/stil-blaindov-v-pokere/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kradziez-blindow-poker/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/blind-steal-poker/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/steal-blinds-texas-holdem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/es/blog/robar-ciegas-poker/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/robar-ciegas-poker/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/stil-blaindov-v-pokere/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kradziez-blindow-poker/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/blind-steal-poker/"/>
@@ -1077,6 +1101,7 @@
   <url>
     <loc>https://vincentcoachpoker.com/ru/blog/stil-blaindov-v-pokere/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/robar-ciegas-poker/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/stil-blaindov-v-pokere/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kradziez-blindow-poker/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/blind-steal-poker/"/>
@@ -1088,6 +1113,7 @@
   <url>
     <loc>https://vincentcoachpoker.com/pl/blog/kradziez-blindow-poker/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/robar-ciegas-poker/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/stil-blaindov-v-pokere/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kradziez-blindow-poker/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/blind-steal-poker/"/>
@@ -1099,6 +1125,7 @@
   <url>
     <loc>https://vincentcoachpoker.com/ja/blog/blind-steal-poker/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/robar-ciegas-poker/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/stil-blaindov-v-pokere/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kradziez-blindow-poker/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/blind-steal-poker/"/>
@@ -1110,6 +1137,7 @@
   <url>
     <loc>https://vincentcoachpoker.com/zh/blog/steal-blinds-texas-holdem/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/robar-ciegas-poker/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/stil-blaindov-v-pokere/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kradziez-blindow-poker/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/blind-steal-poker/"/>
@@ -1587,6 +1615,7 @@
     <loc>https://vincentcoachpoker.com/blog/lag/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/lag/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/lag-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/lag-poker/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/lag/"/>
     <lastmod>2026-12-20</lastmod>
     <priority>0.6</priority>
@@ -1595,6 +1624,16 @@
     <loc>https://vincentcoachpoker.com/en/blog/lag-poker/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/lag/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/lag-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/lag-poker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/lag/"/>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/es/blog/lag-poker/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/lag/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/lag-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/lag-poker/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/lag/"/>
     <lastmod>2026-12-20</lastmod>
     <priority>0.6</priority>
@@ -1603,6 +1642,7 @@
     <loc>https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-bankroll-management-brm/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/brm-poker-bankroll/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"/>
     <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
@@ -1611,6 +1651,16 @@
     <loc>https://vincentcoachpoker.com/en/blog/poker-bankroll-management-brm/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-bankroll-management-brm/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/brm-poker-bankroll/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/es/blog/brm-poker-bankroll/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-bankroll-management-brm/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/brm-poker-bankroll/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"/>
     <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
@@ -1619,6 +1669,7 @@
     <loc>https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/estrategia-mesas-loose-poker/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/"/>
     <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
@@ -1627,6 +1678,16 @@
     <loc>https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/estrategia-mesas-loose-poker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/es/blog/estrategia-mesas-loose-poker/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/estrategia-mesas-loose-poker/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/"/>
     <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>

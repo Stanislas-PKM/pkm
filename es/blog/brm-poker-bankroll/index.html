@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Bankroll en póker: ¿hay un BRM bueno o malo? · Vincent Coach Poker</title>
+<meta name="description" content="Bankroll management en póker: no existe un BRM universal. Adapta tus umbrales al formato, la varianza y el riesgo que aceptas.">
+<link rel="canonical" href="https://vincentcoachpoker.com/es/blog/brm-poker-bankroll/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/es/blog/brm-poker-bankroll/">
+<meta property="og:title" content="Bankroll en póker: ¿hay un BRM bueno o malo?">
+<meta property="og:description" content="Bankroll management en póker: no existe un BRM universal. Adapta tus umbrales al formato, la varianza y el riesgo que aceptas.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Bankroll en póker: ¿hay un BRM bueno o malo?", "description": "Bankroll management en póker: no existe un BRM universal. Adapta tus umbrales al formato, la varianza y el riesgo que aceptas.", "url": "https://vincentcoachpoker.com/es/blog/brm-poker-bankroll/", "mainEntityOfPage": "https://vincentcoachpoker.com/es/blog/brm-poker-bankroll/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "es", "datePublished": "2026-12-24T07:32:58Z", "dateModified": "2026-12-24T07:32:58Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/es/mi-historia/", "jobTitle": "Coach de póker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://vincentcoachpoker.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Bankroll en póker: ¿hay un BRM bueno o malo?", "item": "https://vincentcoachpoker.com/es/blog/brm-poker-bankroll/"}]}]}</script>
+<script src="/assets/i18n/es.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/poker-bankroll-management-brm/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/brm-poker-bankroll/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Existe un BRM objetivamente bueno para todos los jugadores?", "acceptedAnswer": {"@type": "Answer", "text": "No, porque el formato, el edge, los objetivos y la tolerancia al riesgo son distintos. Un BRM adecuado es coherente con tu presupuesto y con las reglas que puedes cumplir."}}, {"@type": "Question", "name": "¿Cómo elijo el número de buy-ins para mi bankroll?", "acceptedAnswer": {"@type": "Answer", "text": "Empieza por tener en cuenta el formato y el buy-in medio que realmente pones en juego. Elige un margen que tu presupuesto pueda soportar y luego fija tus umbrales para subir y bajar de límite."}}, {"@type": "Question", "name": "¿Un jugador recreativo debe aplicar las mismas reglas que un jugador regular?", "acceptedAnswer": {"@type": "Answer", "text": "No necesariamente, porque sus objetivos, su volumen y su capacidad para reconstruir la reserva son distintos. En cualquier caso, la bankroll debe permanecer separada del dinero necesario para la vida diaria."}}, {"@type": "Question", "name": "¿Cuándo hay que bajar de límite?", "acceptedAnswer": {"@type": "Answer", "text": "Baja cuando tu reserva alcance el umbral definido en tu plan, en lugar de esperar a una nueva pérdida. Una bajada prevista de antemano es una medida de gestión, no un juicio sobre tu nivel."}}, {"@type": "Question", "name": "¿Puede un acompañamiento ayudar a construir un método de BRM?", "acceptedAnswer": {"@type": "Answer", "text": "En la Sala del Tiempo trabajamos las probabilidades, las decisiones, el formato de juego y la preparación mental con un acompañamiento individual adaptado a las dificultades de cada jugador. Este acompañamiento puede estructurar tu progresión, pero el control de tu presupuesto sigue siendo tu responsabilidad."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/es/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir el menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/es/">Inicio</a></li>
+      <li><a href="/es/mi-historia/">Mi historia</a></li>
+      <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+      <li><a href="/es/testimonios/">Testimonios</a></li>
+      <li><a href="/es/blog/">Artículos</a></li>
+      <li><a class="btn" href="/es/diagnostico/">Diagnóstico gratis</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Idioma : Español"><span data-flag="es">ES</span></summary><span class="lang-list"><a href="/blog/bankroll-il-ny-a-pas-de-bon-ou-de-mauvais-brm/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/poker-bankroll-management-brm/" hreflang="en" lang="en" data-flag="gb">English</a><span lang="es" data-flag="es" aria-current="true">Español</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publicado el 24 de diciembre de 2026</span>
+      <h1>Bankroll en póker: ¿hay un BRM bueno o malo?</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Varios jugadores manejan fichas y cartas alrededor de una mesa en una sala de póker." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Resumen:</strong> No existe un BRM universalmente bueno o malo: un marco adecuado depende del formato, de la varianza, de tu edge, de tu volumen y del riesgo financiero que aceptas. Separa el dinero que dedicas al póker de tus gastos corrientes, fija de antemano tus umbrales para subir y bajar de límite, y ajústalos cuando cambien tus condiciones.</div>
+<p>Una regla de 30 buy-ins puede parecerle prudente a un jugador y demasiado arriesgada a otro. El <strong>BRM en el póker</strong> no es un número que se copia, sino un marco que depende de tu juego, de tus objetivos y de tu capacidad para soportar las rachas negativas. Para comparar los formatos antes de fijar tu umbral, puedes <a href="/es/blog/bankroll-poker/">elegir tu bankroll según tu formato de póker</a>.</p>
+<p>Decir que no hay un BRM bueno o malo no significa que todas las decisiones valgan lo mismo. Una bankroll separada, apuestas coherentes y una regla para bajar de límite siguen siendo esenciales, aunque su calibración varíe. La <strong>gestión de bankroll en el póker</strong> equilibra progresión y protección frente a la <strong>varianza en el póker</strong>. En materia de <strong>bankroll management</strong>, lo que importa es construir un marco sostenible en lugar de perseguir las pérdidas.</p>
+<h2>Por qué ningún BRM sirve para todos los perfiles</h2>
+<p>Dos jugadores pueden elegir el mismo límite y necesitar reservas distintas. Uno juega por ocio, puede parar sin consecuencias y acepta reconstruir su reserva. El otro depende más de sus resultados o no puede absorber una pérdida importante. Una regla idéntica no responde necesariamente a sus necesidades.</p>
+<p>El BRM organiza el capital dedicado al juego, las apuestas que arriesgas y las decisiones de subir o bajar de límite. No mide tu nivel y no crea ninguna ventaja estratégica. Un estudio teórico publicado en 2015 sobre la gestión de bankroll en torneos concluye que el retorno sobre la inversión estimado no basta para determinar una política óptima. La estructura de premios también cuenta, como muestra este <a href="https://publications.lib.chalmers.se/records/fulltext/223058/local_223058.pdf#page=1" target="_blank" rel="noopener noreferrer">estudio sobre torneos</a>.</p>
+<p>Un marco prudente puede limitar la exposición financiera, pero ralentiza la subida de límites. Un marco más agresivo da más oportunidades de jugar más alto, a costa de aumentar el riesgo de tener que bajar o de perder la reserva. La elección correcta depende del equilibrio que estés dispuesto a asumir, no de una fórmula mágica.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Una persona sentada sostiene fichas rosas en una mesa de póker, con otras personas visibles al fondo." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>¿Qué parámetros cambian el nivel de riesgo?</h2>
+<p>Empieza por distinguir tu edge, es decir, tu ventaja estimada sobre los rivales, de la varianza del formato. Tu edge influye en tu esperanza de ganancia, mientras que los resultados a corto plazo pueden oscilar alrededor de esa esperanza. Una buena racha no demuestra, por sí sola, que le ganes de forma sostenida a un límite.</p>
+<p>El formato también cuenta. Los torneos con campos grandes suelen concentrar las ganancias en los mejores puestos, mientras que en el cash game puedes levantarte de una mesa y elegir otro buy-in. Los formatos rápidos y los premios variables también pueden hacer los resultados más irregulares. Estas diferencias exigen reservas y reglas distintas.</p>
+<p>Por último, tu volumen, tu capacidad para bajar de límite y tu tolerancia a las pérdidas modifican el marco útil. Un jugador que acepta bajar rápido puede plantear su plan de otra manera que uno que quiere mantenerse en un límite concreto. Si todavía te cuesta estimar tu nivel, un margen más amplio reduce la presión de una mala racha.</p>
+<h2>¿Qué referencias considerar según el formato?</h2>
+<p>En 2026, Pokerfuse propone rangos generales de unos 20 a 50 buy-ins o más en cash game, de 40 a 100 o más en Sit &amp; Go, y de 100 a 300 o más en MTT o en formatos jackpot. Estas referencias no son umbrales universales: la guía las relaciona, entre otros factores, con la bankroll, el win rate, la varianza y la posibilidad de bajar de límite. Consulta las <a href="https://pokerfuse.com/learn-poker/basics/bankroll-management/" target="_blank" rel="noopener noreferrer">referencias de Pokerfuse</a> como punto de partida, no como regla automática.</p>
+<p>Para comparar dos formatos, mira el buy-in medio que realmente pones en juego, y no solo el coste de entrada anunciado. En torneos, los re-entries y los add-ons aumentan la exposición total. En cash game, razona en buy-ins según las fichas con las que te sientas a la mesa. Si juegas varios formatos, separa sus reservas o calcula tu presupuesto según el formato que exija el margen más amplio.</p>
+<p>Después puedes comparar las referencias con tu situación. Si el límite superior exige una reserva que te obligaría a tocar tu presupuesto corriente, no es adecuado para tu capital de juego. Si tu objetivo es determinar un umbral por formato, <a href="/es/blog/gestionar-varianza-poker/">proteger tu bankroll frente a la varianza</a> empieza por adaptar tus apuestas y tu reserva a las oscilaciones que aceptas.</p>
+<h2>Convertir tus preferencias en reglas escritas</h2>
+<p>Imagina que te tienta subir de límite tras unas cuantas sesiones ganadoras, y luego intentar recuperarte después de una pérdida. Un plan hecho en frío permite sustituir esas reacciones por decisiones previstas de antemano. Anota tu capital dedicado al póker, tu buy-in medio y los umbrales que activan una subida o una bajada.</p>
+<ol>
+<li><strong>Separa tu presupuesto.</strong> Usa únicamente una suma cuya pérdida no comprometa tus gastos esenciales.</li>
+<li><strong>Elige tus límites.</strong> Calcula cuántos buy-ins cubre tu reserva en cada formato.</li>
+<li><strong>Fija los umbrales.</strong> Decide de antemano cuándo subes, cuándo bajas y qué pérdida máxima aceptas para probar un límite superior.</li>
+<li><strong>Reevalúa con calma.</strong> Analiza tus decisiones y tus resultados sin confundir un downswing con una prueba de que juegas mal.</li>
+</ol>
+<p>Una regla útil tiene que poder aplicarse cuando una sesión se vuelve incómoda. Para trabajar la disciplina y las etapas de una progresión, también puedes <a href="/blog/comment-monter-sa-roll-rapidement-et-sans-swings/" hreflang="fr">hacer crecer tu bankroll sin sufrir los swings</a>. Si las pérdidas te empujan a cambiar de límite para recuperar más rápido, haz una pausa en lugar de modificar tu plan bajo el efecto de la emoción.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cdeef3a1-1101-4ea7-abf9-d95ff3b836aa-img-2.webp" alt="Infografía en cuatro pasos para separar el presupuesto de póker, adaptar el BRM al formato, fijar los umbrales y reevaluar el plan." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Separar el BRM del control de tu juego</h2>
+<p>En Francia, la ANJ indica que los operadores deben pedir a los jugadores que fijen límites de depósito y de apuestas. En el póker, un límite de tiempo de juego también forma parte de los dispositivos previstos. Estas salvaguardas enmarcan la práctica, pero no sustituyen tu presupuesto personal ni tus reglas de BRM. Los detalles figuran en los <a href="https://anj.fr/foire-aux-questions/gestion-du-compte-joueur/quest-ce-que-les-limites-de-jeux-dargent-comment-les" target="_blank" rel="noopener noreferrer">límites de juego descritos por la ANJ</a>.</p>
+<p>Si notas que juegas para recuperar una pérdida, que superas el presupuesto fijado o que te cuesta parar, suspende el juego y pide ayuda. Para analizar mejor la reacción ante los swings y las decisiones que los acompañan, también tratamos la dimensión mental en nuestro contenido sobre <a href="/blog/gerer-les-swings-au-poker/" hreflang="fr">la gestión de los swings en el póker</a>.</p>
+<section class="article-conclusion"><h2>En resumen</h2><p>Un buen BRM es el que se corresponde con tu formato, tu edge estimado, tu capacidad financiera y el riesgo que aceptas. Separa la bankroll de los gastos corrientes, escribe tus reglas para subir y bajar de límite, y respétalas incluso durante una racha difícil. Las referencias numéricas pueden orientar tu elección, pero no sustituyen una decisión adaptada a tu situación.</p></section>
+<section class="brand-cta"><h2>Haz balance de tu progresión en el póker</h2><p>Definir un BRM es una cosa; aplicarlo mientras corriges las decisiones que afectan a tu juego es otra. En la Sala del Tiempo ofrecemos un programa de mentoría con acompañamiento individual, un método estructurado y un trabajo adaptado a tu formato, a tus dificultades técnicas y a tu preparación mental. El acceso es por solicitud, empezando por el diagnóstico gratis.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>El trabajo se centra en tus decisiones y en tu progresión, sin promesa de resultados. Puedes <a href="/es/diagnostico/">hacer balance de tu progresión en el póker</a> con el diagnóstico gratis y determinar qué siguiente paso se ajusta a tus necesidades.</p></section>
+<section class="article-faq"><h2>Preguntas frecuentes</h2><h3>¿Existe un BRM objetivamente bueno para todos los jugadores?</h3><p>No, porque el formato, el edge, los objetivos y la tolerancia al riesgo son distintos. Un BRM adecuado es coherente con tu presupuesto y con las reglas que puedes cumplir.</p><h3>¿Cómo elijo el número de buy-ins para mi bankroll?</h3><p>Empieza por tener en cuenta el formato y el buy-in medio que realmente pones en juego. Elige un margen que tu presupuesto pueda soportar y luego fija tus umbrales para subir y bajar de límite.</p><h3>¿Un jugador recreativo debe aplicar las mismas reglas que un jugador regular?</h3><p>No necesariamente, porque sus objetivos, su volumen y su capacidad para reconstruir la reserva son distintos. En cualquier caso, la bankroll debe permanecer separada del dinero necesario para la vida diaria.</p><h3>¿Cuándo hay que bajar de límite?</h3><p>Baja cuando tu reserva alcance el umbral definido en tu plan, en lugar de esperar a una nueva pérdida. Una bajada prevista de antemano es una medida de gestión, no un juicio sobre tu nivel.</p><h3>¿Puede un acompañamiento ayudar a construir un método de BRM?</h3><p>En la Sala del Tiempo trabajamos las probabilidades, las decisiones, el formato de juego y la preparación mental con un acompañamiento individual adaptado a las dificultades de cada jugador. Este acompañamiento puede estructurar tu progresión, pero el control de tu presupuesto sigue siendo tu responsabilidad.</p></section>
+
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">¿Qué fuga te cuesta más dinero?</p>
+        <p>El diagnóstico gratis en 9 preguntas: tu fuga n.º 1 al instante, y después tu clasificación completa y la guía de las 7 fugas.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/es/">Vincent Coach Poker</a>
+        <p>Mi misión: ayudar a los jugadores de póker a generar un ingreso regular y duradero en las mesas con el método de la Ecuación 3D.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/mi-historia/">Mi historia</a></li>
+          <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+          <li><a href="/es/coaching-poker/" data-seo="coaching">Coaching de póker</a></li>
+          <li><a href="/es/testimonios/">Testimonios</a></li>
+          <li><a href="/es/blog/">Artículos</a></li>
+          <li><a href="/es/guia-fugas-poker/">Guía de las 7 fugas</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condiciones de venta (en francés)</a> · <a href="/mentions-legales/" hreflang="fr">Aviso legal (en francés)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

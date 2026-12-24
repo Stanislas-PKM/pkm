@@ -57,6 +57,22 @@
     "source_revision": "1795079378370458",
     "title": "Gutshot en póker: qué es, probabilidades y cuándo pagar"
   },
+  "661cb3da-da2d-41c0-86e1-161d50def6de": {
+    "image_alt": "Una sala de póker llena de gente, con un jugador en primer plano levantando una mano.",
+    "meta_description": "LAG en póker: qué significa, en qué se diferencia del TAG, sus riesgos y cómo jugar contra un jugador loose-aggressive con más disciplina.",
+    "published_at": "2026-12-24T07:32:58.036590Z",
+    "slug": "lag-poker",
+    "source_revision": "1797722084787409",
+    "title": "LAG en póker: qué es, estrategia y diferencia con TAG"
+  },
+  "6713b0ae-3b5a-45b8-8dd4-fb3dff83133f": {
+    "image_alt": "Sala de póker llena con varias mesas y un jugador en primer plano",
+    "meta_description": "Estrategia de póker en mesas loose: ajusta rangos, apuestas y faroles para explotar a los jugadores pasivos y agresivos.",
+    "published_at": "2026-12-24T07:32:58.037850Z",
+    "slug": "estrategia-mesas-loose-poker",
+    "source_revision": "1797636220279712",
+    "title": "Estrategia de póker en mesas loose: ajustes clave"
+  },
   "7f832c2e-a890-44e2-87b2-cbb28645db73": {
     "image_alt": "Sala de póker animada, una persona en primer plano y varias mesas al fondo.",
     "meta_description": "Overbet en póker: qué es, cómo calcular su tamaño y cuándo usarlo por valor o como farol, con los errores que debes evitar antes de apostar.",
@@ -98,6 +114,14 @@
     "source_revision": "1797419142339433",
     "title": "Estrategia de torneo de póker: adapta tu juego a cada fase"
   },
+  "cdeef3a1-1101-4ea7-abf9-d95ff3b836aa": {
+    "image_alt": "Varios jugadores manejan fichas y cartas alrededor de una mesa en una sala de póker.",
+    "meta_description": "Bankroll management en póker: no existe un BRM universal. Adapta tus umbrales al formato, la varianza y el riesgo que aceptas.",
+    "published_at": "2026-12-24T07:32:58.038660Z",
+    "slug": "brm-poker-bankroll",
+    "source_revision": "1797664828037816",
+    "title": "Bankroll en póker: ¿hay un BRM bueno o malo?"
+  },
   "d65ab0e1-e483-4464-a174-0ca73406e828": {
     "image_alt": "Sala de póker concurrida, con un jugador sentado en primer plano y otras mesas al fondo.",
     "meta_description": "Aprende a controlar el tilt en el póker: detecta los detonantes y crea una rutina para evitar decisiones impulsivas en la mesa.",
@@ -105,5 +129,21 @@
     "slug": "tilt-poker",
     "source_revision": "1797348129002365",
     "title": "Tilt en el póker: cómo mantener la calma en la mesa"
+  },
+  "ff392c70-28bb-4101-96af-7b8810b64641": {
+    "image_alt": "Sala de póker interior animada, con una persona sentada en primer plano y varias mesas ocupadas.",
+    "meta_description": "Par de jotas en póker: aprende a evaluar JJ preflop según tu posición, los stacks, las subidas y el perfil de tus rivales.",
+    "published_at": "2026-12-24T07:32:58.039598Z",
+    "slug": "par-de-jotas-poker",
+    "source_revision": "1798009894343917",
+    "title": "Par de jotas en póker: cómo jugar JJ preflop"
+  },
+  "ffe30d7b-fada-452c-a7c7-12056d86afcd": {
+    "image_alt": "Varios jugadores manejan fichas y cartas alrededor de una mesa en una sala de póker.",
+    "meta_description": "Aprende a robar las ciegas en No Limit Hold’em con el rango adecuado, el tamaño de subida correcto y lectura de stacks, en cash game y en torneo.",
+    "published_at": "2026-12-24T07:32:58.040615Z",
+    "slug": "robar-ciegas-poker",
+    "source_revision": "1797982644529970",
+    "title": "Cómo robar las ciegas en No Limit Hold’em: método"
   }
 }
