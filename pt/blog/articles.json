@@ -25,6 +25,14 @@
     "title": "GTO no poker: entenda o equilíbrio e decida melhor",
     "updated_at": "2026-12-23T08:32:35.477016Z"
   },
+  "302b1c57-b301-4324-b23b-9e24a9fb137f": {
+    "image_alt": "Vários jogadores manuseiam cartas e fichas em volta de mesas de poker em um salão interno.",
+    "meta_description": "Open shove no poker em torneio: avalie stack, posição, fold equity e ICM para escolher entre all-in, min-raise ou fold no pré-flop.",
+    "published_at": "2026-12-24T08:32:12.408469Z",
+    "slug": "open-shove-poker",
+    "source_revision": "1797419115182500",
+    "title": "Open shove no poker: quando dar all-in pré-flop?"
+  },
   "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
     "image_alt": "Uma pessoa segura fichas rosa em uma mesa de poker, em uma sala de jogos fechada.",
     "meta_description": "Defesa de 3-bet no poker: como o cutoff escolhe entre fold, call e 4-bet contra o botão e ajusta o jogo no flop e no turn, com stacks e sizing.",
@@ -32,6 +40,14 @@
     "slug": "defesa-3bet-cutoff-vs-botao",
     "source_revision": "1797837583159306",
     "title": "Defesa de 3-bet: cutoff contra botão no poker"
+  },
+  "62578187-8abb-495c-aabd-0d3b59b2595d": {
+    "image_alt": "Sala de poker movimentada, com um jogador sentado em primeiro plano e outras mesas ao fundo.",
+    "meta_description": "Gutshot no poker: entenda os outs, as odds e as chances de acertar um draw interno para decidir se vale pagar no flop.",
+    "published_at": "2026-12-24T08:32:12.409303Z",
+    "slug": "gutshot-poker",
+    "source_revision": "1795079378370458",
+    "title": "Gutshot no poker: o que é, odds e como jogar"
   },
   "7f832c2e-a890-44e2-87b2-cbb28645db73": {
     "image_alt": "Sala de poker movimentada, uma pessoa em primeiro plano e várias mesas ao fundo.",
@@ -48,6 +64,14 @@
     "slug": "como-blefar-no-poker",
     "source_revision": "1797348177614728",
     "title": "Como blefar no poker: quando e qual linha escolher"
+  },
+  "8eb52c05-58f1-4f5a-9190-a77bfd1b2621": {
+    "image_alt": "Sala de poker movimentada, com um jogador em primeiro plano e mesas ocupadas ao fundo.",
+    "meta_description": "Bankroll de poker por formato: veja quantos buy-ins ter no cash game, nos torneios e nos sit and go para limitar o risco e jogar sem pressão.",
+    "published_at": "2026-12-24T08:32:12.410097Z",
+    "slug": "bankroll-poker-por-formato",
+    "source_revision": "1797970813094660",
+    "title": "Bankroll de poker: quanto ter em cada formato"
   },
   "a9b6ac1d-8c38-4173-adfe-a50e3f492fcd": {
     "image_alt": "Sala de poker lotada, com uma pessoa em primeiro plano sentada à mesa.",
@@ -72,5 +96,21 @@
     "slug": "tilt-no-poker",
     "source_revision": "1797348129002365",
     "title": "Tilt no poker: como manter a cabeça fria na mesa"
+  },
+  "ff392c70-28bb-4101-96af-7b8810b64641": {
+    "image_alt": "Salão de poker movimentado, com uma pessoa sentada em primeiro plano e várias mesas ocupadas.",
+    "meta_description": "Par de valetes pré-flop: veja como jogar JJ conforme posição, stacks efetivos, 3-bets e perfil dos adversários, com checklist prática.",
+    "published_at": "2026-12-24T08:32:12.411270Z",
+    "slug": "par-de-valetes-pre-flop",
+    "source_revision": "1798009894343917",
+    "title": "Par de valetes pré-flop: como jogar JJ no poker"
+  },
+  "ffe30d7b-fada-452c-a7c7-12056d86afcd": {
+    "image_alt": "Vários jogadores manuseiam fichas e cartas em volta de uma mesa em uma sala de poker.",
+    "meta_description": "Steal de blinds no poker: aprenda a roubar blinds no No Limit Hold’em com range, sizing e leitura de stacks no cash game e no torneio.",
+    "published_at": "2026-12-24T08:32:12.411941Z",
+    "slug": "steal-de-blinds-poker",
+    "source_revision": "1797982644529970",
+    "title": "Steal de blinds no poker: como roubar blinds no NLHE"
   }
 }

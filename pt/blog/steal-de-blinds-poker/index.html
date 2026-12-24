@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Steal de blinds no poker: como roubar blinds no NLHE · Vincent Coach Poker</title>
+<meta name="description" content="Steal de blinds no poker: aprenda a roubar blinds no No Limit Hold’em com range, sizing e leitura de stacks no cash game e no torneio.">
+<link rel="canonical" href="https://vincentcoachpoker.com/pt/blog/steal-de-blinds-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/pt/blog/steal-de-blinds-poker/">
+<meta property="og:title" content="Steal de blinds no poker: como roubar blinds no NLHE">
+<meta property="og:description" content="Steal de blinds no poker: aprenda a roubar blinds no No Limit Hold’em com range, sizing e leitura de stacks no cash game e no torneio.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Steal de blinds no poker: como roubar blinds no NLHE", "description": "Steal de blinds no poker: aprenda a roubar blinds no No Limit Hold’em com range, sizing e leitura de stacks no cash game e no torneio.", "url": "https://vincentcoachpoker.com/pt/blog/steal-de-blinds-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/pt/blog/steal-de-blinds-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "pt-BR", "datePublished": "2026-12-24T08:32:12Z", "dateModified": "2026-12-24T08:32:12Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/pt/minha-historia/", "jobTitle": "Coach de poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://vincentcoachpoker.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "Steal de blinds no poker: como roubar blinds no NLHE", "item": "https://vincentcoachpoker.com/pt/blog/steal-de-blinds-poker/"}]}]}</script>
+<script src="/assets/i18n/pt.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/robar-ciegas-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/steal-de-blinds-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/stil-blaindov-v-pokere/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kradziez-blindow-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/blind-steal-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/steal-blinds-texas-holdem/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/voler-les-blinds-au-no-limit-holdem/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "De quais posições tentar um steal de blinds?", "acceptedAnswer": {"@type": "Answer", "text": "O botão e o cutoff são posições frequentes para abrir quando ninguém entrou no pote. Quanto mais cedo você está na ordem de ação, mais apertado deve ser o seu range."}}, {"@type": "Question", "name": "Dá para roubar os blinds com quaisquer cartas?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Uma mão jogável mantém mais possibilidades se um blind pagar. Considere também os jogadores que ainda vão agir e a tendência deles de defender."}}, {"@type": "Question", "name": "Qual tamanho de raise usar para roubar?", "acceptedAnswer": {"@type": "Answer", "text": "Escolha um tamanho coerente com a sua estratégia e use o mesmo tamanho com as mãos fortes e com as tentativas de steal. Ajuste o plano aos stacks efetivos e ao formato, em vez de aumentar a aposta para intimidar."}}, {"@type": "Question", "name": "O que fazer se o big blind pagar?", "acceptedAnswer": {"@type": "Answer", "text": "Avalie o flop, sua equity e o range de defesa do adversário antes de apostar. Uma c-bet não é automática, e você pode desistir se o rumo da mão ficar desfavorável."}}, {"@type": "Question", "name": "Como trabalhar seus steals de blinds com um coach?", "acceptedAnswer": {"@type": "Answer", "text": "A Sala do Tempo oferece um programa de mentoria personalizado que pode ajudar a estruturar a análise das suas decisões pré-flop e pós-flop. O acompanhamento começa com uma candidatura, a partir do diagnóstico grátis."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/pt/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir o menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/pt/">Início</a></li>
+      <li><a href="/pt/minha-historia/">Minha história</a></li>
+      <li><a href="/pt/coaching-poker/">A Sala do Tempo</a></li>
+      <li><a href="/pt/depoimentos/">Depoimentos</a></li>
+      <li><a href="/pt/blog/">Artigos</a></li>
+      <li><a class="btn" href="/pt/diagnostico/">Diagnóstico grátis</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Conhecer o canal do YouTube (em francês)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Idioma : Português"><span data-flag="br">PT</span></summary><span class="lang-list"><a href="/blog/voler-les-blinds-au-no-limit-holdem/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/es/blog/robar-ciegas-poker/" hreflang="es" lang="es" data-flag="es">Español</a><span lang="pt-BR" data-flag="br" aria-current="true">Português</span><a href="/ru/blog/stil-blaindov-v-pokere/" hreflang="ru" lang="ru" data-flag="ru">Русский</a><a href="/pl/blog/kradziez-blindow-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/blind-steal-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/steal-blinds-texas-holdem/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publicado em 24 de dezembro de 2026</span>
+      <h1>Steal de blinds no poker: como roubar blinds no NLHE</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Vários jogadores manuseiam fichas e cartas em volta de uma mesa em uma sala de poker." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Resumo:</strong> Roubar os blinds no No Limit Hold’em é abrir o pote pré-flop quando a ação chega até você, mirando os blinds com uma mão jogável. A posição, a tendência dos adversários de defender, os stacks efetivos e o formato definem a frequência e o tamanho da abertura. Se você for pago, ajuste o resto do jogo ao flop e ao perfil do adversário em vez de automatizar um segundo blefe.</div>
+<p>Dá para lucrar com um raise em posição tardia sem uma mão premium? Dá, se os jogadores nos blinds foldarem com frequência suficiente e se você sabe o que fazer quando eles defendem. Para avaliar melhor essa segunda parte da mão, veja também nossas referências para <a href="/blog/la-defense-en-bb-en-cash-game-hautes-limites-highlights-63/" hreflang="fr">defender o big blind no cash game</a>.</p>
+<p><strong>Roubar os blinds no No Limit Hold’em</strong> não é dar raise mecanicamente com quaisquer duas cartas. É escolher um spot em que sua posição, sua mão e o perfil dos adversários tornam a abertura interessante. O formato também conta: em torneio, os blinds e os antes pesam mais nos stacks; no cash game, as decisões depois do flop costumam continuar importantes.</p>
+<h2>Quando uma abertura vira um steal de blinds?</h2>
+<p>Imagine que todo mundo foldou até o cutoff. Um raise seu pode tentar levar os blinds sem ver o flop: é um <strong>steal de blinds no poker</strong>. A situação é diferente se já houver jogadores no pote. Você não tenta mais ganhar só os blinds, e as mãos que vai enfrentar mudam.</p>
+<p>A decisão depende primeiro da probabilidade de que os jogadores que ainda vão agir foldem. Depende também do valor da sua mão quando você é pago. Uma mão suited com cartas conectadas tem mais possibilidades pós-flop do que uma mão offsuit muito fraca, mesmo que nenhuma delas esteja destinada a jogar um pote grande toda vez.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-ffe30d7b-fada-452c-a7c7-12056d86afcd-img-1.webp" alt="Ilustração de uma mão de poker em que os jogadores observam a ação antes de decidir" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>A <strong>fold equity</strong> é a chance de o adversário foldar diante do seu raise. Ela torna a abertura atraente, mas sozinha não basta: se o seu raise for pago, sua equity e sua capacidade de jogar o flop também contam. O objetivo é escolher uma mão que continue razoável quando o steal falha.</p>
+<h2>Por que a posição muda a sua frequência?</h2>
+<p>No botão, só restam os dois jogadores dos blinds para agir. Do cutoff, o botão ainda pode entrar no pote. Quanto mais cedo você abre, mais jogadores podem pagar ou dar 3-bet; por isso, aperte o seu range nas primeiras posições e vá ampliando conforme se aproxima do botão.</p>
+<p>A <a href="https://www.pokerstars.com/poker/learn/strategies/what-is-positional-awareness-and-how-to-master-it/" target="_blank" rel="noopener noreferrer">posição tardia</a> também dá a vantagem de agir depois dos blinds no flop se eles pagarem. Assim você observa as ações deles antes de decidir apostar, pegar uma carta grátis ou desistir. Para rever a ordem dos lugares e o efeito deles nas decisões, reserve um tempo para <a href="/blog/les-positions-et-leur-importance-dans-le-poker/" hreflang="fr">entender as posições no poker</a>.</p>
+<p>Os perfis dos adversários mudam essas referências. Contra blinds que foldam muito, você pode abrir com mais frequência. Se eles defendem muito, reduza os steals com as mãos mais frágeis e prefira as que mantêm boa jogabilidade depois do flop. Observe também a sua imagem: aberturas repetidas podem levar um adversário atento a defender mais largo.</p>
+<h2>Como escolher seu range e o tamanho do raise?</h2>
+<p>Comece definindo um <strong>range de abertura</strong> diferente para cada posição. Ele reúne as mãos com as quais você decide dar raise naquela situação. Sua seleção deve levar em conta os jogadores atrás de você, a tendência deles de defender e os stacks disponíveis, em vez de uma frequência fixa aplicada a todas as mesas.</p>
+<p>Um raise de tamanho constante deixa sua decisão menos legível. Evite apostar mais só com as mãos fortes e menos com os blefes. As referências de aposta devem ser coerentes com a sua estratégia geral e com a profundidade dos stacks. Para trabalhar a escolha do momento e do tamanho do raise, veja também <a href="/blog/quand-relancer-au-poker/" hreflang="fr">quando dar raise no poker</a>.</p>
+<p>Olhe então o <strong>stack efetivo</strong>, isto é, o menor stack que você pode realmente colocar em jogo contra um adversário. Um raise que representa uma parte grande do seu stack pode deixar poucas opções depois do flop. Em torneio, com stack curto, verifique se uma abertura clássica ainda faz sentido ou se a situação pede um all-in ou um fold.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Uma pessoa sentada a uma mesa de poker segura fichas rosa." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>O que fazer se um blind defender?</h2>
+<p>Ser pago não significa que o steal necessariamente falhou: agora você vai jogar um pote pós-flop, muitas vezes com a iniciativa e a posição. Mas uma c-bet automática não é uma solução universal. Analise o board, o range provável do adversário e a forma como ele defendeu antes de apostar.</p>
+<p>Em um flop favorável ao seu range, uma aposta pode fazer foldar mãos que não acertaram nada. Em um board conectado que favorece as mãos do big blind, desacelere com as mãos fracas. Se o adversário apostar ou der um raise forte, não transforme cada tentativa de steal em uma batalha longa: às vezes a melhor decisão é foldar.</p>
+<p>Uma <strong>estratégia de steal de blinds</strong> coerente combina agressividade pré-flop e disciplina pós-flop. Para aprofundar essa relação entre apostas, pressão e seleção de spots, você pode <a href="/blog/strategie-de-poker-agressif/" hreflang="fr">adotar uma estratégia agressiva no poker</a> sem apostar à toa em cada street.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/WXpinB8Em0o?rel=0&amp;playsinline=1" title="Bluff 2x pot qui passe ?! #poker #cashgame #stratégiepoker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Bluff 2x pot qui passe ?! #poker #cashgame #stratégiepoker</figcaption></figure>
+<h2>Cash game e torneio: quais ajustes prever?</h2>
+<p>Em torneio, os blinds sobem a cada nível e os antes podem engordar o pote antes mesmo da ação. O ganho potencial de um steal passa a pesar mais em relação ao seu stack. Meça-o em big blinds e leve em conta o custo de um raise pago ou que receba 3-bet, sobretudo quando o seu stack é curto.</p>
+<p>No cash game, os blinds ficam fixos durante a sessão e os stacks costumam ser mais profundos. O steal puro pode importar menos do que a capacidade de jogar bem as mãos pós-flop. Abra com mãos que consigam continuar em boards favoráveis e evite pagar um 3-bet só porque você já colocou fichas no pote.</p>
+<h2>Como avaliar suas tentativas ao longo do tempo?</h2>
+<p>Um steal isolado não permite julgar a sua estratégia. Anote a posição, sua mão, o tamanho da abertura, os stacks, os perfis nos blinds e a resposta recebida. Separe a qualidade da decisão do resultado imediato: um raise pertinente pode ser pago, enquanto um raise arriscado pode ganhar o pote desta vez.</p>
+<p>Um estudo publicado em 2015 analisou 456 milhões de observações de jogador-mão no cash game No Limit Hold’em e investigou a persistência do desempenho. Essa escala lembra a importância de avaliar o seu jogo em uma amostra, e não a partir de uma mão isolada: <a href="https://repub.eur.nl/pub/77472/Modeling-Non-Standard-Financial-Decision-Making-RJD-Potter-van-Loon.pdf#page=112" rel="noopener noreferrer" target="_blank">o estudo sobre o desempenho no poker</a>.</p>
+<p>Revise regularmente algumas mãos em que você abriu em posição tardia. Pergunte-se se os jogadores atrás podiam defender, se o tamanho do seu raise foi coerente e se o seu plano pós-flop combinava com o board. Essa revisão ajuda a identificar aberturas frequentes demais, folds tardios e c-bets sem alvo claro.</p>
+<section class="article-conclusion"><h2>O que levar para a mesa sobre o steal de blinds</h2><p>Para roubar os blinds, parta da posição e depois ajuste o range aos perfis e aos stacks. Mantenha um tamanho de raise coerente e prepare sua decisão para o caso de um blind pagar. Em torneio, avalie os blinds e os antes em relação ao seu stack; no cash game, dê atenção especial ao jogo pós-flop. Por fim, julgue suas decisões em várias situações, não pelo resultado de uma única mão.</p></section>
+<section class="brand-cta"><h2>Melhore sua estratégia pré-flop</h2><p>Se as suas aberturas em posição tardia carecem de coerência, rever as mãos depois da sessão pode ajudar a ligar melhor ranges, perfis e profundidade de stack. Trabalhamos essas decisões dentro do contexto, com um método adaptado ao formato jogado e às dificuldades encontradas.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>A Sala do Tempo reúne programa de mentoria personalizado, conteúdo estruturado e uma comunidade de jogadores. O acesso é por candidatura, começando pelo diagnóstico grátis, para avaliar se o acompanhamento individual combina com seus objetivos. Você pode <a href="/pt/diagnostico/">fazer o diagnóstico grátis da sua estratégia de poker</a> e das suas necessidades de evolução.</p></section>
+<section class="article-faq"><h2>Perguntas frequentes</h2><h3>De quais posições tentar um steal de blinds?</h3><p>O botão e o cutoff são posições frequentes para abrir quando ninguém entrou no pote. Quanto mais cedo você está na ordem de ação, mais apertado deve ser o seu range.</p><h3>Dá para roubar os blinds com quaisquer cartas?</h3><p>Não. Uma mão jogável mantém mais possibilidades se um blind pagar. Considere também os jogadores que ainda vão agir e a tendência deles de defender.</p><h3>Qual tamanho de raise usar para roubar?</h3><p>Escolha um tamanho coerente com a sua estratégia e use o mesmo tamanho com as mãos fortes e com as tentativas de steal. Ajuste o plano aos stacks efetivos e ao formato, em vez de aumentar a aposta para intimidar.</p><h3>O que fazer se o big blind pagar?</h3><p>Avalie o flop, sua equity e o range de defesa do adversário antes de apostar. Uma c-bet não é automática, e você pode desistir se o rumo da mão ficar desfavorável.</p><h3>Como trabalhar seus steals de blinds com um coach?</h3><p>A Sala do Tempo oferece um programa de mentoria personalizado que pode ajudar a estruturar a análise das suas decisões pré-flop e pós-flop. O acompanhamento começa com uma candidatura, a partir do diagnóstico grátis.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Qual leak mais te custa dinheiro?</p>
+        <p>O diagnóstico grátis em 9 perguntas: seu leak nº 1 na hora, depois sua classificação completa e o guia dos 7 leaks.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/pt/diagnostico/">Fazer o diagnóstico grátis</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Conhecer o canal do YouTube (em francês)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/pt/">Vincent Coach Poker</a>
+        <p>Minha missão: ajudar jogadores de poker a ter uma renda regular e duradoura nas mesas com o método da Equação 3D.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/pt/">Início</a></li>
+          <li><a href="/pt/minha-historia/">Minha história</a></li>
+          <li><a href="/pt/coaching-poker/">A Sala do Tempo</a></li>
+          <li><a href="/pt/coaching-poker/" data-seo="coaching">Coaching de poker</a></li>
+          <li><a href="/pt/depoimentos/">Depoimentos</a></li>
+          <li><a href="/pt/blog/">Artigos</a></li>
+          <li><a href="/pt/guia-leaks-poker/">Guia dos 7 leaks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Termos de venda (em francês)</a> · <a href="/mentions-legales/" hreflang="fr">Aviso legal (em francês)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/pt/diagnostico/">Fazer o diagnóstico grátis</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
