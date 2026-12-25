@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Jak wykorzystać fisha w pokerze: metoda i zimna krew · Vincent Coach Poker</title>
+<meta name="description" content="Jak wykorzystać fisha w pokerze? Obserwuj tendencje, dopasuj zakłady do profilu i licz się z pozycją, boardem oraz wariancją.">
+<link rel="canonical" href="https://vincentcoachpoker.com/pl/blog/fish-w-pokerze/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/pl/blog/fish-w-pokerze/">
+<meta property="og:title" content="Jak wykorzystać fisha w pokerze: metoda i zimna krew">
+<meta property="og:description" content="Jak wykorzystać fisha w pokerze? Obserwuj tendencje, dopasuj zakłady do profilu i licz się z pozycją, boardem oraz wariancją.">
+<meta property="og:image" content="https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Jak wykorzystać fisha w pokerze: metoda i zimna krew", "description": "Jak wykorzystać fisha w pokerze? Obserwuj tendencje, dopasuj zakłady do profilu i licz się z pozycją, boardem oraz wariancją.", "url": "https://vincentcoachpoker.com/pl/blog/fish-w-pokerze/", "mainEntityOfPage": "https://vincentcoachpoker.com/pl/blog/fish-w-pokerze/", "image": "https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg", "inLanguage": "pl", "datePublished": "2026-12-25T12:33:55Z", "dateModified": "2026-12-25T12:33:55Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/pl/moja-historia/", "jobTitle": "Trener pokera", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-exploiter-les-fish/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://vincentcoachpoker.com/pl/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/pl/blog/"}, {"@type": "ListItem", "position": 3, "name": "Jak wykorzystać fisha w pokerze: metoda i zimna krew", "item": "https://vincentcoachpoker.com/pl/blog/fish-w-pokerze/"}]}]}</script>
+<script src="/assets/i18n/pl.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-exploiter-les-fish/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/how-to-exploit-fish-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/como-jugar-contra-fish-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/fish-w-pokerze/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-exploiter-les-fish/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Co oznacza „fish” w pokerze?", "acceptedAnswer": {"@type": "Answer", "text": "Termin zwykle oznacza przeciwnika, którego niektóre nawyki w grze można wykorzystać. Lepiej opisywać te nawyki, niż sprowadzać człowieka do trwałej etykiety."}}, {"@type": "Question", "name": "Jak rozpoznać fisha w pokerze?", "acceptedAnswer": {"@type": "Answer", "text": "Obserwuj powtarzające się akcje, takie jak częste limpy, cally słabymi rękami czy źle dobrane blefy. Jedna ręka nie wystarczy, żeby potwierdzić profil."}}, {"@type": "Question", "name": "Jak grać przeciw calling station?", "acceptedAnswer": {"@type": "Answer", "text": "Blefuj rzadziej i stawiaj częściej na value, gdy mogą zapłacić słabsze ręce. Dopasuj też wielkość zakładów do boardu i do prawdopodobnych rąk przeciwnika."}}, {"@type": "Question", "name": "Czy przeciw graczowi rekreacyjnemu trzeba grać więcej rąk?", "acceptedAnswer": {"@type": "Answer", "text": "Niekoniecznie: zbyt szeroki range może sprawić, że będziesz grać ręce zdominowane. Wybieraj ręce, które dobrze grają po flopie, zwłaszcza gdy masz pozycję."}}, {"@type": "Question", "name": "Jak pracować nad swoimi decyzjami przeciw fishom?", "acceptedAnswer": {"@type": "Answer", "text": "Przeglądaj ręce, oddzielając dostępne informacje, własną decyzję i wynik. Komnata Czasu pracuje nad tą analizą poprzez diagnozę leaków, czytanie profili i macierz decyzyjną."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/pl/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Otwórz menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/pl/">Strona główna</a></li>
+      <li><a href="/pl/moja-historia/">Moja historia</a></li>
+      <li><a href="/pl/nauka-pokera/">Komnata Czasu</a></li>
+      <li><a href="/pl/opinie/">Opinie</a></li>
+      <li><a href="/pl/blog/">Blog</a></li>
+      <li><a class="btn" href="/pl/diagnoza/">Darmowa diagnoza</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Odkryj kanał na YouTube (po francusku)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Język : Polski"><span data-flag="pl">PL</span></summary><span class="lang-list"><a href="/blog/comment-exploiter-les-fish/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/how-to-exploit-fish-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/como-jugar-contra-fish-poker/" hreflang="es" lang="es" data-flag="es">Español</a><span lang="pl" data-flag="pl" aria-current="true">Polski</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Opublikowano 25 grudnia 2026</span>
+      <h1>Jak wykorzystać fisha w pokerze: metoda i zimna krew</h1>
+    </div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Podsumowanie:</strong> Żeby wykorzystać błędy przeciwnika, najpierw obserwuj jego akcje, dopiero potem go klasyfikuj, a następnie dostosuj zakłady do jego tendencji. Przeciw graczowi, który płaci za dużo, stawiaj więcej value betów i ogranicz blefy. Przeciw bardzo agresywnemu profilowi dobieraj ręce z rozwagą i czasem pozwól mu stawiać za siebie.</div>
+<p>Dlaczego mocna ręka nie zawsze wystarcza, żeby wygrać duży pot? Bo strategia zależy też od tego, jak gra przeciwnik. Żeby <strong>wykorzystać fisha w pokerze</strong>, najpierw obserwuj jego decyzje, a dopiero potem dostosuj plan, nie mylając jednorazowego błędu z trwałą tendencją. Opisujemy też, jak <a href="/blog/pourquoi-vous-perdez-trop-souvent-contre-les-fishs-calling-stations/" hreflang="fr">dostosować strategię do calling stations</a>, gdy ciągłe cally utrudniają ci decyzje.</p>
+<p>Słowo „fish” oznacza tu gracza, którego pewne nawyki tworzą okazje do wykorzystania, a nie stałą kategorię ludzi. Gracz rekreacyjny potrafi być pasywny w jednej ręce i agresywny w następnej. Twoim celem jest wychwycenie jego powtarzalnych nawyków, ocena, jak zmieniają jego range, i wybór korekt, które pasują do twojej pozycji i boardu.</p>
+<h2>Jak rozpoznać fisha, nie wyciągając pochopnych wniosków?</h2>
+<p>Jeden limp, lekki call albo nietypowy zakład nie wystarczą, żeby określić przeciwnika. Lepiej notuj sekwencje, które się powtarzają: czy często wchodzi do puli przez limp, czy płaci kilka zakładów słabą parą, czy często podbija po callu preflop? Takie akcje mówią o jego tendencjach, ale nie pozwalają dokładnie odgadnąć jego kart.</p>
+<p><strong>Calling station w pokerze</strong> gra zwykle dużo rąk i woli płacić, niż podbijać albo foldować. Z kolei bardzo agresywny gracz często stawia i podbija, czasem rękami, które nie wytrzymują kilku zakładów. <a href="https://www.pokerbooks.lt/books/en/The_Mathematics_of_Poker.pdf#page=68" rel="noopener noreferrer" target="_blank">The Mathematics of Poker</a> opisuje oba profile jako odrębne style, co pomaga zrozumieć, dlaczego ta sama strategia nie pasuje do obu.</p>
+<p>Żeby doprecyzować obserwacje, notuj akcje i kontekst, zamiast poprzestawać na etykiecie. Wyjaśniamy, jak <a href="/blog/comment-detecter-rapidement-un-recreatif-dun-reg-highlights-128/" hreflang="fr">szybko rozpoznać gracza rekreacyjnego</a> po widocznych nawykach, bez uznawania pojedynczej ręki za ostateczny dowód.</p>
+<h2>Dlaczego pozycja i preflop zmieniają plan?</h2>
+<p>Wyobraź sobie gracza, który często limpuje z wczesnej pozycji. Jeśli siedzisz na buttonie, podbicie mocną ręką może go odizolować i pozwolić ci zagrać pot z pozycją. Zobaczysz wtedy jego reakcję na flopie, zanim zdecydujesz, czy stawiać, kontrolować wielkość puli, czy odpuścić.</p>
+<p>Przeciw rywalowi, który dużo płaci, automatyczne poszerzanie własnego range rzadko jest dobrą odpowiedzią. Graj ręce, które dobrze zachowują się po flopie, i nie rozdmuchuj puli ręką zdominowaną. Wobec gracza, który za często folduje na podbicia, izolacja może być bardziej opłacalna, ale pamiętaj, że call czasem oznacza mocniejszą rękę niż zwykle.</p>
+<p>Głębokość stacków i wcześniejsze akcje liczą się tak samo jak profil. Zakład, który pasuje przy głębokich stackach, może przy krótkich zaprowadzić cię do all-inu. <a href="https://www.poker.org/poker-strategy/stack-sizes-and-leaks-the-real-world-exploits-that-still-crush-in-2026-a9NJi9D78HYR/" rel="noopener noreferrer" target="_blank">Analiza z Poker.org</a> omawia m.in. rolę stacków i błędów przeciwników w korektach w realnych sytuacjach.</p>
+
+
+<h2>Jak stawiać na value przeciw calling station?</h2>
+<p>Jeśli przeciwnik płaci zbyt często, twoje blefy tracą sporą część sensu. Stawiaj więc po to, żeby zapłaciły gorsze ręce. Z top parą na względnie bezpiecznym boardzie value bet może przynieść zysk przeciw niższej parze albo drawowi, z którego rywal nie chce zrezygnować.</p>
+<p>Wielkość zakładu dobieraj do gorszych rąk, które mogą zapłacić, do tekstury boardu i do kwoty już włożonej do puli. Większy zakład nie zawsze jest lepszy: może wyrzucić ręce, które chciałeś zatrzymać w grze. Pokazujemy, jak <a href="/blog/le-bon-sizing-pour-se-faire-caller-highlights-133/" hreflang="fr">dobrać sizing, żeby być płaconym częściej</a>, bez zamieniania każdej porządnej ręki w maksymalny zakład.</p>
+<p>Ręka może też stracić na wartości, gdy board się zmienia. Jeśli na turnie wpadnie draw kolorowy albo strit, oceń na nowo siłę swojej pary i rodzaj ręki, z którą przeciwnik gra dalej. Przeciw graczowi, który dużo sprawdza, nie stawiaj tylko po to, żeby go wyrzucić: zastanów się, jakie gorsze ręce naprawdę mogą zapłacić.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/kgT737_n7pQ?rel=0&amp;playsinline=1" title="Comment bien Value contre un Fish ?! 😎 #poker #cashgame #stratégiepoker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Comment bien Value contre un Fish ?! 😎 #poker #cashgame #stratégiepoker</figcaption></figure>
+<h2>Przeciw agresywnemu graczowi: kiedy pozwolić mu stawiać?</h2>
+<p>Gracz, który często stawia, zmusza cię do bronienia większej liczby rąk, ale to nie znaczy, że masz płacić za każdym razem. Wyłap sytuacje, w których jego agresja wygląda na powtarzalną, i wybierz ręce na tyle mocne, żeby sprawdzać przez kilka streetów. Przeciętna ręka bywa warta więcej, gdy zagrasz check, a przeciwnik dalej blefuje.</p>
+<p>Pozycja pomaga kontrolować wielkość puli i zbierać informacje, zanim zadecydujesz. Bez pozycji ręka podatna na przebicie staje się trudniejsza do zagrania, zwłaszcza gdy wiele kart może poprawić range rywala. Nie podbijaj z reflexu, żeby „odzyskać kontrolę”: twój raise powinien celować w gorszą rękę, która zapłaci, albo w blef, który rozsądnie może sfoldować.</p>
+<p>Gdy gracz płaci bardzo szeroko, river wymaga szczególnej uwagi. Mocna ręka nie zawsze uzasadnia raise, zwłaszcza jeśli linia przeciwnika przedstawia bardzo solidną grę. Przyglądamy się też temu, <a href="/blog/le-fish-ne-fold-jamais-un-full/" hreflang="fr">dlaczego fish nie foldował fulla</a>, co dobrze przypomina, żeby odróżniać realną wartość ręki od chęci wyciągnięcia od rywala jak najwięcej za wszelką cenę.</p>
+<h2>Jak zweryfikować swój odczyt i nie dać się złapać na wariancję?</h2>
+<p>Po przegranej ręce sprawdź, czy twoja decyzja pasowała do informacji, które miałeś w momencie gry. Pechowy river nie musi zamieniać value beta w błąd, a wygrana ręka nie zawsze potwierdza twój odczyt. Zapisz akcję, pozycję, zakłady i karty wspólne, a potem porównaj kilka podobnych sytuacji.</p>
+<p>Strategia nie usuwa przypadku. W karcie opublikowanej w listopadzie 2026 <a href="https://www.joueurs-info-service.fr/content/view/pdf/57291#page=1" rel="noopener noreferrer" target="_blank">Joueurs Info Service</a> przypomina, że umiejętności i psychologia nie wystarczą, by zagwarantować wynik w każdej ręce. Trzeba więc oddzielać jakość decyzji od natychmiastowego wyniku ręki.</p>
+<p>Żeby uporządkować tę analizę, nasz program mentoringowy Komnata Czasu opiera się na Równaniu 3D: diagnoza leaków, rozpoznawanie archetypów przeciwników i macierz decyzyjna od preflopa do rivera. To podejście łączy obserwację przeciwnika z podjętą decyzją, zamiast traktować każdą rękę jak odrębny przypadek.</p>
+
+
+<section class="article-conclusion"><h2>Metoda, którą warto zapamiętać, żeby wykorzystywać błędy przeciwników</h2><p>Najpierw wychwyć powtarzalne tendencje, potem dostosuj strategię do tego, co przeciwnik płaci, podbija albo porzuca. Przeciw graczowi pasywnemu szukaj przede wszystkim value, przeciw agresywnemu dobieraj obronę i czasem pozwól, by blefy trwały. Wreszcie oceniaj swoje decyzje po ich logice, a nie tylko po wyniku jednej ręki.</p></section>
+<section class="brand-cta"><h2>Uporządkuj swoje decyzje wobec profili rekreacyjnych</h2><p>Zauważenie tendencji to pierwszy krok; wiedza, kiedy zmienić swoją grę, wymaga już jasnej metody. Jeśli chcesz przeanalizować swoje decyzje preflop i postflop, możemy pomóc ci zrobić przegląd twoich leaków w pokerze i nawyków czytania przeciwników.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Komnata Czasu to program mentoringowy z indywidualną opieką, uporządkowanymi materiałami i społecznością graczy. Równanie 3D łączy diagnozę leaków, rozpoznawanie archetypów i macierz decyzyjną od preflopa do rivera. Dostęp jest na zgłoszenie, od darmowej diagnozy, żeby ocenić, czy ten program mentoringowy pasuje do twojego formatu i twoich celów. Żeby <a href="/pl/diagnoza/">zrobić przegląd swoich leaków w pokerze</a>, zacznij od opisania swojej sytuacji i swoich pytań.</p></section>
+<section class="article-faq"><h2>Najczęściej zadawane pytania</h2><h3>Co oznacza „fish” w pokerze?</h3><p>Termin zwykle oznacza przeciwnika, którego niektóre nawyki w grze można wykorzystać. Lepiej opisywać te nawyki, niż sprowadzać człowieka do trwałej etykiety.</p><h3>Jak rozpoznać fisha w pokerze?</h3><p>Obserwuj powtarzające się akcje, takie jak częste limpy, cally słabymi rękami czy źle dobrane blefy. Jedna ręka nie wystarczy, żeby potwierdzić profil.</p><h3>Jak grać przeciw calling station?</h3><p>Blefuj rzadziej i stawiaj częściej na value, gdy mogą zapłacić słabsze ręce. Dopasuj też wielkość zakładów do boardu i do prawdopodobnych rąk przeciwnika.</p><h3>Czy przeciw graczowi rekreacyjnemu trzeba grać więcej rąk?</h3><p>Niekoniecznie: zbyt szeroki range może sprawić, że będziesz grać ręce zdominowane. Wybieraj ręce, które dobrze grają po flopie, zwłaszcza gdy masz pozycję.</p><h3>Jak pracować nad swoimi decyzjami przeciw fishom?</h3><p>Przeglądaj ręce, oddzielając dostępne informacje, własną decyzję i wynik. Komnata Czasu pracuje nad tą analizą poprzez diagnozę leaków, czytanie profili i macierz decyzyjną.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Który leak kosztuje cię najwięcej?</p>
+        <p>Darmowa diagnoza w 9 pytaniach: od razu twój leak nr 1, potem pełny ranking i przewodnik po 7 leakach.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/pl/diagnoza/">Zrób darmową diagnozę</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Odkryj kanał na YouTube (po francusku)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/pl/">Vincent Coach Poker</a>
+        <p>Moja misja: pomagać pokerzystom budować regularny i trwały dochód przy stołach dzięki metodzie Równania 3D.</p>
+      </div>
+      <div>
+        <h3>Social media</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Linki</h3>
+        <ul>
+          <li><a href="/pl/">Strona główna</a></li>
+          <li><a href="/pl/moja-historia/">Moja historia</a></li>
+          <li><a href="/pl/nauka-pokera/">Komnata Czasu</a></li>
+          <li><a href="/pl/nauka-pokera/" data-seo="coaching">Coaching pokerowy</a></li>
+          <li><a href="/pl/opinie/">Opinie</a></li>
+          <li><a href="/pl/blog/">Blog</a></li>
+          <li><a href="/pl/poradnik-leaki-poker/">Przewodnik po 7 leakach</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Regulamin sprzedaży</a> · <a href="/mentions-legales/" hreflang="fr">Informacje prawne</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/pl/diagnoza/">Zrób darmową diagnozę</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
