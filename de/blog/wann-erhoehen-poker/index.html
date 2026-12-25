@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker: Wann erhöhen? Klare Regeln von Preflop bis River · Vincent Coach Poker</title>
+<meta name="description" content="Poker: Wann erhöhen? Prüfe Position, gegnerische Aktion, Pot und Stacks, bevor du erhöhst. Klare Orientierung von Preflop bis River.">
+<link rel="canonical" href="https://vincentcoachpoker.com/de/blog/wann-erhoehen-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/de/blog/wann-erhoehen-poker/">
+<meta property="og:title" content="Poker: Wann erhöhen? Klare Regeln von Preflop bis River">
+<meta property="og:description" content="Poker: Wann erhöhen? Prüfe Position, gegnerische Aktion, Pot und Stacks, bevor du erhöhst. Klare Orientierung von Preflop bis River.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker: Wann erhöhen? Klare Regeln von Preflop bis River", "description": "Poker: Wann erhöhen? Prüfe Position, gegnerische Aktion, Pot und Stacks, bevor du erhöhst. Klare Orientierung von Preflop bis River.", "url": "https://vincentcoachpoker.com/de/blog/wann-erhoehen-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/de/blog/wann-erhoehen-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "de", "datePublished": "2026-12-25T09:37:47Z", "dateModified": "2026-12-25T09:37:47Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/de/mein-weg/", "jobTitle": "Poker Coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/quand-relancer-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://vincentcoachpoker.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker: Wann erhöhen? Klare Regeln von Preflop bis River", "item": "https://vincentcoachpoker.com/de/blog/wann-erhoehen-poker/"}]}]}</script>
+<script src="/assets/i18n/de.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/when-to-raise-in-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/cuando-subir-apuesta-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/quando-dar-raise-no-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/wann-erhoehen-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kiedy-podbijac-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/when-to-raise-in-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/when-to-raise-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kann man nach einem Check erhöhen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, wenn ein Spieler nach deinem Check setzt und die Aktion zu dir zurückkommt. Dann kannst du callen, folden oder erhöhen."}}, {"@type": "Question", "name": "Was ist der Unterschied zwischen einer Wette und einem Raise?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Wette eröffnet die Aktion, wenn in der Runde noch niemand gesetzt hat. Ein Raise erhöht eine bereits bestehende Wette."}}, {"@type": "Question", "name": "Wann sollte man preflop erhöhen?", "acceptedAnswer": {"@type": "Answer", "text": "Berücksichtige deine Hand, deine Position und die Aktionen der Spieler vor dir. Ein Raise sollte zu deinem Plan für den weiteren Verlauf der Hand passen."}}, {"@type": "Question", "name": "Warum einen Check-Raise spielen?", "acceptedAnswer": {"@type": "Answer", "text": "Diese Aktion kann mit einer starken Hand den Pot aufbauen oder gezielt Druck ausüben. Sie ist nur möglich, wenn ein Gegner nach deinem Check setzt."}}, {"@type": "Question", "name": "Wie lernt man, seine Raises besser zu wählen?", "acceptedAnswer": {"@type": "Answer", "text": "Notiere dir vor jeder Entscheidung die vorherige Aktion, deine Position, dein Ziel und die Stacks. Der Raum der Zeit, unser Mentoring-Programm, begleitet Spieler, die ihre Entscheidungen am Pokertisch strukturieren möchten."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/de/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/de/">Startseite</a></li>
+      <li><a href="/de/mein-weg/">Mein Weg</a></li>
+      <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+      <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+      <li><a href="/de/blog/">Blog</a></li>
+      <li><a class="btn" href="/de/diagnose/">Kostenlose Diagnose</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Sprache : Deutsch"><span data-flag="de">DE</span></summary><span class="lang-list"><a href="/blog/quand-relancer-au-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/when-to-raise-in-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/cuando-subir-apuesta-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/quando-dar-raise-no-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><span lang="de" data-flag="de" aria-current="true">Deutsch</span><a href="/pl/blog/kiedy-podbijac-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/when-to-raise-in-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/when-to-raise-poker/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Veröffentlicht am 25. Dezember 2026</span>
+      <h1>Poker: Wann erhöhen? Klare Regeln von Preflop bis River</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Mehrere Spieler sitzen oder stehen an Tischen in einem belebten Pokersaal." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Zusammenfassung:</strong> Erhöhe, wenn deine Hand, deine Position und die vorherige Aktion eine höhere Wette rechtfertigen. Preflop zählen die Spieler, die schon im Pot sind, und die Stacks. Nach dem Flop erhöhst du, um Value zu holen, bestimmte Hände zum Fold zu bringen oder deine Equity zu schützen. Nach einem Check darfst du nur erhöhen, wenn ein Gegner vor dir setzt.</div>
+<p>Solltest du erhöhen, sobald deine Hand stark aussieht? Nicht unbedingt. Zu wissen, <strong>wann du im Poker erhöhen solltest</strong>, verlangt den Blick auf die ganze Situation und nicht nur auf deine Karten. Für eine solide Preflop-Basis kannst du dir <a href="/blog/les-5-raisons-de-relancer-une-main-preflop/" hreflang="fr">die Gründe für ein Preflop-Raise</a> ansehen. Ziel ist eine Aktion, die zu deiner Position, den bereits gesetzten Beträgen und dem weiteren Verlauf der Hand passt, den du dir vorstellst.</p>
+<p>Ein Raise erhöht den Preis, den die Gegner zahlen müssen, und kann den Pot vergrößern. Er kann auch einen Gegner isolieren oder zum Fold bewegen. Wenn du aber zu oft oder mit falscher Größe erhöhst, riskierst du Chips ohne klaren <a href="/blog/quiz-le-plan-de-jeu-au-poker/" hreflang="fr">Spielplan</a>. Die folgenden Anhaltspunkte betreffen vor allem No-Limit Texas Hold’em, wo der Betrag von den Einsätzen und den verfügbaren Stacks abhängt.</p>
+<h2>Wann ist ein Raise überhaupt erlaubt?</h2>
+<p>Zu Beginn einer Setzrunde kannst du checken oder den Pot mit einer Wette eröffnen, solange niemand gesetzt hat. Nach der Wette eines Gegners kannst du <a href="/blog/quand-se-coucher-au-poker/" hreflang="fr">folden</a>, callen oder erhöhen. Ein Raise erhöht die aktuelle Wette, ein Call gleicht sie nur aus. Die Spielregeln halten außerdem fest, dass der <strong>Check-Raise</strong> in den meisten Varianten erlaubt ist, lokale Regeln können aber abweichen.</p>
+<p>Ein Check berechtigt dich nicht, sofort zu erhöhen: Du gibst die Aktion damit weiter, solange keine Wette zu dir zurückkommt. Setzt danach ein Spieler, kommt die Aktion wieder zu dir, und du kannst callen, folden oder erhöhen. Die <a href="https://www.wsoponline.com/pa/learn-to-play-poker/poker-rules/" rel="noopener noreferrer" target="_blank">WSOP-Regeln</a> beschreiben diese Möglichkeit und weisen darauf hin, dass Wetten das jeweils geltende Minimum erfüllen müssen.</p>
+<h2>Preflop bestimmen Position und Aktion den Raise</h2>
+<p>Stell dir vor, alle folden bis zu dir. Eine zu deiner Position passende Hand kann ein <strong>Preflop-Raise</strong> rechtfertigen, um die Initiative zu übernehmen und die Blinds zu gewinnen. Je näher du am Button sitzt, desto später handelst du nach dem Flop. In früher Position müssen noch viele Spieler hinter dir handeln, was in der Regel eine vorsichtigere Handauswahl verlangt.</p>
+<p>Hat ein Gegner schon erhöht, ändert sich deine Entscheidung: Du kannst callen, folden oder re-raisen. Tu das mit einer Hand, die dem zu erwartenden Druck standhält, oder im Rahmen einer durchdachten Bluff-Strategie. Vermeide es, nur zu callen, weil du bereits einen Blind bezahlt hast. Unsere Hinweise zu den <a href="/blog/un-conseil-sur-les-ranges-dopen-en-nl2-highlights-159/" hreflang="fr">Open-Ranges in NL2</a> zeigen dir, wie du Handauswahl und Position verbindest.</p>
+<p>Auch der Betrag muss zur Aktion passen. Im No Limit muss ein Mindest-Raise mindestens so groß sein wie die vorherige Wette oder der vorherige Raise. Beispiel: Gegen eine Wette von 10 liegt das Minimum bei einem Raise auf insgesamt 20. Die <a href="https://www.pokerstars.fr/exit/" rel="noopener noreferrer" target="_blank">Texas-Hold’em-Regeln</a> enthalten Rechenbeispiele, die helfen, den zusätzlichen Betrag vom angesagten Gesamtbetrag zu unterscheiden.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Eine Person sitzt an einem Pokertisch und hält rosa Chips, im Hintergrund ein unscharfer Spielsaal." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Nach dem Flop erhöhst du aus einem erkennbaren Grund</h2>
+<p>Ein <strong>Value-Raise</strong> auf dem Flop soll Chips von schwächeren Händen holen, die noch mitgehen können. Er ist besonders sinnvoll, wenn deine Hand stark genug ist und der Gegner mit dominierten Händen oder Draws weitermachen kann. Umgekehrt kann ein Raise mit einer mittleren Hand gegen mehrere Spieler den Pot aufblähen, obwohl du nicht weißt, wie du auf eine weitere Wette reagieren sollst.</p>
+<p>Ein Bluff-Raise soll einen Teil der gegnerischen Hände zum Fold bringen. Frag dich vorher, welche stärkeren Hände tatsächlich aussteigen könnten und ob deine Linie glaubwürdig ist. Ein Raise „um zu sehen, wo du stehst“ ist kein ausreichendes Ziel: Bessere Hände können callen, und du bekommst keine klare Information.</p>
+<h2>Der Check-Raise funktioniert nur nach einer gegnerischen Wette</h2>
+<p>Du bist ohne Position und hältst eine starke Hand: Du checkst, dann setzt der Gegner. Wenn die Aktion zu dir zurückkommt, kannst du erhöhen. Diese Linie heißt <strong>Check-Raise</strong> und kann mit einer Value-Hand den Pot aufbauen oder mit einem gezielt gewählten Bluff Druck ausüben. Sie ist weniger sinnvoll, wenn der Gegner nach einem Check selten setzt oder wenn dein Raise keine nützliche Hand zum Fold bringen kann.</p>
+<p>Denk vorher an die möglichen Hände deines Gegners, an die Struktur des Boards und an den Betrag, der schon im Pot liegt. Ein großer Raise treibt schwache Hände aus dem Pot, kann dich aber gegen sehr starke Hände isolieren. Ein kleinerer Raise kostet weniger, gibt einem Draw aber oft bessere Odds.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/t8wLLDA3SSM?rel=0&amp;playsinline=1" title="Spot des Tages: Gegner zu Bluffs verleiten! 🙌 #cashgamepoker #poker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot des Tages: Gegner zu Bluffs verleiten! 🙌 #cashgamepoker #poker</figcaption></figure>
+<h2>Prüfe fünf Punkte, bevor du Chips einsetzt</h2>
+<p>Nimm dir vor dem Raise eine Sekunde und prüfe deine Entscheidung: Welcher Aktion stehst du gegenüber, wie ist deine Position, was ist dein Ziel, welche Potgröße spielst du und welche Stacks bleiben hinter dir? Diese <strong>Situationsanalyse</strong> hilft dir, automatische Raises zu vermeiden und deine Reaktion vorzubereiten, falls du gecallt oder re-raised wirst.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-21587c0f-3262-4394-a811-61ae9be00d60-img-2.webp" alt="Vertikale Infografik in fünf Schritten: Aktion, Position, Ziel, Pot und Stacks prüfen, bevor du erhöhst." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<ol>
+<li><strong>Aktion</strong>: Hat niemand gesetzt, oder stehst du vor einer Wette oder einem Raise?</li>
+<li><strong>Position</strong>: Wie viele Spieler handeln nach dir?</li>
+<li><strong>Ziel</strong>: Suchst du Value, Folds oder den Schutz deiner Hand?</li>
+<li><strong>Pot</strong>: Steht dein Raise im Verhältnis zu den bereits gesetzten Beträgen?</li>
+<li><strong>Stacks</strong>: Was tust du, wenn ein Gegner callt oder re-raised?</li>
+</ol>
+<p>Im Turnier zählen auch die Reihenfolge der Aktionen und mündliche Ansagen. Das <a href="https://wsop.gg-global-cdn.com/wsop/pdfs/2026-WSOP-Tournament-Rules.pdf" rel="noopener noreferrer" target="_blank">WSOP-Regelwerk 2026</a> legt fest, dass Spieler der Reihe nach handeln müssen, und regelt Ansagen wie „Raise“. Im Live-Spiel sagst du deine Aktion klar an und prüfst die Regeln deines Tisches.</p>
+<p>Wenn der verbleibende Stack einen klassischen Raise wenig sinnvoll macht, solltest du auch den All-in-Push in Betracht ziehen. Unser Artikel über den <a href="/de/blog/open-shove-poker/">Open Shove im Poker</a> stellt diese Entscheidung für die Situationen vor, in denen sie zutrifft.</p>
+<section class="article-conclusion"><h2>Kenne dein Ziel, bevor du erhöhst</h2><p>Ein guter Raise hat einen klaren Grund: die Initiative übernehmen, Value holen, Hände zum Fold bringen oder die eigene Equity schützen. Verbinde dieses Ziel vor jeder Aktion mit deiner Position, der vorherigen Aktion, dem Pot und den Stacks. Nach einem Check wartest du, bis ein Gegner setzt, bevor du einen Raise in Betracht ziehst.</p></section>
+<section class="brand-cta"><h2>Gib deinen Entscheidungen am Tisch Struktur</h2><p>Wenn du oft zwischen Call, Raise und Fold schwankst, kann dir die Arbeit an deinen Entscheidungen mit einer klaren Methode zeigen, was in deiner Denkweise fehlt. Der Raum der Zeit ist unser persönliches Mentoring-Programm mit individueller Betreuung für Spieler, die ihr Spiel im Cashgame, im Turnier oder in anderen Formaten strukturieren möchten.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Unsere Methode, die 3D-Gleichung, verbindet die Diagnose deiner technischen und mentalen Leaks, die Beobachtung gegnerischer Profile und eine Entscheidungsmatrix vom Preflop bis zum River. Das Programm umfasst persönliche Betreuung und eine Community von Spielern. Der Zugang erfolgt auf Bewerbung, beginnend mit der kostenlosen Diagnose. Um zu prüfen, ob dieser Rahmen zu deiner Situation passt, kannst du <a href="/de/poker-coaching/">das Mentoring-Programm entdecken</a>.</p></section>
+<section class="article-faq"><h2>Häufig gestellte Fragen</h2><h3>Kann man nach einem Check erhöhen?</h3><p>Ja, wenn ein Spieler nach deinem Check setzt und die Aktion zu dir zurückkommt. Dann kannst du callen, folden oder erhöhen.</p><h3>Was ist der Unterschied zwischen einer Wette und einem Raise?</h3><p>Eine Wette eröffnet die Aktion, wenn in der Runde noch niemand gesetzt hat. Ein Raise erhöht eine bereits bestehende Wette.</p><h3>Wann sollte man preflop erhöhen?</h3><p>Berücksichtige deine Hand, deine Position und die Aktionen der Spieler vor dir. Ein Raise sollte zu deinem Plan für den weiteren Verlauf der Hand passen.</p><h3>Warum einen Check-Raise spielen?</h3><p>Diese Aktion kann mit einer starken Hand den Pot aufbauen oder gezielt Druck ausüben. Sie ist nur möglich, wenn ein Gegner nach deinem Check setzt.</p><h3>Wie lernt man, seine Raises besser zu wählen?</h3><p>Notiere dir vor jeder Entscheidung die vorherige Aktion, deine Position, dein Ziel und die Stacks. Der Raum der Zeit, unser Mentoring-Programm, begleitet Spieler, die ihre Entscheidungen am Pokertisch strukturieren möchten.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Welcher Leak kostet dich am meisten?</p>
+        <p>Die kostenlose Diagnose in 9 Fragen: sofort dein Leak Nr. 1, danach deine vollständige Rangliste und der Guide zu den 7 Leaks.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/de/">Vincent Coach Poker</a>
+        <p>Meine Mission: Pokerspielern zu helfen, mit der Methode der 3D-Gleichung ein regelmäßiges, dauerhaftes Einkommen am Tisch aufzubauen.</p>
+      </div>
+      <div>
+        <h3>Netzwerke</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/de/">Startseite</a></li>
+          <li><a href="/de/mein-weg/">Mein Weg</a></li>
+          <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+          <li><a href="/de/poker-coaching/" data-seo="coaching">Poker Coaching</a></li>
+          <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+          <li><a href="/de/blog/">Blog</a></li>
+          <li><a href="/de/poker-leaks-ratgeber/">Guide zu den 7 Leaks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">AGB (auf Französisch)</a> · <a href="/mentions-legales/" hreflang="fr">Impressum (auf Französisch)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

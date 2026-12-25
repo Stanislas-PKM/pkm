@@ -25,6 +25,14 @@
     "title": "GTO Poker: Gleichgewicht verstehen, besser entscheiden",
     "updated_at": "2026-12-23T09:32:55.141354Z"
   },
+  "21587c0f-3262-4394-a811-61ae9be00d60": {
+    "image_alt": "Mehrere Spieler sitzen oder stehen an Tischen in einem belebten Pokersaal.",
+    "meta_description": "Poker: Wann erhöhen? Prüfe Position, gegnerische Aktion, Pot und Stacks, bevor du erhöhst. Klare Orientierung von Preflop bis River.",
+    "published_at": "2026-12-25T09:37:47.221210Z",
+    "slug": "wann-erhoehen-poker",
+    "source_revision": "1797505391812191",
+    "title": "Poker: Wann erhöhen? Klare Regeln von Preflop bis River"
+  },
   "302b1c57-b301-4324-b23b-9e24a9fb137f": {
     "image_alt": "Mehrere Spieler halten Karten und Chips an Pokertischen in einem Innenraum.",
     "meta_description": "Open Shove im Poker: Wann lohnt sich das Preflop-All-in? Stacktiefe, Position, Fold Equity und ICM im Turnier richtig einschätzen.",
@@ -32,6 +40,14 @@
     "slug": "open-shove-poker",
     "source_revision": "1797419115182500",
     "title": "Open Shove im Poker: Wann du preflop All-in gehst"
+  },
+  "4847ef91-1571-442a-b789-daae0313bef5": {
+    "image_alt": "Spieler sitzen an Tischen in einem Pokerraum.",
+    "meta_description": "Overpair im Poker erklärt: So erkennst du es auf dem Flop und passt deine Bets an Boardtextur, Gegneraktion und Stacks an.",
+    "published_at": "2026-12-25T09:37:47.222214Z",
+    "slug": "overpair-poker",
+    "source_revision": "1798069795630330",
+    "title": "Overpair im Poker: Definition, Beispiele, Entscheidungen"
   },
   "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
     "image_alt": "Eine Person hält rosa Chips an einem Pokertisch in einem Spielsaal.",
@@ -49,13 +65,22 @@
     "source_revision": "1795079378370458",
     "title": "Gutshot Poker: Outs, Odds und wann sich ein Call lohnt"
   },
+  "661cb3da-da2d-41c0-86e1-161d50def6de": {
+    "image_alt": "Ein überfüllter Pokerraum, im Vordergrund hebt ein Spieler eine Hand.",
+    "meta_description": "LAG Poker einfach erklärt: Bedeutung, Unterschied zu TAG, Risiken und Tipps, wie du gegen loose-aggressive Gegner diszipliniert spielst.",
+    "published_at": "2026-12-25T09:37:47.222834Z",
+    "slug": "lag-poker",
+    "source_revision": "1797722084787409",
+    "title": "LAG Poker: Bedeutung, Strategie und Unterschied zu TAG"
+  },
   "7f832c2e-a890-44e2-87b2-cbb28645db73": {
-    "image_alt": "Belebter Pokerraum mit einer Person im Vordergrund und mehreren Tischen im Hintergrund.",
-    "meta_description": "Overbet im Poker erklärt: Berechnung, strategischer Einsatz und typische Fehler, bevor du mehr als den Pot setzt. So triffst du bessere Entscheidungen.",
+    "image_alt": "Belebter Pokerraum, im Vordergrund eine Person und im Hintergrund mehrere Tische.",
+    "meta_description": "Overbet im Poker: So berechnest du den Einsatz über Pot, wann er sinnvoll ist und welche Fehler du vermeiden solltest, um besser zu entscheiden.",
     "published_at": "2026-12-23T09:32:55.141910Z",
     "slug": "overbet-poker",
-    "source_revision": "1797348105727620",
-    "title": "Overbet im Poker: Definition, Berechnung und Einsatz"
+    "source_revision": "1798110399614577",
+    "title": "Overbet im Poker: Definition, Berechnung und Einsatz",
+    "updated_at": "2026-12-25T09:37:47.223261Z"
   },
   "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
     "image_alt": "",
@@ -98,12 +123,13 @@
     "title": "Tilt im Poker vermeiden: So behältst du die Nerven"
   },
   "ff392c70-28bb-4101-96af-7b8810b64641": {
-    "image_alt": "Belebter Pokersaal in einer Halle, im Vordergrund sitzt eine Person, dahinter mehrere besetzte Tische.",
-    "meta_description": "Pocket Jacks preflop spielen: So passt du JJ an Position, Stacks, Raises und Gegnerprofile an und vermeidest teure Fehler.",
+    "image_alt": "Belebter Pokersaal mit einer Person im Vordergrund und mehreren besetzten Tischen.",
+    "meta_description": "Pocket Jacks preflop richtig spielen: So bewertest du JJ nach Position, effektiven Stacks, Raises und Gegnerprofilen. Mit Checkliste und Beispielen.",
     "published_at": "2026-12-24T09:33:03.393029Z",
     "slug": "pocket-jacks-preflop",
-    "source_revision": "1798009894343917",
-    "title": "Pocket Jacks spielen: JJ preflop richtig einschätzen"
+    "source_revision": "1798110454873980",
+    "title": "Pocket Jacks preflop: So spielst du JJ richtig",
+    "updated_at": "2026-12-25T09:37:47.223938Z"
   },
   "ffe30d7b-fada-452c-a7c7-12056d86afcd": {
     "image_alt": "Mehrere Spieler hantieren in einem Pokerraum mit Chips und Karten rund um einen Tisch.",
