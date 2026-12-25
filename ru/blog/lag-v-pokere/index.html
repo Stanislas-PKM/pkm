@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ЛАГ в покере: что это такое и чем отличается от ТАГ · Vincent Coach Poker</title>
+<meta name="description" content="ЛАГ в покере: что это за стиль, чем он отличается от ТАГ, как его распознать и как против него играть. Разбор позиции, рейнджей и рисков.">
+<link rel="canonical" href="https://vincentcoachpoker.com/ru/blog/lag-v-pokere/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ru/blog/lag-v-pokere/">
+<meta property="og:title" content="ЛАГ в покере: что это такое и чем отличается от ТАГ">
+<meta property="og:description" content="ЛАГ в покере: что это за стиль, чем он отличается от ТАГ, как его распознать и как против него играть. Разбор позиции, рейнджей и рисков.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ЛАГ в покере: что это такое и чем отличается от ТАГ", "description": "ЛАГ в покере: что это за стиль, чем он отличается от ТАГ, как его распознать и как против него играть. Разбор позиции, рейнджей и рисков.", "url": "https://vincentcoachpoker.com/ru/blog/lag-v-pokere/", "mainEntityOfPage": "https://vincentcoachpoker.com/ru/blog/lag-v-pokere/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "ru", "datePublished": "2026-12-25T11:35:48Z", "dateModified": "2026-12-25T11:35:48Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ru/moya-istoriya/", "jobTitle": "Покерный тренер", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/lag/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vincentcoachpoker.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://vincentcoachpoker.com/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "ЛАГ в покере: что это такое и чем отличается от ТАГ", "item": "https://vincentcoachpoker.com/ru/blog/lag-v-pokere/"}]}]}</script>
+<script src="/assets/i18n/ru.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/lag/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/lag-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/lag-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/lag-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/lag-poker/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/lag-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/lag-v-pokere/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/lag-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/lag-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/lag-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/lag/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что означает аббревиатура ЛАГ?", "acceptedAnswer": {"@type": "Answer", "text": "ЛАГ расшифровывается как «loose-aggressive», то есть лузово-агрессивный. Так называют игрока, который участвует в большем числе раздач и часто ставит или рейзит."}}, {"@type": "Question", "name": "В чём разница между ЛАГ и ТАГ?", "acceptedAnswer": {"@type": "Answer", "text": "Оба стиля делают упор на агрессию. ТАГ играет более узким рейнджем, а ЛАГ расширяет его в зависимости от позиции и соперников."}}, {"@type": "Question", "name": "Блефует ли ЛАГ-игрок в каждой раздаче?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Дисциплинированная игра в стиле ЛАГ сочетает вэлью-руки, дро и блефы, выбранные с учётом борда и соперников. Ставить при любой возможности, не учитывая ситуацию, скорее похоже на неконтролируемую агрессию."}}, {"@type": "Question", "name": "Подходит ли стиль ЛАГ новичкам?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно проще сначала закрепить основы и надёжную игру в стиле ТАГ. Наша программа менторства «Комната времени» принимает и целеустремлённых новичков, с сопровождением под их формат и потребности."}}, {"@type": "Question", "name": "Как играть против ЛАГ-игрока?", "acceptedAnswer": {"@type": "Answer", "text": "Сужайте рейндж без позиции, меньше блефуйте против соперника, который часто коллирует, и извлекайте вэлью из сильных рук. Не превращайте каждое столкновение в гонку рейзов."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ru/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ru/">Главная</a></li>
+      <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+      <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+      <li><a href="/ru/otzyvy/">Отзывы</a></li>
+      <li><a href="/ru/blog/">Блог</a></li>
+      <li><a class="btn" href="/ru/diagnostika/">Бесплатная диагностика</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Язык : Русский"><span data-flag="ru">RU</span></summary><span class="lang-list"><a href="/blog/lag/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/lag-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/lag-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/lag-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/lag-poker/" hreflang="de" lang="de" data-flag="de">Deutsch</a><a href="/it/blog/lag-poker/" hreflang="it" lang="it" data-flag="it">Italiano</a><span lang="ru" data-flag="ru" aria-current="true">Русский</span><a href="/pl/blog/lag-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/lag-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/lag-poker/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Опубликовано 25 декабря 2026</span>
+      <h1>ЛАГ в покере: что это такое и чем отличается от ТАГ</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Переполненный покер-рум, на переднем плане игрок поднимает руку." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Кратко:</strong> ЛАГ, или лузово-агрессивная игра, означает, что игрок входит в больше раздач и ставит или рейзит чаще, чем тайтовый профиль. От ТАГ его отличает более широкий рейндж, а не безудержная агрессия. Насколько стиль уместен, зависит от позиции, соперников и вашей способности сбросить руку, когда ситуация ухудшается.</div>
+<p>Достаточно ли играть больше рук, чтобы давить на стол? <strong>Стиль ЛАГ в покере</strong>, от «loose-aggressive», расширяет стартовый отбор рук и отдаёт предпочтение ставкам и рейзам. Но частое участие в раздачах без плана обходится дорого. Чтобы отработать этот подход на микролимитах, начните с того, чтобы <a href="/blog/comment-jouer-tres-lag-en-micro-efficacement/" hreflang="fr">играть в стиле ЛАГ на микролимитах</a> методично.</p>
+<p>Этот стиль не означает блеф на каждой улице или игру любыми руками. Он сочетает два разных выбора: входить в больше банков и чаще использовать инициативу. Чтобы оценить ЛАГ-игрока, наблюдайте за его привычками в разных ситуациях, за его позицией и за тем, как он продолжает после флопа.</p>
+<h2>Что значит ЛАГ в покере?</h2>
+<p>Представьте игрока на катоффе, который рейзит более широким отбором рук, чем тайтовый профиль. После флопа он часто ставит, когда может изобразить сильную руку или надавить на рейндж соперника. Эта комбинация отличает <strong>лузово-агрессивного игрока</strong> от того, кто просто любит рисковать или играет пассивно.</p>
+<p><a href="https://www.pokernews.com/pokerterms/lag.htm" target="_blank" rel="noopener noreferrer">Покерный глоссарий PokerNews</a> определяет ЛАГ по этим двум осям: более широкий рейндж рук и больше ставок или рейзов. Игрок, который часто заходит в раздачи, но только коллирует, скорее лузово-пассивный. А тот, кто ставит часто, но играет мало рук, ЛАГом не является.</p>
+<p>У ширины рейнджа нет универсального порога, подходящего для любого стола. Она зависит, в частности, от числа игроков, позиции и тенденций соперников. Поэтому принцип не в том, чтобы «играть широко» в каждой раздаче, а в том, чтобы добавлять руки, когда это оправдано игровой ситуацией.</p>
+<h2>Чем ЛАГ отличается от ТАГ?</h2>
+<p>На первый взгляд оба профиля похожи, ведь и ЛАГ, и ТАГ отдают предпочтение ставкам и рейзам. Главное различие в <strong>префлоп-отборе</strong>: ТАГ играет меньше рук, а ЛАГ расширяет рейндж.</p>
+<table>
+<li><strong>Критерий</strong> | <strong>ЛАГ</strong> | <strong>ТАГ</strong></li>
+<li>Отбор рук | Шире, в зависимости от ситуации | Уже</li>
+<li>Инициатива | Частые рейзы и ставки | Рейзы и ставки более узким рейнджем</li>
+<li>На что обратить внимание | Грамотно принимать больше решений на постфлопе | Не стать слишком предсказуемым</li>
+</table>
+<p>Это различие видно и в <a href="https://www.pokerstars.com/poker/learn/news/aggressive-poker-plays-and-when-to-use-them/" target="_blank" rel="noopener noreferrer">разборе агрессии в покере</a> от PokerStars Learn: ТАГ остаётся агрессивным, но вступает в игру более узким отбором рук. Поэтому в сравнении ЛАГ и ТАГ дело не в противопоставлении агрессии и осторожности. Главное здесь в том, с каким числом рук вы решаете её применять.</p>
+<p>Сильный игрок может также менять темп в зависимости от контекста. Он может открываться чаще на баттоне, а затем сузить рейндж против частых рейзов. Чтобы глубже разобраться в решениях о ставках и рейзах, можно <a href="/blog/strategie-de-poker-agressif/" hreflang="fr">перейти на агрессивную стратегию в покере</a>, опираясь на ситуацию, а не на автоматическое правило.</p>
+<h2>Как распознать лузово-агрессивного игрока?</h2>
+<p>Одной эффектной раздачи недостаточно, чтобы повесить на соперника ярлык ЛАГ. Лучше искать повторяющиеся привычки: он регулярно заходит в банки, рейзит значительную часть сыгранных рук и часто продолжает агрессию после флопа.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Сидящий человек держит розовые фишки за покерным столом в игровом зале." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>В онлайне такие статы, как VPIP и PFR, дают представление о добровольно сыгранных руках и префлоп-рейзах. Они не заменяют наблюдение за контекстом и изучение шоудаунов. В лайве обращайте внимание на позиции открытия и показанные руки, а не на одну крупную ставку.</p>
+<p>Нужно также отличать дисциплинированного ЛАГа от игрока, который слишком часто ставит без плана. Хороший игрок выбирает споты, замедляется, встретив серьёзное сопротивление, и учитывает текстуру борда. Повторяющаяся агрессия сама по себе не доказывает осмысленную стратегию.</p>
+<h2>Когда стоит играть лузово-агрессивно?</h2>
+<p>Против соперников, которые слишком часто фолдят, расширение рейнджа в позиции позволяет забирать банки без шоудауна. Места рядом с баттоном дают больше информации и облегчают постфлоп-решения. И наоборот, вход во множество банков без позиции усложняет раздачи.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-661cb3da-da2d-41c0-86e1-161d50def6de-img-2.webp" alt="Иллюстрированный чек-лист: проверить позицию, профиль соперника и план на постфлопе, прежде чем расширять рейндж." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>Прежде чем расширять игру, проверьте три вещи: свою позицию, склонность соперников фолдить и свой план на следующие улицы. Если несколько игроков часто доходят до флопа, блефы нередко теряют смысл. Чтобы изучить корректировки для таких столов, можно <a href="/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/" hreflang="fr">адаптировать стратегию к лузовым столам</a>.</p>
+<p>В нашем сопровождении мы работаем над вероятностями, префлоп-рейнджами, постфлоп-игрой, чтением профилей соперников и психологическими ликами. Цель в том, чтобы разбирать каждое решение в его контексте, а не искать автоматический рейз ради стиля ЛАГ.</p>
+<h2>Как играть против ЛАГ-игрока?</h2>
+<p>Против игрока, который часто давит, не превращайте каждую раздачу в битву рейзов. В руководстве от 19 сентября 2026 года <a href="https://www.888poker.com/magazine/strategy/how-to-play-loose-aggressive-poker" target="_blank" rel="noopener noreferrer">888poker описывает различия между грамотным ЛАГом и безрассудной игрой</a>, а также корректировки против такой агрессии.</p>
+<p>Без позиции сужайте рейндж защиты и избегайте пограничных рук, которые трудно разыгрывать после флопа. С сильной рукой иногда стоит дать сопернику продолжать ставки, особенно если на борде нет очевидных дро. На борде, богатом дро, лучше защищать руку, а не замедляться всегда.</p>
+<p>Тщательно выбирайте и свои блефы. Если соперник уже показал, что часто коллирует, одного давления не хватит, чтобы он сбросил пару. Если его игра скорее лузово-пассивная, план другой: можно <a href="/blog/comment-exploiter-les-fish/" hreflang="fr">эксплуатировать фиша в покере</a>, ставя больше ради вэлью с хорошими руками и блефуя реже.</p>
+<p>Наконец, посмотрите на позицию, размер ставок и общие карты, прежде чем решить, что соперник блефует. В широком рейндже есть слабые руки, но есть и сильные. Отвечайте на его план игры, а не только на ярлык ЛАГ.</p>
+<section class="article-conclusion"><h2>Главное о стиле ЛАГ</h2><p><strong>Лузово-агрессивный стиль</strong> сочетает широкий префлоп-рейндж с частыми ставками и рейзами. От ТАГ он отличается отбором рук, а не безграничной агрессией. Прежде чем его осваивать, оцените свою позицию, тенденции стола и план на постфлоп. Против ЛАГа оставайтесь избирательными, делайте ставку на вэлью и избегайте автоматических конфронтаций.</p></section>
+<section class="brand-cta"><h2>Выстройте свой прогресс в покере</h2><p>Переход к более широкому рейнджу требует работы над решениями, а не просто усиления агрессии. В Комнате времени мы работаем с игроками кэш-игр, турниров и других форматов: индивидуальное сопровождение, метод принятия решений и сообщество для совместной работы.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Программа менторства объединяет диагностику ликов, чтение соперников и матрицу решений от префлопа до ривера. Участие возможно по заявке, начиная с бесплатной диагностики. Чтобы определить приоритеты и направления работы, вы можете <a href="/ru/diagnostika/">оценить свою игру с помощью диагностики по покеру</a>.</p></section>
+<section class="article-faq"><h2>Часто задаваемые вопросы</h2>
+<h3>Что означает аббревиатура ЛАГ?</h3><p>ЛАГ расшифровывается как «loose-aggressive», то есть лузово-агрессивный. Так называют игрока, который участвует в большем числе раздач и часто ставит или рейзит.</p>
+<h3>В чём разница между ЛАГ и ТАГ?</h3><p>Оба стиля делают упор на агрессию. ТАГ играет более узким рейнджем, а ЛАГ расширяет его в зависимости от позиции и соперников.</p>
+<h3>Блефует ли ЛАГ-игрок в каждой раздаче?</h3><p>Нет. Дисциплинированная игра в стиле ЛАГ сочетает вэлью-руки, дро и блефы, выбранные с учётом борда и соперников. Ставить при любой возможности, не учитывая ситуацию, скорее похоже на неконтролируемую агрессию.</p>
+<h3>Подходит ли стиль ЛАГ новичкам?</h3><p>Обычно проще сначала закрепить основы и надёжную игру в стиле ТАГ. Наша программа менторства «Комната времени» принимает и целеустремлённых новичков, с сопровождением под их формат и потребности.</p>
+<h3>Как играть против ЛАГ-игрока?</h3><p>Сужайте рейндж без позиции, меньше блефуйте против соперника, который часто коллирует, и извлекайте вэлью из сильных рук. Не превращайте каждое столкновение в гонку рейзов.</p>
+</section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Какой лик обходится вам дороже всего?</p>
+        <p>Бесплатная диагностика из 9 вопросов: сразу ваш лик №1, затем полный рейтинг и руководство по 7 ликам.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ru/">Vincent Coach Poker</a>
+        <p>Моя миссия: помогать игрокам в покер выстроить стабильный, долгосрочный доход за столами с помощью метода «Уравнение 3D».</p>
+      </div>
+      <div>
+        <h3>Соцсети</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ссылки</h3>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+          <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+          <li><a href="/ru/trener-po-pokeru/" data-seo="coaching">Коучинг по покеру</a></li>
+          <li><a href="/ru/otzyvy/">Отзывы</a></li>
+          <li><a href="/ru/blog/">Блог</a></li>
+          <li><a href="/ru/gid-po-likam/">Руководство по 7 ликам</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Условия продажи (на французском)</a> · <a href="/mentions-legales/" hreflang="fr">Юридическая информация (на французском)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

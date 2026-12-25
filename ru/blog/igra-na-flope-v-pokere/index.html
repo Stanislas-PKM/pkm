@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Игра на флопе в покере: как упростить стратегию · Vincent Coach Poker</title>
+<meta name="description" content="Игра на флопе в покере: как упростить решения с помощью рейнджей, текстуры борда и числа соперников, не потеряв важных различий.">
+<link rel="canonical" href="https://vincentcoachpoker.com/ru/blog/igra-na-flope-v-pokere/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ru/blog/igra-na-flope-v-pokere/">
+<meta property="og:title" content="Игра на флопе в покере: как упростить стратегию">
+<meta property="og:description" content="Игра на флопе в покере: как упростить решения с помощью рейнджей, текстуры борда и числа соперников, не потеряв важных различий.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Игра на флопе в покере: как упростить стратегию", "description": "Игра на флопе в покере: как упростить решения с помощью рейнджей, текстуры борда и числа соперников, не потеряв важных различий.", "url": "https://vincentcoachpoker.com/ru/blog/igra-na-flope-v-pokere/", "mainEntityOfPage": "https://vincentcoachpoker.com/ru/blog/igra-na-flope-v-pokere/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "ru", "datePublished": "2026-12-25T11:35:48Z", "dateModified": "2026-12-25T11:35:48Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ru/moya-istoriya/", "jobTitle": "Покерный тренер", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/la-simplification-de-strategies-au-flop-highlights-204/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vincentcoachpoker.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://vincentcoachpoker.com/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Игра на флопе в покере: как упростить стратегию", "item": "https://vincentcoachpoker.com/ru/blog/igra-na-flope-v-pokere/"}]}]}</script>
+<script src="/assets/i18n/ru.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/la-simplification-de-strategies-au-flop-highlights-204/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/igra-na-flope-v-pokere/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/la-simplification-de-strategies-au-flop-highlights-204/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как упростить стратегию на флопе и не стать предсказуемым?", "acceptedAnswer": {"@type": "Answer", "text": "Опирайтесь на ориентиры, основанные на рейнджах, текстурах и числе соперников, и не применяйте одно действие ко всем ситуациям. Сохраняйте сильные руки и в рейндже чека, и в рейндже ставки."}}, {"@type": "Question", "name": "Нужно ли всегда ставить continuation bet после рейза на префлопе?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, continuation bet зависит от борда, рейнджей и числа игроков. Проверьте также, есть ли у вашей ставки конкретная цель, например получить велью или заставить сфолдить более сильные руки."}}, {"@type": "Question", "name": "Почему число соперников меняет решение?", "acceptedAnswer": {"@type": "Answer", "text": "Несколько соперников могут по-разному попасть во флоп, и чтобы блеф сразу сработал, сфолдить должны все. Поэтому реже блефуйте слабыми руками и отдавайте предпочтение рукам с велью или полезным эквити."}}, {"@type": "Question", "name": "Как разбирать ситуацию на флопе с помощью солвера?", "acceptedAnswer": {"@type": "Answer", "text": "Перед просмотром результатов зафиксируйте позиции, рейнджи, стеки и размеры ставок. Затем сравнивайте похожие борды, чтобы найти повторяющиеся принципы, а не запоминать единственное решение."}}, {"@type": "Question", "name": "Какое сопровождение помогает работать над постфлоп-игрой?", "acceptedAnswer": {"@type": "Answer", "text": "Комната времени сочетает личное сопровождение, структурированные материалы и сообщество игроков. Работа подстраивается под ваш формат и трудности, которые вы хотите исправить."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ru/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ru/">Главная</a></li>
+      <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+      <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+      <li><a href="/ru/otzyvy/">Отзывы</a></li>
+      <li><a href="/ru/blog/">Блог</a></li>
+      <li><a class="btn" href="/ru/diagnostika/">Бесплатная диагностика</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Язык : Русский"><span data-flag="ru">RU</span></summary><span class="lang-list"><a href="/blog/la-simplification-de-strategies-au-flop-highlights-204/" hreflang="fr" lang="fr" data-flag="fr">Français</a><span lang="ru" data-flag="ru" aria-current="true">Русский</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Опубликовано 25 декабря 2026</span>
+      <h1>Игра на флопе в покере: как упростить стратегию</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Несколько игроков за покерными столами, некоторые держат карты и фишки." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Резюме:</strong> Чтобы упростить решения на флопе, сгруппируйте ситуации по рейнджам, текстуре борда и числу соперников. Такие ориентиры помогают выбрать последовательное действие, не заучивая отдельную линию для каждой руки. Цель не в игре на автомате, а в том, чтобы сохранить различия, которые действительно меняют решение.</div>
+<p>Как сделать так, чтобы каждый флоп не превращался в бесконечные расчёты? <strong>Игра на флопе в покере</strong> даётся проще, если отталкиваться от рейнджей, текстуры борда и числа соперников. Для 3-бет пота у нас есть отдельный разбор: как <a href="/blog/simplifier-ses-strategies-avec-un-3bet-pot-highlights-175/" hreflang="fr">упростить решения в 3-бет поте</a>.</p>
+<p>Полезное упрощение сокращает число правил, которые нужно помнить, но не стирает разницу между сухим флопом и связанным бордом. Оно связывает ваше действие с тем, что произошло до флопа, с вашей позицией и с планом на следующие улицы.</p>
+<h2>Зачем упрощать стратегию на флопе?</h2>
+<p>Почему бы не выучить действие для каждой руки и каждого борда? Потому что такое подробное правило трудно вспомнить за игрой. Практичнее объединять ситуации, в которых работают одни и те же стратегические факторы.</p>
+<p>Начните с нескольких семейств решений: ставка на велью, ставка как блеф, контроль пота или фолд. Затем соотнесите их с силой вашей руки, возможностью её улучшить и сильными руками в рейнджах. Такая рамка не даёт принимать решение только по своей паре или своему дро.</p>
+<p>Упрощение не означает, что ставка работает на любом флопе. Оно нужно, чтобы узнавать ситуации с одной и той же логикой, а затем замечать те, где требуется корректировка. Выбор между небольшой ставкой и чеком может зависеть, в частности, от преимущества рейнджа и от способности соперника продолжать игру.</p>
+<h2>Как читать текстуру флопа через рейнджи</h2>
+<p>Представьте, что вы открыли рейзом с баттона, а большой блайнд заколлировал. На радужном флопе A-7-2 в вашем рейндже часто много сильных рук с тузом. На флопе 9, 8, 7 с двумя картами одной масти рейндж большого блайнда может лучше сочетаться с бордом.</p>
+<p>Конкретная рука важна, но это ещё не всё. Спросите себя, какие сильные комбинации могут быть у каждого игрока после префлоп-действия. Так вы оцениваете <strong>преимущество рейнджа</strong>, а относительное количество сетов, двух пар и возможных стритов показывает преимущество по натсам.</p>
+<p>Статья <a href="https://pokerfuse.com/learn-poker/tools/poker-solvers/" rel="noopener noreferrer" target="_blank">Pokerfuse о солверах</a> напоминает, как важно выбирать согласованные рейнджи и параметры, прежде чем интерпретировать решение. Для тренировки сравнивайте близкие ситуации с одинаковыми позициями и глубиной стеков. Так вы лучше увидите, какие принципы повторяются, а какие различия действительно вызваны бордом.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="В покерной комнате на переднем плане сидит человек в чёрном с поднятой рукой, вокруг за столами другие игроки." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Простая схема из четырёх вопросов</h2>
+<p>Прежде чем действовать, задайте себе четыре вопроса в таком порядке. Эта последовательность удерживает внимание на факторах, которые действительно меняют ваше решение.</p>
+<ol>
+<li>Есть ли в <strong>вашем рейндже</strong> больше сильных рук, чем у соперника, на этом борде?</li>
+<li>Какова <strong>текстура флопа</strong>: сухая, связанная, одномастная или спаренная?</li>
+<li><strong>Сколько соперников</strong> осталось в раздаче и кто ходит после вас?</li>
+<li>Остаётся ли <strong>ваш план на терн</strong> разумным, если соперник заколлирует вашу ставку?</li>
+</ol>
+<p>Затем распределите свои руки по функции. Сильная рука может ставить ради велью. Дро с полезными картами на следующих улицах может служить блефом. Средняя пара чаще предпочитает держать пот под контролем, а рука без перспектив может сфолдить под убедительным давлением.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-e084f935-95dd-4a50-8c11-44d92805c952-img-2.webp" alt="Иллюстрированный чек-лист из четырёх ориентиров на флопе: рейндж, текстура, соперники и план на терн." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>Сначала потренируйтесь на частой ситуации, например на рейзнутом банке между баттоном и большим блайндом. Запишите свои ответы на четыре вопроса, а затем проверьте, остаётся ли решение логичным, если вы меняете руку, но сохраняете тот же флоп и те же позиции.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/vqcYgshGZNg?rel=0&amp;playsinline=1" title="Les Secrets Pour Gagner Gros au Poker : Stratégies Simples qui Rapportent" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Les Secrets Pour Gagner Gros au Poker : Stratégies Simples qui Rapportent</figcaption></figure>
+<h2>Как подстроить continuation bet под число игроков</h2>
+<p>Вы сделали рейз до флопа, и один соперник заколлировал. Прежде чем ставить <strong>continuation bet</strong>, проверьте, выгоден ли борд вашему рейнджу и есть ли у ставки чёткая цель. На сухом флопе небольшая ставка иногда позволяет «играть» большой частью рейнджа. На связанном борде контроль большего числа рук и более избирательные ставки лучше сохраняют вашу стратегию.</p>
+<p>Ситуация меняется, когда флоп видят несколько соперников. В их общих рейнджах чаще встречается пара или дро, а блеф без эквити реже заставляет сфолдить всех. В статье 2026 года <a href="https://pokerati.com/2026/04/how-to-crush-multiway-pots/" rel="noopener noreferrer" target="_blank">Pokerati о мультиуэй-потах</a> как раз описаны корректировки в зависимости от числа игроков и текстуры борда.</p>
+<p>На практике реже блефуйте без эквити, когда в раздаче остаётся несколько игроков. Ставьте прежде всего руки, которые могут получить велью или защитить уязвимое эквити. Если вы играете и в PLO, мы объясняем, как <a href="/blog/comment-equilibrer-ses-cbets-au-plo/" hreflang="fr">балансировать c-беты в зависимости от флопа</a> в этом отдельном формате.</p>
+<h2>Как сохранить важные различия, не заучивая всё</h2>
+<p>Упрощённая стратегия становится хрупкой, если игнорировать позицию, эффективные стеки и профили соперников. Поэтому «ставить небольшой размер на сухом флопе» это лишь отправная точка, а не универсальное правило. Определяющими остаются префлоп-действие и состав игроков.</p>
+<p>Мультиуэй-поты хорошо показывают этот предел. Статья <a href="https://www.pokernews.com/strategy/struggling-in-multiway-pots-gto-wizard-shows-the-answer-51069.htm" rel="noopener noreferrer" target="_blank">PokerNews о мультиуэй-потах</a> демонстрирует, что рейнджи и доступные руки могут менять предпочтительные действия. Поэтому не переносите механически план, изученный для игры один на один, на ситуацию с несколькими соперниками.</p>
+<p>Чтобы расти, после каждой сессии записывайте трудные решения и группируйте их по ситуации: позиция, тип пота, текстура и действие соперника. Затем ищите правило, которое подходит сразу для нескольких рук, и проверяйте его на других примерах. Когда ориентиры расставлены, мы объединяем <a href="/blog/strategies-de-poker-avancees/" hreflang="fr">продвинутые покерные стратегии</a> в более широкий подход к принятию решений.</p>
+<section class="article-conclusion"><h2>Вывод: упрощать, но не играть на автомате</h2><p>Хорошее упрощение сохраняет факторы, которые меняют действие: рейнджи, текстуру, число соперников и ваш план на дальнейшие улицы. Применяйте устойчивую схему, а затем корректируйте её, когда позиция, стеки или профиль соперника меняют ситуацию. Так <strong>игра на флопе в покере</strong> становится понятнее и не теряет в точности.</p></section>
+<section class="brand-cta"><h2>Выстройте решения с помощью взгляда со стороны</h2><p>Если одни и те же сомнения возвращаются на флопе, методичный разбор ваших рук помогает отличить проблему рейнджа, ставки или чтения соперника. Сопровождение также может связать ваши постфлоп-решения с префлоп-игрой и целями роста.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Комната времени объединяет личное сопровождение, обучающие материалы и сообщество, а работа подстраивается под ваш формат и ваши трудности. Винсент Беллепом заявляет о более чем 100 000 € личной прибыли за столами в 2025 году. Этот результат описывает его путь и не гарантирует такого же результата другому игроку. Доступ только по заявке. Чтобы <a href="/ru/diagnostika/">оценить свою игру с помощью бесплатной диагностики</a>, начните с решений, которые вызывают у вас больше всего проблем.</p></section>
+<section class="article-faq"><h2>Часто задаваемые вопросы</h2><h3>Как упростить стратегию на флопе и не стать предсказуемым?</h3><p>Опирайтесь на ориентиры, основанные на рейнджах, текстурах и числе соперников, и не применяйте одно действие ко всем ситуациям. Сохраняйте сильные руки и в рейндже чека, и в рейндже ставки.</p><h3>Нужно ли всегда ставить continuation bet после рейза на префлопе?</h3><p>Нет, continuation bet зависит от борда, рейнджей и числа игроков. Проверьте также, есть ли у вашей ставки конкретная цель, например получить велью или заставить сфолдить более сильные руки.</p><h3>Почему число соперников меняет решение?</h3><p>Несколько соперников могут по-разному попасть во флоп, и чтобы блеф сразу сработал, сфолдить должны все. Поэтому реже блефуйте слабыми руками и отдавайте предпочтение рукам с велью или полезным эквити.</p><h3>Как разбирать ситуацию на флопе с помощью солвера?</h3><p>Перед просмотром результатов зафиксируйте позиции, рейнджи, стеки и размеры ставок. Затем сравнивайте похожие борды, чтобы найти повторяющиеся принципы, а не запоминать единственное решение.</p><h3>Какое сопровождение помогает работать над постфлоп-игрой?</h3><p>Комната времени сочетает личное сопровождение, структурированные материалы и сообщество игроков. Работа подстраивается под ваш формат и трудности, которые вы хотите исправить.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Какой лик обходится вам дороже всего?</p>
+        <p>Бесплатная диагностика из 9 вопросов: сразу ваш лик №1, затем полный рейтинг и руководство по 7 ликам.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ru/">Vincent Coach Poker</a>
+        <p>Моя миссия: помогать игрокам в покер выстроить стабильный, долгосрочный доход за столами с помощью метода «Уравнение 3D».</p>
+      </div>
+      <div>
+        <h3>Соцсети</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ссылки</h3>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+          <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+          <li><a href="/ru/trener-po-pokeru/" data-seo="coaching">Коучинг по покеру</a></li>
+          <li><a href="/ru/otzyvy/">Отзывы</a></li>
+          <li><a href="/ru/blog/">Блог</a></li>
+          <li><a href="/ru/gid-po-likam/">Руководство по 7 ликам</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Условия продажи (на французском)</a> · <a href="/mentions-legales/" hreflang="fr">Юридическая информация (на французском)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
