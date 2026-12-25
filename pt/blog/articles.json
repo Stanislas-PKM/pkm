@@ -25,6 +25,14 @@
     "title": "GTO no poker: entenda o equilíbrio e decida melhor",
     "updated_at": "2026-12-23T08:32:35.477016Z"
   },
+  "21587c0f-3262-4394-a811-61ae9be00d60": {
+    "image_alt": "Vários jogadores sentados ou em pé ao redor de mesas em uma sala de poker movimentada.",
+    "meta_description": "Saiba quando dar raise no poker, do pré-flop ao river: avalie posição, ação adversária, pote e stacks antes de aumentar a aposta.",
+    "published_at": "2026-12-25T08:33:05.594149Z",
+    "slug": "quando-dar-raise-no-poker",
+    "source_revision": "1797505391812191",
+    "title": "Quando dar raise no poker: guia do pré-flop ao river"
+  },
   "302b1c57-b301-4324-b23b-9e24a9fb137f": {
     "image_alt": "Vários jogadores manuseiam cartas e fichas em volta de mesas de poker em um salão interno.",
     "meta_description": "Open shove no poker em torneio: avalie stack, posição, fold equity e ICM para escolher entre all-in, min-raise ou fold no pré-flop.",
@@ -32,6 +40,14 @@
     "slug": "open-shove-poker",
     "source_revision": "1797419115182500",
     "title": "Open shove no poker: quando dar all-in pré-flop?"
+  },
+  "4847ef91-1571-442a-b789-daae0313bef5": {
+    "image_alt": "Jogadores sentados em volta de mesas em uma sala de poker.",
+    "meta_description": "Entenda o que é overpair no poker, como identificá-la no flop e ajustar suas apostas à textura do board e à ação do adversário.",
+    "published_at": "2026-12-25T08:33:05.595108Z",
+    "slug": "overpair-poker",
+    "source_revision": "1798069795630330",
+    "title": "Overpair no poker: o que é e como jogar no pós-flop"
   },
   "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
     "image_alt": "Uma pessoa segura fichas rosa em uma mesa de poker, em uma sala de jogos fechada.",
@@ -49,13 +65,22 @@
     "source_revision": "1795079378370458",
     "title": "Gutshot no poker: o que é, odds e como jogar"
   },
+  "661cb3da-da2d-41c0-86e1-161d50def6de": {
+    "image_alt": "Um salão de poker lotado, com um jogador em primeiro plano levantando a mão.",
+    "meta_description": "Entenda o que é LAG no poker, a diferença para o TAG, os riscos e os pontos de atenção para jogar de forma mais disciplinada.",
+    "published_at": "2026-12-25T08:33:05.595898Z",
+    "slug": "lag-poker",
+    "source_revision": "1797722084787409",
+    "title": "LAG no poker: o que é, estratégia e diferença para o TAG"
+  },
   "7f832c2e-a890-44e2-87b2-cbb28645db73": {
-    "image_alt": "Sala de poker movimentada, uma pessoa em primeiro plano e várias mesas ao fundo.",
-    "meta_description": "Overbet no poker: entenda como calcular, quando usar e os erros a evitar antes de apostar mais que o pote, para decidir melhor.",
+    "image_alt": "Sala de poker movimentada, com uma pessoa em primeiro plano e várias mesas ao fundo.",
+    "meta_description": "Overbet no poker: entenda o cálculo, os usos estratégicos e os erros a evitar antes de apostar mais que o pote, para decidir melhor.",
     "published_at": "2026-12-23T08:32:35.477447Z",
     "slug": "overbet-poker",
-    "source_revision": "1797348105727620",
-    "title": "Overbet no poker: o que é, como calcular e usar"
+    "source_revision": "1798110399614577",
+    "title": "Overbet no poker: definição, cálculo e usos estratégicos",
+    "updated_at": "2026-12-25T08:33:05.596777Z"
   },
   "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
     "image_alt": "Mesa de poker em uma sala com jogadores sentados, fichas e cartas, representando a decisão de blefar",
@@ -99,11 +124,12 @@
   },
   "ff392c70-28bb-4101-96af-7b8810b64641": {
     "image_alt": "Salão de poker movimentado, com uma pessoa sentada em primeiro plano e várias mesas ocupadas.",
-    "meta_description": "Par de valetes pré-flop: veja como jogar JJ conforme posição, stacks efetivos, 3-bets e perfil dos adversários, com checklist prática.",
+    "meta_description": "Entenda a força de um par de valetes pré-flop e ajuste JJ à sua posição, aos stacks, aos aumentos e ao perfil dos adversários.",
     "published_at": "2026-12-24T08:32:12.411270Z",
     "slug": "par-de-valetes-pre-flop",
-    "source_revision": "1798009894343917",
-    "title": "Par de valetes pré-flop: como jogar JJ no poker"
+    "source_revision": "1798110454873980",
+    "title": "Par de valetes pré-flop: como jogar JJ conforme o contexto",
+    "updated_at": "2026-12-25T08:33:05.597564Z"
   },
   "ffe30d7b-fada-452c-a7c7-12056d86afcd": {
     "image_alt": "Vários jogadores manuseiam fichas e cartas em volta de uma mesa em uma sala de poker.",
