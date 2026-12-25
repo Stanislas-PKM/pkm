@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Overpair a poker: cos’è, esempi e decisioni postflop · Vincent Coach Poker</title>
+<meta name="description" content="Overpair a poker: scopri cos’è, come riconoscerla sul flop e come adattare le puntate alla texture del board e all’azione avversaria.">
+<link rel="canonical" href="https://vincentcoachpoker.com/it/blog/overpair-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/it/blog/overpair-poker/">
+<meta property="og:title" content="Overpair a poker: cos’è, esempi e decisioni postflop">
+<meta property="og:description" content="Overpair a poker: scopri cos’è, come riconoscerla sul flop e come adattare le puntate alla texture del board e all’azione avversaria.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Overpair a poker: cos’è, esempi e decisioni postflop", "description": "Overpair a poker: scopri cos’è, come riconoscerla sul flop e come adattare le puntate alla texture del board e all’azione avversaria.", "url": "https://vincentcoachpoker.com/it/blog/overpair-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/it/blog/overpair-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "it", "datePublished": "2026-12-25T10:32:33Z", "dateModified": "2026-12-25T10:32:33Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/it/la-mia-storia/", "jobTitle": "Coach di poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/overpair/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/it/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/it/blog/"}, {"@type": "ListItem", "position": 3, "name": "Overpair a poker: cos’è, esempi e decisioni postflop", "item": "https://vincentcoachpoker.com/it/blog/overpair-poker/"}]}]}</script>
+<script src="/assets/i18n/it.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/overpair/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/overpair-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/overpair-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/overpair-poker/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/overpair-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/overpara-v-pokere/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/overpair-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/overpair-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/overpair-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/overpair/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Una overpair è sempre la mano migliore al flop?", "acceptedAnswer": {"@type": "Answer", "text": "No. Supera tutte le carte del board, ma un avversario può già avere doppia coppia o tris. La texture e l’azione della mano restano decisive."}}, {"@type": "Question", "name": "Una coppia in mano diventa una overpair al turn?", "acceptedAnswer": {"@type": "Answer", "text": "Mantiene questo status se il suo valore resta superiore a tutte le carte comuni. Una carta più alta della tua coppia glielo fa perdere."}}, {"@type": "Question", "name": "Qual è la differenza tra overpair e top pair?", "acceptedAnswer": {"@type": "Answer", "text": "Una overpair usa una coppia già presente nelle tue carte coperte, più alta del board. Una top pair abbina una delle tue carte alla carta più alta del board."}}, {"@type": "Question", "name": "Bisogna sempre puntare con una overpair?", "acceptedAnswer": {"@type": "Answer", "text": "No. La puntata dipende dalle mani più deboli che possono pagare, dai progetti possibili e dall’azione avversaria. Su un board pericoloso, rallentare può evitare di costruire un piatto troppo grande."}}, {"@type": "Question", "name": "Come migliorare le decisioni con una overpair?", "acceptedAnswer": {"@type": "Answer", "text": "Analizza le mani annotando board, azioni, stack e opzioni valutate a ogni street. La Stanza del Tempo offre un mentoring personalizzato centrato sulla diagnosi dei leak e sul processo decisionale."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/it/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Apri il menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/it/">Home</a></li>
+      <li><a href="/it/la-mia-storia/">La mia storia</a></li>
+      <li><a href="/it/coaching-poker/">La Stanza del Tempo</a></li>
+      <li><a href="/it/testimonianze/">Testimonianze</a></li>
+      <li><a href="/it/blog/">Blog</a></li>
+      <li><a class="btn" href="/it/diagnosi/">Diagnosi gratuita</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Scopri il canale YouTube (in francese)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Lingua : Italiano"><span data-flag="it">IT</span></summary><span class="lang-list"><a href="/blog/overpair/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/es/blog/overpair-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/overpair-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/overpair-poker/" hreflang="de" lang="de" data-flag="de">Deutsch</a><span lang="it" data-flag="it" aria-current="true">Italiano</span><a href="/ru/blog/overpara-v-pokere/" hreflang="ru" lang="ru" data-flag="ru">Русский</a><a href="/pl/blog/overpair-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/overpair-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/overpair-poker/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Pubblicato il 25 dicembre 2026</span>
+      <h1>Overpair a poker: cos’è, esempi e decisioni postflop</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Giocatori seduti intorno ai tavoli in una sala da poker al coperto." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>In breve:</strong> una overpair è una coppia in mano il cui valore supera quello di tutte le carte comuni. Con due Donne su un flop Fante, 8, 3 ne hai una. La sua forza, però, dipende dal board, dalle azioni avversarie e dagli stack: avere la coppia più alta non significa vincere per forza la mano.</div>
+<p>Una coppia di Donne resta sempre dominante dopo un flop Fante, 8, 3? Forma una <strong>overpair</strong>, ma questo termine non basta per decidere quanto puntare. L’analisi comincia prima ancora del flop: nel nostro articolo spieghiamo come <a href="/it/blog/coppia-di-jack-preflop/">giocare una coppia di Fanti preflop a seconda del contesto</a>.</p>
+<p>Una overpair, in italiano anche «coppia superiore» o «sovracoppia», indica una coppia in mano più alta di ogni carta comune. È una mano da una sola coppia, spesso avanti su un flop basso, ma può perdere valore quando il board cambia o quando l’avversario mostra molta resistenza. Bisogna quindi tenere distinta la definizione dalla decisione da prendere nella mano.</p>
+<h2>Che cosa significa esattamente overpair a poker?</h2>
+<p>La regola è semplice: le tue due carte coperte formano una coppia e il loro valore è superiore a quello della carta comune più alta. Con Q♠ Q♦ su un flop Fante, 8, 3, le tue Donne superano ciascuna delle tre carte del board. Hai quindi una overpair.</p>
+<p>Il glossario strategico di <a href="https://www.pokerstars.fr/poker/learn/strategies/spr-au-poker/" target="_blank" rel="noopener noreferrer">PokerStars France</a> usa la stessa definizione per distinguere la coppia in mano dalle altre mani formate con il board. Il termine descrive la tua mano rispetto alle carte comuni visibili, non la certezza di vincere allo showdown.</p>
+<p>La distinzione conta non appena il board cambia. Se al turn esce un Re con le tue Donne, la coppia resta intatta, ma non è più superiore a tutte le carte comuni. Al contrario, una carta bassa non le toglie lo status di overpair.</p>
+<h2>Come riconoscerla sul board?</h2>
+<p>Immagina di avere 9♠ 9♦ e che il flop mostri 7, 4, 2. Confronta il valore della tua coppia con quello della carta più alta: il 9 supera il 7, quindi hai una overpair. Il seme delle carte non cambia questa definizione.</p>
+<p>Rifai questo controllo dopo ogni carta comune. Con un Re al turn, i 9 non sono più una overpair, perché il Re li supera. Con un 3 al turn, lo restano. Una coppia in mano diventa una <strong>underpair</strong> quando il board contiene una carta più alta del suo valore.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-4847ef91-1571-442a-b789-daae0313bef5-img-1.webp" alt="Coppia di Donne davanti a un flop Fante, 8 e 3 su un tavolo da poker." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+ 
+<h2>Che differenza c’è con la top pair o con il tris?</h2>
+<p>Con A♠ Fante♦ su un flop Fante, 8, 3 hai una <strong>top pair</strong>: una delle tue carte fa coppia con la carta più alta del flop. Con Q♠ Q♦ sullo stesso flop hai una overpair, perché la tua coppia in mano supera il Fante.</p>
+<p>Il <strong>tris</strong> è una combinazione diversa. Se hai due Donne e sul flop esce una Donna, hai un tris, non una semplice overpair. Per rimettere queste mani nel loro ordine, consulta la nostra risorsa sul <a href="/blog/les-regles-du-jeu-la-valeur-des-mains-au-poker-debutant/" hreflang="fr">valore delle mani a poker</a>.</p>
+<p>Una overpair può quindi dominare una top pair restando vulnerabile a doppia coppia, tris o scala già fatta. Il suo nome descrive un vantaggio di valore, non la classifica finale di tutte le combinazioni possibili.</p>
+<h2>Perché la sua forza cambia con la texture del board?</h2>
+<p>Confronta due flop con le tue Donne: Fante, 8, 3 senza progetti immediati, poi Fante, 10, 9 con carte dello stesso seme. Il primo board è relativamente secco; il secondo apre più possibilità di scala o di colore. La tua coppia è la stessa, ma cambiano le mani con cui l’avversario può continuare.</p>
+<p>Un articolo di strategia di <a href="https://somuchpoker.com/poker-term/what-is-an-overpair-in-poker" target="_blank" rel="noopener noreferrer">So Much Poker</a> collega anch’esso la forza di una overpair alla texture del board, alle azioni avversarie e alla profondità degli stack. In pratica, guarda anche quanti giocatori sono ancora nella mano: più avversari significano più combinazioni possibili contro la tua coppia.</p>
+<p>Una puntata avversaria, un check-raise o un rilancio su un board coordinato è un’informazione da integrare, ma da sola non prova che tu sia battuto. La posizione, la storia della mano e il profilo dell’avversario aiutano a interpretare quell’azione. Più il board offre progetti, più è importante rivalutare la mano a ogni street.</p>
+<h2>Come decidere se puntare, rallentare o foldare?</h2>
+<p>Prima di mettere altre fiches nel piatto, esamina la situazione in quest’ordine:</p>
+<ol>
+<li><strong>Il board</strong>: individua le carte che completano una scala, un colore o una doppia coppia.</li>
+<li><strong>L’azione avversaria</strong>: distingui un semplice call da un rilancio convinto, tenendo conto del profilo osservato.</li>
+<li><strong>Gli stack</strong>: valuta quanto resta rispetto al piatto e quante puntate sono ancora possibili.</li>
+<li><strong>Il tuo obiettivo</strong>: cerca value contro mani più deboli, oppure rallenta se continuare rischia di gonfiare il piatto senza una ragione chiara.</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-4847ef91-1571-442a-b789-daae0313bef5-img-2.webp" alt="Checklist in tre passi: leggere il board, valutare l’azione e adattarsi al piatto." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+ 
+<p>Su un flop secco contro un solo avversario, puntare può far pagare coppie più deboli. Su un board carico, o dopo un forte rilancio, un check o un call prudente può preservare meglio le tue opzioni. Un’analisi pubblicata da <a href="https://media.cardplayer.com/assets/magazines/000/066/469/pdf/34_18_web.pdf#page=14" target="_blank" rel="noopener noreferrer">Card Player</a> riporta inoltre strategie che adattano le puntate a texture secche o coordinate, invece di giocare ogni overpair allo stesso modo.</p>
+<p>Se vuoi dare una struttura a queste scelte nel tuo gioco, il nostro programma di mentoring, la Stanza del Tempo, unisce diagnosi dei leak, lettura dei profili avversari e matrice decisionale. Per una situazione precisa, anche <a href="/blog/pot-control/" hreflang="fr">mantenere un piatto controllato con una mano forte</a> può essere una delle opzioni da valutare.</p>
+<h2>Quali sono gli errori più frequenti con una overpair?</h2>
+<p>Molti giocatori si innamorano della coppia e smettono di leggere il board. Ecco gli errori che si incontrano più spesso:</p>
+<ul>
+<li><strong>Giocare sempre allo stesso modo</strong>: puntare lo stesso importo su un board secco e su uno coordinato, senza tenere conto dei progetti possibili.</li>
+<li><strong>Ignorare le street successive</strong>: dimenticare di rivalutare la mano quando al turn o al river esce una carta più alta della coppia o che completa un progetto.</li>
+<li><strong>Non guardare lo stack effettivo</strong>: impegnare tutto lo stack con una sola coppia, anche quando l’azione avversaria rappresenta chiaramente mani più forti.</li>
+<li><strong>Dimenticare il numero di avversari</strong>: trattare una overpair contro tre giocatori come se fosse contro uno solo.</li>
+<li><strong>Puntare per paura</strong>: scegliere una puntata grande solo per «proteggere» la mano, senza chiedersi quali mani peggiori possano davvero pagare.</li>
+</ul>
+<p>Un buon metodo è rivedere a freddo le mani giocate con una overpair, annotando board, azioni, stack e alternative considerate. Dopo qualche sessione emergono i pattern: le street in cui paghi troppo, i board su cui punti troppo poco e gli avversari contro cui il fold è più spesso corretto. Sono proprio questi i leak che conviene correggere per primi.</p>
+<section class="article-conclusion"><h2>Da ricordare sulla overpair</h2><p>Una overpair è una coppia in mano più alta di tutte le carte comuni visibili. Controlla questo status a ogni nuova carta, poi valuta la texture del board, l’azione avversaria e gli stack prima di scegliere tra value, controllo del piatto o fold. Avere la coppia più alta è un’informazione utile, non un motivo automatico per mettere in gioco tutto lo stack.</p></section>
+<section class="brand-cta"><h2>Dai una struttura alle tue decisioni al tavolo</h2><p>Conoscere la definizione di overpair è un primo punto di riferimento. Sapere quando puntare, rallentare o passare richiede anche di collegare il board all’azione avversaria e alla tua strategia. Se vuoi esaminare queste decisioni nel tuo gioco, il nostro percorso è pensato per i giocatori motivati che vogliono migliorare con un metodo strutturato.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Stanza del Tempo è un programma di mentoring personalizzato con affiancamento individuale, materiali di lavoro e una community di giocatori. Si adatta al tuo formato e alle tue difficoltà, dalla diagnosi dei leak alla costruzione delle decisioni preflop e postflop. L’accesso avviene su candidatura. Puoi iniziare dalla <a href="/it/diagnosi/">diagnosi gratuita del tuo gioco a poker</a> per capire se questo percorso fa per i tuoi obiettivi.</p></section>
+<section class="article-faq"><h2>Domande frequenti</h2><h3>Una overpair è sempre la mano migliore al flop?</h3><p>No. Supera tutte le carte del board, ma un avversario può già avere doppia coppia o tris. La texture e l’azione della mano restano decisive.</p><h3>Una coppia in mano diventa una overpair al turn?</h3><p>Mantiene questo status se il suo valore resta superiore a tutte le carte comuni. Una carta più alta della tua coppia glielo fa perdere.</p><h3>Qual è la differenza tra overpair e top pair?</h3><p>Una overpair usa una coppia già presente nelle tue carte coperte, più alta del board. Una top pair abbina una delle tue carte alla carta più alta del board.</p><h3>Bisogna sempre puntare con una overpair?</h3><p>No. La puntata dipende dalle mani più deboli che possono pagare, dai progetti possibili e dall’azione avversaria. Su un board pericoloso, rallentare può evitare di costruire un piatto troppo grande.</p><h3>Come migliorare le decisioni con una overpair?</h3><p>Analizza le mani annotando board, azioni, stack e opzioni valutate a ogni street. La Stanza del Tempo offre un mentoring personalizzato centrato sulla diagnosi dei leak e sul processo decisionale.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quale leak ti costa di più?</p>
+        <p>La diagnosi gratuita in 9 domande: subito il tuo leak n. 1, poi la classifica completa e la guida ai 7 leak.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/it/diagnosi/">Fai la diagnosi gratuita</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Scopri il canale YouTube (in francese)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/it/">Vincent Coach Poker</a>
+        <p>La mia missione: aiutare i giocatori di poker a generare un reddito regolare e duraturo ai tavoli con il metodo dell'Equazione 3D.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Link</h3>
+        <ul>
+          <li><a href="/it/">Home</a></li>
+          <li><a href="/it/la-mia-storia/">La mia storia</a></li>
+          <li><a href="/it/coaching-poker/">La Stanza del Tempo</a></li>
+          <li><a href="/it/coaching-poker/" data-seo="coaching">Coaching poker</a></li>
+          <li><a href="/it/testimonianze/">Testimonianze</a></li>
+          <li><a href="/it/blog/">Blog</a></li>
+          <li><a href="/it/guida-leak-poker/">Guida ai 7 leak</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condizioni di vendita</a> · <a href="/mentions-legales/" hreflang="fr">Note legali</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/it/diagnosi/">Fai la diagnosi gratuita</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

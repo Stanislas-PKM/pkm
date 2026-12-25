@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Quando rilanciare a poker: guida dal preflop al river · Vincent Coach Poker</title>
+<meta name="description" content="Quando rilanciare a poker, dal preflop al river: valuta posizione, azione avversaria, piatto e stack prima di puntare di più.">
+<link rel="canonical" href="https://vincentcoachpoker.com/it/blog/quando-rilanciare-a-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/it/blog/quando-rilanciare-a-poker/">
+<meta property="og:title" content="Quando rilanciare a poker: guida dal preflop al river">
+<meta property="og:description" content="Quando rilanciare a poker, dal preflop al river: valuta posizione, azione avversaria, piatto e stack prima di puntare di più.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Quando rilanciare a poker: guida dal preflop al river", "description": "Quando rilanciare a poker, dal preflop al river: valuta posizione, azione avversaria, piatto e stack prima di puntare di più.", "url": "https://vincentcoachpoker.com/it/blog/quando-rilanciare-a-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/it/blog/quando-rilanciare-a-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "it", "datePublished": "2026-12-25T10:32:33Z", "dateModified": "2026-12-25T10:32:33Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/it/la-mia-storia/", "jobTitle": "Coach di poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/quand-relancer-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/it/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/it/blog/"}, {"@type": "ListItem", "position": 3, "name": "Quando rilanciare a poker: guida dal preflop al river", "item": "https://vincentcoachpoker.com/it/blog/quando-rilanciare-a-poker/"}]}]}</script>
+<script src="/assets/i18n/it.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/when-to-raise-in-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/cuando-subir-apuesta-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/quando-dar-raise-no-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/wann-erhoehen-poker/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/quando-rilanciare-a-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kiedy-podbijac-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/when-to-raise-in-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/when-to-raise-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/quand-relancer-au-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Si può rilanciare dopo aver fatto check?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, se un giocatore punta dopo il tuo check e l’azione torna a te. Puoi allora chiamare, foldare o rilanciare."}}, {"@type": "Question", "name": "Qual è la differenza tra una puntata e un rilancio?", "acceptedAnswer": {"@type": "Answer", "text": "Una puntata apre l’azione quando nessuno ha ancora puntato nel giro. Un rilancio aumenta una puntata già in corso."}}, {"@type": "Question", "name": "Quando rilanciare preflop?", "acceptedAnswer": {"@type": "Answer", "text": "Considera la tua mano, la tua posizione e le azioni dei giocatori prima di te. Un rilancio deve corrispondere al tuo piano per il resto della mano."}}, {"@type": "Question", "name": "Perché fare un check-raise?", "acceptedAnswer": {"@type": "Answer", "text": "Questa azione può costruire il piatto con una mano forte o esercitare una pressione ragionata. È possibile solo se un avversario punta dopo il tuo check."}}, {"@type": "Question", "name": "Come imparare a scegliere meglio i propri rilanci?", "acceptedAnswer": {"@type": "Answer", "text": "Annota l’azione precedente, la tua posizione, il tuo obiettivo e gli stack prima di ogni decisione. La Stanza del Tempo, il nostro programma di mentoring, accompagna i giocatori che vogliono strutturare il proprio processo decisionale a poker."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/it/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Apri il menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/it/">Home</a></li>
+      <li><a href="/it/la-mia-storia/">La mia storia</a></li>
+      <li><a href="/it/coaching-poker/">La Stanza del Tempo</a></li>
+      <li><a href="/it/testimonianze/">Testimonianze</a></li>
+      <li><a href="/it/blog/">Blog</a></li>
+      <li><a class="btn" href="/it/diagnosi/">Diagnosi gratuita</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Scopri il canale YouTube (in francese)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Lingua : Italiano"><span data-flag="it">IT</span></summary><span class="lang-list"><a href="/blog/quand-relancer-au-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/when-to-raise-in-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/cuando-subir-apuesta-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/quando-dar-raise-no-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/wann-erhoehen-poker/" hreflang="de" lang="de" data-flag="de">Deutsch</a><span lang="it" data-flag="it" aria-current="true">Italiano</span><a href="/pl/blog/kiedy-podbijac-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/when-to-raise-in-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/when-to-raise-poker/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Pubblicato il 25 dicembre 2026</span>
+      <h1>Quando rilanciare a poker: guida dal preflop al river</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Diversi giocatori seduti o in piedi attorno ai tavoli in una vivace sala da poker." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Riassunto:</strong> Rilancia quando la tua mano, la tua posizione e l’azione precedente giustificano un aumento della puntata. Preflop, tieni conto dei giocatori già entrati nel piatto e degli stack. Dopo il flop, rilancia per ottenere valore, far foldare certe mani o difendere la tua equity. Dopo un check, puoi rilanciare solo se un avversario punta prima di te.</div>
+<p>Devi rilanciare appena la tua mano sembra forte? Non necessariamente. Capire <strong>quando rilanciare a poker</strong> richiede di considerare l’intera situazione, non solo le tue carte. Per costruire buone basi preflop, puoi consultare <a href="/blog/les-5-raisons-de-relancer-une-main-preflop/" hreflang="fr">i motivi per rilanciare preflop</a>. L’obiettivo è scegliere un’azione coerente con la tua posizione, le puntate già fatte e il seguito che vuoi dare alla mano.</p>
+<p>Un rilancio aumenta il prezzo da pagare per continuare e può far crescere il piatto. Può anche isolare un avversario o spingerlo ad abbandonare. Ma se è troppo frequente o dimensionato male, rischi di mettere fiches senza un <a href="/blog/quiz-le-plan-de-jeu-au-poker/" hreflang="fr">piano di gioco</a> chiaro. I punti di riferimento qui sotto riguardano soprattutto il Texas Hold’em No Limit, dove l’importo dipende dalle puntate e dagli stack disponibili.</p>
+<h2>Quando un rilancio è possibile secondo le regole?</h2>
+<p>All’inizio di un giro di puntate, se nessuno ha puntato, puoi fare check oppure aprire il piatto con una puntata. Dopo una puntata avversaria, puoi <a href="/blog/quand-se-coucher-au-poker/" hreflang="fr">foldare</a>, chiamare o rilanciare. Un rilancio aumenta la puntata in corso, mentre una chiamata la pareggia. Le regole del gioco precisano anche che il <strong>check-raise</strong> è consentito nella maggior parte delle varianti, ma le regole locali possono differire.</p>
+<p>Un check non ti autorizza a rilanciare subito: significa che passi finché nessuna puntata torna da te. Se poi un giocatore punta, l’azione torna a te e puoi chiamare, foldare o rilanciare. Il <a href="https://www.wsoponline.com/pa/learn-to-play-poker/poker-rules/" rel="noopener noreferrer" target="_blank">regolamento WSOP</a> descrive questa possibilità e ricorda che le puntate devono rispettare il minimo previsto dal gioco.</p>
+<h2>Preflop, posizione e azione guidano il rilancio</h2>
+<p>Immagina che tutti foldino fino a te. Una mano adatta alla tua posizione può giustificare un <strong>rilancio preflop</strong> per prendere l’iniziativa e provare a vincere i blind. Più sei vicino al bottone, più agisci tardi dopo il flop. In posizione iniziale restano più giocatori da agire dopo di te, il che richiede in genere una selezione di mani più prudente.</p>
+<p>Se un avversario ha già rilanciato, la tua decisione cambia: puoi chiamare, foldare o fare 3-bet. Fallo con una mano che regge la pressione prevista, oppure nell’ambito di una strategia di bluff ragionata. Evita di chiamare solo perché hai già pagato un blind. Consulta le nostre indicazioni sui <a href="/blog/un-conseil-sur-les-ranges-dopen-en-nl2-highlights-159/" hreflang="fr">range di open a NL2</a> per collegare la selezione delle mani alla posizione.</p>
+<p>Anche l’importo deve restare coerente con l’azione. Nel No Limit, un rilancio minimo aggiunge almeno la dimensione della puntata o del rilancio precedente. Per esempio, di fronte a una puntata di 10, il minimo è un rilancio a 20 in totale. Le <a href="https://www.pokerstars.fr/exit/" rel="noopener noreferrer" target="_blank">regole del Texas Hold’em</a> forniscono esempi di calcolo, utili per distinguere l’importo aggiunto dall’importo totale dichiarato.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Una persona seduta a un tavolo da poker tiene in mano delle fiches rosa, con una sala da gioco sfocata sullo sfondo." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Dopo il flop, rilancia per un motivo preciso</h2>
+<p>Sul flop, un rilancio di <strong>valore</strong> punta a ottenere fiches da mani più deboli che possono pagare. Si giustifica soprattutto quando la tua mano è abbastanza solida e l’avversario può continuare con mani dominate o draw. Al contrario, rilanciare una mano media contro più giocatori può gonfiare il piatto senza che tu sappia cosa fare di fronte a una nuova puntata.</p>
+<p>Un rilancio in bluff cerca di far foldare una parte delle mani avversarie. Prima di usarlo, chiediti quali mani più forti potrebbero davvero abbandonare e se la tua linea di gioco è credibile. Un rilancio «per vedere a che punto sei» non è un obiettivo sufficiente: può essere pagato da mani migliori e non garantisce un’informazione chiara.</p>
+<h2>Il check-raise funziona solo dopo una puntata avversaria</h2>
+<p>Sei fuori posizione e hai una mano forte: fai check, poi l’avversario punta. A quel punto puoi rilanciare quando l’azione torna a te. Questa linea, chiamata <strong>check-raise</strong>, può costruire il piatto con una mano di valore o mettere pressione con un bluff scelto. È meno adatta se l’avversario punta raramente dopo un check o se il tuo rilancio non può far foldare nessuna mano utile.</p>
+<p>Prima di usarla, pensa alle mani che il tuo avversario può avere, alla texture del board e all’importo già nel piatto. Un rilancio grande rischia di far foldare le mani deboli, ma può anche isolarti contro mani molto forti. Un rilancio più modesto costa meno, ma spesso lascia odds migliori a un draw.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/t8wLLDA3SSM?rel=0&amp;playsinline=1" title="Spot du jour : provoquer des bluffs chez nos adversaires ! 🙌 #cashgamepoker #poker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot du jour : provoquer des bluffs chez nos adversaires ! 🙌 #cashgamepoker #poker</figcaption></figure>
+<h2>Prima di mettere fiches, controlla cinque elementi</h2>
+<p>Prima di rilanciare, prenditi un secondo per verificare la tua decisione: quale azione hai davanti, qual è la tua posizione, qual è il tuo obiettivo, che dimensione ha il piatto e quali stack restano dietro? Questa <strong>lettura della situazione</strong> aiuta a evitare i rilanci automatici e a prevedere la tua reazione se ti pagano o ti fanno 3-bet.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-21587c0f-3262-4394-a811-61ae9be00d60-img-2.webp" alt="Infografica verticale in cinque passaggi per verificare azione, posizione, obiettivo, piatto e stack prima di un rilancio." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<ol>
+<li><strong>Azione</strong>: nessuno ha puntato, oppure affronti una puntata o un rilancio?</li>
+<li><strong>Posizione</strong>: quanti giocatori parleranno dopo di te?</li>
+<li><strong>Obiettivo</strong>: cerchi valore, fold o vuoi proteggere la tua mano?</li>
+<li><strong>Piatto</strong>: il tuo rilancio è proporzionato alle puntate già fatte?</li>
+<li><strong>Stack</strong>: cosa farai se un avversario chiama o rilancia?</li>
+</ol>
+<p>Nei tornei contano anche l’ordine di azione e le dichiarazioni a voce. Il <a href="https://wsop.gg-global-cdn.com/wsop/pdfs/2026-WSOP-Tournament-Rules.pdf" rel="noopener noreferrer" target="_blank">regolamento WSOP 2026</a> precisa che i giocatori devono agire al proprio turno e disciplina le dichiarazioni come «rilancio». Nel gioco dal vivo, annuncia chiaramente la tua azione e verifica le regole specifiche del tavolo.</p>
+<p>Se lo stack rimasto rende poco coerente un rilancio classico, valuta anche la possibilità di andare all-in. Il nostro articolo sull’<a href="/it/blog/open-shove-poker/">open shove a poker</a> presenta questa decisione nelle situazioni in cui si applica.</p>
+<section class="article-conclusion"><h2>Ricorda l’obiettivo prima di rilanciare</h2><p>Un rilancio sensato risponde a un motivo preciso: prendere l’iniziativa, ottenere valore, far foldare delle mani o difendere la tua equity. Prima di agire, collega questo obiettivo alla tua posizione, all’azione precedente, al piatto e agli stack. Dopo un check, aspetta che un avversario punti prima di pensare a un rilancio.</p></section>
+<section class="brand-cta"><h2>Struttura le tue decisioni al tavolo</h2><p>Se esiti spesso tra chiamare, rilanciare e foldare, lavorare sulle tue decisioni con un metodo può aiutarti a individuare cosa manca al tuo ragionamento. La Stanza del Tempo è il nostro programma di mentoring umano e personalizzato, pensato per i giocatori che vogliono strutturare il proprio gioco nei cash game, nei tornei o in altri formati.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Il nostro metodo, l’Equazione 3D, unisce la diagnosi dei leak tecnici e mentali, l’osservazione dei profili avversari e una matrice decisionale dal preflop al river. Il percorso comprende un affiancamento individuale e una community di giocatori. L’accesso avviene su candidatura, a partire dalla diagnosi gratuita. Per capire se questo quadro fa al caso tuo, puoi <a href="/it/coaching-poker/">scoprire il programma di mentoring</a>.</p></section>
+<section class="article-faq"><h2>Domande frequenti</h2><h3>Si può rilanciare dopo aver fatto check?</h3><p>Sì, se un giocatore punta dopo il tuo check e l’azione torna a te. Puoi allora chiamare, foldare o rilanciare.</p><h3>Qual è la differenza tra una puntata e un rilancio?</h3><p>Una puntata apre l’azione quando nessuno ha ancora puntato nel giro. Un rilancio aumenta una puntata già in corso.</p><h3>Quando rilanciare preflop?</h3><p>Considera la tua mano, la tua posizione e le azioni dei giocatori prima di te. Un rilancio deve corrispondere al tuo piano per il resto della mano.</p><h3>Perché fare un check-raise?</h3><p>Questa azione può costruire il piatto con una mano forte o esercitare una pressione ragionata. È possibile solo se un avversario punta dopo il tuo check.</p><h3>Come imparare a scegliere meglio i propri rilanci?</h3><p>Annota l’azione precedente, la tua posizione, il tuo obiettivo e gli stack prima di ogni decisione. La Stanza del Tempo, il nostro programma di mentoring, accompagna i giocatori che vogliono strutturare il proprio processo decisionale a poker.</p></section>
+
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quale leak ti costa di più?</p>
+        <p>La diagnosi gratuita in 9 domande: subito il tuo leak n. 1, poi la classifica completa e la guida ai 7 leak.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/it/diagnosi/">Fai la diagnosi gratuita</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Scopri il canale YouTube (in francese)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/it/">Vincent Coach Poker</a>
+        <p>La mia missione: aiutare i giocatori di poker a generare un reddito regolare e duraturo ai tavoli con il metodo dell'Equazione 3D.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Link</h3>
+        <ul>
+          <li><a href="/it/">Home</a></li>
+          <li><a href="/it/la-mia-storia/">La mia storia</a></li>
+          <li><a href="/it/coaching-poker/">La Stanza del Tempo</a></li>
+          <li><a href="/it/coaching-poker/" data-seo="coaching">Coaching poker</a></li>
+          <li><a href="/it/testimonianze/">Testimonianze</a></li>
+          <li><a href="/it/blog/">Blog</a></li>
+          <li><a href="/it/guida-leak-poker/">Guida ai 7 leak</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condizioni di vendita</a> · <a href="/mentions-legales/" hreflang="fr">Note legali</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/it/diagnosi/">Fai la diagnosi gratuita</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

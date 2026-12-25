@@ -25,6 +25,14 @@
     "title": "GTO nel poker: capire l’equilibrio e decidere meglio",
     "updated_at": "2026-12-23T10:32:10.718379Z"
   },
+  "21587c0f-3262-4394-a811-61ae9be00d60": {
+    "image_alt": "Diversi giocatori seduti o in piedi attorno ai tavoli in una vivace sala da poker.",
+    "meta_description": "Quando rilanciare a poker, dal preflop al river: valuta posizione, azione avversaria, piatto e stack prima di puntare di più.",
+    "published_at": "2026-12-25T10:32:33.008963Z",
+    "slug": "quando-rilanciare-a-poker",
+    "source_revision": "1797505391812191",
+    "title": "Quando rilanciare a poker: guida dal preflop al river"
+  },
   "302b1c57-b301-4324-b23b-9e24a9fb137f": {
     "image_alt": "Diversi giocatori maneggiano carte e fiche attorno a dei tavoli da poker in una sala interna.",
     "meta_description": "Open shove poker nei tornei: valuta stack, posizione, fold equity e ICM per scegliere tra all-in, min-raise o fold preflop.",
@@ -32,6 +40,14 @@
     "slug": "open-shove-poker",
     "source_revision": "1797419115182500",
     "title": "Open shove poker: quando andare all-in preflop"
+  },
+  "4847ef91-1571-442a-b789-daae0313bef5": {
+    "image_alt": "Giocatori seduti intorno ai tavoli in una sala da poker al coperto.",
+    "meta_description": "Overpair a poker: scopri cos’è, come riconoscerla sul flop e come adattare le puntate alla texture del board e all’azione avversaria.",
+    "published_at": "2026-12-25T10:32:33.009976Z",
+    "slug": "overpair-poker",
+    "source_revision": "1798069795630330",
+    "title": "Overpair a poker: cos’è, esempi e decisioni postflop"
   },
   "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
     "image_alt": "Una persona tiene in mano chip rosa a un tavolo da poker, in una sala da gioco al chiuso.",
@@ -49,13 +65,22 @@
     "source_revision": "1795079378370458",
     "title": "Gutshot nel poker: out, probabilità e quando chiamare"
   },
+  "661cb3da-da2d-41c0-86e1-161d50def6de": {
+    "image_alt": "Una sala da poker affollata, con un giocatore in primo piano che alza una mano.",
+    "meta_description": "LAG nel poker: cosa significa, come si differenzia dal TAG, quali rischi comporta e come giocare in modo più disciplinato.",
+    "published_at": "2026-12-25T10:32:33.010582Z",
+    "slug": "lag-poker",
+    "source_revision": "1797722084787409",
+    "title": "LAG nel poker: significato, strategia e differenza dal TAG"
+  },
   "7f832c2e-a890-44e2-87b2-cbb28645db73": {
     "image_alt": "Sala da poker animata, una persona in primo piano e diversi tavoli sullo sfondo.",
-    "meta_description": "Overbet nel poker: scopri come si calcola, quando usarlo e gli errori da evitare prima di puntare più del piatto, per decidere meglio.",
+    "meta_description": "Overbet nel poker: scopri come si calcola, quando usarlo per value o come bluff e quali errori evitare prima di puntare più del piatto.",
     "published_at": "2026-12-23T10:32:10.719042Z",
     "slug": "overbet-poker",
-    "source_revision": "1797348105727620",
-    "title": "Overbet nel poker: cos’è, come calcolarlo e quando usarlo"
+    "source_revision": "1798110399614577",
+    "title": "Overbet nel poker: cos'è, come calcolarlo e quando usarlo",
+    "updated_at": "2026-12-25T10:32:33.011204Z"
   },
   "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
     "image_alt": "",
@@ -99,11 +124,12 @@
   },
   "ff392c70-28bb-4101-96af-7b8810b64641": {
     "image_alt": "Sala da poker interna affollata, con una persona seduta in primo piano e diversi tavoli occupati.",
-    "meta_description": "Coppia di jack preflop: come valutare JJ in base a posizione, stack, rilanci e profili degli avversari, per decidere meglio al tavolo.",
+    "meta_description": "Coppia di jack preflop: scopri come giocare JJ in base a posizione, stack effettivi, 3-bet e profilo degli avversari, con una checklist.",
     "published_at": "2026-12-24T10:32:05.279373Z",
     "slug": "coppia-di-jack-preflop",
-    "source_revision": "1798009894343917",
-    "title": "Coppia di jack preflop: come giocare JJ nel contesto"
+    "source_revision": "1798110454873980",
+    "title": "Coppia di jack preflop: come giocare JJ nel contesto",
+    "updated_at": "2026-12-25T10:32:33.011870Z"
   },
   "ffe30d7b-fada-452c-a7c7-12056d86afcd": {
     "image_alt": "Diversi giocatori maneggiano chip e carte attorno a un tavolo in una sala da poker.",

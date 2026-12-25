@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>LAG nel poker: significato, strategia e differenza dal TAG · Vincent Coach Poker</title>
+<meta name="description" content="LAG nel poker: cosa significa, come si differenzia dal TAG, quali rischi comporta e come giocare in modo più disciplinato.">
+<link rel="canonical" href="https://vincentcoachpoker.com/it/blog/lag-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/it/blog/lag-poker/">
+<meta property="og:title" content="LAG nel poker: significato, strategia e differenza dal TAG">
+<meta property="og:description" content="LAG nel poker: cosa significa, come si differenzia dal TAG, quali rischi comporta e come giocare in modo più disciplinato.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "LAG nel poker: significato, strategia e differenza dal TAG", "description": "LAG nel poker: cosa significa, come si differenzia dal TAG, quali rischi comporta e come giocare in modo più disciplinato.", "url": "https://vincentcoachpoker.com/it/blog/lag-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/it/blog/lag-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "it", "datePublished": "2026-12-25T10:32:33Z", "dateModified": "2026-12-25T10:32:33Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/it/la-mia-storia/", "jobTitle": "Coach di poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/lag/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vincentcoachpoker.com/it/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/it/blog/"}, {"@type": "ListItem", "position": 3, "name": "LAG nel poker: significato, strategia e differenza dal TAG", "item": "https://vincentcoachpoker.com/it/blog/lag-poker/"}]}]}</script>
+<script src="/assets/i18n/it.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/lag/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/lag-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/lag-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/lag-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/lag-poker/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/lag-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/lag-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/lag-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/lag-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/lag/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Cosa significa l'abbreviazione LAG?", "acceptedAnswer": {"@type": "Answer", "text": "LAG sta per «loose-aggressive». Il termine indica un giocatore che partecipa a più mani e punta o rilancia spesso."}}, {"@type": "Question", "name": "Qual è la differenza tra LAG e TAG?", "acceptedAnswer": {"@type": "Answer", "text": "Entrambi gli stili privilegiano l'aggressività. Il TAG gioca un range più stretto, mentre il LAG lo allarga in base alla posizione e agli avversari."}}, {"@type": "Question", "name": "Un giocatore LAG bluffa a ogni mano?", "acceptedAnswer": {"@type": "Answer", "text": "No. Un gioco LAG disciplinato combina mani di valore, progetti e bluff scelti in base al board e agli avversari. Puntare a ogni occasione senza tenere conto della situazione è piuttosto un'aggressività fuori controllo."}}, {"@type": "Question", "name": "Lo stile LAG è adatto ai principianti?", "acceptedAnswer": {"@type": "Answer", "text": "Spesso è più semplice consolidare prima le basi e un TAG solido. Il nostro programma di mentoring della Stanza del Tempo accoglie anche i principianti determinati, con un affiancamento adatto al loro formato e alle loro esigenze."}}, {"@type": "Question", "name": "Come si contrasta un giocatore LAG?", "acceptedAnswer": {"@type": "Answer", "text": "Stringi il range fuori posizione, bluffa meno contro un avversario che chiama spesso e valorizza le tue mani forti. Non trasformare ogni confronto in un'escalation."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/it/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Apri il menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/it/">Home</a></li>
+      <li><a href="/it/la-mia-storia/">La mia storia</a></li>
+      <li><a href="/it/coaching-poker/">La Stanza del Tempo</a></li>
+      <li><a href="/it/testimonianze/">Testimonianze</a></li>
+      <li><a href="/it/blog/">Blog</a></li>
+      <li><a class="btn" href="/it/diagnosi/">Diagnosi gratuita</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Scopri il canale YouTube (in francese)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Lingua : Italiano"><span data-flag="it">IT</span></summary><span class="lang-list"><a href="/blog/lag/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/lag-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/lag-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/lag-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/lag-poker/" hreflang="de" lang="de" data-flag="de">Deutsch</a><span lang="it" data-flag="it" aria-current="true">Italiano</span><a href="/pl/blog/lag-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/lag-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/lag-poker/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Pubblicato il 25 dicembre 2026</span>
+      <h1>LAG nel poker: significato, strategia e differenza dal TAG</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Una sala da poker affollata, con un giocatore in primo piano che alza una mano." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Riassunto:</strong> Il LAG, o gioco loose-aggressive, consiste nell'entrare in più piatti e nel puntare o rilanciare più spesso di un profilo tight. Si distingue dal TAG per un range più ampio, non per un'aggressività senza freni. La sua efficacia dipende dalla posizione, dagli avversari e dalla tua capacità di foldare quando la situazione si complica.</div>
+<p>Giocare più mani basta per mettere un tavolo sotto pressione? Lo <strong>stile LAG nel poker</strong>, da «loose-aggressive», allarga la selezione delle mani di partenza e privilegia puntate e rilanci. Ma entrare spesso nei piatti senza un piano costa caro. Per lavorare su questo approccio ai limiti bassi, puoi cominciare <a href="/blog/comment-jouer-tres-lag-en-micro-efficacement/" hreflang="fr">giocando uno stile LAG ai micro-limiti</a> con metodo.</p>
+<p>Questo stile non significa bluffare a ogni street né giocare tutte le mani. Unisce due scelte distinte: entrare in più piatti e usare di più l'iniziativa. Per valutare un giocatore LAG, osserva le sue abitudini in diverse situazioni, la sua posizione e il modo in cui continua dopo il flop.</p>
+<h2>Cosa significa LAG nel poker?</h2>
+<p>Immagina un giocatore al cutoff che rilancia con una selezione più ampia di quella di un profilo tight. Dopo il flop punta spesso quando può rappresentare una mano forte o mettere sotto pressione il range avversario. Questa combinazione distingue il <strong>giocatore loose-aggressive</strong> da uno semplicemente avventato o passivo.</p>
+<p>Il <a href="https://www.pokernews.com/pokerterms/lag.htm" target="_blank" rel="noopener noreferrer">glossario del poker di PokerNews</a> definisce il LAG con questi due assi: un range di mani più ampio e più puntate o rilanci. Un giocatore che entra spesso nei piatti limitandosi a chiamare è piuttosto loose-passivo. Un giocatore che punta spesso ma gioca poche mani non è LAG per questo.</p>
+<p>L'ampiezza di un range non ha una soglia universale valida a ogni tavolo. Dipende, tra le altre cose, dal numero di giocatori, dalla posizione e dalle tendenze degli avversari. Il principio, quindi, non è «giocare largo» a ogni mano, ma aggiungere mani quando la situazione di gioco lo giustifica.</p>
+<h2>In cosa il LAG si differenzia dal TAG?</h2>
+<p>A prima vista i due profili sembrano vicini, perché sia il LAG sia il TAG privilegiano puntate e rilanci. La differenza principale sta nella <strong>selezione preflop</strong>: il TAG gioca meno mani, mentre il LAG allarga il suo range.</p>
+<table>
+<li><strong>Criterio</strong> | <strong>LAG</strong> | <strong>TAG</strong></li>
+<li>Selezione delle mani | Più ampia, in base alla situazione | Più ristretta</li>
+<li>Iniziativa | Rilanci e puntate frequenti | Rilanci e puntate con un range più stretto</li>
+<li>Punto di attenzione | Gestire bene più decisioni postflop | Evitare di diventare troppo prevedibile</li>
+</table>
+<p>Questa distinzione emerge anche dall'<a href="https://www.pokerstars.com/poker/learn/news/aggressive-poker-plays-and-when-to-use-them/" target="_blank" rel="noopener noreferrer">analisi dell'aggressività nel poker</a> di PokerStars Learn: un profilo TAG resta aggressivo, ma gioca le sue mani con una selezione più stretta. Nel confronto LAG TAG poker non si tratta dunque di contrapporre aggressività e prudenza. Si tratta soprattutto di stabilire con quante mani scegli di esercitarla.</p>
+<p>Un giocatore esperto può anche cambiare ritmo in base al contesto. Può aprire di più dal bottone e poi stringere il range di fronte a rilanci frequenti. Per approfondire le decisioni di puntata e rilancio, puoi <a href="/blog/strategie-de-poker-agressif/" hreflang="fr">adottare una strategia aggressiva nel poker</a> basandoti sulla situazione e non su una regola automatica.</p>
+<h2>Come riconoscere un giocatore loose-aggressive?</h2>
+<p>Una mano spettacolare non basta per attribuire l'etichetta LAG a un avversario. Cerca piuttosto abitudini ripetute: entra regolarmente nei piatti, rilancia una quota importante delle mani che gioca e continua spesso l'aggressività dopo il flop.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Una persona seduta tiene delle fiche rosa a un tavolo da poker, in una sala da gioco al chiuso." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Online, statistiche come VPIP e PFR danno indizi sulle mani giocate volontariamente e sui rilanci preflop. Non sostituiscono l'osservazione del contesto né lo studio degli showdown. Nelle partite live, fai attenzione alle posizioni di apertura e alle mani mostrate, più che a una singola puntata grossa.</p>
+<p>Bisogna anche distinguere un LAG disciplinato da un giocatore che punta troppo spesso senza un piano. Un buon giocatore sceglie i suoi spot, rallenta quando incontra una resistenza credibile e tiene conto della texture del board. Un'aggressività ripetuta non è, da sola, la prova di una strategia coerente.</p>
+<h2>Quando adottare un approccio loose-aggressive?</h2>
+<p>Contro avversari che foldano troppo spesso, allargare il range in posizione può permetterti di vincere piatti senza andare allo showdown. Le posizioni vicine al bottone offrono più informazioni e facilitano le decisioni postflop. Al contrario, entrare in molti piatti fuori posizione rende le mani più difficili da giocare.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-661cb3da-da2d-41c0-86e1-161d50def6de-img-2.webp" alt="Checklist illustrata: verificare la posizione, il profilo dell'avversario e il piano postflop prima di allargare il proprio range." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>Prima di allargare il tuo gioco, verifica tre elementi: la tua posizione, la tendenza degli avversari a foldare e il tuo piano per le street successive. Se più giocatori chiamano spesso fino al flop, i bluff perdono spesso valore. Per studiare gli aggiustamenti a questo tipo di tavolo, puoi <a href="/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/" hreflang="fr">adattare la strategia ai tavoli loose</a>.</p>
+<p>Nel nostro programma di mentoring lavoriamo su probabilità, range preflop, gioco postflop, lettura dei profili avversari e gestione dei leak psicologici. L'obiettivo è esaminare ogni decisione nel suo contesto, invece di cercare un rilancio automatico per applicare lo stile LAG nel poker.</p>
+<h2>Come rispondere a un giocatore LAG?</h2>
+<p>Contro un giocatore che mette spesso pressione, evita di trasformare ogni mano in una battaglia di rilanci. Nella sua guida pubblicata il 19 settembre 2026, <a href="https://www.888poker.com/magazine/strategy/how-to-play-loose-aggressive-poker" target="_blank" rel="noopener noreferrer">888poker descrive le differenze tra un LAG strutturato e un gioco sconsiderato</a>, oltre agli aggiustamenti da considerare di fronte a questa aggressività.</p>
+<p>Fuori posizione, stringi il tuo range di difesa ed evita le mani marginali che diventano difficili da giocare dopo il flop. Con una mano forte, lascia ogni tanto che l'avversario continui a puntare, soprattutto se il board non presenta progetti evidenti. Su un board ricco di progetti, proteggi invece la tua mano anziché rallentare sempre.</p>
+<p>Scegli con cura anche i tuoi bluff. Se l'avversario ha già mostrato di chiamare spesso, la sola pressione non basterà a fargli foldare una coppia. Se il suo gioco è piuttosto loose-passivo, il piano cambia: puoi <a href="/blog/comment-exploiter-les-fish/" hreflang="fr">sfruttare un fish nel poker</a> puntando di più per fare valore con le mani buone e bluffando meno.</p>
+<p>Infine, osserva la posizione, la dimensione delle puntate e le carte comuni prima di concludere che l'avversario stia bluffando. Un range ampio contiene mani deboli, ma anche mani forti. Rispondi al suo piano di gioco, non solo all'etichetta LAG.</p>
+<section class="article-conclusion"><h2>Da ricordare sullo stile LAG</h2><p>Lo <strong>stile loose-aggressive</strong> associa un range preflop ampio a un uso frequente di puntate e rilanci. Si distingue dal TAG per la selezione delle mani, non per un'aggressività senza limiti. Prima di adottarlo, valuta la tua posizione, le tendenze del tavolo e il tuo piano postflop. Contro un LAG, resta selettivo, privilegia il valore ed evita gli scontri automatici.</p></section>
+<section class="brand-cta"><h2>Struttura la tua crescita nel poker</h2><p>Passare a un range più ampio richiede di lavorare sulle tue decisioni, non solo di alzare l'aggressività. Nella Stanza del Tempo seguiamo i giocatori di cash game, di torneo e di altri formati con un affiancamento individuale, un metodo decisionale e una community con cui lavorare.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Il programma di mentoring collega la diagnosi dei leak, la lettura degli avversari e una matrice decisionale dal preflop al river. L'accesso avviene su candidatura, a partire dalla diagnosi gratuita. Per chiarire le tue priorità e gli assi di lavoro, puoi <a href="/it/diagnosi/">fare il punto sul tuo gioco con una diagnosi di poker</a>.</p></section>
+<section class="article-faq"><h2>Domande frequenti</h2>
+<h3>Cosa significa l'abbreviazione LAG?</h3><p>LAG sta per «loose-aggressive». Il termine indica un giocatore che partecipa a più mani e punta o rilancia spesso.</p>
+<h3>Qual è la differenza tra LAG e TAG?</h3><p>Entrambi gli stili privilegiano l'aggressività. Il TAG gioca un range più stretto, mentre il LAG lo allarga in base alla posizione e agli avversari.</p>
+<h3>Un giocatore LAG bluffa a ogni mano?</h3><p>No. Un gioco LAG disciplinato combina mani di valore, progetti e bluff scelti in base al board e agli avversari. Puntare a ogni occasione senza tenere conto della situazione è piuttosto un'aggressività fuori controllo.</p>
+<h3>Lo stile LAG è adatto ai principianti?</h3><p>Spesso è più semplice consolidare prima le basi e un TAG solido. Il nostro programma di mentoring della Stanza del Tempo accoglie anche i principianti determinati, con un affiancamento adatto al loro formato e alle loro esigenze.</p>
+<h3>Come si contrasta un giocatore LAG?</h3><p>Stringi il range fuori posizione, bluffa meno contro un avversario che chiama spesso e valorizza le tue mani forti. Non trasformare ogni confronto in un'escalation.</p>
+</section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quale leak ti costa di più?</p>
+        <p>La diagnosi gratuita in 9 domande: subito il tuo leak n. 1, poi la classifica completa e la guida ai 7 leak.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/it/diagnosi/">Fai la diagnosi gratuita</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Scopri il canale YouTube (in francese)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/it/">Vincent Coach Poker</a>
+        <p>La mia missione: aiutare i giocatori di poker a generare un reddito regolare e duraturo ai tavoli con il metodo dell'Equazione 3D.</p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Link</h3>
+        <ul>
+          <li><a href="/it/">Home</a></li>
+          <li><a href="/it/la-mia-storia/">La mia storia</a></li>
+          <li><a href="/it/coaching-poker/">La Stanza del Tempo</a></li>
+          <li><a href="/it/coaching-poker/" data-seo="coaching">Coaching poker</a></li>
+          <li><a href="/it/testimonianze/">Testimonianze</a></li>
+          <li><a href="/it/blog/">Blog</a></li>
+          <li><a href="/it/guida-leak-poker/">Guida ai 7 leak</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condizioni di vendita</a> · <a href="/mentions-legales/" hreflang="fr">Note legali</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/it/diagnosi/">Fai la diagnosi gratuita</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
