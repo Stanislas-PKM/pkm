@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Comment calculer sa cote et son équité au poker efficacement · Vincent Coach Poker</title>
+<meta name="description" content="Pour calculer sa cote et son equite, comptez vos outs et comparez vos chances au prix du call afin de décider si suivre est rentable.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/">
+<meta name="sorank-operation-id" content="76267df71af43719b93db5266899b38929fb4d17206a3a31ce816db44c5d2985">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<!-- seo:head -->
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/">
+<meta property="og:title" content="Comment calculer sa cote et son équité au poker efficacement">
+<meta property="og:description" content="Pour calculer sa cote et son equite, comptez vos outs et comparez vos chances au prix du call afin de décider si suivre est rentable.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Comment calculer sa cote et son équité au poker efficacement", "description": "Pour calculer sa cote et son equite, comptez vos outs et comparez vos chances au prix du call afin de décider si suivre est rentable.", "url": "https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/", "mainEntityOfPage": "https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp", "inLanguage": "fr-FR", "datePublished": "2026-12-25T19:04:18Z", "dateModified": "2026-12-25T19:04:18Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/mon-parcours/", "jobTitle": "Coach poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://vincentcoachpoker.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Comment calculer sa cote et son équité au poker efficacement", "item": "https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/"}]}]}</script>
+<!-- /seo:head -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quelle formule utiliser pour calculer la cote du pot ?", "acceptedAnswer": {"@type": "Answer", "text": "Divisez le montant à suivre par le pot total après votre call. Le résultat en pourcentage correspond au seuil d’équité à atteindre dans un calcul simplifié."}}, {"@type": "Question", "name": "Comment compter ses outs au poker ?", "acceptedAnswer": {"@type": "Answer", "text": "Comptez les cartes restantes qui vous donnent probablement la meilleure main. Écartez les cartes qui améliorent aussi l’adversaire et ne comptez pas deux fois un out partagé entre plusieurs tirages."}}, {"@type": "Question", "name": "Quand utiliser la règle du 4 et du 2 ?", "acceptedAnswer": {"@type": "Answer", "text": "Utilisez le multiplicateur quatre au flop pour estimer les chances de toucher d’ici la river, et deux à la turn pour la river. Le résultat reste une approximation, pas une mesure complète de votre équité contre une range."}}, {"@type": "Question", "name": "La cote du pot suffit-elle pour décider de suivre ?", "acceptedAnswer": {"@type": "Answer", "text": "Elle donne le seuil requis à partir du prix du call et du pot final. La range adverse, les outs contaminés et les mises possibles aux tours suivants peuvent aussi changer la décision."}}, {"@type": "Question", "name": "Comment La Salle du Temps aborde-t-elle ces décisions ?", "acceptedAnswer": {"@type": "Answer", "text": "La Salle du Temps associe un suivi personnalisé, une méthode de prise de décision fondée sur les probabilités et une communauté de joueurs. L’accompagnement peut être adapté au format de jeu et aux difficultés du participant."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 25 décembre 2026</span>
+      <h1>Comment calculer sa cote et son équité au poker efficacement</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Personne assise tenant des jetons roses à une table de poker." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Pour calculer votre cote et votre équité, comparez l’équité estimée de votre main au seuil imposé par le montant à suivre et le pot final. Comptez d’abord les outs utiles, appliquez la règle du 4 ou du 2 selon les cartes restantes, puis ajustez l’estimation à la range adverse et aux éventuels outs contaminés.</div>
+<p>Un tirage couleur vous donne-t-il vraiment le prix pour suivre ? Pour <strong>calculer votre cote et votre équité</strong> sans vous fier au seul instinct, distinguez le coût du call de votre probabilité de gagner. Notre ressource pour <a href="https://vincentcoachpoker.com/blog/calcul-proba-poker/">calculer les probabilités, les outs et les cotes au poker</a> pose les bases de ce raisonnement.</p>
+<p>La démarche semble simple, mais un out qui améliore votre main peut aussi aider l’adversaire. De plus, une estimation au flop ne signifie pas toujours que vous verrez gratuitement la turn et la river. Le guide de PokerNews sur les cotes expose le principe : rapportez le coût du suivi au pot que vous pourriez remporter.</p>
+<h2>Que mesure l’équité d’une main ?</h2>
+<p>Vous avez une paire, un tirage ou une main déjà faite : l’<strong>équité de votre main</strong> exprime sa part théorique du pot face aux cartes adverses et aux cartes restant à distribuer. Elle tient compte des victoires et des pots partagés. Une équité de 40 % signifie que votre main reçoit, en moyenne, 40 % du pot dans cette situation si elle se répétait.</p>
+<p>L’équité dépend toujours de ce que vous affrontez. Votre main peut avoir une valeur différente contre une main précise et contre une <strong>range adverse</strong>, c’est-à-dire l’ensemble des mains plausibles chez l’autre joueur. Sans connaître ses cartes, vous estimez donc cette range à partir de son action, de sa position et du déroulement du coup.</p>
+<p>Le calcul fondé sur les outs donne un raccourci utile lorsque vous poursuivez un tirage. Il estime les chances de toucher une carte qui vous ferait gagner, mais ne mesure pas automatiquement toute votre équité contre une range ni les possibilités de partage.</p>
+<h2>Compter les outs sans surestimer le tirage</h2>
+<p>Par exemple, un tirage couleur au flop compte généralement neuf cartes capables de compléter votre couleur. Un tirage quinte ouvert compte souvent huit outs, tandis qu’un gutshot, où une seule valeur complète la quinte, en compte quatre. La <a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" target="_blank" rel="noopener noreferrer">World Poker Federation</a> présente ces repères et rappelle que la qualité des outs dépend du tableau et de l’adversaire.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c79200ea-62d1-4af0-89df-c7554f564bf8-img-1.webp" alt="Main d’un joueur près de cartes et de jetons sur un tapis de poker." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>Ne comptez toutefois que les <strong>outs propres</strong>. Une carte qui complète votre couleur peut aussi donner une couleur supérieure à l’adversaire. Une carte qui complète votre quinte peut parfois laisser une quinte encore plus forte en face. Si deux tirages partagent des cartes, comptez chaque carte une seule fois.</p>
+<p>Le nombre d’outs doit donc répondre à une question concrète : quelles cartes restantes vous donnent réellement une main gagnante contre la range estimée ? Pour un tirage ventral, vous pouvez aussi <a href="https://vincentcoachpoker.com/blog/gutshot/">comprendre les cotes d’un gutshot</a> avant de décider si le prix du call se justifie.</p>
+<h2>Calculer la cote du pot et l’équité nécessaire pour suivre</h2>
+<p>Supposons que le pot contienne 80 jetons avant la mise. Votre adversaire mise 40 et vous devez payer 40 pour suivre. Le pot atteint 120 avant votre call, puis 160 après celui-ci. Votre <strong>équité nécessaire pour suivre</strong> est donc de 40 ÷ 160, soit 25 %.</p>
+<p>La formule générale est : montant à suivre ÷ pot final après votre call. Dans cet exemple, la cote du pot est aussi exprimable comme un rapport de 120 à 40, soit 3 contre 1. Le guide de PokerNews sur les cotes explique ce passage du rapport au pourcentage.</p>
+<p>Si votre équité dépasse le seuil de 25 %, le call est favorable dans un calcul simplifié où il n’y a plus de mise à payer et où le coup va à l’abattage. Si une nouvelle mise peut arriver plus tard, ce calcul ne décide pas tout : vous devrez réévaluer la situation, les cartes restantes et le montant demandé.</p>
+<h2>Utiliser la règle du 4 et du 2 avec prudence</h2>
+<p>À la table, la <strong>règle du 4 et du 2</strong> transforme rapidement les outs en estimation. Au flop, multipliez les outs par quatre pour estimer vos chances de toucher d’ici la river. À la turn, multipliez-les par deux pour estimer vos chances sur la river.</p>
+<p>Avec neuf outs au flop, le raccourci donne environ 36 % jusqu’à la river. Avec les mêmes neuf outs à la turn, il donne environ 18 % sur la carte suivante. Un support de <a href="https://nyccami.org/wp-content/uploads/2016/02/Mathematics-of-Poker-Basic-Equity-Calculations-and-Estimates1.pdf#page=6" target="_blank" rel="noopener noreferrer">mathématiques appliquées au poker</a> confronte ces estimations rapides aux calculs combinatoires exacts.</p>
+<p>Ce raccourci estime la probabilité de toucher vos outs, pas forcément votre équité réelle contre toute la range adverse. Il peut aussi surestimer les tirages comportant beaucoup d’outs. Au flop, ne comparez pas automatiquement l’estimation sur deux cartes à un call qui ne vous garantit que la turn. Le raccourci sur deux cartes convient surtout lorsque vous êtes à tapis ou que les mises sont terminées.</p>
+<h2>Adapter le calcul à la range et à la suite du coup</h2>
+<p>Imaginez que vous touchiez votre couleur, mais qu’une carte du tableau apparaisse comme un out favorable à l’adversaire. Votre équité réelle peut alors être inférieure à l’estimation faite d’après vos seuls outs. La <strong>range adverse</strong>, les bloqueurs et les possibilités de partage changent la valeur du tirage.</p>
+<p>Pour réviser un coup, suivez cette séquence :</p>
+<ol>
+<li>Estimez la range adverse à partir de l’action observée.</li>
+<li>Comptez les outs qui vous donnent réellement une main gagnante.</li>
+<li>Calculez le prix du call par rapport au pot après votre suivi.</li>
+<li>Comparez le seuil à votre équité, puis réévaluez la main à la carte suivante.</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c79200ea-62d1-4af0-89df-c7554f564bf8-img-2.webp" alt="Checklist illustrée pour compter les outs, calculer le call, comparer l’équité et réévaluer à la turn." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>Un calculateur peut ensuite servir à vérifier l’équité exacte d’une main contre une autre ou contre une range. Pour travailler l’application des probabilités aux décisions de jeu, notre article sur <a href="https://vincentcoachpoker.com/blog/comment-prendre-des-decisions-grace-aux-probabilites-au-poker/">prendre de meilleures décisions grâce aux probabilités</a> prolonge cette méthode de révision.</p>
+<section class="article-conclusion"><h2>Le bon réflexe pour décider de suivre</h2><p>Comptez les outs utiles, calculez le prix du call après avoir inclus votre mise dans le pot final, puis comparez ce seuil à votre équité face à la range adverse. La règle du 4 et du 2 donne une estimation rapide, mais ne remplace pas une réévaluation lorsque la mise, les outs ou les cartes restantes changent.</p></section>
+<section class="brand-cta"><h2>Faites progresser votre méthode de décision</h2><p>Si vous souhaitez dépasser le calcul ponctuel, notre accompagnement relie probabilités, lecture des adversaires et décisions à chaque étape du coup. La Salle du Temps associe suivi personnalisé, contenus de méthode et communauté, avec un travail adapté au cash game, aux tournois ou à d’autres formats. L’accès se fait sur candidature et après un entretien.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Le parcours de Vincent Bellepaume comprend le grind en micro-limites NL2 et NL5. Il revendique plus de 100 000 € de profit aux tables en 2025, un résultat individuel qui ne préjuge pas du vôtre. Pour échanger sur vos objectifs et vos décisions, vous pouvez <a href="https://vincentcoachpoker.com/diagnostic/">faire le point sur votre jeu au poker</a>.</p></section>
+<section class="article-faq"><h2>Questions fréquemment posées</h2><h3>Quelle formule utiliser pour calculer la cote du pot ?</h3><p>Divisez le montant à suivre par le pot total après votre call. Le résultat en pourcentage correspond au seuil d’équité à atteindre dans un calcul simplifié.</p><h3>Comment compter ses outs au poker ?</h3><p>Comptez les cartes restantes qui vous donnent probablement la meilleure main. Écartez les cartes qui améliorent aussi l’adversaire et ne comptez pas deux fois un out partagé entre plusieurs tirages.</p><h3>Quand utiliser la règle du 4 et du 2 ?</h3><p>Utilisez le multiplicateur quatre au flop pour estimer les chances de toucher d’ici la river, et deux à la turn pour la river. Le résultat reste une approximation, pas une mesure complète de votre équité contre une range.</p><h3>La cote du pot suffit-elle pour décider de suivre ?</h3><p>Elle donne le seuil requis à partir du prix du call et du pot final. La range adverse, les outs contaminés et les mises possibles aux tours suivants peuvent aussi changer la décision.</p><h3>Comment La Salle du Temps aborde-t-elle ces décisions ?</h3><p>La Salle du Temps associe un suivi personnalisé, une méthode de prise de décision fondée sur les probabilités et une communauté de joueurs. L’accompagnement peut être adapté au format de jeu et aux difficultés du participant.</p></section>
+<!-- seo:fin -->
+<nav class="seo-lire" aria-label="Lire aussi"><h2>Lire aussi</h2><ul><li><a href="/blog/calcul-proba-poker/">Calcul des probabilités au poker : outs, équité et cotes</a></li><li><a href="/blog/de-limportance-des-satellites-pour-un-joueur-de-tournoi/">Satellites au poker : un levier utile pour le joueur de tournoi</a></li><li><a href="/blog/slowplay-nash-poker/">Set de poker SLOWPLAY Nash : jetons, formats et avis</a></li></ul></nav>
+<!-- /seo:fin -->
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/la-salle-du-temps/" data-seo="coaching">Coaching poker</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

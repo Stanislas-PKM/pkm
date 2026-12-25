@@ -2171,5 +2171,17 @@
     },
     "revision": "1798154147371158",
     "operation_id": "5afee514c23382eb11597a5e592427aa122684ea9fb6968b3cd3aa137b0cf6ad"
+  },
+  "c79200ea-62d1-4af0-89df-c7554f564bf8": {
+    "slug": "calculer-sa-cote-et-son-equite",
+    "published_at": "2026-12-25T19:04:18.449Z",
+    "title": "Comment calculer sa cote et son équité au poker efficacement",
+    "meta_description": "Pour calculer sa cote et son equite, comptez vos outs et comparez vos chances au prix du call afin de décider si suivre est rentable.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp",
+      "alt": "Personne assise tenant des jetons roses à une table de poker."
+    },
+    "revision": "1798184411371641",
+    "operation_id": "76267df71af43719b93db5266899b38929fb4d17206a3a31ce816db44c5d2985"
   }
 }
