@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>德州扑克翻牌圈策略：简化决策不丢价值 · Vincent Coach Poker</title>
+<meta name="description" content="德州扑克翻牌圈策略怎么学？用范围、牌面质地和对手人数这几个简单参考点，理清每一次决策，又不丢掉重要的区别。">
+<link rel="canonical" href="https://vincentcoachpoker.com/zh/blog/flop-strategy-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/zh/blog/flop-strategy-poker/">
+<meta property="og:title" content="德州扑克翻牌圈策略：简化决策不丢价值">
+<meta property="og:description" content="德州扑克翻牌圈策略怎么学？用范围、牌面质地和对手人数这几个简单参考点，理清每一次决策，又不丢掉重要的区别。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "德州扑克翻牌圈策略：简化决策不丢价值", "description": "德州扑克翻牌圈策略怎么学？用范围、牌面质地和对手人数这几个简单参考点，理清每一次决策，又不丢掉重要的区别。", "url": "https://vincentcoachpoker.com/zh/blog/flop-strategy-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/zh/blog/flop-strategy-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "zh", "datePublished": "2026-12-25T14:34:29Z", "dateModified": "2026-12-25T14:34:29Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/zh/my-story/", "jobTitle": "扑克教练", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/la-simplification-de-strategies-au-flop-highlights-204/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://vincentcoachpoker.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "博客", "item": "https://vincentcoachpoker.com/zh/blog/"}, {"@type": "ListItem", "position": 3, "name": "德州扑克翻牌圈策略：简化决策不丢价值", "item": "https://vincentcoachpoker.com/zh/blog/flop-strategy-poker/"}]}]}</script>
+<script src="/assets/i18n/zh.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/la-simplification-de-strategies-au-flop-highlights-204/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/igra-na-flope-v-pokere/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/strategia-na-flopie-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/flop-strategy-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/flop-strategy-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/la-simplification-de-strategies-au-flop-highlights-204/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "怎样简化翻牌圈策略又不变得容易被读透？", "acceptedAnswer": {"@type": "Answer", "text": "用基于范围、牌面质地和对手人数的参考点，而不是对所有局面都套用同一个行动。在你的过牌范围和下注范围里都要保留强牌。"}}, {"@type": "Question", "name": "翻牌前加注之后，是否总该做持续下注？", "acceptedAnswer": {"@type": "Answer", "text": "不必。持续下注取决于牌面、范围和玩家人数。还要看你的下注是否有明确的目的，比如拿价值，或让更好的牌弃牌。"}}, {"@type": "Question", "name": "为什么对手人数会改变决策？", "acceptedAnswer": {"@type": "Answer", "text": "多位对手可能以不同方式击中翻牌，而且诈唬要立刻成功，需要所有人都弃牌。因此要减少弱诈唬，多用有价值或有实用equity的牌。"}}, {"@type": "Question", "name": "怎样用解算器研究翻牌圈的局面？", "acceptedAnswer": {"@type": "Answer", "text": "先固定位置、范围、筹码和下注尺度，再去看结果。然后比较相似的牌面，找出反复出现的原则，而不是只记住某一个解。"}}, {"@type": "Question", "name": "什么样的指导有助于练习翻牌后策略？", "acceptedAnswer": {"@type": "Answer", "text": "“时光屋”把一对一指导、有条理的内容和玩家社群结合在一起。训练会根据你打的赛制和想改正的困难来调整。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/zh/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/my-story/">我的故事</a></li>
+      <li><a href="/zh/poker-coaching/">时光屋</a></li>
+      <li><a href="/zh/testimonials/">学员见证</a></li>
+      <li><a href="/zh/blog/">博客</a></li>
+      <li><a class="btn" href="/zh/diagnostic/">免费诊断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="语言 : 简体中文"><span data-flag="cn">ZH</span></summary><span class="lang-list"><a href="/blog/la-simplification-de-strategies-au-flop-highlights-204/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/ru/blog/igra-na-flope-v-pokere/" hreflang="ru" lang="ru" data-flag="ru">Русский</a><a href="/pl/blog/strategia-na-flopie-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/flop-strategy-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><span lang="zh-Hans" data-flag="cn" aria-current="true">简体中文</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">发布于2026年12月25日</span>
+      <h1>德州扑克翻牌圈策略：简化决策不丢价值</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="几位玩家围着扑克桌，有些人在摆弄牌和筹码。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>摘要：</strong>简化翻牌圈的决策，就是按范围、牌面质地和对手人数给局面分类。这些参考点能帮你选出前后一致的行动，而不必为每一手牌都背一条不同的打法。目标不是机械地出牌，而是保留那些真正会改变决策的区别。</div>
+<p>怎样才能不让每一个翻牌都变成没完没了的计算？从范围、牌面质地和对手人数出发，<strong>德州扑克翻牌圈策略</strong>会更容易执行。在3-bet底池里，我们也讲过<a href="/blog/simplifier-ses-strategies-avec-un-3bet-pot-highlights-175/" hreflang="fr">如何简化3-bet底池中的决策</a>。</p>
+<p>有用的简化会减少需要记住的规则，但不会抹掉干燥翻牌和连牌面之间的差别。它把你的行动与翻牌前发生的事、你的位置，以及你在后续几条街上的计划联系起来。</p>
+<h2>为什么要简化德州扑克的翻牌圈策略？</h2>
+<p>为什么不为每一手牌、每一种牌面都学一个行动？因为规则细到这种程度，牌局中很难及时想起来。更实用的方法，是把共享相同策略因素的局面归为一组。</p>
+<p>先区分几类决策：价值下注、诈唬下注、控制底池或放弃。然后把它们与你手牌的强度、改进的可能性，以及双方范围里的强牌联系起来。有了这个框架，你就不会只凭自己手里的一对或听牌来做决定。</p>
+<p>这种简化并不意味着一种下注能适用于所有翻牌。它的作用是让你认出适用同一逻辑的局面，再找出那些需要调整的局面。小注和过牌之间的差别，尤其可能取决于范围优势，以及对手继续下去的能力。</p>
+<h2>通过范围来读翻牌的牌面质地</h2>
+<p>设想你在按钮位加注，大盲跟注。在A、7、2三张不同花色的翻牌上，你的范围里常有围绕A的强牌。在9、8、7且有两张同花的翻牌上，大盲的范围可能与牌面连接得更好。</p>
+<p>具体的那手牌很重要，但它说明不了全部。你要问的是：翻牌前的行动之后，每位玩家可能拥有哪些强牌组合。这种比较能得出<strong>范围优势</strong>；而三条、两对或顺子等牌型出现的相对比例，则说明坚果优势的情况。</p>
+<p><a href="https://pokerfuse.com/learn-poker/tools/poker-solvers/" rel="noopener noreferrer" target="_blank">Pokerfuse关于解算器的文章</a>提醒我们，在解读一个解之前，要先选好一致的范围和参数。学习时，请比较位置和有效筹码深度相同的相近局面。这样你会更清楚哪些原则反复出现，哪些差别确实来自牌面。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="在室内扑克室里，一位身穿黑衣的人坐在前景，一只手举起，周围的牌桌旁还有其他玩家。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>用四个问题套用一张简单的表格</h2>
+<p>行动之前，按这个顺序问自己四个问题。这个顺序能让你的思考集中在真正会改变决策的因素上。</p>
+<ol>
+<li>在这个牌面上，<strong>你的范围</strong>里的强牌是否比对手的更多？</li>
+<li><strong>翻牌的牌面质地</strong>是干燥、连牌、同花还是带对子？</li>
+<li>还有<strong>多少对手</strong>留在底池里，谁在你之后行动？</li>
+<li>如果对手跟注你的下注，<strong>你的转牌计划</strong>是否仍然成立？</li>
+</ol>
+<p>接着，按作用给你的手牌分类。强牌可以下注拿价值。后续几条街上有用牌的听牌，可以用来诈唬。中等强度的一对往往更适合让底池保持可控，而没有前景的牌，面对可信的压力时可以放弃。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-e084f935-95dd-4a50-8c11-44d92805c952-img-2.webp" alt="翻牌圈四个参考点的图示清单：范围、牌面质地、对手人数和转牌计划。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>先从一个常见的局面练起，比如按钮位与大盲之间的加注底池。记下你对这四个问题的回答，然后检查：换一手牌，但保持相同的翻牌和相同的位置，你的决策是否仍然合乎逻辑。</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/vqcYgshGZNg?rel=0&amp;playsinline=1" title="Les Secrets Pour Gagner Gros au Poker : Stratégies Simples qui Rapportent" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Les Secrets Pour Gagner Gros au Poker : Stratégies Simples qui Rapportent</figcaption></figure>
+<h2>根据玩家人数调整持续下注</h2>
+<p>你在翻牌前加注，一位对手跟注了。做<strong>持续下注</strong>之前，先看牌面是否对你的范围有利，以及你的下注是否有明确的目的。在干燥的翻牌上，小注有时能让你范围中的大部分牌都发挥作用。在连牌面上，多控制一些牌、下注更有选择性，往往更能保护你的策略。</p>
+<p>当有多位对手看到翻牌时，情况就变了。他们合在一起的范围更常包含一对或听牌，而没有equity的诈唬，让所有人都弃牌的机会更小。<a href="https://pokerati.com/2026/04/how-to-crush-multiway-pots/" rel="noopener noreferrer" target="_blank">Pokerati关于多人底池的文章</a>在2026年就谈到了与玩家人数和牌面质地相关的调整。</p>
+<p>实际操作中，当有多位玩家留在底池里时，要减少没有equity的诈唬。下注主要用在能拿到价值、或能保护脆弱equity的牌上。如果你也打PLO，我们在另一篇文章里讲了这个不同的赛制中<a href="/blog/comment-equilibrer-ses-cbets-au-plo/" hreflang="fr">如何根据翻牌平衡持续下注</a>。</p>
+<h2>保留有用的区别，而不必全部背下来</h2>
+<p>如果忽略位置、有效筹码或对手类型，简化后的策略就会变得脆弱。因此“在干燥翻牌上下小注”只是一个起点，而不是通用规则。翻牌前的行动和在场的玩家仍然起决定作用。</p>
+<p>多人底池很好地说明了这个局限。<a href="https://www.pokernews.com/strategy/struggling-in-multiway-pots-gto-wizard-shows-the-answer-51069.htm" rel="noopener noreferrer" target="_blank">PokerNews关于多人底池的文章</a>表明，范围和手中可用的牌型，可能改变行动的偏好。所以，不要把在单挑中研究出来的计划，原封不动地搬到有多位对手的局面里。</p>
+<p>想要进步，就在每次打完后记下那些难做的决策，并按局面归类：位置、底池类型、牌面质地和对手的行动。然后找出一条适用于多手牌的规则，再用其他例子去检验它。参考点立住之后，我们把<a href="/blog/strategies-de-poker-avancees/" hreflang="fr">进阶德州扑克策略</a>放进更广的决策方法里来讲。</p>
+<section class="article-conclusion"><h2>结论：简化，但不要机械地出牌</h2><p>好的简化会保留那些改变行动的因素：范围、牌面质地、对手人数，以及你接下来的计划。使用一张稳定的表格，当位置、筹码或对手类型改变了局面时，再去调整它。这样，<strong>德州扑克翻牌圈策略</strong>才会更清晰，同时又不失精确。</p></section>
+<section class="brand-cta"><h2>借助外部视角来理清你的决策</h2><p>当同样的犹豫在翻牌圈一再出现时，有条理地分析你的手牌，有助于分清问题出在范围、下注还是对手读牌上。有人陪你一起练习，也能把你的翻牌后决策与翻牌前打法和进步目标联系起来。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>“时光屋”把一对一指导、教学内容和社群结合在一起，并根据你打的赛制和你遇到的困难来调整训练。Vincent Bellepaume表示，他在2025年于牌桌上获得了超过100000欧元的个人利润。这个成绩只描述他自己的历程，并不保证其他玩家也能做到。入选需先申请，从免费诊断开始。想要<a href="/zh/diagnostic/">通过德州扑克诊断来梳理你的牌局</a>，请先检查最常让你犯难的那些决策。</p></section>
+<section class="article-faq"><h2>常见问题</h2><h3>怎样简化翻牌圈策略又不变得容易被读透？</h3><p>用基于范围、牌面质地和对手人数的参考点，而不是对所有局面都套用同一个行动。在你的过牌范围和下注范围里都要保留强牌。</p><h3>翻牌前加注之后，是否总该做持续下注？</h3><p>不必。持续下注取决于牌面、范围和玩家人数。还要看你的下注是否有明确的目的，比如拿价值，或让更好的牌弃牌。</p><h3>为什么对手人数会改变决策？</h3><p>多位对手可能以不同方式击中翻牌，而且诈唬要立刻成功，需要所有人都弃牌。因此要减少弱诈唬，多用有价值或有实用equity的牌。</p><h3>怎样用解算器研究翻牌圈的局面？</h3><p>先固定位置、范围、筹码和下注尺度，再去看结果。然后比较相似的牌面，找出反复出现的原则，而不是只记住某一个解。</p><h3>什么样的指导有助于练习翻牌后策略？</h3><p>“时光屋”把一对一指导、有条理的内容和玩家社群结合在一起。训练会根据你打的赛制和想改正的困难来调整。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">哪个漏洞让你亏得最多？</p>
+        <p>9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/zh/diagnostic/">开始免费诊断</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/zh/">Vincent Coach Poker</a>
+        <p>我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。</p>
+      </div>
+      <div>
+        <h3>社交媒体</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>链接</h3>
+        <ul>
+          <li><a href="/zh/">首页</a></li>
+          <li><a href="/zh/my-story/">我的故事</a></li>
+          <li><a href="/zh/poker-coaching/">时光屋</a></li>
+          <li><a href="/zh/poker-coaching/" data-seo="coaching">扑克培训</a></li>
+          <li><a href="/zh/testimonials/">学员见证</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+          <li><a href="/zh/poker-leaks-guide/">7大漏洞指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">销售条款（法语）</a> · <a href="/mentions-legales/" hreflang="fr">法律声明（法语）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/zh/diagnostic/">开始免费诊断</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

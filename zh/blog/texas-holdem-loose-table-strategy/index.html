@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>德州扑克策略：松散牌桌的关键调整 · Vincent Coach Poker</title>
+<meta name="description" content="德州扑克策略：学会在松散牌桌调整范围、下注尺度和诈唬，针对被动与激进玩家的特点，多打价值，少犯错。">
+<link rel="canonical" href="https://vincentcoachpoker.com/zh/blog/texas-holdem-loose-table-strategy/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/zh/blog/texas-holdem-loose-table-strategy/">
+<meta property="og:title" content="德州扑克策略：松散牌桌的关键调整">
+<meta property="og:description" content="德州扑克策略：学会在松散牌桌调整范围、下注尺度和诈唬，针对被动与激进玩家的特点，多打价值，少犯错。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "德州扑克策略：松散牌桌的关键调整", "description": "德州扑克策略：学会在松散牌桌调整范围、下注尺度和诈唬，针对被动与激进玩家的特点，多打价值，少犯错。", "url": "https://vincentcoachpoker.com/zh/blog/texas-holdem-loose-table-strategy/", "mainEntityOfPage": "https://vincentcoachpoker.com/zh/blog/texas-holdem-loose-table-strategy/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "zh", "datePublished": "2026-12-25T14:34:29Z", "dateModified": "2026-12-25T14:34:29Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/zh/my-story/", "jobTitle": "扑克教练", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://vincentcoachpoker.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "博客", "item": "https://vincentcoachpoker.com/zh/blog/"}, {"@type": "ListItem", "position": 3, "name": "德州扑克策略：松散牌桌的关键调整", "item": "https://vincentcoachpoker.com/zh/blog/texas-holdem-loose-table-strategy/"}]}]}</script>
+<script src="/assets/i18n/zh.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/estrategia-mesas-loose-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/strategia-pokera-luzne-stoly/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/loose-table-poker-strategy/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/texas-holdem-loose-table-strategy/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "在松散牌桌上总是应该打得更紧吗？", "acceptedAnswer": {"@type": "Answer", "text": "不是，你主要应该减少那些在面对多个对手时变得难打的边缘牌。有些投机牌在有位置、价格低、隐含赔率足够时仍然有价值。"}}, {"@type": "Question", "name": "如何识别松被动玩家？", "acceptedAnswer": {"@type": "Answer", "text": "他会进入很多底池，但 limp、过牌或跟注的次数多于加注。可以用他摊牌的手牌来确认这一判断，如果你使用追踪软件，也可以看他的 VPIP 与 PFR 之间的差距。"}}, {"@type": "Question", "name": "面对跟注站完全不能诈唬吗？", "acceptedAnswer": {"@type": "Answer", "text": "并非禁止，但他们的弃牌率通常太低，不适合作为你的主要计划。优先价值下注，当这类玩家表现出异常的激进时，重新评估你的牌。"}}, {"@type": "Question", "name": "小对子在多人底池中能赚钱吗？", "acceptedAnswer": {"@type": "Answer", "text": "在跟注成本低、筹码深、对手会为你的暗三条付钱时，可以。但要避开后面有人加注，或者听牌被压制而大幅拉低你期望值的局面。"}}, {"@type": "Question", "name": "怎样安排你在这类牌桌上的进步？", "acceptedAnswer": {"@type": "Answer", "text": "每次只练习一项调整，并基于你实际打过的牌，然后检验你的假设是否成立。我们的导师计划“时光屋”通过一对一指导，把漏洞诊断、对手读牌和决策矩阵结合在一起。仅限申请加入，指导会根据你的玩法类型来调整。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/zh/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/my-story/">我的故事</a></li>
+      <li><a href="/zh/poker-coaching/">时光屋</a></li>
+      <li><a href="/zh/testimonials/">学员见证</a></li>
+      <li><a href="/zh/blog/">博客</a></li>
+      <li><a class="btn" href="/zh/diagnostic/">免费诊断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="语言 : 简体中文"><span data-flag="cn">ZH</span></summary><span class="lang-list"><a href="/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/loose-table-poker-strategy/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/estrategia-mesas-loose-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/strategia-pokera-luzne-stoly/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/loose-table-poker-strategy/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><span lang="zh-Hans" data-flag="cn" aria-current="true">简体中文</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">发布于2026年12月25日</span>
+      <h1>德州扑克策略：松散牌桌的关键调整</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="光线昏暗的牌室里，玩家在牌桌前手握粉色筹码" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>摘要：</strong>在松散牌桌上，要收紧边缘牌，调整加注尺度，多打价值下注，少做诈唬。面对被动型玩家，让被压制的牌付出代价，并在有位置时利用隐含赔率。面对激进型玩家，更挑剔地选择跟注，让他们的下注为你的强牌底池添油。</div>
+<p>几乎所有人都入池跟注时，为什么你惯用的加注突然不管用了？在松散牌桌上，问题往往不在你的牌，而在于你的<strong>德州扑克策略</strong>没有考虑对手类型。想让应对更有条理，可以进一步了解我们<a href="/zh/blog/exploit-fish-poker/" title="Comment exploiter un fish au poker avec méthode et sang-froid">系统地针对松散玩家的方法</a>。</p>
+<p>在松散牌桌上打牌，要分清入池的手牌数量和真实的激进程度。经常 limp 和跟注的玩家，与不停加注的对手，带来的难题完全不同。接下来，你的位置、参与人数和筹码深度，决定每个决策是否有利可图。</p>
+<h2>区分松被动玩家与松激进玩家</h2>
+<p>第一步是观察对手的主要动作，而不是给他贴一个笼统的标签。松被动玩家会进入很多底池，然后 limp、过牌或跟注。松激进玩家同样打得很宽，但加注和下注的频率要高得多。</p>
+<p>这种被动牌桌与激进牌桌的区别，<a href="https://www.thepokerbank.com/strategy/general/loose-table/" rel="noopener noreferrer" target="_blank">The Poker Bank</a> 有过清楚的说明，它能避免你对两种截然相反的局面使用同一套对策。在被动牌桌上，底池往往很少被加注，但争夺激烈。在激进牌桌上，底池膨胀得更快，再加注也很常见。</p>
+<table>
+<tbody><tr><th>类型</th><th>可观察的特征</th><th>优先调整</th></tr>
+<tr><td>松被动</td><td>频繁 limp 和跟注，很少加注</td><td>价值下注，减少诈唬</td></tr>
+<tr><td>松激进</td><td>反复加注、3-bet 和下注</td><td>有选择地跟注，用强牌设陷阱</td></tr>
+</tbody></table>
+<p>想让判断更准，我们的指南能帮你根据对手看得见的习惯，<a href="/blog/comment-detecter-rapidement-un-recreatif-dun-reg-highlights-128/" hreflang="fr" title="Comment détecter rapidement un joueur récréatif au poker">快速识别娱乐玩家</a>。尤其要记下摊牌时亮出的手牌，因为它们会印证或修正你最初的印象。</p>
+<h2>调整翻牌前范围和加注尺度</h2>
+<p>你用一对 A 加注，结果四个对手都跟注。你的牌依然很强，但翻牌会变得更危险，而且你的加注并没有把底池缩小到单挑。因此，<strong>下注尺度</strong>必须服务于一个明确的目标。</p>
+<p>面对被动型对手，更大的加注可以提高强牌的价值。但这不能建立在让其他人全都弃牌的不切实际的期望上。对于被压制的中等牌，比如踢脚很小的 A，直接收紧你的范围即可。</p>
+<p>面对激进型玩家，优先选择经得起再加注的牌。你的 4-bet 要有选择，并取决于他的 3-bet 频率、双方位置和有效筹码。当后面还有人可能再加注时，投机牌的价值往往会下降。</p>
+<p>无论哪种情况，我们都建议你<a href="/blog/le-jeu-serre-aggressif-en-holdem-nl-shorthanded/" hreflang="fr" title="Jeu serré-agressif en Hold’em NL shorthanded : méthode">采用紧凶打法</a>，但不要把有选择变成被动。想调整自己的打法，就记录每一种下注尺度的结果，而不是机械地套用某条规则。</p>
+<h2>理解多人底池与投机牌</h2>
+<p>多人底池指至少有三名玩家参与的底池。小对子和同花连牌在其中可能升值，因为暗三条或强听牌有时能赢到更多筹码。不过，这并不意味着任何跟注都理所当然。</p>
+<p>在按钮位持 6♥ 5♥，如果价格很低，两人 limp 之后你可以考虑跟注。但如果后面很可能有人加注，这个选择就没那么有吸引力了。在前位拿同样的牌，你还会面对多个位置在你前面的对手。</p>
+<p>还要评估<strong>反向隐含赔率</strong>。听牌可能补成的是一手仍被压制的牌，而暗三条也可能输给更大的三条。翻牌后的可打性，与起手牌本身的名称同样重要。</p>
+<h2>善用位置、底池赔率和隐含赔率</h2>
+<p>计算从眼前的价格开始。如果底池有 12 bb，你需要跟注 4 bb，那么你的跟注占最终 16 bb 底池的 25%。因此，在不计未来收益和位置影响的情况下，你至少需要 25% 的胜率才能保本。</p>
+<p><a href="https://combinaisonpoker.fr/strategie/multiway/" rel="noopener noreferrer" target="_blank">Combinaison Poker</a> 的分析指出，多人底池会改变直接赔率、隐含收益和<strong>弃牌率</strong>（fold equity）。所以，隐含赔率不能只靠想象一笔大收益，还要估算谁会跟注、用什么牌，以及你真正能赢到多少筹码。</p>
+<p>在<strong>位置</strong>靠后时，你在做决定前能获得更多信息。你还可以通过在后面过牌来控制价格。在现金局中，深筹码会提高某些投机牌的价值。在锦标赛中，盲注压力和筹码价值要求你更加谨慎。</p>
+<h2>多打价值下注，少做诈唬</h2>
+<p>面对跟注站，你的诈唬要让一个爱跟注的对手弃牌，所以弃牌率很低。你最强的牌和稍微更薄一点的<strong>价值下注</strong>，才是主要的利润来源。</p>
+<p>选择让较差的牌也愿意跟注的下注尺度。如果对手本来就不会弃牌，只为了“保护”而下重注就没有意义。反过来，通常很被动的玩家突然加注时，要给予足够的重视。</p>
+<p>面对松激进玩家，调整方向就变了。如果他们的诈唬范围确实很宽，你的抓诈牌（bluff-catcher）可以更频繁地跟注。拿到非常强的牌时，有时可以先让他们下注，再进行加注。</p>
+<p>我们专门讲这类玩家的文章，介绍了如何<a href="/blog/pourquoi-vous-perdez-trop-souvent-contre-les-fishs-calling-stations/" hreflang="fr" title="Pourquoi perdez-vous contre une calling station au poker ?">针对跟注站调整打法</a>。这样，你的每一次下注都能对应一种观察到的倾向，而不是出于机械的习惯。</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/vqcYgshGZNg?rel=0&amp;playsinline=1" title="Les Secrets Pour Gagner Gros au Poker : Stratégies Simples qui Rapportent" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Les Secrets Pour Gagner Gros au Poker : Stratégies Simples qui Rapportent</figcaption></figure>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="光线昏暗的牌室里，玩家在牌桌前手握粉色筹码" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>在松散牌桌上管理方差和资金</h2>
+<p>多人底池会让坏运气出现得更频繁，起伏也更大。所以，一手牌结果不好，并不能证明你的调整是错的。先根据当时掌握的信息，评估决策本身的质量。</p>
+<p>把扑克<strong>资金</strong>和个人开销分开。提前设定你愿意承担的级别和买入数量上限。如果某场牌局让你的注意力下降，就离开牌桌，而不是想着翻本。</p>
+<p>牌局结束后，标记三类牌：错过的价值下注、不可信的诈唬、跟注过宽。这样简短的复盘，可以避免只凭输赢金额下结论，也能给你提供具体的例子来继续练习。</p>
+<h2>在牌局中执行你的调整计划</h2>
+<p>一个简单的计划，可以防止你每吃一次坏运气就换一种风格。它还要保持足够的灵活，能纳入新的观察。四项检查就足以为你的下一场牌局搭好框架。</p>
+<ol>
+<li>观察谁在 limp、谁在跟注、谁在加注，并记下摊牌的手牌。</li>
+<li>根据位置和对手人数，调整你的范围和下注尺度。</li>
+<li>面对被动型玩家优先价值下注，面对激进型玩家则谨慎挑选抓诈牌。</li>
+<li>牌局结束后复盘几个决策，不要因为一次结果就推翻整个计划。</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-6713b0ae-3b5a-45b8-8dd4-fb3dff83133f-img-2.webp" alt="在松散德州扑克牌桌上调整策略的四步清单" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<section class="article-conclusion"><h2>建立可持续的应对方式</h2><p>有效的<strong>松散牌桌德州扑克策略</strong>，始于对对手类型的准确判断。它把合适的范围、有依据的下注尺度和对赔率的利用结合起来，而不是把每个多人底池都当成诈唬的邀请。你最好的参照永远是决策本身：如果你能说清楚自己为什么下注、跟注或弃牌，就说明你走在正确的方向上。</p></section>
+<section class="brand-cta"><h2>找出最拖累你牌技的漏洞</h2><p>如果你的调整仍然只是打得更紧，而没有精确的分析，问题可能出在选牌、对手判断，或是多人底池的处理上。诊断能把这些表面症状与你真实的决策联系起来，无论你打的是线下现金局还是线上。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>我们的免费诊断共有 9 个问题，无需填写邮箱，立刻显示你最优先要解决的漏洞。你还会得到 7 大漏洞的排名和一份 PDF 指南。如果想要一对一指导，我们的导师计划“时光屋”结合了一对一指导、社群和 3D方程式方法，仅限申请加入。你可以<a href="/zh/diagnostic/">免费诊断你的德州扑克策略</a>。</p></section>
+<section class="article-faq"><h2>常见问题</h2>
+<h3>在松散牌桌上总是应该打得更紧吗？</h3>
+<p>不是，你主要应该减少那些在面对多个对手时变得难打的边缘牌。有些投机牌在有位置、价格低、隐含赔率足够时仍然有价值。</p>
+<h3>如何识别松被动玩家？</h3>
+<p>他会进入很多底池，但 limp、过牌或跟注的次数多于加注。可以用他摊牌的手牌来确认这一判断，如果你使用追踪软件，也可以看他的 VPIP 与 PFR 之间的差距。</p>
+<h3>面对跟注站完全不能诈唬吗？</h3>
+<p>并非禁止，但他们的弃牌率通常太低，不适合作为你的主要计划。优先价值下注，当这类玩家表现出异常的激进时，重新评估你的牌。</p>
+<h3>小对子在多人底池中能赚钱吗？</h3>
+<p>在跟注成本低、筹码深、对手会为你的暗三条付钱时，可以。但要避开后面有人加注，或者听牌被压制而大幅拉低你期望值的局面。</p>
+<h3>怎样安排你在这类牌桌上的进步？</h3>
+<p>每次只练习一项调整，并基于你实际打过的牌，然后检验你的假设是否成立。我们的导师计划“时光屋”通过一对一指导，把漏洞诊断、对手读牌和决策矩阵结合在一起。仅限申请加入，指导会根据你的玩法类型来调整。</p>
+</section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">哪个漏洞让你亏得最多？</p>
+        <p>9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/zh/diagnostic/">开始免费诊断</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/zh/">Vincent Coach Poker</a>
+        <p>我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。</p>
+      </div>
+      <div>
+        <h3>社交媒体</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>链接</h3>
+        <ul>
+          <li><a href="/zh/">首页</a></li>
+          <li><a href="/zh/my-story/">我的故事</a></li>
+          <li><a href="/zh/poker-coaching/">时光屋</a></li>
+          <li><a href="/zh/poker-coaching/" data-seo="coaching">扑克培训</a></li>
+          <li><a href="/zh/testimonials/">学员见证</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+          <li><a href="/zh/poker-leaks-guide/">7大漏洞指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">销售条款（法语）</a> · <a href="/mentions-legales/" hreflang="fr">法律声明（法语）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/zh/diagnostic/">开始免费诊断</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
