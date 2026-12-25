@@ -7,6 +7,14 @@
     "source_revision": "1797897538336762",
     "title": "Multitabling en MTT: cuántas mesas jugar de póker"
   },
+  "1112d610-3d35-4caa-aedc-46d128350d86": {
+    "image_alt": "Sala de póker interior llena de gente, con una persona sentada en primer plano junto a una mesa.",
+    "meta_description": "Póker online y vida personal: cómo equilibrar rendimiento y descanso con horarios fijos, pausas y límites claros para proteger tu sueño.",
+    "published_at": "2026-12-25T07:37:56.847939Z",
+    "slug": "poker-online-vida-personal",
+    "source_revision": "1797551743143037",
+    "title": "Póker online y vida personal: cómo equilibrarlos"
+  },
   "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
     "image_alt": "Una sala de póker interior animada, con personas alrededor de varias mesas.",
     "meta_description": "Multitabling en póker: cuántas mesas jugar sin perder calidad. Método para subir el volumen poco a poco y comparar tu rendimiento por hora.",
@@ -40,6 +48,14 @@
     "slug": "open-shove-poker",
     "source_revision": "1797419115182500",
     "title": "Open shove en póker: cuándo ir all-in preflop"
+  },
+  "4847ef91-1571-442a-b789-daae0313bef5": {
+    "image_alt": "Jugadores sentados alrededor de mesas en una sala de póker interior.",
+    "meta_description": "Qué es una overpair en póker, cómo reconocerla en el flop y cómo ajustar tus apuestas a la textura del tablero y a la acción del rival.",
+    "published_at": "2026-12-25T07:37:56.849415Z",
+    "slug": "overpair-poker",
+    "source_revision": "1798069795630330",
+    "title": "Overpair en póker: qué es y cómo jugarla postflop"
   },
   "499f49e6-cdf2-4a42-b65b-acecbc0bf04f": {
     "image_alt": "Una persona sostiene fichas rosas en una mesa de póker, en una sala de juego interior.",
@@ -75,11 +91,20 @@
   },
   "7f832c2e-a890-44e2-87b2-cbb28645db73": {
     "image_alt": "Sala de póker animada, una persona en primer plano y varias mesas al fondo.",
-    "meta_description": "Overbet en póker: qué es, cómo calcular su tamaño y cuándo usarlo por valor o como farol, con los errores que debes evitar antes de apostar.",
+    "meta_description": "Overbet en póker: qué es, cómo calcularlo, cuándo usarlo por valor o como farol y qué errores evitar antes de apostar más que el bote.",
     "published_at": "2026-12-22T07:33:05.367852Z",
     "slug": "overbet-poker",
-    "source_revision": "1797348105727620",
-    "title": "Overbet en póker: qué es, cómo calcularlo y cuándo usarlo"
+    "source_revision": "1798110399614577",
+    "title": "Overbet en póker: qué es, cómo calcularlo y cuándo usarlo",
+    "updated_at": "2026-12-25T07:37:56.850173Z"
+  },
+  "83227217-b250-4867-9396-91ff38c20298": {
+    "image_alt": "Jugador de póker analizando las tendencias de un rival en la mesa",
+    "meta_description": "Cómo jugar contra un fish en el póker: observa sus tendencias, adapta tus apuestas a su perfil y ten en cuenta la posición, el board y la varianza.",
+    "published_at": "2026-12-25T07:37:56.851106Z",
+    "slug": "como-jugar-contra-fish-poker",
+    "source_revision": "1797491625608604",
+    "title": "Cómo jugar contra un fish en el póker con método"
   },
   "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
     "image_alt": "",
@@ -132,11 +157,12 @@
   },
   "ff392c70-28bb-4101-96af-7b8810b64641": {
     "image_alt": "Sala de póker interior animada, con una persona sentada en primer plano y varias mesas ocupadas.",
-    "meta_description": "Par de jotas en póker: aprende a evaluar JJ preflop según tu posición, los stacks, las subidas y el perfil de tus rivales.",
+    "meta_description": "Par de jotas en póker preflop: aprende a valorar JJ según tu posición, los stacks, las subidas y el perfil de tus rivales antes de ir all-in.",
     "published_at": "2026-12-24T07:32:58.039598Z",
     "slug": "par-de-jotas-poker",
-    "source_revision": "1798009894343917",
-    "title": "Par de jotas en póker: cómo jugar JJ preflop"
+    "source_revision": "1798110454873980",
+    "title": "Par de jotas en póker preflop: cómo jugar JJ",
+    "updated_at": "2026-12-25T07:37:56.851848Z"
   },
   "ffe30d7b-fada-452c-a7c7-12056d86afcd": {
     "image_alt": "Varios jugadores manejan fichas y cartas alrededor de una mesa en una sala de póker.",

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Cómo jugar contra un fish en el póker con método · Vincent Coach Poker</title>
+<meta name="description" content="Cómo jugar contra un fish en el póker: observa sus tendencias, adapta tus apuestas a su perfil y ten en cuenta la posición, el board y la varianza.">
+<link rel="canonical" href="https://vincentcoachpoker.com/es/blog/como-jugar-contra-fish-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/es/blog/como-jugar-contra-fish-poker/">
+<meta property="og:title" content="Cómo jugar contra un fish en el póker con método">
+<meta property="og:description" content="Cómo jugar contra un fish en el póker: observa sus tendencias, adapta tus apuestas a su perfil y ten en cuenta la posición, el board y la varianza.">
+<meta property="og:image" content="https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Cómo jugar contra un fish en el póker con método", "description": "Cómo jugar contra un fish en el póker: observa sus tendencias, adapta tus apuestas a su perfil y ten en cuenta la posición, el board y la varianza.", "url": "https://vincentcoachpoker.com/es/blog/como-jugar-contra-fish-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/es/blog/como-jugar-contra-fish-poker/", "image": "https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg", "inLanguage": "es", "datePublished": "2026-12-25T07:37:56Z", "dateModified": "2026-12-25T07:37:56Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/es/mi-historia/", "jobTitle": "Coach de póker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-exploiter-les-fish/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://vincentcoachpoker.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Cómo jugar contra un fish en el póker con método", "item": "https://vincentcoachpoker.com/es/blog/como-jugar-contra-fish-poker/"}]}]}</script>
+<script src="/assets/i18n/es.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-exploiter-les-fish/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/how-to-exploit-fish-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/como-jugar-contra-fish-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-exploiter-les-fish/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué significa «fish» en el póker?", "acceptedAnswer": {"@type": "Answer", "text": "El término designa, por lo general, a un rival con hábitos de juego explotables. Es mejor describir esos hábitos que reducir a la persona a una etiqueta permanente."}}, {"@type": "Question", "name": "¿Cómo detectar a un fish en el póker?", "acceptedAnswer": {"@type": "Answer", "text": "Observa las acciones repetidas, como limps frecuentes, calls con manos débiles o faroles mal elegidos. Una sola mano no basta para confirmar un perfil."}}, {"@type": "Question", "name": "¿Cómo jugar contra una calling station?", "acceptedAnswer": {"@type": "Answer", "text": "Farolea menos y apuesta más por valor cuando manos menos fuertes pueden pagar. Ajusta también el tamaño de tus apuestas al board y a las manos probables del rival."}}, {"@type": "Question", "name": "¿Hay que jugar más manos contra un jugador recreativo?", "acceptedAnswer": {"@type": "Answer", "text": "No automáticamente: un range demasiado amplio puede hacerte jugar manos dominadas. Prioriza las manos que se juegan bien después del flop, sobre todo cuando tienes posición."}}, {"@type": "Question", "name": "¿Cómo trabajar tus decisiones contra los fish?", "acceptedAnswer": {"@type": "Answer", "text": "Repasa las manos separando la información disponible, tu decisión y el resultado. La Sala del Tiempo trabaja este análisis con el diagnóstico de leaks, la lectura de perfiles y una matriz de decisión."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/es/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir el menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/es/">Inicio</a></li>
+      <li><a href="/es/mi-historia/">Mi historia</a></li>
+      <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+      <li><a href="/es/testimonios/">Testimonios</a></li>
+      <li><a href="/es/blog/">Artículos</a></li>
+      <li><a class="btn" href="/es/diagnostico/">Diagnóstico gratis</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Idioma : Español"><span data-flag="es">ES</span></summary><span class="lang-list"><a href="/blog/comment-exploiter-les-fish/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/how-to-exploit-fish-poker/" hreflang="en" lang="en" data-flag="gb">English</a><span lang="es" data-flag="es" aria-current="true">Español</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publicado el 25 de diciembre de 2026</span>
+      <h1>Cómo jugar contra un fish en el póker con método</h1>
+    </div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Resumen:</strong> Para aprovechar los errores de un rival, observa sus acciones antes de etiquetarlo y después adapta tus apuestas a sus tendencias. Contra un jugador que paga demasiado, apuesta por valor y reduce los faroles. Contra un perfil muy agresivo, elige bien tus manos y deja que a veces apueste por ti.</div>
+<p>¿Por qué una mano fuerte no siempre basta para ganar un bote grande? Porque la estrategia también depende de cómo juega tu rival. Para <strong>jugar contra un fish en el póker</strong>, observa primero sus decisiones y adapta después tu plan, sin confundir un error puntual con una tendencia duradera. También explicamos cómo <a href="/blog/pourquoi-vous-perdez-trop-souvent-contre-les-fishs-calling-stations/" hreflang="fr">adaptar tu estrategia contra las calling stations</a> cuando los calls repetidos complican tus decisiones.</p>
+<p>La palabra fish designa aquí a un jugador cuyos hábitos crean oportunidades explotables, no una categoría fija de personas. Un jugador recreativo puede ser pasivo en una mano y agresivo en la siguiente. Tu objetivo es detectar sus hábitos recurrentes, estimar qué cambian en su range y elegir ajustes coherentes con tu posición y con el board.</p>
+<h2>¿Cómo detectar a un fish sin sacar conclusiones demasiado rápido?</h2>
+<p>Un limp, un call flojo o una apuesta inusual no bastan para caracterizar a un rival. Anota mejor las secuencias que se repiten: ¿entra a menudo en los botes haciendo limp, paga varias apuestas con un par débil o sube con frecuencia después de pagar preflop? Estas acciones informan sobre sus tendencias sin pretender revelar exactamente sus cartas.</p>
+<p>Una <strong>calling station en el póker</strong> suele jugar muchas manos y prefiere pagar antes que subir o tirarse. En cambio, un jugador muy agresivo apuesta y sube con frecuencia, a veces con manos que no soportan varias apuestas. <a href="https://www.pokerbooks.lt/books/en/The_Mathematics_of_Poker.pdf#page=68" rel="noopener noreferrer" target="_blank">The Mathematics of Poker</a> describe estos dos perfiles como estilos distintos, lo que ayuda a entender por qué la misma estrategia no sirve para ambos.</p>
+<p>Para afinar tus observaciones, anota las acciones y el contexto en lugar de quedarte con una etiqueta. Te explicamos cómo <a href="/blog/comment-detecter-rapidement-un-recreatif-dun-reg-highlights-128/" hreflang="fr">detectar rápidamente a un jugador recreativo</a> a partir de los hábitos visibles, sin tomar una mano aislada como prueba definitiva.</p>
+<h2>¿Por qué la posición y el preflop cambian el plan?</h2>
+<p>Imagina a un jugador que hace limp a menudo desde posición temprana. Si estás en el botón, una subida con una mano sólida puede aislarlo y dejarte jugar el bote en posición. Así podrás observar su reacción en el flop antes de elegir entre apostar, controlar el tamaño del bote o abandonar.</p>
+<p>Contra un rival que paga mucho, ampliar automáticamente tu propio range rara vez es la respuesta correcta. Juega manos que se comportan bien después del flop y evita inflar el bote con manos dominadas. Frente a un jugador que se tira demasiado a las subidas, aislarlo puede ser más rentable, pero recuerda que un call a veces indica una mano más fuerte de lo habitual.</p>
+<p>La profundidad de los stacks y las acciones previas importan tanto como el perfil. Una apuesta que funciona con stacks profundos puede comprometerte all-in cuando los stacks son cortos. <a href="https://www.poker.org/poker-strategy/stack-sizes-and-leaks-the-real-world-exploits-that-still-crush-in-2026-a9NJi9D78HYR/" rel="noopener noreferrer" target="_blank">Un análisis de Poker.org</a> aborda, entre otras cosas, el papel de los stacks y de los errores del rival en los ajustes en situaciones reales.</p>
+
+
+<h2>Contra una calling station, ¿cómo apostar por valor?</h2>
+<p>Si tu rival paga demasiado a menudo, tus faroles pierden parte de su interés. Apuesta más bien para que te paguen manos peores. Con top pair en un board relativamente seguro, una apuesta de valor puede dar dinero contra un par inferior o un proyecto que el rival no quiere abandonar.</p>
+<p>Elige el tamaño de la apuesta según las manos peores que pueden pagar, la textura del board y lo que ya se ha invertido. Una apuesta mayor no es automáticamente mejor: puede hacer que se tiren justo las manos que querías mantener en el bote. Te explicamos cómo <a href="/blog/le-bon-sizing-pour-se-faire-caller-highlights-133/" hreflang="fr">elegir un sizing para que te paguen más a menudo</a> sin convertir cada mano correcta en una apuesta máxima.</p>
+<p>Una mano también puede perder valor cuando el board evoluciona. Si en el turn entra un proyecto de color o de escalera, reevalúa la fuerza de tu par y el tipo de mano con el que continúa tu rival. Contra un jugador que paga mucho, evita apostar solo para hacerlo tirarse: pregúntate qué manos peores pueden pagar de verdad.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/kgT737_n7pQ?rel=0&amp;playsinline=1" title="Comment bien Value contre un Fish ?! 😎 #poker #cashgame #stratégiepoker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Comment bien Value contre un Fish ?! 😎 #poker #cashgame #stratégiepoker</figcaption></figure>
+<h2>Frente a un jugador agresivo, ¿cuándo conviene dejarlo apostar?</h2>
+<p>Un jugador que apuesta a menudo te empuja a defender más manos, pero eso no significa que debas pagar siempre. Identifica las situaciones en las que su agresividad parece repetida y elige manos lo bastante sólidas para pagar varias calles. A veces una mano media gana más haciendo check, si el rival sigue farolando.</p>
+<p>La posición te ayuda a controlar el tamaño del bote y a reunir información antes de actuar. Sin posición, una mano vulnerable se vuelve más difícil de jugar, sobre todo si varias cartas pueden mejorar el range rival. Evita subir por reflejo para «recuperar el control»: tu subida debería buscar que pague una mano peor o que se tire un farol que razonablemente puede abandonar.</p>
+<p>Cuando un jugador paga demasiado, el river merece una atención especial. Una mano fuerte no siempre justifica una subida, sobre todo si la línea del rival representa un juego muy sólido. También analizamos <a href="/blog/le-fish-ne-fold-jamais-un-full/" hreflang="fr">por qué un fish no se tira con un full</a>, un recordatorio útil para distinguir el valor real de tu mano del deseo de que el rival pague a toda costa.</p>
+<h2>¿Cómo comprobar un read sin dejarte engañar por la varianza?</h2>
+<p>Después de perder una mano, comprueba si tu decisión era la adecuada con la información disponible en ese momento. Un mal river no convierte necesariamente un value bet en un error, y una mano ganada no siempre valida tu lectura. Anota la acción, la posición, las apuestas y las cartas comunitarias, y compara varias situaciones parecidas.</p>
+<p>La estrategia no elimina el azar. En una ficha publicada en noviembre de 2026, <a href="https://www.joueurs-info-service.fr/content/view/pdf/57291#page=1" rel="noopener noreferrer" target="_blank">Joueurs Info Service</a> (un servicio francés de ayuda para el juego problemático) recuerda que la habilidad y la psicología no bastan para garantizar el resultado de cada mano. Por eso hay que distinguir la calidad de una decisión del resultado inmediato de la mano.</p>
+<p>Para estructurar este análisis, nuestro programa de mentoría, la Sala del Tiempo, se apoya en la Ecuación 3D: diagnóstico de leaks, lectura de arquetipos rivales y matriz de decisión desde el preflop hasta el river. Este enfoque conecta la observación del rival con la decisión que tomas, en lugar de tratar cada mano como un caso aislado.</p>
+
+
+<section class="article-conclusion"><h2>El método que debes recordar para explotar los errores rivales</h2><p>Detecta primero tendencias repetidas y adapta después tu estrategia a lo que el rival paga, sube o abandona. Contra un jugador pasivo, busca sobre todo el valor; contra un jugador agresivo, elige tus defensas y deja que a veces los faroles sigan adelante. Por último, evalúa tus decisiones por su lógica, no solo por el resultado de una mano.</p></section>
+<section class="brand-cta"><h2>Estructura tus decisiones frente a los perfiles recreativos</h2><p>Identificar una tendencia es un primer paso; saber cuándo ajustar tu juego requiere después un método claro. Si quieres analizar tus decisiones preflop y postflop, podemos ayudarte a hacer balance de tus fugas en el póker y de tus hábitos de lectura de los rivales.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Sala del Tiempo es un programa de mentoría con acompañamiento individual, contenido estructurado y una comunidad de jugadores. La Ecuación 3D articula el diagnóstico de leaks, la detección de arquetipos y una matriz de decisión desde el preflop hasta el river. El acceso es por solicitud, empezando por el diagnóstico gratis, para evaluar si este programa encaja con tu formato y tus objetivos. Para <a href="/es/diagnostico/">hacer balance de tus fugas en el póker</a>, empieza por contar tu situación y tus dudas.</p></section>
+<section class="article-faq"><h2>Preguntas frecuentes</h2><h3>¿Qué significa «fish» en el póker?</h3><p>El término designa, por lo general, a un rival con hábitos de juego explotables. Es mejor describir esos hábitos que reducir a la persona a una etiqueta permanente.</p><h3>¿Cómo detectar a un fish en el póker?</h3><p>Observa las acciones repetidas, como limps frecuentes, calls con manos débiles o faroles mal elegidos. Una sola mano no basta para confirmar un perfil.</p><h3>¿Cómo jugar contra una calling station?</h3><p>Farolea menos y apuesta más por valor cuando manos menos fuertes pueden pagar. Ajusta también el tamaño de tus apuestas al board y a las manos probables del rival.</p><h3>¿Hay que jugar más manos contra un jugador recreativo?</h3><p>No automáticamente: un range demasiado amplio puede hacerte jugar manos dominadas. Prioriza las manos que se juegan bien después del flop, sobre todo cuando tienes posición.</p><h3>¿Cómo trabajar tus decisiones contra los fish?</h3><p>Repasa las manos separando la información disponible, tu decisión y el resultado. La Sala del Tiempo trabaja este análisis con el diagnóstico de leaks, la lectura de perfiles y una matriz de decisión.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">¿Qué fuga te cuesta más dinero?</p>
+        <p>El diagnóstico gratis en 9 preguntas: tu fuga n.º 1 al instante, y después tu clasificación completa y la guía de las 7 fugas.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/es/">Vincent Coach Poker</a>
+        <p>Mi misión: ayudar a los jugadores de póker a generar un ingreso regular y duradero en las mesas con el método de la Ecuación 3D.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/mi-historia/">Mi historia</a></li>
+          <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+          <li><a href="/es/coaching-poker/" data-seo="coaching">Coaching de póker</a></li>
+          <li><a href="/es/testimonios/">Testimonios</a></li>
+          <li><a href="/es/blog/">Artículos</a></li>
+          <li><a href="/es/guia-fugas-poker/">Guía de las 7 fugas</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condiciones de venta (en francés)</a> · <a href="/mentions-legales/" hreflang="fr">Aviso legal (en francés)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
