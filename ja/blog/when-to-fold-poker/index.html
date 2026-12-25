@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ポーカーでフォールドするタイミングと判断の基準 · Vincent Coach Poker</title>
+<meta name="description" content="ポーカーのフォールドするタイミングを解説。捨てるべきハンド、ポットオッズとエクイティ、ポジションに応じた判断の基準が分かります。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/when-to-fold-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/when-to-fold-poker/">
+<meta property="og:title" content="ポーカーでフォールドするタイミングと判断の基準">
+<meta property="og:description" content="ポーカーのフォールドするタイミングを解説。捨てるべきハンド、ポットオッズとエクイティ、ポジションに応じた判断の基準が分かります。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ポーカーでフォールドするタイミングと判断の基準", "description": "ポーカーのフォールドするタイミングを解説。捨てるべきハンド、ポットオッズとエクイティ、ポジションに応じた判断の基準が分かります。", "url": "https://vincentcoachpoker.com/ja/blog/when-to-fold-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/when-to-fold-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "ja", "datePublished": "2026-12-25T13:31:38Z", "dateModified": "2026-12-25T13:31:38Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/quand-se-coucher-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ポーカーでフォールドするタイミングと判断の基準", "item": "https://vincentcoachpoker.com/ja/blog/when-to-fold-poker/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/quand-se-coucher-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/when-to-fold-in-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kiedy-pasowac-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/when-to-fold-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/quand-se-coucher-au-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "プリフロップでいつフォールドすべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "ポジション、直前のレイズ、支配されるリスクのせいでプレイしにくい弱いハンドはフォールドしましょう。ゲーム形式とテーブルにいるプレイヤーのタイプも考慮してください。"}}, {"@type": "Question", "name": "大きなベットに対して、トップペアでもフォールドすべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "自動的にそうとは限りません。ボードと流れ全体を見直し、相手がこのようにベットしうる、より弱いハンドは何かを考えてください。"}}, {"@type": "Question", "name": "コールが利益になるかどうかは、どうすれば分かりますか？", "acceptedAnswer": {"@type": "Answer", "text": "相手のレンジに対して見積もった自分のハンドのエクイティを、コールの価格が要求する最低限のエクイティと比べます。判断の実際のコストを変えうる今後のベットも考慮してください。"}}, {"@type": "Question", "name": "フォールドするということは、相手にブラフされたということですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。相手のカードが分からないままのこともあります。フォールドは、後から明らかになる結果ではなく、判断の時点で得られていた情報で評価するものです。"}}, {"@type": "Question", "name": "指導を受けると、判断が良くなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "時の部屋は、さまざまなポーカーの形式向けに、マンツーマン指導、構造化されたコンテンツ、メンタルの準備を備えたメンタリングを提供しています。参加は申し込み制で、無料診断から始まります。成果は取り組み次第です。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/quand-se-coucher-au-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/when-to-fold-in-poker/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/pl/blog/kiedy-pasowac-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月25日公開</span>
+      <h1>ポーカーでフォールドするタイミングと判断の基準</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="テーブルの端から見た、複数のプレイヤーがカードとチップを扱う賑やかなポーカールーム。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>コールに必要な支払いが、相手のレンジに対する自分のハンドのエクイティを上回るとき、またはアクションによってハンドが弱くなりすぎて続けられないときは、フォールドしましょう。プリフロップではポジションとレイズを考慮し、フロップ以降はボード、スタック、ポットオッズ、相手のタイプを見て判断します。プライドで決めてはいけません。</div>
+<p>ほとんど何にも勝てないハンドを守るために、あとどれだけチップを入れるつもりですか？<strong>ポーカーでフォールドするタイミング</strong>を知るには、手札への愛着ではなく状況から考えることが大切です。<a href="/blog/poker-quelles-mains-jouer/" hreflang="fr">状況に応じたハンドの選び方</a>は最初の目安になりますが、自分のポジションと相手のアクションも同じくらい重要です。</p>
+<p>フォールドとは、そのポットを諦めて、そのハンドにもうチップを投資しないことです。すでにベットしたチップは戻りませんが、それは新たなコールの理由にはなりません。考えるべきなのは残っている判断です。何を獲得できるのか、いくら払う必要があるのか、相手はどんなハンドを持っていると見せているのか。</p>
+<h2>プリフロップのフォールド：ポジションとアクションを考える</h2>
+<p>アーリーポジションで弱いハンドを持ち、後ろにまだ多くのプレイヤーが残っています。この状況でプレイすると、レイズを受けたり、フロップ以降で難しい判断を迫られたりします。レイズに直面すると、微妙なハンドはさらに魅力が下がり、特にアウトオブポジションではそうです。</p>
+<p>テーブルのどの席か、ゲーム形式、直前のアクションに応じて<strong>スターティングレンジ</strong>を組み立てましょう。ボタンでプレイできるハンドが、アーリーポジションでも同じようにプレイできるとは限りません。すでに複数のプレイヤーがレイズやコールをしている場合は、ペアができても自分のハンドが支配されていないかも考えてください。</p>
+<p>各ポジションでどのハンドを残すかを知るには、<a href="/blog/les-positions-et-leur-importance-dans-le-poker/" hreflang="fr">ポーカーにおけるポジションの重要性を理解する</a>ことで、自分の後ろに何人がアクションするかと判断を結びつけやすくなります。弱く、スーテッドでもなく、フロップ以降でプレイしにくいハンドは、特に大きなレイズに対しては、基本的にフォールド候補です。</p>
+<p>プリフロップでフォールドすることは、表を機械的になぞることではありません。ボタンでの広いオープン、ブラインドにいる受け身のプレイヤー、可能性の高いスーテッドハンドなどによって、判断は変わります。逆に、レイズに対する3ベットが入ればレンジは狭まることが多くなります。「ポーカーでいつフォールドすべきか」は、自分のハンドだけでなく、すでに見たアクションからも考えるのです。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="黒いTシャツを着た人物がポーカーテーブルでピンクのチップを持ち、後ろに他のプレイヤーがいる様子。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>フロップ以降：ハンドの本当の強さを見直す</h2>
+<p>トップペアを持っていますが、フロップで複数のドローが完成しうる形になり、相手が強くベットしてきました。ハンドの価値は名前だけでは決まりません。トップペアはドライなボードでは強くても、ボードがつながっていたり、複数の相手が残っていたり、相手のベットが強いレンジに対応していたりすると、急に脆くなります。</p>
+<p>ボードのテクスチャ、考えられるドロー、そして相手のハンドより自分のハンドを強く改善するカードを観察しましょう。たとえば下側のストレートドローでは、弱い役が完成してしまうこともあります。自分のハンドが改善した場合も、相手の考えられるハンドに対してまだ勝てるかを確認してください。</p>
+<p>次に、プリフロップからのアクションを組み立て直します。ベット、レイズ、ターンでの大きなベットという流れは、フロップでの単なるスタブとはまったく違う話をしています。ポーカーの判断を深く考えるために、この流れを、自分のハンドの<strong>相対的な強さ</strong>と、相手がこのようにベットできるハンドと比べてみる時間をとりましょう。</p>
+<p>強いハンドだからといって、リバーまで支払う義務はありません。連続するアクションによって、自分が勝てるハンドがほとんど消えてしまうなら、ブラフへの期待に基づくコールより、オーバーペアやトップペアをフォールドするほうが良いこともあります。読みは確実ではなく推定ですが、一貫したアクションに基づいているべきです。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-39b42722-00dc-4c7f-8d06-cca316f976e5-img-2.webp" alt="フォールドする前にポジション、相手のレンジ、コールの価格を確認する3ステップのインフォグラフィック。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>ポットオッズでコールの価格を計算する</h2>
+<p>コールの価格は、支払う金額と最終的なポットを比べて判断できます。相手のベット前にポットが100ユーロあり、相手が50ユーロをベットした場合、自分のコールを含めて合計200ユーロを獲得するために50ユーロを払うことになります。この場合、今後のベットとレーキを考える前の損益分岐点は、おおよそ25%のエクイティです。</p>
+<p><strong>ポットオッズ</strong>とは、コールの価格と獲得できるポットの関係です。計算するには、支払う金額を、自分のコール後の最終ポットで割ります。<a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" rel="noopener noreferrer" target="_blank">World Poker Federation</a>のガイドでも、このオッズとコールに必要なエクイティの比較が取り上げられています。</p>
+<p>ただし、この基準だけですべてが決まるわけではありません。フロップやターンでは、この先のベットが残っていることがあります。目先の価格では採算が合うように見えるドローも、新たなベットに対して諦めなければならない場合は、より高くつきます。逆に、ハンドが改善したときに得られる追加の利益も考慮できますが、具体的な根拠なく見込まないでください。</p>
+<p>実用的なやり方は、<strong>相手のレンジ</strong>に対する自分の勝率を見積もり、提示された価格と比べることです。PokerStarsの<a href="https://www.pokerstars.fr/poker/learn/strategies/equite-poker/" rel="noopener noreferrer" target="_blank">ポーカーのエクイティ</a>に関する資料は、この計算を、相手の可能なハンドとまだ配られていないカードに結びつけています。エクイティは、怖れている特定のハンドだけでなく、レンジに対して考えるものです。</p>
+<h2>コールかフォールドかを選ぶ前に、相手のレンジを読む</h2>
+<p>ある相手がプリフロップでレイズし、ドライなフロップでベットし、ドローが完成するカードでスローダウンしました。別の相手はプリフロップでコールし、危険なボードで突然加速しました。これらの流れが示すものは同じではありません。観察した傾向を書き留めておきますが、ひとつのアクションだけで相手のカードを確信しないようにしましょう。</p>
+<p>レンジを見積もるには、相手がプリフロップ前にどのハンドでこのようにプレイしたか、そして現在のボードでベットを続けるのはそのうちどのハンドかを考えます。可能性の低いコンビネーションを少しずつ取り除いていきます。自分のペアが勝てるのは少数のブラフだけで、バリューハンドの多くがそのラインに合うなら、フォールドの魅力が高まります。</p>
+<p>プレイヤーの傾向を簡単にメモしておくと、ハンドごとのアクションを比較しやすくなります。この動画では、テーブルでのメモの重要性を取り上げています。</p><figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/68aSOJE7Fhk?rel=0&amp;playsinline=1" title="テーブルでのメモの重要性 #cashgamepoker #poker #casino" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>テーブルでのメモの重要性 #cashgamepoker #poker #casino</figcaption></figure>
+
+<p>判断のたびに、読みと好みを切り分けましょう。「ブラフしていると思う」だけでは不十分です。どのブラフが現実的か、どのくらいの頻度で出るか、自分のハンドが一部のコンビネーションをブロックしているかを明確にしてください。不完全でも筋道のある推定のほうが、ブラフされる怖さだけで決めたコールよりずっと優れています。</p>
+<h2>冷静さを保ち、コール、フォールド、オールインを区別する</h2>
+<p>いくつかのポットを続けて落とし、平凡なハンドがようやく取り返すチャンスに見えてきました。まさにそのときこそ、立ち止まるべきです。<strong>プライド</strong>、退屈、<strong>ティルト</strong>は、戦略的な判断を、直前のハンドへの反応に変えてしまうことがあります。</p>
+<p>大きなコールの前に、相手の流れ、考えられるバリューハンド、現実的なブラフを数語で言い表してみましょう。自分より弱いハンドがほとんど見つからない場合や、要求された価格が自分のエクイティの見積もりを上回る場合は、フォールドします。<a href="/blog/comment-gerer-ses-emotions-au-poker/" hreflang="fr">テーブルでの感情をうまくコントロールする</a>ために、この一呼吸を、遅れて出る反応ではなく習慣にしてください。</p>
+<p>また、オールインにコールすることと、自分がオールインすることを混同しないでください。コールでは、自分のエクイティとコールの価格を比べます。プッシュでは、相手がフォールドする可能性、つまり<strong>フォールドエクイティ</strong>が加わります。<a href="https://www.cardplayer.com/wp-content/uploads/2026/02/39_04_web.pdf#page=50" rel="noopener noreferrer" target="_blank">Card Player</a>の戦略記事は、相手がフォールドする場合とコールする場合に枝分かれして、この違いを整理しています。</p>
+<p>トーナメントでは、スタックの大きさと、敗退した場合の影響も選択を左右します。ショートスタックだからといって、どんなベットにもコールしてよいわけではなく、フォールドが常にアグレッシブなアクションより良いわけでもありません。キャッシュゲーム向けのルールを機械的に当てはめず、ポジション、実効スタック、ブラインドのプレッシャーに応じて、選べる選択肢を評価しましょう。</p>
+<section class="article-conclusion"><h2>フォールドする前の、シンプルな手順</h2><p>フォールドするかどうかを決めるには、自分のポジション、アクション、相手が見せうるハンドから考え直しましょう。フロップ以降は、見積もったエクイティとコールの価格を比べ、この先に来るベットも考慮します。すでに投資したチップ、プライド、取り返したい気持ちが判断の中心になっているなら、一度立ち止まってハンドを評価し直しましょう。</p></section>
+<section class="brand-cta"><h2>テーブルでの判断を構造化する</h2><p>単発のミスだけが問題であることはまれで、繰り返す負けは、レンジの見誤り、計算の不足、感情的な反応から生じることが多いものです。こうした判断を鍛えるために、私たちの指導は、プレイするゲーム形式を踏まえて、戦略、相手の読み、メンタルの準備を結びつけています。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>時の部屋は、マンツーマン指導、構造化されたコンテンツ、プレイヤーのコミュニティを組み合わせたメンタリングプログラムです。参加は申し込み制で、無料診断から始まり、あなたの目標に合うかを確認します。まずは<a href="/ja/diagnostic/">ポーカー診断で自分のプレイを見直して</a>、そのうえでパーソナルなメンタリングが自分に合うかを考えてみてください。上達はあなたの取り組みとメソッドの実践次第で、金銭的な成果は保証されません。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>プリフロップでいつフォールドすべきですか？</h3><p>ポジション、直前のレイズ、支配されるリスクのせいでプレイしにくい弱いハンドはフォールドしましょう。ゲーム形式とテーブルにいるプレイヤーのタイプも考慮してください。</p><h3>大きなベットに対して、トップペアでもフォールドすべきですか？</h3><p>自動的にそうとは限りません。ボードと流れ全体を見直し、相手がこのようにベットしうる、より弱いハンドは何かを考えてください。</p><h3>コールが利益になるかどうかは、どうすれば分かりますか？</h3><p>相手のレンジに対して見積もった自分のハンドのエクイティを、コールの価格が要求する最低限のエクイティと比べます。判断の実際のコストを変えうる今後のベットも考慮してください。</p><h3>フォールドするということは、相手にブラフされたということですか？</h3><p>いいえ。相手のカードが分からないままのこともあります。フォールドは、後から明らかになる結果ではなく、判断の時点で得られていた情報で評価するものです。</p><h3>指導を受けると、判断が良くなりますか？</h3><p>時の部屋は、さまざまなポーカーの形式向けに、マンツーマン指導、構造化されたコンテンツ、メンタルの準備を備えたメンタリングを提供しています。参加は申し込み制で、無料診断から始まります。成果は取り組み次第です。</p></section>
+
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

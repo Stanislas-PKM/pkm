@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ルーステーブルのポーカー戦略：必須の調整 · Vincent Coach Poker</title>
+<meta name="description" content="ルーステーブルのポーカー戦略。パッシブ、アグレッシブな相手に合わせてレンジ、ベットサイズ、ブラフを調整し、収益を伸ばす方法を解説します。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/loose-table-poker-strategy/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/loose-table-poker-strategy/">
+<meta property="og:title" content="ルーステーブルのポーカー戦略：必須の調整">
+<meta property="og:description" content="ルーステーブルのポーカー戦略。パッシブ、アグレッシブな相手に合わせてレンジ、ベットサイズ、ブラフを調整し、収益を伸ばす方法を解説します。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ルーステーブルのポーカー戦略：必須の調整", "description": "ルーステーブルのポーカー戦略。パッシブ、アグレッシブな相手に合わせてレンジ、ベットサイズ、ブラフを調整し、収益を伸ばす方法を解説します。", "url": "https://vincentcoachpoker.com/ja/blog/loose-table-poker-strategy/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/loose-table-poker-strategy/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "ja", "datePublished": "2026-12-25T13:31:38Z", "dateModified": "2026-12-25T13:31:38Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ルーステーブルのポーカー戦略：必須の調整", "item": "https://vincentcoachpoker.com/ja/blog/loose-table-poker-strategy/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/estrategia-mesas-loose-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/strategia-pokera-luzne-stoly/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/loose-table-poker-strategy/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ルーステーブルでは常にタイトに打つべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。主に減らすべきなのは、複数の相手に対してプレイしにくくなる微妙なハンドです。一部の投機的なハンドは、ポジションがあり、価格が安く、インプライドオッズが十分なら、価値を保ちます。"}}, {"@type": "Question", "name": "ルースパッシブなプレイヤーはどう見分けますか？", "acceptedAnswer": {"@type": "Answer", "text": "多くのポットに参加しますが、レイズよりもリンプ、チェック、コールが多いプレイヤーです。ショーダウンで見せられたハンドや、トラッカーを使っているならVPIPとPFRの差で確認しましょう。"}}, {"@type": "Question", "name": "コーリングステーションにブラフは禁物ですか？", "acceptedAnswer": {"@type": "Answer", "text": "禁物ではありませんが、フォールドエクイティが低すぎて、メインのプランにはなりにくいのが普通です。バリューベットを優先し、このタイプが珍しくアグレッシブになったときはハンドを見直してください。"}}, {"@type": "Question", "name": "マルチウェイポットで小さなペアは収益になりますか？", "acceptedAnswer": {"@type": "Answer", "text": "コールの価格が安く、スタックが深く、相手があなたのスリーカードに支払ってくれるなら、収益になりえます。ただし、後ろからレイズが入りそうな状況や、支配されたドローが多い状況では期待値が大きく下がるので避けましょう。"}}, {"@type": "Question", "name": "このようなテーブルでの上達はどう進めればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "実際にプレイしたハンドをもとに、調整を1つずつ取り組み、仮説が当たっているかを確認します。メンタリングプログラム「時の部屋」は、リークの診断、相手の読み、判断マトリクスをマンツーマン指導の中でつなげます。参加は申込制で、プレイ形式に合わせた指導を行います。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/loose-table-poker-strategy/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/estrategia-mesas-loose-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/strategia-pokera-luzne-stoly/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月25日公開</span>
+      <h1>ルーステーブルのポーカー戦略：必須の調整</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="複数のテーブルがある混み合ったポーカールームと、手前にいるプレイヤー" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>ルーステーブルでは、微妙なハンドを絞り、レイズサイズを調整し、ブラフよりバリューベットを優先します。パッシブな相手には、支配されたハンドに支払わせ、ポジションを活かしてインプライドオッズを使います。アグレッシブな相手には、コールを厳選し、相手のベットで強いポットを大きくしましょう。</div>
+<p>ほとんどの相手がコールしてくる状況で、いつものレイズが通用しなくなるのはなぜでしょうか。ルーステーブルでは、問題はカードではなく、相手のタイプを無視した<strong>ルーステーブルでのポーカー戦略</strong>にあります。対応を整理するために、<a href="/ja/blog/how-to-exploit-fish-poker/" title="Comment exploiter un fish au poker avec méthode et sang-froid">ルースなプレイヤーを体系的に攻略する方法</a>もあわせて読んでみてください。</p>
+<p>ルーステーブルでプレイするには、参加するハンドの数と、実際のアグレッションを区別する必要があります。リンプしてよくコールするプレイヤーと、ひっきりなしにレイズしてくる相手とでは、突きつけられる課題が違います。そのうえで、ポジション、参加人数、スタックの深さが、それぞれの判断の収益性を決めます。</p>
+<h2>ルースパッシブとルースアグレッシブを見分ける</h2>
+<p>最初に見るのは漠然としたレッテルではなく、主にどんなアクションを取るかです。ルースパッシブなプレイヤーは多くのポットに参加しますが、リンプ、チェック、コールが中心です。ルースアグレッシブなプレイヤーも広いレンジで参加しますが、レイズやベットの頻度ははるかに高くなります。</p>
+<p><a href="https://www.thepokerbank.com/strategy/general/loose-table/" rel="noopener noreferrer" target="_blank">The Poker Bank</a>も説明しているように、パッシブなテーブルとアグレッシブなテーブルを区別すれば、正反対の流れに同じ対策を当てはめずに済みます。パッシブなテーブルでは、レイズの少ないポットが多く、激しく争われます。アグレッシブなテーブルでは、ポットが速く膨らみ、リレイズも頻繁に出ます。</p>
+<table>
+<tbody><tr><th>タイプ</th><th>見て分かる特徴</th><th>最優先の調整</th></tr>
+<tr><td>ルースパッシブ</td><td>リンプとコールが多く、レイズは少ない</td><td>バリューベット、ブラフは減らす</td></tr>
+<tr><td>ルースアグレッシブ</td><td>レイズ、3ベット、連続ベットが多い</td><td>コールは厳選、強いハンドで罠をかける</td></tr>
+</tbody></table>
+<p>この見立てを磨くには、<a href="/blog/comment-detecter-rapidement-un-recreatif-dun-reg-highlights-128/" hreflang="fr" title="Comment détecter rapidement un joueur récréatif au poker">レクリエーショナルプレイヤーを素早く見抜く</a>ためのガイドが役立ちます。目に見える習慣から判断できるはずです。特にショーダウンで見せられたハンドは、必ずメモしてください。最初の印象を裏づけたり、修正したりしてくれます。</p>
+<h2>プリフロップのレンジとレイズサイズを調整する</h2>
+<p>エースのペアでレイズしたのに、4人がコールしてきたとします。ハンドは強いままですが、フロップは危険になり、レイズでヘッズアップに絞れていません。だから<strong>サイジング</strong>は、明確な目的のために使う必要があります。</p>
+<p>パッシブな相手には、大きめのレイズで強いハンドのバリューを増やせます。ただし、全員をフォールドさせられるという非現実的な期待でサイズを正当化してはいけません。キッカーの弱いエースのように支配されやすい中程度のハンドは、単純にレンジから外しましょう。</p>
+<p>アグレッシブな相手には、リレイズに耐えられるハンドを優先します。4ベットは厳選し、相手の3ベット頻度、お互いのポジション、有効スタックによって決まります。後ろに複数のレイズが残っている状況では、投機的なハンドの価値は大きく下がります。</p>
+<p>どちらの状況でも、<a href="/blog/le-jeu-serre-aggressif-en-holdem-nl-shorthanded/" hreflang="fr" title="Jeu serré-agressif en Hold’em NL shorthanded : méthode">タイトアグレッシブなアプローチを取る</a>ことをおすすめします。ただし、厳選することがパッシブになることにならないよう注意してください。プレイを調整するには、機械的なルールに頼らず、それぞれのサイジングの結果を記録しましょう。</p>
+<h2>マルチウェイポットと投機的なハンドを理解する</h2>
+<p>マルチウェイポットとは、3人以上が参加するポットのことです。小さなペアやスーテッドコネクターは、スリーカードや強いドローが高く支払われることがあるため、価値が上がる場合があります。ただし、それでコールが自動的に正解になるわけではありません。</p>
+<p>ボタンで6♥ 5♥を持っていて、2人のリンプが入った場合、価格が安ければコールを検討できます。後ろからレイズが入りそうなら、この選択肢の魅力は下がります。同じハンドでも、早いポジションからでは、アウトオブポジションで複数の相手と戦うことになります。</p>
+<p><strong>逆インプライドオッズ</strong>も評価してください。ドローが完成しても、まだ支配されたハンドのままかもしれません。スリーカードがより高いスリーカードに負けることもあります。フロップ以降のプレイしやすさは、スタートハンドの名前と同じくらい重要です。</p>
+<h2>ポジション、ポットオッズ、インプライドオッズを活用する</h2>
+<p>計算は目の前の価格から始まります。ポットが12bbで、4bbをコールする必要があるなら、最終ポット16bbのうち25%を払うことになります。将来の利益やポジションの効果を除けば、損益分岐点には少なくとも25%のエクイティが必要です。</p>
+<p><a href="https://combinaisonpoker.fr/strategie/multiway/" rel="noopener noreferrer" target="_blank">Combinaison Poker</a>の分析によると、マルチウェイポットでは直接のオッズ、インプライドの利益、<strong>フォールドエクイティ</strong>が変わります。インプライドオッズは、大きな利益を想像することではありません。誰が、どんなハンドで、実際に勝ち取れるどのくらいのスタックを支払うのかを見積もる必要があります。</p>
+<p>レイトの<strong>ポジション</strong>では、決断の前により多くの情報が得られます。後ろでチェックして価格をコントロールすることもできます。キャッシュゲームでは、深いスタックが一部の投機的なハンドの価値を高めます。トーナメントでは、ブラインドのプレッシャーとチップの価値から、より慎重さが求められます。</p>
+<h2>バリューベットを優先し、ブラフを控える</h2>
+<p>コーリングステーション相手のブラフは、払いすぎる相手にフォールドさせなければならないため、フォールドエクイティが低くなります。そのため、最大の収益源は、強いハンドと、少し薄めのバリューベットになります。</p>
+<p>劣るハンドが実際に支払えるサイズを選びましょう。相手がどのみちフォールドしないのに、「プロテクション」のためだけに大きくベットする必要はありません。逆に、普段パッシブな相手が突然レイズしてきたら、その強さを信用してください。</p>
+<p>ルースアグレッシブな相手には、調整が変わります。相手のブラフのレンジが本当に広いなら、ブラフキャッチャーでより頻繁にコールできます。非常に強いハンドなら、先に相手にベットさせてからレイズするのも手です。</p>
+<p>このタイプについての記事では、<a href="/blog/pourquoi-vous-perdez-trop-souvent-contre-les-fishs-calling-stations/" hreflang="fr" title="Pourquoi perdez-vous contre une calling station au poker ?">コーリングステーションに対してプレイを調整する方法</a>を解説しています。習慣的な動きではなく、観察した傾向に基づいてベットを組み立てられるようになります。</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/vqcYgshGZNg?rel=0&amp;playsinline=1" title="大きく勝つための秘訣：収益につながるシンプルな戦略" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>大きく勝つための秘訣：収益につながるシンプルな戦略</figcaption></figure>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="薄暗い部屋のポーカーテーブルでピンクのチップを持つプレイヤー" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>ルーステーブルでのバリアンスとバンクロールを管理する</h2>
+<p>マルチウェイポットでは、バッドビートの頻度と振れ幅が大きくなります。1つのハンドで結果が悪かったからといって、あなたの調整が間違っていたとは限りません。まず、そのとき得られた情報で判断の質を評価してください。</p>
+<p>ポーカーの<strong>バンクロール</strong>は、生活費とは別に設定しましょう。リスクを取ってよい上限とバイインの数を、事前に決めておきます。セッションで集中力が落ちたら、取り返そうとせず、テーブルを離れてください。</p>
+<p>セッションのあとは、ハンドを3種類に分けて印をつけます。取り逃したバリュー、説得力の弱いブラフ、広すぎたコールです。この短い見直しをすれば、勝ち負けの金額だけで結論を出さずに済みます。やり直すための具体的な例も手に入ります。</p>
+<h2>セッション中に調整プランを実行する</h2>
+<p>シンプルなプランがあれば、バッドビートのたびにスタイルを変えてしまうことを防げます。新しい観察を取り入れられる柔軟さも必要です。次のセッションを組み立てるには、4つのチェックで十分です。</p>
+<ol>
+<li>誰がリンプし、誰がコールし、誰がレイズするかを観察し、見せられたハンドをメモする。</li>
+<li>ポジションと相手の人数に合わせて、レンジとサイジングを調整する。</li>
+<li>パッシブな相手にはバリューを優先し、アグレッシブな相手にはブラフキャッチャーを厳選する。</li>
+<li>セッションのあとにいくつかの判断を見直し、1回の結果だけでプラン全体を変えない。</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-6713b0ae-3b5a-45b8-8dd4-fb3dff83133f-img-2.webp" alt="ルーステーブルでの戦略調整を4つのステップでまとめたチェックリスト" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<section class="article-conclusion"><h2>持続的に使える調整を身につける</h2><p>効果的な<strong>ルーステーブルでのポーカー戦略</strong>は、相手のタイプを正確に読むことから始まります。合ったレンジ、根拠のあるサイジング、オッズの活用を組み合わせ、すべてのマルチウェイポットをブラフの機会にしないことです。最大の指針は判断そのものです。なぜベットするのか、コールするのか、フォールドするのかを説明できるなら、正しい方向に進んでいます。</p></section>
+<section class="brand-cta"><h2>あなたのプレイで最も損失の大きいリークを見つける</h2><p>調整が、きちんと分析せずにタイトに打つだけになっているなら、問題はハンドの選び方、相手のタイプの読み方、マルチウェイポットの扱いにあるのかもしれません。診断を使えば、これらの症状を実際の判断に結びつけられます。ライブのキャッシュゲームでもオンラインでも同じです。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>無料診断は9問で、メールアドレスなしで、最優先のリークがすぐに表示されます。7つのリークのランキングとPDFガイドも受け取れます。マンツーマン指導を受けたい方には、メンタリングプログラム「時の部屋」があります。マンツーマン指導、コミュニティ、3D方程式メソッドを組み合わせたもので、申込制です。<a href="/ja/diagnostic/">ポーカー戦略の無料診断を受ける</a>ことができます。</p></section>
+<section class="article-faq"><h2>よくある質問</h2>
+<h3>ルーステーブルでは常にタイトに打つべきですか？</h3>
+<p>いいえ。主に減らすべきなのは、複数の相手に対してプレイしにくくなる微妙なハンドです。一部の投機的なハンドは、ポジションがあり、価格が安く、インプライドオッズが十分なら、価値を保ちます。</p>
+<h3>ルースパッシブなプレイヤーはどう見分けますか？</h3>
+<p>多くのポットに参加しますが、レイズよりもリンプ、チェック、コールが多いプレイヤーです。ショーダウンで見せられたハンドや、トラッカーを使っているならVPIPとPFRの差で確認しましょう。</p>
+<h3>コーリングステーションにブラフは禁物ですか？</h3>
+<p>禁物ではありませんが、フォールドエクイティが低すぎて、メインのプランにはなりにくいのが普通です。バリューベットを優先し、このタイプが珍しくアグレッシブになったときはハンドを見直してください。</p>
+<h3>マルチウェイポットで小さなペアは収益になりますか？</h3>
+<p>コールの価格が安く、スタックが深く、相手があなたのスリーカードに支払ってくれるなら、収益になりえます。ただし、後ろからレイズが入りそうな状況や、支配されたドローが多い状況では期待値が大きく下がるので避けましょう。</p>
+<h3>このようなテーブルでの上達はどう進めればよいですか？</h3>
+<p>実際にプレイしたハンドをもとに、調整を1つずつ取り組み、仮説が当たっているかを確認します。メンタリングプログラム「時の部屋」は、リークの診断、相手の読み、判断マトリクスをマンツーマン指導の中でつなげます。参加は申込制で、プレイ形式に合わせた指導を行います。</p>
+</section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
