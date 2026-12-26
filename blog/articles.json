@@ -2201,5 +2201,17 @@
     },
     "revision": "1798240979981777",
     "operation_id": "5ffe3f399b32bf0f7186aec313eb8eecad5371cdab3f5b432c5dc5de65eb6f83"
+  },
+  "d4024de3-f642-4726-9c49-417aaa113273": {
+    "slug": "alternative-a-pokerskills",
+    "published_at": "2026-12-26T19:02:39.663Z",
+    "title": "5 alternatives à PokerSkills pour progresser au poker",
+    "meta_description": "Pour choisir une alternative à PokerSkills, comparez coaching, formation, formats de jeu et niveau de suivi selon vos objectifs.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp",
+      "alt": "Un joueur assis à une table de poker tient des jetons roses."
+    },
+    "revision": "1798269430757143",
+    "operation_id": "ada5ddc9110455cba85291d4ff1fbd723eb24103a957bba368bc0adf88721a33"
   }
 }
