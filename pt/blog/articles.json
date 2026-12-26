@@ -59,11 +59,12 @@
   },
   "62578187-8abb-495c-aabd-0d3b59b2595d": {
     "image_alt": "Sala de poker movimentada, com um jogador sentado em primeiro plano e outras mesas ao fundo.",
-    "meta_description": "Gutshot no poker: entenda os outs, as odds e as chances de acertar um draw interno para decidir se vale pagar no flop.",
+    "meta_description": "Gutshot no poker: entenda os outs, as probabilidades de acertar e quando o call compensa. Veja como avaliar um draw de sequência interno no flop.",
     "published_at": "2026-12-24T08:32:12.409303Z",
     "slug": "gutshot-poker",
-    "source_revision": "1795079378370458",
-    "title": "Gutshot no poker: o que é, odds e como jogar"
+    "source_revision": "1798225612322901",
+    "title": "Gutshot no poker: outs, probabilidades e quando pagar",
+    "updated_at": "2026-12-26T08:32:46.855417Z"
   },
   "661cb3da-da2d-41c0-86e1-161d50def6de": {
     "image_alt": "Um salão de poker lotado, com um jogador em primeiro plano levantando a mão.",
@@ -72,6 +73,14 @@
     "slug": "lag-poker",
     "source_revision": "1797722084787409",
     "title": "LAG no poker: o que é, estratégia e diferença para o TAG"
+  },
+  "6713b0ae-3b5a-45b8-8dd4-fb3dff83133f": {
+    "image_alt": "Sala de poker lotada com várias mesas e um jogador em primeiro plano",
+    "meta_description": "Estratégia de poker em mesas loose: ajuste seus ranges, apostas e blefes para explorar jogadores passivos e agressivos.",
+    "published_at": "2026-12-26T08:32:46.856147Z",
+    "slug": "estrategia-poker-mesas-loose",
+    "source_revision": "1797636220279712",
+    "title": "Estratégia de poker em mesas loose: ajustes essenciais"
   },
   "7f832c2e-a890-44e2-87b2-cbb28645db73": {
     "image_alt": "Sala de poker movimentada, com uma pessoa em primeiro plano e várias mesas ao fundo.",
@@ -114,6 +123,22 @@
     "source_revision": "1797419142339433",
     "title": "Estratégia de torneio de poker: adapte seu jogo a cada fase"
   },
+  "c79200ea-62d1-4af0-89df-c7554f564bf8": {
+    "image_alt": "Pessoa sentada segurando fichas rosa em uma mesa de poker.",
+    "meta_description": "Como calcular pot odds e equity no poker: conte seus outs, compare com o preço do call e decida se pagar é lucrativo. Guia com exemplos.",
+    "published_at": "2026-12-26T08:32:46.856954Z",
+    "slug": "pot-odds-e-equity-poker",
+    "source_revision": "1798184411371641",
+    "title": "Como calcular pot odds e equity no poker: guia prático"
+  },
+  "cdeef3a1-1101-4ea7-abf9-d95ff3b836aa": {
+    "image_alt": "Várias pessoas manuseiam fichas e cartas ao redor de uma mesa em uma sala de poker.",
+    "meta_description": "Bankroll no poker: não existe BRM bom ou ruim. Veja como adaptar seus limites ao formato, à variância e ao risco que você aceita.",
+    "published_at": "2026-12-26T08:32:46.857352Z",
+    "slug": "bankroll-poker",
+    "source_revision": "1797664828037816",
+    "title": "Bankroll no poker: existe BRM bom ou ruim?"
+  },
   "d65ab0e1-e483-4464-a174-0ca73406e828": {
     "image_alt": "Sala de poker movimentada, com um jogador sentado em primeiro plano e outras mesas ao fundo.",
     "meta_description": "Tilt no poker: identifique os gatilhos e monte uma rotina para manter a cabeça fria e evitar decisões por impulso na mesa.",
@@ -121,6 +146,14 @@
     "slug": "tilt-no-poker",
     "source_revision": "1797348129002365",
     "title": "Tilt no poker: como manter a cabeça fria na mesa"
+  },
+  "e084f935-95dd-4a50-8c11-44d92805c952": {
+    "image_alt": "Vários jogadores ao redor de mesas de poker, alguns manipulando cartas e fichas.",
+    "meta_description": "Estratégia no flop no poker: estruture suas decisões com ranges, textura do board e pontos de referência simples, sem perder o que importa.",
+    "published_at": "2026-12-26T08:32:46.857781Z",
+    "slug": "estrategia-flop-poker",
+    "source_revision": "1798154147371158",
+    "title": "Estratégia no flop no poker: simplifique sem perder value"
   },
   "ff392c70-28bb-4101-96af-7b8810b64641": {
     "image_alt": "Salão de poker movimentado, com uma pessoa sentada em primeiro plano e várias mesas ocupadas.",
