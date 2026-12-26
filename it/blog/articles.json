@@ -59,11 +59,12 @@
   },
   "62578187-8abb-495c-aabd-0d3b59b2595d": {
     "image_alt": "Sala da poker animata, con un giocatore seduto in primo piano e altri tavoli sullo sfondo.",
-    "meta_description": "Gutshot nel poker: che cos’è, quanti out ha e che probabilità ci sono di prendere. Scopri quando conviene chiamare con un progetto di scala interno.",
+    "meta_description": "Gutshot nel poker: scopri gli out, le probabilità e le pot odds per capire se chiamare un progetto di scala interno al flop è conveniente.",
     "published_at": "2026-12-24T10:32:05.275704Z",
     "slug": "gutshot-poker",
-    "source_revision": "1795079378370458",
-    "title": "Gutshot nel poker: out, probabilità e quando chiamare"
+    "source_revision": "1798225612322901",
+    "title": "Gutshot nel poker: out, probabilità e quando chiamare",
+    "updated_at": "2026-12-26T10:32:03.678929Z"
   },
   "661cb3da-da2d-41c0-86e1-161d50def6de": {
     "image_alt": "Una sala da poker affollata, con un giocatore in primo piano che alza una mano.",
@@ -72,6 +73,14 @@
     "slug": "lag-poker",
     "source_revision": "1797722084787409",
     "title": "LAG nel poker: significato, strategia e differenza dal TAG"
+  },
+  "6713b0ae-3b5a-45b8-8dd4-fb3dff83133f": {
+    "image_alt": "Sala da poker affollata con più tavoli e un giocatore in primo piano",
+    "meta_description": "Strategia poker sui tavoli loose: adatta range, size e bluff per sfruttare i giocatori passivi e quelli aggressivi.",
+    "published_at": "2026-12-26T10:32:03.679833Z",
+    "slug": "strategia-tavoli-loose-poker",
+    "source_revision": "1797636220279712",
+    "title": "Strategia poker sui tavoli loose: gli aggiustamenti chiave"
   },
   "7f832c2e-a890-44e2-87b2-cbb28645db73": {
     "image_alt": "Sala da poker animata, una persona in primo piano e diversi tavoli sullo sfondo.",
@@ -114,6 +123,22 @@
     "source_revision": "1797419142339433",
     "title": "Strategia torneo poker: adatta il gioco a ogni fase"
   },
+  "c79200ea-62d1-4af0-89df-c7554f564bf8": {
+    "image_alt": "Persona seduta con fiches rosa in mano a un tavolo da poker.",
+    "meta_description": "Come calcolare pot odds ed equity nel poker: conta gli out, applica la regola del 4 e del 2 e confronta le tue chance con il prezzo della call.",
+    "published_at": "2026-12-26T10:32:03.680381Z",
+    "slug": "calcolare-pot-odds-equity-poker",
+    "source_revision": "1798184411371641",
+    "title": "Calcolare pot odds ed equity nel poker: guida pratica"
+  },
+  "cdeef3a1-1101-4ea7-abf9-d95ff3b836aa": {
+    "image_alt": "Diversi giocatori maneggiano fiche e carte attorno a un tavolo in una sala da poker.",
+    "meta_description": "Bankroll nel poker: non esiste un BRM giusto o sbagliato. Adatta le soglie al formato, alla varianza e al rischio che accetti.",
+    "published_at": "2026-12-26T10:32:03.680873Z",
+    "slug": "bankroll-nel-poker-brm",
+    "source_revision": "1797664828037816",
+    "title": "Bankroll nel poker: esiste un BRM giusto o sbagliato?"
+  },
   "d65ab0e1-e483-4464-a174-0ca73406e828": {
     "image_alt": "Sala da poker affollata, con un giocatore seduto in primo piano e altri tavoli sullo sfondo.",
     "meta_description": "Tilt nel poker: riconosci gli inneschi e adotta una routine per non prendere decisioni impulsive e restare lucido al tavolo.",
@@ -121,6 +146,14 @@
     "slug": "tilt-poker",
     "source_revision": "1797348129002365",
     "title": "Tilt nel poker: come mantenere la calma al tavolo"
+  },
+  "e084f935-95dd-4a50-8c11-44d92805c952": {
+    "image_alt": "Più giocatori attorno ai tavoli da poker, alcuni maneggiano carte e fiches.",
+    "meta_description": "Strategia al flop nel poker: struttura le decisioni con range, texture del board e punti di riferimento semplici, senza perdere le distinzioni chiave.",
+    "published_at": "2026-12-26T10:32:03.681215Z",
+    "slug": "strategia-flop-poker",
+    "source_revision": "1798154147371158",
+    "title": "Strategia al flop nel poker: semplifica senza perdere value"
   },
   "ff392c70-28bb-4101-96af-7b8810b64641": {
     "image_alt": "Sala da poker interna affollata, con una persona seduta in primo piano e diversi tavoli occupati.",
