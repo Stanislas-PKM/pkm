@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Как играть против лузовых игроков в покере: стратегия · Vincent Coach Poker</title>
+<meta name="description" content="Как играть против лузовых игроков в покере: подстройте диапазоны, сайзинг и блефы под пассивные и агрессивные профили за лузовым столом.">
+<link rel="canonical" href="https://vincentcoachpoker.com/ru/blog/igra-protiv-luzovyh-igrokov/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ru/blog/igra-protiv-luzovyh-igrokov/">
+<meta property="og:title" content="Как играть против лузовых игроков в покере: стратегия">
+<meta property="og:description" content="Как играть против лузовых игроков в покере: подстройте диапазоны, сайзинг и блефы под пассивные и агрессивные профили за лузовым столом.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Как играть против лузовых игроков в покере: стратегия", "description": "Как играть против лузовых игроков в покере: подстройте диапазоны, сайзинг и блефы под пассивные и агрессивные профили за лузовым столом.", "url": "https://vincentcoachpoker.com/ru/blog/igra-protiv-luzovyh-igrokov/", "mainEntityOfPage": "https://vincentcoachpoker.com/ru/blog/igra-protiv-luzovyh-igrokov/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "ru", "datePublished": "2026-12-26T11:36:06Z", "dateModified": "2026-12-26T11:36:06Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ru/moya-istoriya/", "jobTitle": "Покерный тренер", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vincentcoachpoker.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://vincentcoachpoker.com/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Как играть против лузовых игроков в покере: стратегия", "item": "https://vincentcoachpoker.com/ru/blog/igra-protiv-luzovyh-igrokov/"}]}]}</script>
+<script src="/assets/i18n/ru.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/estrategia-mesas-loose-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/estrategia-poker-mesas-loose/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/poker-strategie-loose-tische/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/strategia-tavoli-loose-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/igra-protiv-luzovyh-igrokov/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/strategia-pokera-luzne-stoly/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/loose-table-poker-strategy/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/texas-holdem-loose-table-strategy/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужно ли всегда играть теснее за лузовым столом?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, в первую очередь нужно убрать пограничные руки, которые становятся трудными в игре против нескольких соперников. Некоторые спекулятивные руки сохраняют ценность в позиции, по низкой цене и при достаточных скрытых шансах банка."}}, {"@type": "Question", "name": "Как распознать пассивного лузового игрока?", "acceptedAnswer": {"@type": "Answer", "text": "Он заходит во многие банки, но лимпит, чекает или коллирует чаще, чем рейзит. Подтвердите этот профиль показанными руками и, если вы пользуетесь трекером, разницей между его VPIP и PFR."}}, {"@type": "Question", "name": "Запрещены ли блефы против колл-стейшнов?", "acceptedAnswer": {"@type": "Answer", "text": "Не запрещены, но их фолд-эквити обычно слишком мала, чтобы строить на них основной план. Отдавайте предпочтение вэлью-ставкам и пересматривайте оценку руки, когда такой игрок проявляет необычную агрессию."}}, {"@type": "Question", "name": "Прибыльны ли маленькие пары в мультивей-банках?", "acceptedAnswer": {"@type": "Answer", "text": "Они могут стать прибыльными, когда колл стоит недорого, стеки глубокие, а соперники платят вашим сетам. Но избегайте ситуаций, где рейз позади или доминируемые дро сильно снижают ваше матожидание."}}, {"@type": "Question", "name": "Как выстроить свой прогресс за такими столами?", "acceptedAnswer": {"@type": "Answer", "text": "Прорабатывайте по одной корректировке на основе реально сыгранных рук, затем проверяйте, подтверждается ли ваша гипотеза. Наша программа менторства «Комната времени» объединяет диагностику ликов, чтение соперников и матрицу решений в индивидуальном сопровождении. Доступ осуществляется по заявке и после собеседования, с сопровождением под ваш формат."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ru/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ru/">Главная</a></li>
+      <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+      <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+      <li><a href="/ru/otzyvy/">Отзывы</a></li>
+      <li><a href="/ru/blog/">Блог</a></li>
+      <li><a class="btn" href="/ru/diagnostika/">Бесплатная диагностика</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Язык : Русский"><span data-flag="ru">RU</span></summary><span class="lang-list"><a href="/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/loose-table-poker-strategy/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/estrategia-mesas-loose-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/estrategia-poker-mesas-loose/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/poker-strategie-loose-tische/" hreflang="de" lang="de" data-flag="de">Deutsch</a><a href="/it/blog/strategia-tavoli-loose-poker/" hreflang="it" lang="it" data-flag="it">Italiano</a><span lang="ru" data-flag="ru" aria-current="true">Русский</span><a href="/pl/blog/strategia-pokera-luzne-stoly/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/loose-table-poker-strategy/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/texas-holdem-loose-table-strategy/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Опубликовано 26 декабря 2026</span>
+      <h1>Как играть против лузовых игроков в покере: стратегия</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Переполненный покерный зал с несколькими столами и игроком на переднем плане" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Резюме:</strong> За лузовым столом сузьте пограничные руки, подстройте размер рейзов и отдавайте предпочтение вэлью-ставкам, а не блефам. Против пассивных игроков заставляйте платить доминируемые руки и используйте скрытые шансы банка (implied odds) в позиции. Против агрессивных профилей тщательнее выбирайте коллы и позволяйте их ставкам раздувать ваши сильные банки.</div>
+<p>Почему ваши привычные рейзы перестают работать, когда платят почти все? За лузовым столом проблема обычно не в картах, а в том, что вашей <strong>стратегии против лузовых игроков в покере</strong> не хватает учёта профилей соперников. Чтобы выстроить ответы, изучите наш метод: <a href="/blog/comment-exploiter-les-fish/" hreflang="fr" title="Как эксплуатировать фиша в покере: метод и хладнокровие">как методично эксплуатировать лузовых игроков</a>.</p>
+<p>Игра за лузовым столом требует отделять количество разыгрываемых рук от реальной агрессии. Игрок, который часто лимпит и коллирует, создаёт совсем другие проблемы, чем соперник, который рейзит без остановки. Ваша позиция, число участников банка и глубина стеков определяют, насколько выгодно каждое решение.</p>
+<h2>Как отличить пассивных лузовых игроков от агрессивных</h2>
+<p>Сначала смотрите на то, что игрок делает чаще всего, а не на общий ярлык. Пассивные лузовые игроки заходят во множество банков, а затем лимпят, чекают или коллируют. Агрессивные лузовые игроки тоже играют широко, но рейзят и ставят гораздо чаще.</p>
+<p>Это разделение на пассивные и агрессивные столы, описанное на <a href="https://www.thepokerbank.com/strategy/general/loose-table/" rel="noopener noreferrer" target="_blank">The Poker Bank</a>, не даёт применять одно и то же исправление к двум противоположным динамикам. За пассивным столом банки редко рейзят, но в них часто участвует много игроков. За агрессивным банки растут быстрее, а ререйзы встречаются часто.</p>
+<table>
+<tbody><tr><th>Профиль</th><th>Что видно</th><th>Главная корректировка</th></tr>
+<tr><td>Лузовый пассивный</td><td>Частые лимпы и коллы, мало рейзов</td><td>Вэлью-ставки, меньше блефов</td></tr>
+<tr><td>Лузовый агрессивный</td><td>Рейзы, 3-беты и повторные ставки</td><td>Избирательные коллы, ловушки с сильными руками</td></tr>
+</tbody></table>
+<p>Чтобы точнее читать соперников, наш гид поможет вам <a href="/blog/comment-detecter-rapidement-un-recreatif-dun-reg-highlights-128/" hreflang="fr" title="Как быстро отличить рекреационного игрока в покере">быстро находить рекреационных игроков</a> по их заметным привычкам. Особенно обращайте внимание на руки, показанные на шоудауне: они подтверждают или исправляют ваши первые впечатления.</p>
+<h2>Префлоп: подстройте диапазоны и размер рейзов</h2>
+<p>Вы рейзите с парой тузов, и платят четыре соперника. Рука по-прежнему сильна, но флоп становится опаснее, а ваш рейз не изолировал банк. Поэтому <strong>сайзинг</strong> должен служить конкретной цели.</p>
+<p>Против пассивных профилей более крупный рейз может увеличить вэлью ваших сильных рук. Но его нельзя оправдывать нереалистичной надеждой заставить сфолдить всех остальных. С доминируемыми средними руками, например с тузом и слабым кикером, просто сузьте диапазон.</p>
+<p>Против агрессивного игрока отдавайте предпочтение рукам, которые хорошо переносят ререйз. Ваши 4-беты остаются избирательными и зависят от частоты его 3-бета, ваших позиций и эффективных стеков. Спекулятивная рука часто теряет в цене, когда позади вас возможны несколько рейзов.</p>
+<p>В обеих ситуациях мы рекомендуем <a href="/blog/le-jeu-serre-aggressif-en-holdem-nl-shorthanded/" hreflang="fr" title="Тайт-агрессивный стиль в холдеме NL шорт-хэнд: метод">придерживаться тайт-агрессивного подхода</a>, не превращая избирательность в пассивность. Чтобы подстроить свою игру, записывайте результат каждого сайзинга, а не применяйте правило на автомате.</p>
+<h2>Мультивей-банки и спекулятивные руки</h2>
+<p>Мультивей-банк объединяет не менее трёх игроков. Маленькие пары и одномастные коннекторы могут выигрывать в цене, потому что сет или сильный дро иногда оплачиваются лучше. Но это не делает автоматическим ни один колл.</p>
+<p>На баттоне с 6♥ 5♥ можно рассмотреть колл после двух лимпов, если цена невысока. Этот вариант становится менее привлекательным, если позади вероятен рейз. Из ранней позиции та же рука подставляет вас сразу нескольким соперникам, у которых позиция лучше.</p>
+<p>Учитывайте и <strong>обратные скрытые шансы банка</strong> (reverse implied odds). Дро может собрать руку, которая всё равно остаётся доминируемой, а сет может проиграть более старшему сету. Играбельность на постфлопе важна не меньше, чем название стартовой руки.</p>
+<h2>Позиция, шансы банка и скрытые шансы</h2>
+<p>Расчёт начинается с непосредственной цены. Если в банке 12 бб, а вам нужно доплатить 4 бб, ваш колл составляет 25 % итогового банка в 16 бб. Значит, чтобы выйти в ноль, вам нужно не менее 25 % эквити, не считая будущих выигрышей и эффекта позиции.</p>
+<p>Анализ на <a href="https://combinaisonpoker.fr/strategie/multiway/" rel="noopener noreferrer" target="_blank">Combinaison Poker</a> подчёркивает, что мультивей-банки меняют прямые шансы банка, скрытые выигрыши и <strong>фолд-эквити</strong>. Скрытые шансы банка не сводятся к мечтам о большом выигрыше. Нужно оценить, кто заплатит, с какой рукой и какой стек действительно можно выиграть.</p>
+<p>В поздней <strong>позиции</strong> вы получаете больше информации перед решением. Вы также можете контролировать цену, чекая позади. В кэш-играх глубокие стеки повышают ценность некоторых спекулятивных рук. В турнирах давление блайндов и ценность фишек требуют большей осторожности.</p>
+<h2>Больше вэлью-ставок и меньше блефов</h2>
+<p>Против колл-стейшна ваш блеф должен заставить сфолдить руку, которая слишком часто платит. Поэтому фолд-эквити невелика. Основным источником прибыли становятся ваши лучшие руки и чуть более тонкие <strong>вэлью-ставки</strong>.</p>
+<p>Выбирайте размер, который худшие руки действительно могут оплатить. Нет смысла ставить крупно только ради «защиты», если соперник всё равно не сфолдит. И наоборот, доверяйте неожиданному рейзу от обычно пассивного игрока.</p>
+<p>Против агрессивных лузовых игроков корректировка другая. Ваши блеф-кэтчеры могут коллировать чаще, если их диапазоны блефа действительно широки. С очень сильной рукой иногда давайте им поставить, прежде чем рейзить.</p>
+<p>Наша статья об этом профиле объясняет, как <a href="/blog/pourquoi-vous-perdez-trop-souvent-contre-les-fishs-calling-stations/" hreflang="fr" title="Почему вы проигрываете колл-стейшну в покере?">подстроить игру против колл-стейшна</a>. Так вы будете связывать каждую ставку с замеченной тенденцией, а не с автоматической привычкой.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/vqcYgshGZNg?rel=0&amp;playsinline=1" title="Les Secrets Pour Gagner Gros au Poker : Stratégies Simples qui Rapportent" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Les Secrets Pour Gagner Gros au Poker : Stratégies Simples qui Rapportent</figcaption></figure>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Игрок с розовыми фишками за покерным столом в полутёмном зале" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Дисперсия и банкролл за лузовым столом</h2>
+<p>Мультивей-банки увеличивают частоту бэд-битов и размах результатов. Плохой исход одной раздачи не доказывает, что ваша корректировка была неверной. Сначала оценивайте качество решения по той информации, которая у вас была.</p>
+<p>Определяйте свой <strong>банкролл</strong> отдельно от личных расходов. Заранее задайте лимит и число бай-инов, которыми вы готовы рисковать. Если сессия ухудшает вашу концентрацию, вставайте из-за стола, а не пытайтесь отыграться.</p>
+<p>После сессии отметьте три типа рук: упущенное вэлью, неубедительный блеф и слишком широкий колл. Такой короткий разбор не даёт делать выводы только по сумме выигрыша или проигрыша. Он же даёт конкретные примеры для проработки.</p>
+<h2>План корректировок на время сессии</h2>
+<p>Простой план не даёт менять стиль после каждого бэд-бита. При этом он должен быть достаточно гибким, чтобы учитывать новые наблюдения. Для следующей сессии хватит четырёх шагов.</p>
+<ol>
+<li>Смотрите, кто лимпит, кто платит и кто рейзит, и записывайте показанные руки.</li>
+<li>Подстраивайте диапазоны и сайзинг под позицию и число соперников.</li>
+<li>Против пассивных профилей отдавайте приоритет вэлью, против агрессивных тщательно выбирайте блеф-кэтчеры.</li>
+<li>После сессии пересматривайте несколько решений, не меняя весь план из-за одного результата.</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-6713b0ae-3b5a-45b8-8dd4-fb3dff83133f-img-2.webp" alt="Чек-лист из четырёх шагов для корректировки стратегии за лузовым покерным столом" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<section class="article-conclusion"><h2>Как выстроить устойчивую адаптацию</h2><p>Эффективная <strong>стратегия против лузовых игроков в покере</strong> начинается с точного чтения профилей. Она сочетает подходящие диапазоны, обоснованный сайзинг и использование шансов банка, не превращая каждый мультивей-банк в приглашение блефовать. Лучший ориентир - само решение: если вы можете объяснить, почему ставите, платите или фолдите, вы движетесь в верном направлении.</p></section>
+<section class="brand-cta"><h2>Найдите лик, который больше всего стоит вам денег</h2><p>Если ваши корректировки по-прежнему сводятся к тому, чтобы играть теснее без точного анализа, проблема может быть в выборе рук, в чтении профилей или в игре в мультивей-банках. Диагностика связывает эти симптомы с вашими реальными решениями, будь то живой кэш или онлайн.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Наша бесплатная диагностика состоит из 9 вопросов и сразу показывает ваш главный лик, без адреса электронной почты. Вы также получаете рейтинг 7 ликов и PDF-гид. Для индивидуальной работы наша программа менторства «Комната времени» объединяет индивидуальное сопровождение, сообщество и метод «Уравнение 3D», только по заявке. Вы можете <a href="/ru/diagnostika/">пройти бесплатную диагностику своей покерной стратегии</a>.</p></section>
+<section class="article-faq"><h2>Часто задаваемые вопросы</h2>
+<h3>Нужно ли всегда играть теснее за лузовым столом?</h3>
+<p>Нет, в первую очередь нужно убрать пограничные руки, которые становятся трудными в игре против нескольких соперников. Некоторые спекулятивные руки сохраняют ценность в позиции, по низкой цене и при достаточных скрытых шансах банка.</p>
+<h3>Как распознать пассивного лузового игрока?</h3>
+<p>Он заходит во многие банки, но лимпит, чекает или коллирует чаще, чем рейзит. Подтвердите этот профиль показанными руками и, если вы пользуетесь трекером, разницей между его VPIP и PFR.</p>
+<h3>Запрещены ли блефы против колл-стейшнов?</h3>
+<p>Не запрещены, но их фолд-эквити обычно слишком мала, чтобы строить на них основной план. Отдавайте предпочтение вэлью-ставкам и пересматривайте оценку руки, когда такой игрок проявляет необычную агрессию.</p>
+<h3>Прибыльны ли маленькие пары в мультивей-банках?</h3>
+<p>Они могут стать прибыльными, когда колл стоит недорого, стеки глубокие, а соперники платят вашим сетам. Но избегайте ситуаций, где рейз позади или доминируемые дро сильно снижают ваше матожидание.</p>
+<h3>Как выстроить свой прогресс за такими столами?</h3>
+<p>Прорабатывайте по одной корректировке на основе реально сыгранных рук, затем проверяйте, подтверждается ли ваша гипотеза. Наша программа менторства «Комната времени» объединяет диагностику ликов, чтение соперников и матрицу решений в индивидуальном сопровождении. Доступ осуществляется по заявке и после собеседования, с сопровождением под ваш формат.</p>
+</section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Какой лик обходится вам дороже всего?</p>
+        <p>Бесплатная диагностика из 9 вопросов: сразу ваш лик №1, затем полный рейтинг и руководство по 7 ликам.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ru/">Vincent Coach Poker</a>
+        <p>Моя миссия: помогать игрокам в покер выстроить стабильный, долгосрочный доход за столами с помощью метода «Уравнение 3D».</p>
+      </div>
+      <div>
+        <h3>Соцсети</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ссылки</h3>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+          <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+          <li><a href="/ru/trener-po-pokeru/" data-seo="coaching">Коучинг по покеру</a></li>
+          <li><a href="/ru/otzyvy/">Отзывы</a></li>
+          <li><a href="/ru/blog/">Блог</a></li>
+          <li><a href="/ru/gid-po-likam/">Руководство по 7 ликам</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Условия продажи (на французском)</a> · <a href="/mentions-legales/" hreflang="fr">Юридическая информация (на французском)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
