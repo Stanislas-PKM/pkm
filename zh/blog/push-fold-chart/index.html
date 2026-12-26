@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>德州扑克推或弃表：锦标赛范围怎么读 · Vincent Coach Poker</title>
+<meta name="description" content="德州扑克推或弃表帮你按位置、盲注、前注和ICM压力，判断锦标赛里该全下还是弃牌。学会核对表格的假设，再套用范围。">
+<link rel="canonical" href="https://vincentcoachpoker.com/zh/blog/push-fold-chart/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/zh/blog/push-fold-chart/">
+<meta property="og:title" content="德州扑克推或弃表：锦标赛范围怎么读">
+<meta property="og:description" content="德州扑克推或弃表帮你按位置、盲注、前注和ICM压力，判断锦标赛里该全下还是弃牌。学会核对表格的假设，再套用范围。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "德州扑克推或弃表：锦标赛范围怎么读", "description": "德州扑克推或弃表帮你按位置、盲注、前注和ICM压力，判断锦标赛里该全下还是弃牌。学会核对表格的假设，再套用范围。", "url": "https://vincentcoachpoker.com/zh/blog/push-fold-chart/", "mainEntityOfPage": "https://vincentcoachpoker.com/zh/blog/push-fold-chart/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "zh", "datePublished": "2026-12-26T14:31:26Z", "dateModified": "2026-12-26T14:31:26Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/zh/my-story/", "jobTitle": "扑克教练", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/tableau-push-or-fold/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://vincentcoachpoker.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "博客", "item": "https://vincentcoachpoker.com/zh/blog/"}, {"@type": "ListItem", "position": 3, "name": "德州扑克推或弃表：锦标赛范围怎么读", "item": "https://vincentcoachpoker.com/zh/blog/push-fold-chart/"}]}]}</script>
+<script src="/assets/i18n/zh.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/tableau-push-or-fold/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/push-fold-chart/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/tabla-push-or-fold/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/tabela-push-or-fold/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/push-fold-chart/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/push-fold-chart/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/tableau-push-or-fold/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "筹码多短时该用推或弃表？", "acceptedAnswer": {"@type": "Answer", "text": "当你的筹码短到让常规加注在翻牌后很难打时，它就有用了。具体的门槛取决于位置、前注，以及你的策略里保留的其他选项。"}}, {"@type": "Question", "name": "每个位置的全下范围都一样吗？", "acceptedAnswer": {"@type": "Answer", "text": "不一样。在前位，你身后还有更多玩家；在按钮位，剩下的人更少。所以位置会改变哪些手牌适合全下。"}}, {"@type": "Question", "name": "6-max和9-max能用同一张表吗？", "acceptedAnswer": {"@type": "Answer", "text": "不核对假设就不行。座位数会改变位置，也会改变还能行动的对手人数。"}}, {"@type": "Question", "name": "为什么跟注范围和全下范围不一样？", "acceptedAnswer": {"@type": "Answer", "text": "全下在所有人弃牌时就能赢下底池，而跟注必须在摊牌时赢。因此，强到足以全下的牌，不一定强到足以跟注对手的全下。"}}, {"@type": "Question", "name": "如何在指导下练习推或弃范围？", "acceptedAnswer": {"@type": "Answer", "text": "时光屋提供针对每位玩家的游戏类型和薄弱环节的一对一指导。你会练习决策以及如何在牌桌上运用，而不只是背一张表。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/zh/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/my-story/">我的故事</a></li>
+      <li><a href="/zh/poker-coaching/">时光屋</a></li>
+      <li><a href="/zh/testimonials/">学员见证</a></li>
+      <li><a href="/zh/blog/">博客</a></li>
+      <li><a class="btn" href="/zh/diagnostic/">免费诊断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="语言 : 简体中文"><span data-flag="cn">ZH</span></summary><span class="lang-list"><a href="/blog/tableau-push-or-fold/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/push-fold-chart/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/tabla-push-or-fold/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/tabela-push-or-fold/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/push-fold-chart/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><span lang="zh-Hans" data-flag="cn" aria-current="true">简体中文</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">发布于2026年12月26日</span>
+      <h1>德州扑克推或弃表：锦标赛范围怎么读</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="一群玩家围坐在热闹扑克室的牌桌旁。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>摘要：</strong>推或弃表（push or fold）会根据你的位置和筹码深度，告诉你哪些手牌该全下、哪些该弃牌。它是翻牌前的参考，前提是你要核对它的假设：前面是否已有人行动、是否有前注、桌上有几名玩家，以及ICM压力。范围不是放之四海而皆准的规则，而是需要结合具体局面调整的起点。</div>
+<p>在10个大盲时，按钮位可以玩的牌，放到前位可能就该弃牌。位置决定了有多少对手可能跟注你，也就决定了全下是否划算。想练习这类翻牌前决策，可以看我们的<a href="/zh/blog/open-shove-poker/">德州扑克open shove表</a>，它在推或弃参考之外，还讲解了open shove的各种局面。</p>
+<p>当短筹码让常规加注很难打时，<strong>推或弃表</strong>就派上用场了。但表格不会自动考虑泡沫期、对手类型，也不会涵盖所有可能的行动。所以套用范围之前，要先弄清它模拟的是什么。正确的习惯是先确认具体局面，再使用对应的表格，而不是死记一份孤立的手牌清单。</p>
+<h2>推或弃表有什么用？</h2>
+<p>你第一个行动，而且筹码很短：有时决策就简化成全下或弃牌。<strong>推或弃</strong>说的就是这种翻牌前的二选一。全下时，你可能立刻赢走盲注和前注，也可能被跟注，然后打到摊牌。弃牌则能保住剩下的筹码，但放弃已经投入的底池。</p>
+<p>表格把一种局面对应到一个<strong>全下范围</strong>，也就是推荐行动为全下的所有手牌的集合。它的主要作用，是在加注后筹码所剩无几时，避免临场随意决定。想了解短筹码下这些选择如何变化，也可以读我们的文章<a href="/blog/le-jeu-en-tournoi-a-moins-de-13bb/" hreflang="fr">13个大盲以下的锦标赛打法</a>。</p>
+<p>所谓“<a href="https://upswingpoker.com/push-fold-tournament-strategy-charts/" target="_blank" rel="noopener noreferrer">推或弃表</a>”，通常指按位置和筹码深度划分的手牌网格。格子对应各种可能的组合：对子、同花牌和杂色牌。按表格的不同，某个格子表示全下或弃牌，另一张表则可能列出该用哪些牌去跟注全下。务必确认表格研究的是哪种行动：全下和跟注并不是同一个决策。</p>
+<h2>如何根据位置和筹码读范围？</h2>
+<p>先把你的筹码折算成<strong>大盲数</strong>，再确认自己的位置和你之前的行动。open shove表只适用于你之前没有人加注的情况。面对别人的开池或全下，就要查看适合这种行动序列的范围，因为对手人数和需要付出的代价都不一样。</p>
+<p>位置之所以重要，是因为在前位时后面还有更多玩家没有行动，而在按钮位则少得多。后面的人越多，你全下后碰到强牌的风险就越大。因此在筹码相同的情况下，<a href="https://fr.pokernews.com/strategie/statistiques-poker-evaluer-ranges-preflop-pfr-position-12031.htm" target="_blank" rel="noopener noreferrer">全下范围</a>通常在前位更紧，越靠后越宽。在小盲位，决策还取决于大盲是否在场以及他的打法。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="一个人在室内的扑克桌前拿着粉色筹码。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>因此，“10个大盲的推或弃范围”不能不核对位置和前面的行动，就从一个局面照搬到另一个局面。同样的深度下，一手牌可能在按钮位是全下，在更早的位置却是弃牌。想把这些决策放进你整体的翻牌前手牌体系里，也可以看看我们的<a href="/blog/tableau-de-range-poker/" hreflang="fr">德州扑克范围表</a>。</p>
+<p>锦标赛的推或弃表还必须和牌桌的人数相符。按九人桌计算的网格，不能机械地搬到六人桌上，因为位置和你身后的玩家数都不同。同时也要核对精确的深度：5个大盲的范围，和10个或15个大盲的范围不能互换。</p>
+<h2>套用表格前要核对哪些假设？</h2>
+<p>选牌之前，先核对四件事：你的筹码量、你的位置、前面已有的行动，以及前注。前注会增加你不被跟注时能赢到的底池。所以按有前注计算的表格，给出的范围可能和不含前注的表格不同。</p>
+<p>还要看表格是按筹码来推算，还是考虑了奖金结构。<strong>chip EV</strong>范围按赢得或输掉的筹码来评估决策。接近泡沫期或重要奖金档位时，<strong>ICM</strong>会加入被淘汰对锦标赛奖金价值的影响。同样的全下就可能没那么划算，尤其是当你可能在其他玩家筹码更短时出局的情况下。</p>
+<p>最后，要区分全下范围和跟注范围。全下的人在对手弃牌时就能赢，而跟注的人必须在摊牌时赢。所以，一手出现在全下范围里的牌，并不一定强到足以跟注对手的全下。有疑问时，先重读假设，再比较两张表。</p>
+<h2>什么时候该跳出推或弃的框架？</h2>
+<p>二元的网格简化了全下和弃牌的选择，但并不是所有深度都只有这两种选项。随着筹码增加，较小的加注或平跟（limp）也可能进入计划，具体取决于位置和局面。在这些选项很重要的深度，如果把全下表当作完整策略，就可能掩盖一些重要的决策。</p>
+<p>牌桌动态同样重要。如果你身后的玩家经常跟注，你的全下就更难不经对抗赢下底池。反过来，面对很爱弃牌的对手，全下带来的压力就更有价值。这些调整不能取代基础范围，它们的作用是让范围更贴近这手牌的真实情况。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-b2eb9702-d707-419d-a538-3ac4fb4ee9f0-img-2.webp" alt="四步信息图：核对位置、筹码、前面的行动，以及前注或ICM。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>要挑选合适的<strong>范围表</strong>，请确认它写明了位置、深度和起始假设。我们的<a href="/blog/ranges-poker-pdf/" hreflang="fr">扑克范围PDF</a>可以用作复习材料，但打印出来的网格只是一个基础：它不能代替对行动和锦标赛环境的分析。</p>
+<h2>如何把范围变成可靠的决策？</h2>
+<p>与其一口气背一长串清单，不如针对反复出现的局面来练。选定一个位置和一个深度，找出处在全下与弃牌边界上的手牌，再核对你之前的行动是否真的符合表格设定的情景。这样做，读表的错误更容易被发现。</p>
+<p>读表时常见的错误有几种：没有核对前面是否有人加注就直接套用全下表；把跟注范围当成全下范围；用九人桌的表去打六人桌；以及忽略前注和ICM。练习时可以把每次出错的局面记下来，归到这几类里，你很快就能看出自己最容易在哪一步出问题。</p>
+<p>如果你经常在几个选项之间犹豫，一种贴合你游戏类型的指导，可以帮你分析自己的决策，而不是背格子。时光屋是一个导师计划，包含一对一指导、有结构的内容，以及基于概率的决策方法。Vincent Bellepaume表示他2025年在牌桌上的利润超过10万欧元；这是他个人的成绩，并不代表对接受指导的玩家的承诺。</p>
+<section class="article-conclusion"><h2>推或弃表要点回顾</h2><p><strong>推或弃表</strong>能为你提供翻牌前的参考，前提是选对与你的位置、筹码和当前行动相符的表格。要核对前注，以及表格是按chip EV还是按ICM计算的。当平跟、加注或对手类型改变了局面时，请调整你的决策，而不是机械地套用某个格子。</p></section>
+<section class="brand-cta"><h2>让你的扑克进步更有条理</h2><p>知道一个范围，并不总能让你把锦标赛打好。你还需要认出它适用的局面，衡量ICM压力的影响，并了解牌桌上玩家的习惯。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>时光屋把导师指导、一对一指导，以及针对每位玩家的游戏类型和薄弱环节量身定制的方法结合在一起。想了解这个导师计划是否符合你的目标，可以<a href="/zh/poker-coaching/">了解时光屋</a>。</p></section>
+<section class="article-faq"><h2>常见问题</h2><h3>筹码多短时该用推或弃表？</h3><p>当你的筹码短到让常规加注在翻牌后很难打时，它就有用了。具体的门槛取决于位置、前注，以及你的策略里保留的其他选项。</p><h3>每个位置的全下范围都一样吗？</h3><p>不一样。在前位，你身后还有更多玩家；在按钮位，剩下的人更少。所以位置会改变哪些手牌适合全下。</p><h3>6-max和9-max能用同一张表吗？</h3><p>不核对假设就不行。座位数会改变位置，也会改变还能行动的对手人数。</p><h3>为什么跟注范围和全下范围不一样？</h3><p>全下在所有人弃牌时就能赢下底池，而跟注必须在摊牌时赢。因此，强到足以全下的牌，不一定强到足以跟注对手的全下。</p><h3>如何在指导下练习推或弃范围？</h3><p>时光屋提供针对每位玩家的游戏类型和薄弱环节的一对一指导。你会练习决策以及如何在牌桌上运用，而不只是背一张表。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">哪个漏洞让你亏得最多？</p>
+        <p>9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/zh/diagnostic/">开始免费诊断</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/zh/">Vincent Coach Poker</a>
+        <p>我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。</p>
+      </div>
+      <div>
+        <h3>社交媒体</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>链接</h3>
+        <ul>
+          <li><a href="/zh/">首页</a></li>
+          <li><a href="/zh/my-story/">我的故事</a></li>
+          <li><a href="/zh/poker-coaching/">时光屋</a></li>
+          <li><a href="/zh/poker-coaching/" data-seo="coaching">扑克培训</a></li>
+          <li><a href="/zh/testimonials/">学员见证</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+          <li><a href="/zh/poker-leaks-guide/">7大漏洞指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">销售条款（法语）</a> · <a href="/mentions-legales/" hreflang="fr">法律声明（法语）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/zh/diagnostic/">开始免费诊断</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

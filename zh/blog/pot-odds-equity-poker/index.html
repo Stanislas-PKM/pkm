@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>德州扑克底池赔率与胜率计算：数 outs 判断该不该跟注 · Vincent Coach Poker</title>
+<meta name="description" content="德州扑克底池赔率怎么算？先数 outs，再把你的胜率和跟注价格相比，用4和2法则快速估算，判断跟注是否划算。">
+<link rel="canonical" href="https://vincentcoachpoker.com/zh/blog/pot-odds-equity-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/zh/blog/pot-odds-equity-poker/">
+<meta property="og:title" content="德州扑克底池赔率与胜率计算：数 outs 判断该不该跟注">
+<meta property="og:description" content="德州扑克底池赔率怎么算？先数 outs，再把你的胜率和跟注价格相比，用4和2法则快速估算，判断跟注是否划算。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "德州扑克底池赔率与胜率计算：数 outs 判断该不该跟注", "description": "德州扑克底池赔率怎么算？先数 outs，再把你的胜率和跟注价格相比，用4和2法则快速估算，判断跟注是否划算。", "url": "https://vincentcoachpoker.com/zh/blog/pot-odds-equity-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/zh/blog/pot-odds-equity-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp", "inLanguage": "zh", "datePublished": "2026-12-26T14:31:26Z", "dateModified": "2026-12-26T14:31:26Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/zh/my-story/", "jobTitle": "扑克教练", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://vincentcoachpoker.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "博客", "item": "https://vincentcoachpoker.com/zh/blog/"}, {"@type": "ListItem", "position": 3, "name": "德州扑克底池赔率与胜率计算：数 outs 判断该不该跟注", "item": "https://vincentcoachpoker.com/zh/blog/pot-odds-equity-poker/"}]}]}</script>
+<script src="/assets/i18n/zh.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/calcular-equity-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/pot-odds-e-equity-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/pot-odds-equity-berechnen/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/calcolare-pot-odds-equity-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/shansy-banka-i-ekviti-v-pokere/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/pot-odds-equity-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/pot-odds-equity-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/pot-odds-equity-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "计算底池赔率该用什么公式？", "acceptedAnswer": {"@type": "Answer", "text": "用需要跟注的金额，除以你跟注后的底池总额。得到的百分比，就是简化计算下你需要达到的胜率门槛。"}}, {"@type": "Question", "name": "德州扑克里怎么数 outs？", "acceptedAnswer": {"@type": "Answer", "text": "数出剩余牌里很可能让你拿到最大牌的那些牌。排除同时也会改善对手的牌，也不要把几种听牌共用的 out 重复计算。"}}, {"@type": "Question", "name": "什么时候用4和2法则？", "acceptedAnswer": {"@type": "Answer", "text": "翻牌圈乘以四，估算到河牌为止摸到的机会；转牌圈乘以二，估算河牌的机会。结果只是近似值，并不是你面对整个范围的完整胜率。"}}, {"@type": "Question", "name": "光看底池赔率就足够决定跟注吗？", "acceptedAnswer": {"@type": "Answer", "text": "它给出的是根据跟注价格和最终底池得出的门槛。对手范围、被污染的 outs，以及后续几轮可能出现的下注，也可能改变你的决定。"}}, {"@type": "Question", "name": "时光屋怎样看待这些决策？", "acceptedAnswer": {"@type": "Answer", "text": "时光屋把个性化的跟进、以概率为基础的决策方法和玩家社群结合起来。指导内容可以根据赛制和参与者的难点来调整。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/zh/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/my-story/">我的故事</a></li>
+      <li><a href="/zh/poker-coaching/">时光屋</a></li>
+      <li><a href="/zh/testimonials/">学员见证</a></li>
+      <li><a href="/zh/blog/">博客</a></li>
+      <li><a class="btn" href="/zh/diagnostic/">免费诊断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="语言 : 简体中文"><span data-flag="cn">ZH</span></summary><span class="lang-list"><a href="/blog/calculer-sa-cote-et-son-equite/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/es/blog/calcular-equity-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/pot-odds-e-equity-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/pot-odds-equity-berechnen/" hreflang="de" lang="de" data-flag="de">Deutsch</a><a href="/it/blog/calcolare-pot-odds-equity-poker/" hreflang="it" lang="it" data-flag="it">Italiano</a><a href="/ru/blog/shansy-banka-i-ekviti-v-pokere/" hreflang="ru" lang="ru" data-flag="ru">Русский</a><a href="/pl/blog/pot-odds-equity-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/pot-odds-equity-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><span lang="zh-Hans" data-flag="cn" aria-current="true">简体中文</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">发布于2026年12月26日</span>
+      <h1>德州扑克底池赔率与胜率计算：数 outs 判断该不该跟注</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="一名玩家坐在扑克桌前，手里拿着粉色筹码。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>摘要：</strong>要计算底池赔率和胜率，把你手牌的估算胜率与跟注金额、最终底池所决定的门槛作比较。先数出有效的 outs，再按剩余牌数用“4和2法则”估算，最后结合对手的范围和被污染的 outs 修正结果。</div>
+<p>听牌同花真的值得你跟注吗？想<strong>计算底池赔率和胜率</strong>，不能只靠直觉，要把跟注的成本和你赢下底池的概率分开来看。我们的文章<a href="/blog/calcul-proba-poker/" hreflang="fr">德州扑克概率、outs 与赔率的计算</a>讲了这套思路的基础。</p>
+<p>方法看起来简单，但一张能改善你手牌的 out，也可能同时帮到对手。另外，翻牌圈的估算并不意味着你一定能免费看到转牌和河牌。PokerNews 关于赔率的指南讲的是同一个原理：把跟注的成本和你可能赢到的底池相比。</p>
+<h2>手牌的胜率衡量的是什么？</h2>
+<p>无论你拿的是一对、听牌，还是已成牌，<strong>手牌胜率</strong>表示的都是它面对对手的牌和剩余未发的牌时，理论上能分到底池的份额。它同时计入赢下底池和平分底池的情况。40% 的胜率意味着，如果这个局面反复出现，你的手牌平均能拿到 40% 的底池。</p>
+<p>胜率永远取决于你面对的是什么。面对一手具体的牌，和面对一个<strong>对手范围</strong>（也就是对方可能持有的所有合理手牌），你的手牌价值可能完全不同。你看不到对方的底牌，所以要根据他的行动、位置和这手牌的进程来估计这个范围。</p>
+<p>基于 outs 的计算是追听牌时一个好用的捷径。它估算的是你摸到能让你赢牌的那张牌的概率，但并不会自动算出你面对整个范围的全部胜率，也没有考虑平分底池的可能。</p>
+<h2>数 outs，但别高估听牌</h2>
+<p>比如，翻牌圈的同花听牌通常有九张牌能补成同花。两头顺子听牌往往有八个 outs，而卡顺（只有一个点数能补成顺子）只有四个。<a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" target="_blank" rel="noopener noreferrer">World Poker Federation</a> 给出了这些参考数字，并提醒 outs 的质量取决于牌面和对手。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c79200ea-62d1-4af0-89df-c7554f564bf8-img-1.webp" alt="扑克桌上，玩家的手靠近牌和筹码。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>不过，只数<strong>干净的 outs</strong>。补成你同花的那张牌，也可能让对手拿到更大的同花。补成你顺子的那张牌，有时会让对方手里有一副更大的顺子。如果两种听牌共用一些牌，每张牌只能算一次。</p>
+<p>所以 outs 的数量要回答一个具体的问题：在剩下的牌里，哪些牌能让你面对估计的对手范围真正拿到赢牌的手牌？如果是卡顺听牌，你还可以先<a href="/zh/blog/gutshot-draw-odds/">了解卡顺听牌的赔率</a>，再判断跟注的价格是否划算。</p>
+<h2>计算底池赔率和跟注所需的胜率</h2>
+<p>假设下注前底池有 80 个筹码。对手下注 40，你要付 40 才能跟注。跟注前底池变成 120，跟注后是 160。因此你<strong>跟注所需的胜率</strong>是 40 ÷ 160，也就是 25%。</p>
+<p>通用公式是：需要跟注的金额 ÷ 你跟注后的最终底池。在这个例子里，底池赔率也可以写成 120 比 40，即 3 比 1。PokerNews 关于赔率的指南解释了如何把这个比值换算成百分比。</p>
+<p>如果你的胜率高于 25% 这个门槛，那么在一个简化的计算里，跟注是有利的，前提是后面不用再付任何下注，并且这手牌会一直打到摊牌。如果之后还可能出现新的下注，这个计算就不能决定一切：你要重新评估局面、剩余的牌和对方要求你付的金额。</p>
+<h2>谨慎使用“4和2法则”</h2>
+<p>在牌桌上，<strong>4和2法则</strong>能很快把 outs 换算成估算概率。在翻牌圈，把 outs 乘以四，估计到河牌为止你摸到的机会。在转牌圈，把 outs 乘以二，估计河牌上摸到的机会。</p>
+<p>翻牌圈有九个 outs 时，这个捷径给出到河牌大约 36%。转牌圈同样是九个 outs，则给出下一张牌大约 18%。一份<a href="https://nyccami.org/wp-content/uploads/2016/02/Mathematics-of-Poker-Basic-Equity-Calculations-and-Estimates1.pdf#page=6" target="_blank" rel="noopener noreferrer">扑克数学讲义</a>把这些快速估算与精确的组合计算做了对照。</p>
+<p>这个捷径估算的是你摸到 outs 的概率，不一定是你面对对手整个范围的真实胜率。对于 outs 很多的听牌，它还可能估得偏高。在翻牌圈，不要自动拿两张牌的估算去对比一次只保证你看到转牌的跟注。两张牌的捷径主要适用于你已经全下，或者下注已经结束的时候。</p>
+<h2>让计算贴合对手范围和后续行动</h2>
+<p>设想你补成了同花，但公共牌里出现了一张对对手有利的 out。这时你的真实胜率可能低于只按你自己的 outs 得出的估算。<strong>对手范围</strong>、阻挡牌和平分底池的可能，都会改变听牌的价值。</p>
+<p>复盘一手牌时，可以按下面的顺序来做：</p>
+<ol>
+<li>根据观察到的行动估计对手的范围。</li>
+<li>数出真正能让你拿到赢牌的 outs。</li>
+<li>用跟注后的底池，算出跟注的价格。</li>
+<li>把门槛和你的胜率相比，下一张牌发出后再重新评估这手牌。</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c79200ea-62d1-4af0-89df-c7554f564bf8-img-2.webp" alt="图解清单：数 outs、计算跟注、比较胜率、转牌圈重新评估。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>之后可以用计算器，验证一手牌对另一手牌或对一个范围的精确胜率。想练习把概率用到实战决策里，我们的文章<a href="/blog/comment-prendre-des-decisions-grace-aux-probabilites-au-poker/" hreflang="fr">用概率做出更好的决策</a>可以延伸这套复盘方法。</p>
+<h2>计算赔率时最常见的错误</h2>
+<p>第一个常见错误，是算跟注价格时漏掉自己的那一份。门槛要用跟注后的最终底池来除，而不是只看对手下注前的底池。第二个错误，是把所有 outs 一视同仁，不去想它们会不会同时让对手变强。第三个错误，是在翻牌圈拿“乘以四”的结果，去为一个并不保证你看到河牌的跟注辩护。</p>
+<p>还有一个错误，是只算一次就不再更新。每发出一张新牌，剩余的牌、底池和对方的下注都变了，你的结论也要跟着变。最后，别忘了对手的下注尺度本身就是信息：它会帮你收窄范围，让你的胜率估算更接近现实。</p>
+<section class="article-conclusion"><h2>决定是否跟注的正确习惯</h2><p>先数出有效的 outs，把你的跟注计入最终底池后算出跟注的价格，再把这个门槛与你面对对手范围的胜率相比。4和2法则能给出快速估算，但当下注、outs 或剩余牌发生变化时，它不能代替重新评估。</p></section>
+<section class="brand-cta"><h2>让你的决策方法更进一步</h2><p>如果你想超越一次性的计算，我们的指导会在这手牌的每个阶段，把概率、读对手和决策联系起来。时光屋结合了个性化的跟进、方法类内容和社群，训练内容可以针对现金桌、锦标赛或其他赛制来调整。加入需要先提交申请。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Vincent Bellepaume 的经历包括在 NL2 和 NL5 微小注额打 grind。他称自己 2025 年在牌桌上的利润超过 10 万欧元，这只是他个人的结果，不代表你也会如此。想聊聊你的目标和你的决策，你可以<a href="/zh/diagnostic/">免费做一次诊断，看看你的牌打得怎么样</a>。</p></section>
+<section class="article-faq"><h2>常见问题</h2><h3>计算底池赔率该用什么公式？</h3><p>用需要跟注的金额，除以你跟注后的底池总额。得到的百分比，就是简化计算下你需要达到的胜率门槛。</p><h3>德州扑克里怎么数 outs？</h3><p>数出剩余牌里很可能让你拿到最大牌的那些牌。排除同时也会改善对手的牌，也不要把几种听牌共用的 out 重复计算。</p><h3>什么时候用4和2法则？</h3><p>翻牌圈乘以四，估算到河牌为止摸到的机会；转牌圈乘以二，估算河牌的机会。结果只是近似值，并不是你面对整个范围的完整胜率。</p><h3>光看底池赔率就足够决定跟注吗？</h3><p>它给出的是根据跟注价格和最终底池得出的门槛。对手范围、被污染的 outs，以及后续几轮可能出现的下注，也可能改变你的决定。</p><h3>时光屋怎样看待这些决策？</h3><p>时光屋把个性化的跟进、以概率为基础的决策方法和玩家社群结合起来。指导内容可以根据赛制和参与者的难点来调整。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">哪个漏洞让你亏得最多？</p>
+        <p>9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/zh/diagnostic/">开始免费诊断</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/zh/">Vincent Coach Poker</a>
+        <p>我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。</p>
+      </div>
+      <div>
+        <h3>社交媒体</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>链接</h3>
+        <ul>
+          <li><a href="/zh/">首页</a></li>
+          <li><a href="/zh/my-story/">我的故事</a></li>
+          <li><a href="/zh/poker-coaching/">时光屋</a></li>
+          <li><a href="/zh/poker-coaching/" data-seo="coaching">扑克培训</a></li>
+          <li><a href="/zh/testimonials/">学员见证</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+          <li><a href="/zh/poker-leaks-guide/">7大漏洞指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">销售条款（法语）</a> · <a href="/mentions-legales/" hreflang="fr">法律声明（法语）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/zh/diagnostic/">开始免费诊断</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

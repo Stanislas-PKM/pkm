@@ -1,0 +1,39 @@
+<div class="resume"><strong>摘要：</strong>要计算底池赔率和胜率，把你手牌的估算胜率与跟注金额、最终底池所决定的门槛作比较。先数出有效的 outs，再按剩余牌数用“4和2法则”估算，最后结合对手的范围和被污染的 outs 修正结果。</div>
+<p>听牌同花真的值得你跟注吗？想<strong>计算底池赔率和胜率</strong>，不能只靠直觉，要把跟注的成本和你赢下底池的概率分开来看。我们的文章<a href="https://vincentcoachpoker.com/blog/calcul-proba-poker/">德州扑克概率、outs 与赔率的计算</a>讲了这套思路的基础。</p>
+<p>方法看起来简单，但一张能改善你手牌的 out，也可能同时帮到对手。另外，翻牌圈的估算并不意味着你一定能免费看到转牌和河牌。PokerNews 关于赔率的指南讲的是同一个原理：把跟注的成本和你可能赢到的底池相比。</p>
+<h2>手牌的胜率衡量的是什么？</h2>
+<p>无论你拿的是一对、听牌，还是已成牌，<strong>手牌胜率</strong>表示的都是它面对对手的牌和剩余未发的牌时，理论上能分到底池的份额。它同时计入赢下底池和平分底池的情况。40% 的胜率意味着，如果这个局面反复出现，你的手牌平均能拿到 40% 的底池。</p>
+<p>胜率永远取决于你面对的是什么。面对一手具体的牌，和面对一个<strong>对手范围</strong>（也就是对方可能持有的所有合理手牌），你的手牌价值可能完全不同。你看不到对方的底牌，所以要根据他的行动、位置和这手牌的进程来估计这个范围。</p>
+<p>基于 outs 的计算是追听牌时一个好用的捷径。它估算的是你摸到能让你赢牌的那张牌的概率，但并不会自动算出你面对整个范围的全部胜率，也没有考虑平分底池的可能。</p>
+<h2>数 outs，但别高估听牌</h2>
+<p>比如，翻牌圈的同花听牌通常有九张牌能补成同花。两头顺子听牌往往有八个 outs，而卡顺（只有一个点数能补成顺子）只有四个。<a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" target="_blank" rel="noopener noreferrer">World Poker Federation</a> 给出了这些参考数字，并提醒 outs 的质量取决于牌面和对手。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c79200ea-62d1-4af0-89df-c7554f564bf8-img-1.webp" alt="扑克桌上，玩家的手靠近牌和筹码。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>不过，只数<strong>干净的 outs</strong>。补成你同花的那张牌，也可能让对手拿到更大的同花。补成你顺子的那张牌，有时会让对方手里有一副更大的顺子。如果两种听牌共用一些牌，每张牌只能算一次。</p>
+<p>所以 outs 的数量要回答一个具体的问题：在剩下的牌里，哪些牌能让你面对估计的对手范围真正拿到赢牌的手牌？如果是卡顺听牌，你还可以先<a href="https://vincentcoachpoker.com/blog/gutshot/">了解卡顺听牌的赔率</a>，再判断跟注的价格是否划算。</p>
+<h2>计算底池赔率和跟注所需的胜率</h2>
+<p>假设下注前底池有 80 个筹码。对手下注 40，你要付 40 才能跟注。跟注前底池变成 120，跟注后是 160。因此你<strong>跟注所需的胜率</strong>是 40 ÷ 160，也就是 25%。</p>
+<p>通用公式是：需要跟注的金额 ÷ 你跟注后的最终底池。在这个例子里，底池赔率也可以写成 120 比 40，即 3 比 1。PokerNews 关于赔率的指南解释了如何把这个比值换算成百分比。</p>
+<p>如果你的胜率高于 25% 这个门槛，那么在一个简化的计算里，跟注是有利的，前提是后面不用再付任何下注，并且这手牌会一直打到摊牌。如果之后还可能出现新的下注，这个计算就不能决定一切：你要重新评估局面、剩余的牌和对方要求你付的金额。</p>
+<h2>谨慎使用“4和2法则”</h2>
+<p>在牌桌上，<strong>4和2法则</strong>能很快把 outs 换算成估算概率。在翻牌圈，把 outs 乘以四，估计到河牌为止你摸到的机会。在转牌圈，把 outs 乘以二，估计河牌上摸到的机会。</p>
+<p>翻牌圈有九个 outs 时，这个捷径给出到河牌大约 36%。转牌圈同样是九个 outs，则给出下一张牌大约 18%。一份<a href="https://nyccami.org/wp-content/uploads/2016/02/Mathematics-of-Poker-Basic-Equity-Calculations-and-Estimates1.pdf#page=6" target="_blank" rel="noopener noreferrer">扑克数学讲义</a>把这些快速估算与精确的组合计算做了对照。</p>
+<p>这个捷径估算的是你摸到 outs 的概率，不一定是你面对对手整个范围的真实胜率。对于 outs 很多的听牌，它还可能估得偏高。在翻牌圈，不要自动拿两张牌的估算去对比一次只保证你看到转牌的跟注。两张牌的捷径主要适用于你已经全下，或者下注已经结束的时候。</p>
+<h2>让计算贴合对手范围和后续行动</h2>
+<p>设想你补成了同花，但公共牌里出现了一张对对手有利的 out。这时你的真实胜率可能低于只按你自己的 outs 得出的估算。<strong>对手范围</strong>、阻挡牌和平分底池的可能，都会改变听牌的价值。</p>
+<p>复盘一手牌时，可以按下面的顺序来做：</p>
+<ol>
+<li>根据观察到的行动估计对手的范围。</li>
+<li>数出真正能让你拿到赢牌的 outs。</li>
+<li>用跟注后的底池，算出跟注的价格。</li>
+<li>把门槛和你的胜率相比，下一张牌发出后再重新评估这手牌。</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c79200ea-62d1-4af0-89df-c7554f564bf8-img-2.webp" alt="图解清单：数 outs、计算跟注、比较胜率、转牌圈重新评估。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>之后可以用计算器，验证一手牌对另一手牌或对一个范围的精确胜率。想练习把概率用到实战决策里，我们的文章<a href="https://vincentcoachpoker.com/blog/comment-prendre-des-decisions-grace-aux-probabilites-au-poker/">用概率做出更好的决策</a>可以延伸这套复盘方法。</p>
+<h2>计算赔率时最常见的错误</h2>
+<p>第一个常见错误，是算跟注价格时漏掉自己的那一份。门槛要用跟注后的最终底池来除，而不是只看对手下注前的底池。第二个错误，是把所有 outs 一视同仁，不去想它们会不会同时让对手变强。第三个错误，是在翻牌圈拿“乘以四”的结果，去为一个并不保证你看到河牌的跟注辩护。</p>
+<p>还有一个错误，是只算一次就不再更新。每发出一张新牌，剩余的牌、底池和对方的下注都变了，你的结论也要跟着变。最后，别忘了对手的下注尺度本身就是信息：它会帮你收窄范围，让你的胜率估算更接近现实。</p>
+<section class="article-conclusion"><h2>决定是否跟注的正确习惯</h2><p>先数出有效的 outs，把你的跟注计入最终底池后算出跟注的价格，再把这个门槛与你面对对手范围的胜率相比。4和2法则能给出快速估算，但当下注、outs 或剩余牌发生变化时，它不能代替重新评估。</p></section>
+<section class="brand-cta"><h2>让你的决策方法更进一步</h2><p>如果你想超越一次性的计算，我们的指导会在这手牌的每个阶段，把概率、读对手和决策联系起来。时光屋结合了个性化的跟进、方法类内容和社群，训练内容可以针对现金桌、锦标赛或其他赛制来调整。加入需要先提交申请。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Vincent Bellepaume 的经历包括在 NL2 和 NL5 微小注额打 grind。他称自己 2025 年在牌桌上的利润超过 10 万欧元，这只是他个人的结果，不代表你也会如此。想聊聊你的目标和你的决策，你可以<a href="https://vincentcoachpoker.com/diagnostic/">免费做一次诊断，看看你的牌打得怎么样</a>。</p></section>
+<section class="article-faq"><h2>常见问题</h2><h3>计算底池赔率该用什么公式？</h3><p>用需要跟注的金额，除以你跟注后的底池总额。得到的百分比，就是简化计算下你需要达到的胜率门槛。</p><h3>德州扑克里怎么数 outs？</h3><p>数出剩余牌里很可能让你拿到最大牌的那些牌。排除同时也会改善对手的牌，也不要把几种听牌共用的 out 重复计算。</p><h3>什么时候用4和2法则？</h3><p>翻牌圈乘以四，估算到河牌为止摸到的机会；转牌圈乘以二，估算河牌的机会。结果只是近似值，并不是你面对整个范围的完整胜率。</p><h3>光看底池赔率就足够决定跟注吗？</h3><p>它给出的是根据跟注价格和最终底池得出的门槛。对手范围、被污染的 outs，以及后续几轮可能出现的下注，也可能改变你的决定。</p><h3>时光屋怎样看待这些决策？</h3><p>时光屋把个性化的跟进、以概率为基础的决策方法和玩家社群结合起来。指导内容可以根据赛制和参与者的难点来调整。</p></section>
