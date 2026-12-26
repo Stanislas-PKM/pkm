@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Tabla push or fold: cómo leer los rangos en torneos · Vincent Coach Poker</title>
+<meta name="description" content="Tabla push or fold: aprende a decidir all-in o fold según posición, ciegas, antes e ICM en torneos de póker, con rangos y ejemplos.">
+<link rel="canonical" href="https://vincentcoachpoker.com/es/blog/tabla-push-or-fold/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/es/blog/tabla-push-or-fold/">
+<meta property="og:title" content="Tabla push or fold: cómo leer los rangos en torneos">
+<meta property="og:description" content="Tabla push or fold: aprende a decidir all-in o fold según posición, ciegas, antes e ICM en torneos de póker, con rangos y ejemplos.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Tabla push or fold: cómo leer los rangos en torneos", "description": "Tabla push or fold: aprende a decidir all-in o fold según posición, ciegas, antes e ICM en torneos de póker, con rangos y ejemplos.", "url": "https://vincentcoachpoker.com/es/blog/tabla-push-or-fold/", "mainEntityOfPage": "https://vincentcoachpoker.com/es/blog/tabla-push-or-fold/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "es", "datePublished": "2026-12-26T07:35:15Z", "dateModified": "2026-12-26T07:35:15Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/es/mi-historia/", "jobTitle": "Coach de póker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/tableau-push-or-fold/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://vincentcoachpoker.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Tabla push or fold: cómo leer los rangos en torneos", "item": "https://vincentcoachpoker.com/es/blog/tabla-push-or-fold/"}]}]}</script>
+<script src="/assets/i18n/es.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/tableau-push-or-fold/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/push-fold-chart/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/tabla-push-or-fold/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/tableau-push-or-fold/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿A partir de qué stack conviene usar una tabla push or fold?", "acceptedAnswer": {"@type": "Answer", "text": "Resulta útil cuando tu stack es lo bastante corto como para que los aumentos clásicos sean difíciles de jugar después del flop. El umbral exacto depende de la posición, de los antes y de las opciones que conserve tu estrategia."}}, {"@type": "Question", "name": "¿El rango de shove es el mismo en todas las posiciones?", "acceptedAnswer": {"@type": "Answer", "text": "No. En posición temprana quedan más jugadores a tu espalda; en el botón, menos. La posición modifica, por tanto, las manos con las que un shove tiene sentido."}}, {"@type": "Question", "name": "¿Se puede usar la misma tabla en 6-max y en 9-max?", "acceptedAnswer": {"@type": "Answer", "text": "No sin comprobar sus supuestos. El número de asientos cambia las posiciones y el número de rivales que pueden hablar todavía."}}, {"@type": "Question", "name": "¿Por qué un rango de call es distinto de un rango de shove?", "acceptedAnswer": {"@type": "Answer", "text": "Un shove puede ganar el bote si todos se tiran, mientras que un call tiene que ganar en el showdown. Una mano lo bastante buena para empujar no es necesariamente lo bastante fuerte para pagar el all-in de un rival."}}, {"@type": "Question", "name": "¿Cómo trabajar los rangos push or fold con un acompañamiento?", "acceptedAnswer": {"@type": "Answer", "text": "La Sala del Tiempo ofrece un acompañamiento individual adaptado al formato de juego y a las dificultades del jugador. Permite trabajar las decisiones y su aplicación en la mesa, más allá de memorizar una tabla."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/es/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir el menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/es/">Inicio</a></li>
+      <li><a href="/es/mi-historia/">Mi historia</a></li>
+      <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+      <li><a href="/es/testimonios/">Testimonios</a></li>
+      <li><a href="/es/blog/">Artículos</a></li>
+      <li><a class="btn" href="/es/diagnostico/">Diagnóstico gratis</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Idioma : Español"><span data-flag="es">ES</span></summary><span class="lang-list"><a href="/blog/tableau-push-or-fold/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/push-fold-chart/" hreflang="en" lang="en" data-flag="gb">English</a><span lang="es" data-flag="es" aria-current="true">Español</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publicado el 26 de diciembre de 2026</span>
+      <h1>Tabla push or fold: cómo leer los rangos en torneos</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Jugadores sentados alrededor de las mesas en una sala de póker animada." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Resumen:</strong> Una tabla push or fold indica con qué manos hacer all-in o tirar según tu posición y la profundidad de tu stack. Sirve como referencia preflop, siempre que compruebes sus supuestos: acción previa, antes, número de jugadores e ICM. Un rango no es una norma universal, sino un punto de partida que hay que adaptar a cada situación.</div>
+<p>Con 10 BB, una mano jugable en el botón puede convertirse en fold desde posición temprana. La posición cambia el número de rivales que pueden pagarte y, con ello, el valor de tu all-in. Para trabajar estas decisiones preflop, nuestra <a href="/es/blog/open-shove-poker/">tabla para open shove en póker</a> completa las referencias de push or fold con una explicación de las situaciones de open shove.</p>
+<p>Una <strong>tabla push or fold</strong> es útil cuando un stack corto hace difícil jugar los aumentos clásicos. Pero una cuadrícula no tiene en cuenta por sí sola la burbuja, el perfil de los rivales ni todas las acciones posibles. Por eso conviene saber qué modela antes de aplicar un rango. El buen reflejo es identificar el spot exacto y usar la tabla que le corresponde, en lugar de memorizar una lista de manos aislada.</p>
+<h2>¿Para qué sirve una tabla push or fold?</h2>
+<p>Eres el primero en hablar y tu stack es corto: a veces la decisión se reduce a hacer all-in o tirarse. El <strong>push or fold</strong> es justo esa disyuntiva preflop. Si haces all-in, puedes ganar las ciegas y los antes al instante, o que te paguen y se juegue el bote en el showdown. Si te tiras, conservas las fichas que te quedan, pero renuncias a lo que ya has puesto en el bote.</p>
+<p>La cuadrícula asocia una situación a un <strong>rango de shove</strong>, es decir, el conjunto de manos con las que la acción recomendada es el all-in. Sirve sobre todo para evitar decisiones improvisadas cuando el stack deja poco margen tras un aumento. Para entender cómo cambian estas elecciones con stacks cortos, también puedes leer nuestro artículo sobre <a href="/blog/le-jeu-en-tournoi-a-moins-de-13bb/" hreflang="fr">el juego en torneos con menos de 13 BB</a>.</p>
+<p>Una «<a href="https://upswingpoker.com/push-fold-tournament-strategy-charts/" target="_blank" rel="noopener noreferrer">tabla push fold poker</a>» suele ser una cuadrícula de manos por posición y por profundidad. Las casillas corresponden a las combinaciones posibles: parejas, manos del mismo palo y manos de distinto palo. Según la tabla, una casilla significa all-in o fold, mientras que otra cuadrícula puede mostrar las manos con las que pagar un all-in. Comprueba siempre qué acción estudias: empujar y pagar no responden a la misma decisión.</p>
+<h2>¿Cómo leer los rangos según tu posición y tu stack?</h2>
+<p>Empieza por recontar tu stack en <strong>ciegas grandes</strong> y después identifica tu posición y la acción previa. Una cuadrícula de open shove solo se aplica si nadie ha aumentado antes de tu turno. Frente a una apertura o un all-in, necesitas un rango adaptado a esa secuencia, porque cambian el número de rivales y el precio que hay que pagar.</p>
+<p>La posición importa porque en posición temprana quedan más jugadores por hablar que en el botón. Cuantos más quedan, más probable es que te encuentres una mano fuerte después de tu all-in. Con el mismo stack, un <a href="https://fr.pokernews.com/strategie/statistiques-poker-evaluer-ranges-preflop-pfr-position-12031.htm" target="_blank" rel="noopener noreferrer">rango de shove</a> suele ser más selectivo en posición temprana y se amplía hacia las últimas posiciones. En la ciega pequeña, la decisión depende además de la presencia de la ciega grande y de su comportamiento.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Una persona sostiene fichas rosas en una mesa de póker, en una sala interior." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>Con 10 BB, el «rango push fold 10 BB» no se puede copiar de un spot a otro sin comprobar la posición y la acción previa. A la misma profundidad, una mano puede ser un shove en el botón y un fold más temprano en la ronda. Para situar estas decisiones dentro del conjunto de tus manos preflop, consulta también nuestra <a href="/blog/tableau-de-range-poker/" hreflang="fr">tabla de rangos de póker</a>.</p>
+<p>Una tabla push fold de torneo también debe corresponder al formato de la mesa. Una cuadrícula calculada para nueve jugadores no se traslada mecánicamente a una mesa de seis, donde las posiciones y el número de jugadores a tu espalda son distintos. Controla además la profundidad exacta: un rango a 5 BB no es intercambiable con uno a 10 BB o a 15 BB.</p>
+<h2>¿Qué supuestos comprobar antes de aplicar una cuadrícula?</h2>
+<p>Antes de elegir una mano, verifica cuatro elementos: el tamaño de tu stack, tu posición, la acción ya realizada y los antes. Los antes aumentan el bote que puedes llevarte sin que te paguen. Una cuadrícula calculada con antes puede por tanto proponer un rango distinto al de una concebida sin ellos.</p>
+<p>Mira también si la tabla razona en fichas o tiene en cuenta la estructura de premios. Un rango en <strong>chip EV</strong> evalúa la decisión según las fichas ganadas o perdidas. Al acercarse a la burbuja o a un salto de premios importante, el <strong>ICM en el póker</strong> añade el efecto de la eliminación sobre el valor monetario del torneo. El mismo all-in puede entonces resultar menos interesante, sobre todo si corres el riesgo de salir cuando otros jugadores tienen stacks más cortos.</p>
+<p>Por último, distingue los rangos de shove de los rangos de call. Quien empuja puede ganar si los rivales se tiran, mientras que quien paga tiene que ganar en el showdown. Una mano incluida en un rango de all-in no es automáticamente lo bastante fuerte para pagar el all-in de un rival. Si dudas, vuelve a leer los supuestos antes de comparar las dos cuadrículas.</p>
+<h2>¿Cuándo hay que salir del esquema all-in o fold?</h2>
+<p>Una cuadrícula binaria simplifica la elección entre all-in y fold, pero no todas las profundidades se limitan a esas dos opciones. A medida que el stack crece, un aumento más pequeño o un limp pueden entrar en el plan, según la posición y la situación. Usar una tabla de shove como estrategia completa a una profundidad donde esas opciones cuentan puede ocultar decisiones importantes.</p>
+<p>La dinámica de la mesa también cuenta. Si los jugadores a tu espalda pagan a menudo, tu all-in tiene menos probabilidades de llevarse el bote sin enfrentamiento. En cambio, frente a rivales que se tiran mucho, la presión de un shove vale más. Estos ajustes no sustituyen al rango base: sirven para acercarlo a las condiciones reales de la mano.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-b2eb9702-d707-419d-a538-3ac4fb4ee9f0-img-2.webp" alt="Infografía en cuatro pasos para comprobar posición, stack, acción previa y antes o ICM." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>Para elegir una <strong>tabla de rangos</strong> adecuada, asegúrate de que indique las posiciones, las profundidades y los supuestos de partida. Nuestros <a href="/blog/ranges-poker-pdf/" hreflang="fr">rangos de póker en PDF</a> pueden servir de apoyo para repasar, pero una cuadrícula impresa sigue siendo solo una base: no sustituye al análisis de la acción y del contexto del torneo.</p>
+<h2>¿Cómo convertir los rangos en decisiones fiables?</h2>
+<p>En lugar de aprender de golpe una lista larga, trabaja las situaciones que se repiten. Elige una posición y una profundidad, localiza las manos cercanas al límite entre shove y fold y comprueba si la acción previa corresponde realmente al escenario de la tabla. Con este método, los errores de lectura son más fáciles de detectar.</p>
+<p>Un consejo práctico: al revisar tus sesiones, anota los spots en los que dudaste entre empujar y tirarte y agrúpalos por posición y profundidad. Si varios de ellos giran en torno a las mismas manos límite, ya sabes qué parte de la tabla repasar primero. Y si una decisión se explica por un supuesto que olvidaste, como los antes o la presión de la burbuja, apúntalo también: ese tipo de error se corrige con una pequeña lista de comprobación antes de cada all-in.</p>
+<p>Si dudas con frecuencia entre varias opciones, un acompañamiento adaptado a tu formato puede ayudarte a analizar tus decisiones en lugar de recitar casillas. La Sala del Tiempo es un programa de mentoría con acompañamiento individual, contenido estructurado y un método de decisión basado en las probabilidades. Vincent Bellepaume afirma haber obtenido más de 100 000 € de beneficio en las mesas en 2025; es un resultado personal, no una promesa de resultados para los jugadores a los que acompaña.</p>
+<section class="article-conclusion"><h2>Lo que debes recordar sobre la tabla push or fold</h2><p>Una <strong>tabla push or fold</strong> te da una referencia preflop, siempre que elijas la cuadrícula que corresponde a tu posición, tu stack y la acción en curso. Comprueba los antes y si la tabla supone juego en fichas o con ICM. Cuando el limp, el aumento o el perfil de los rivales cambian el spot, adapta tu decisión en lugar de aplicar una casilla de forma mecánica.</p></section>
+<section class="brand-cta"><h2>Estructura tu progresión en el póker</h2><p>Conocer un rango no siempre basta para jugar bien un torneo. También hay que reconocer las situaciones en las que se aplica, medir el efecto de la presión del ICM y entender los hábitos de los jugadores de la mesa.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Sala del Tiempo combina mentoría humana, acompañamiento individual y un método adaptado al formato de juego y a las dificultades de cada jugador. El acceso es por solicitud, empezando por el diagnóstico gratis. Para saber si esta mentoría encaja con tus objetivos, <a href="/es/coaching-poker/">descubre la Sala del Tiempo</a>.</p></section>
+<section class="article-faq"><h2>Preguntas frecuentes</h2><h3>¿A partir de qué stack conviene usar una tabla push or fold?</h3><p>Resulta útil cuando tu stack es lo bastante corto como para que los aumentos clásicos sean difíciles de jugar después del flop. El umbral exacto depende de la posición, de los antes y de las opciones que conserve tu estrategia.</p><h3>¿El rango de shove es el mismo en todas las posiciones?</h3><p>No. En posición temprana quedan más jugadores a tu espalda; en el botón, menos. La posición modifica, por tanto, las manos con las que un shove tiene sentido.</p><h3>¿Se puede usar la misma tabla en 6-max y en 9-max?</h3><p>No sin comprobar sus supuestos. El número de asientos cambia las posiciones y el número de rivales que pueden hablar todavía.</p><h3>¿Por qué un rango de call es distinto de un rango de shove?</h3><p>Un shove puede ganar el bote si todos se tiran, mientras que un call tiene que ganar en el showdown. Una mano lo bastante buena para empujar no es necesariamente lo bastante fuerte para pagar el all-in de un rival.</p><h3>¿Cómo trabajar los rangos push or fold con un acompañamiento?</h3><p>La Sala del Tiempo ofrece un acompañamiento individual adaptado al formato de juego y a las dificultades del jugador. Permite trabajar las decisiones y su aplicación en la mesa, más allá de memorizar una tabla.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">¿Qué fuga te cuesta más dinero?</p>
+        <p>El diagnóstico gratis en 9 preguntas: tu fuga n.º 1 al instante, y después tu clasificación completa y la guía de las 7 fugas.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/es/">Vincent Coach Poker</a>
+        <p>Mi misión: ayudar a los jugadores de póker a generar un ingreso regular y duradero en las mesas con el método de la Ecuación 3D.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/mi-historia/">Mi historia</a></li>
+          <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+          <li><a href="/es/coaching-poker/" data-seo="coaching">Coaching de póker</a></li>
+          <li><a href="/es/testimonios/">Testimonios</a></li>
+          <li><a href="/es/blog/">Artículos</a></li>
+          <li><a href="/es/guia-fugas-poker/">Guía de las 7 fugas</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condiciones de venta (en francés)</a> · <a href="/mentions-legales/" hreflang="fr">Aviso legal (en francés)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

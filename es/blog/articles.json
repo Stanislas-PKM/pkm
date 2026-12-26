@@ -49,6 +49,14 @@
     "source_revision": "1797419115182500",
     "title": "Open shove en póker: cuándo ir all-in preflop"
   },
+  "39b42722-00dc-4c7f-8d06-cca316f976e5": {
+    "image_alt": "Sala de póker animada vista desde el borde de una mesa, con varios jugadores manejando cartas y fichas.",
+    "meta_description": "Cuándo foldear en póker: detecta las manos que debes abandonar, calcula las pot odds y la equity y ajusta tu decisión según la posición.",
+    "published_at": "2026-12-26T07:35:15.941024Z",
+    "slug": "cuando-foldear-en-poker",
+    "source_revision": "1797465373622952",
+    "title": "Cuándo foldear en póker: guía para decidir bien"
+  },
   "4847ef91-1571-442a-b789-daae0313bef5": {
     "image_alt": "Jugadores sentados alrededor de mesas en una sala de póker interior.",
     "meta_description": "Qué es una overpair en póker, cómo reconocerla en el flop y cómo ajustar tus apuestas a la textura del tablero y a la acción del rival.",
@@ -67,11 +75,12 @@
   },
   "62578187-8abb-495c-aabd-0d3b59b2595d": {
     "image_alt": "Sala de póker animada, con un jugador sentado en primer plano y otras mesas al fondo.",
-    "meta_description": "Gutshot en póker: qué es, cuántos outs tiene y qué probabilidades hay de acertar. Aprende a calcular las pot odds y a decidir si pagar en el flop.",
+    "meta_description": "Gutshot en póker: qué es, cuántos outs tiene y sus probabilidades. Aprende a evaluar un proyecto de escalera interno y a decidir si pagar en el flop.",
     "published_at": "2026-12-22T07:33:05.366796Z",
     "slug": "gutshot-poker",
-    "source_revision": "1795079378370458",
-    "title": "Gutshot en póker: qué es, probabilidades y cuándo pagar"
+    "source_revision": "1798225612322901",
+    "title": "Gutshot en póker: qué es, probabilidades y cuándo pagar",
+    "updated_at": "2026-12-26T07:35:15.942053Z"
   },
   "661cb3da-da2d-41c0-86e1-161d50def6de": {
     "image_alt": "Una sala de póker llena de gente, con un jugador en primer plano levantando una mano.",
@@ -131,6 +140,14 @@
     "source_revision": "1797347826755876",
     "title": "Cómo gestionar la varianza en el póker y cuidar el bankroll"
   },
+  "b2eb9702-d707-419d-a538-3ac4fb4ee9f0": {
+    "image_alt": "Jugadores sentados alrededor de las mesas en una sala de póker animada.",
+    "meta_description": "Tabla push or fold: aprende a decidir all-in o fold según posición, ciegas, antes e ICM en torneos de póker, con rangos y ejemplos.",
+    "published_at": "2026-12-26T07:35:15.943139Z",
+    "slug": "tabla-push-or-fold",
+    "source_revision": "1797376740759638",
+    "title": "Tabla push or fold: cómo leer los rangos en torneos"
+  },
   "c4576c25-ed2d-49c0-97f2-46118bd3ccac": {
     "image_alt": "Sala de póker interior llena de gente: un jugador en primer plano levanta la mano mientras otras personas rodean las mesas.",
     "meta_description": "Estrategia de torneo de póker: adapta tu juego a las ciegas, a la profundidad del stack, a los perfiles rivales y a la presión de los premios.",
@@ -138,6 +155,14 @@
     "slug": "estrategia-de-torneo-poker",
     "source_revision": "1797419142339433",
     "title": "Estrategia de torneo de póker: adapta tu juego a cada fase"
+  },
+  "c79200ea-62d1-4af0-89df-c7554f564bf8": {
+    "image_alt": "Persona sentada con fichas rosas en una mesa de póker.",
+    "meta_description": "Calcular equity en póker: cuenta tus outs, compara tu equity con las pot odds y decide si pagar es rentable con la regla del 4 y del 2.",
+    "published_at": "2026-12-26T07:35:15.943547Z",
+    "slug": "calcular-equity-poker",
+    "source_revision": "1798184411371641",
+    "title": "Cómo calcular equity y pot odds en póker paso a paso"
   },
   "cdeef3a1-1101-4ea7-abf9-d95ff3b836aa": {
     "image_alt": "Varios jugadores manejan fichas y cartas alrededor de una mesa en una sala de póker.",
@@ -154,6 +179,14 @@
     "slug": "tilt-poker",
     "source_revision": "1797348129002365",
     "title": "Tilt en el póker: cómo mantener la calma en la mesa"
+  },
+  "e084f935-95dd-4a50-8c11-44d92805c952": {
+    "image_alt": "Varios jugadores alrededor de mesas de póker, algunos manipulan cartas y fichas.",
+    "meta_description": "Estrategia en el flop en póker: estructura tus decisiones con ranges, textura del board y referencias simples, sin sacrificar lo importante.",
+    "published_at": "2026-12-26T07:35:15.944090Z",
+    "slug": "estrategia-flop-poker",
+    "source_revision": "1798154147371158",
+    "title": "Estrategia en el flop en póker: simplifica sin perder valor"
   },
   "ff392c70-28bb-4101-96af-7b8810b64641": {
     "image_alt": "Sala de póker interior animada, con una persona sentada en primer plano y varias mesas ocupadas.",

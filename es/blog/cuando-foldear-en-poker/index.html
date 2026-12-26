@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Cuándo foldear en póker: guía para decidir bien · Vincent Coach Poker</title>
+<meta name="description" content="Cuándo foldear en póker: detecta las manos que debes abandonar, calcula las pot odds y la equity y ajusta tu decisión según la posición.">
+<link rel="canonical" href="https://vincentcoachpoker.com/es/blog/cuando-foldear-en-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/es/blog/cuando-foldear-en-poker/">
+<meta property="og:title" content="Cuándo foldear en póker: guía para decidir bien">
+<meta property="og:description" content="Cuándo foldear en póker: detecta las manos que debes abandonar, calcula las pot odds y la equity y ajusta tu decisión según la posición.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Cuándo foldear en póker: guía para decidir bien", "description": "Cuándo foldear en póker: detecta las manos que debes abandonar, calcula las pot odds y la equity y ajusta tu decisión según la posición.", "url": "https://vincentcoachpoker.com/es/blog/cuando-foldear-en-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/es/blog/cuando-foldear-en-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "es", "datePublished": "2026-12-26T07:35:15Z", "dateModified": "2026-12-26T07:35:15Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/es/mi-historia/", "jobTitle": "Coach de póker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/quand-se-coucher-au-poker/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://vincentcoachpoker.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Cuándo foldear en póker: guía para decidir bien", "item": "https://vincentcoachpoker.com/es/blog/cuando-foldear-en-poker/"}]}]}</script>
+<script src="/assets/i18n/es.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/quand-se-coucher-au-poker/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/when-to-fold-in-poker/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/cuando-foldear-en-poker/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/kiedy-pasowac-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/when-to-fold-poker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/when-to-fold-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/quand-se-coucher-au-poker/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuándo foldear preflop?", "acceptedAnswer": {"@type": "Answer", "text": "Foldea las manos débiles cuando tu posición, las subidas previas o el riesgo de quedar dominado hagan difícil jugar la mano. Ten en cuenta también el formato y los perfiles que hay en la mesa."}}, {"@type": "Question", "name": "¿Hay que foldear un top pair ante una apuesta grande?", "acceptedAnswer": {"@type": "Answer", "text": "No automáticamente. Vuelve a leer el board y toda la secuencia, y pregúntate con qué manos peores puede apostar así el rival."}}, {"@type": "Question", "name": "¿Cómo saber si un call es rentable?", "acceptedAnswer": {"@type": "Answer", "text": "Compara la equity estimada de tu mano contra el rango del rival con la equity mínima que exige el precio del call. Incluye las apuestas futuras cuando todavía puedan cambiar el costo real de la decisión."}}, {"@type": "Question", "name": "¿Foldear significa que el rival me hizo un farol?", "acceptedAnswer": {"@type": "Answer", "text": "No. A veces nunca sabrás qué cartas tenía. Un fold se juzga por la información que tenías al decidir, no por lo que se revele después."}}, {"@type": "Question", "name": "¿Puede un programa de mentoría ayudarte a decidir mejor?", "acceptedAnswer": {"@type": "Answer", "text": "La Sala del Tiempo ofrece un programa de mentoría con acompañamiento individual, contenido estructurado y preparación mental para distintos formatos de póker. El acceso es por solicitud, empezando por el diagnóstico gratis, y los resultados dependen de tu compromiso."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/es/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir el menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/es/">Inicio</a></li>
+      <li><a href="/es/mi-historia/">Mi historia</a></li>
+      <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+      <li><a href="/es/testimonios/">Testimonios</a></li>
+      <li><a href="/es/blog/">Artículos</a></li>
+      <li><a class="btn" href="/es/diagnostico/">Diagnóstico gratis</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Idioma : Español"><span data-flag="es">ES</span></summary><span class="lang-list"><a href="/blog/quand-se-coucher-au-poker/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/when-to-fold-in-poker/" hreflang="en" lang="en" data-flag="gb">English</a><span lang="es" data-flag="es" aria-current="true">Español</span><a href="/pl/blog/kiedy-pasowac-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/when-to-fold-poker/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/when-to-fold-poker/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publicado el 26 de diciembre de 2026</span>
+      <h1>Cuándo foldear en póker: guía para decidir bien</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Sala de póker animada vista desde el borde de una mesa, con varios jugadores manejando cartas y fichas." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Resumen:</strong> Foldea cuando el precio que tienes que pagar supera la equity de tu mano contra el rango del rival, o cuando la acción deja tu mano demasiado débil para continuar. Preflop, ten en cuenta tu posición y las subidas. Después del flop, evalúa el board, los stacks, las pot odds y el perfil del rival, sin dejar que decida el ego.</div>
+<p>¿Cuántas fichas más vas a meter para defender una mano que casi no le gana a nada? Para saber <strong>cuándo foldear en póker</strong>, parte de la situación y no del apego a tus cartas. Una <a href="/blog/poker-quelles-mains-jouer/" hreflang="fr">selección de manos según la situación</a> te da una primera referencia, pero tu posición y la acción de los rivales pesan igual de mucho.</p>
+<p>Foldear significa abandonar el bote y no invertir más en esa mano. Las fichas que ya apostaste están perdidas, pero no justifican un nuevo call. La pregunta correcta es sobre la decisión que te queda por tomar: ¿qué puedes ganar, cuánto tienes que pagar y qué manos puede representar el rival?</p>
+<h2>Foldear preflop: tener en cuenta la posición y la acción</h2>
+<p>Estás en posición temprana con una mano débil y todavía quedan varios jugadores por hablar. En esa situación, jugarla te expone a subidas y a decisiones difíciles después del flop. Ante una subida, las manos marginales resultan aún menos atractivas, sobre todo fuera de posición.</p>
+<p>Construye un <strong>rango inicial</strong> según tu lugar en la mesa, el formato y la acción previa. Una mano jugable en el botón no lo es automáticamente en posición temprana. Si varios jugadores ya subieron o pagaron, pregúntate también si tu mano puede quedar dominada, incluso cuando ligas un par.</p>
+<p>Para saber qué manos jugar desde cada posición, <a href="/blog/les-positions-et-leur-importance-dans-le-poker/" hreflang="fr">entender la importancia de las posiciones en el póker</a> te ayuda a relacionar tu decisión con el número de jugadores que hablarán después de ti. Una mano débil, offsuit y difícil de jugar después del flop suele ser candidata al fold, en particular ante una subida grande.</p>
+<p>Foldear preflop no consiste en seguir una tabla de forma mecánica. Una apertura amplia desde el botón, rivales pasivos en las ciegas o una mano suited con buen potencial pueden cambiar la decisión. En cambio, una subida seguida de una resubida suele estrechar los rangos. La pregunta «¿cuándo foldear en póker?» se plantea entonces a partir de tu mano, pero también de la acción que ya has visto.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Persona sentada con una camiseta negra que sostiene fichas rosas en una mesa de póker, con otras personas al fondo." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Después del flop, reevalúa la fuerza real de tu mano</h2>
+<p>Tienes top pair, pero el flop trae varios proyectos y un rival apuesta fuerte. El valor de tu mano no depende solo de su nombre. Un top pair puede ser fuerte en un board seco y volverse frágil si el board está conectado, si quedan varios rivales en la mano o si la apuesta corresponde a un rango sólido.</p>
+<p>Observa la textura del board, los proyectos posibles y las cartas que pueden mejorar tu mano sin mejorar todavía más la del rival. Un proyecto de escalera por el extremo bajo, por ejemplo, puede hacer que completes una combinación vulnerable. Si tu mano mejora, comprueba que todavía pueda ganar contra las manos plausibles del rival.</p>
+<p>Después reconstruye la acción desde el preflop. Una apuesta seguida de una subida y luego de una apuesta grande en el turn cuenta una historia distinta de una simple apuesta de prueba en el flop. Para decidir mejor, tómate el tiempo de comparar esa secuencia con la <strong>fuerza relativa</strong> de tu mano y con las manos con las que el rival puede apostar de esa forma.</p>
+<p>Una mano grande no te obliga a pagar hasta el river. Si las acciones sucesivas eliminan casi todas las manos a las que le ganas, foldear un overpair o un top pair puede ser mejor que un call basado en la esperanza de que sea un farol. Tu lectura sigue siendo una estimación, no una certeza, pero debe apoyarse en acciones coherentes.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-39b42722-00dc-4c7f-8d06-cca316f976e5-img-2.webp" alt="Infografía en tres pasos para evaluar la posición, el rango del rival y el precio del call antes de foldear." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Calcular el precio del call con las pot odds</h2>
+<p>Puedes valorar un call comparando lo que tienes que pagar con el bote final. Si el bote tiene 100 € antes de una apuesta rival de 50 €, tienes que pagar 50 € para intentar ganar 200 € en total, incluido tu call. Necesitas entonces cerca de un 25 % de equity para llegar al punto de equilibrio, antes de considerar las apuestas futuras y el rake.</p>
+<p>Las <strong>pot odds</strong> expresan esa relación entre el precio del call y el bote que puedes ganar. Para calcularlas, divide lo que tienes que pagar entre el bote final después de tu call. La guía de la <a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" rel="noopener noreferrer" target="_blank">World Poker Federation</a> también trata la comparación entre esa cifra y la equity necesaria para pagar.</p>
+<p>Ese umbral no lo decide todo por sí solo. En el flop o el turn, a veces quedan apuestas por venir. Un proyecto que parece rentable al precio inmediato puede costar más si tienes que abandonar ante una nueva apuesta. Por el contrario, lo que puedes ganar de más cuando mejoras tu mano también cuenta, pero no lo des por hecho sin una razón concreta.</p>
+<p>Una regla práctica: estima tus probabilidades contra un <strong>rango rival</strong> y compáralas con el precio que te ofrecen. Un recurso de PokerStars sobre la <a href="https://www.pokerstars.fr/poker/learn/strategies/equite-poker/" rel="noopener noreferrer" target="_blank">equity en el póker</a> relaciona este cálculo con las manos posibles del rival y las cartas que quedan por salir. La equity se calcula contra un rango de manos, no solo contra la mano concreta que temes.</p>
+<h2>Leer el rango del rival antes de elegir entre call y fold</h2>
+<p>Un rival sube preflop, apuesta en un flop seco y luego frena en una carta que completa un proyecto. Otro paga preflop y acelera de golpe en un board peligroso. Esas secuencias no representan lo mismo. Anota las tendencias que observes, pero evita convertir una sola acción en una certeza sobre las cartas que tiene.</p>
+<p>Para estimar el rango, pregúntate qué manos habría jugado el rival de esa manera antes del flop y cuáles seguirían apostando en este board. Ve descartando poco a poco las combinaciones poco probables. Si tu par solo le gana a unos pocos faroles posibles, mientras que varias manos de valor encajan con la línea, el fold se vuelve más interesante.</p>
+<p>Unas notas simples sobre las tendencias de un jugador pueden ayudarte a comparar sus acciones de una mano a otra. Este video habla de la importancia de tomar notas en la mesa.</p><figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/68aSOJE7Fhk?rel=0&amp;playsinline=1" title="L’importance des notes à table ! #cashgamepoker #poker #casino" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>La importancia de las notas en la mesa. #cashgamepoker #poker #casino</figcaption></figure>
+
+<p>En cada decisión, separa tu lectura de tu preferencia. «Creo que va de farol» no basta: precisa qué faroles son creíbles, con qué frecuencia aparecen y si tu mano bloquea ciertas combinaciones. Una estimación imperfecta pero estructurada vale más que un call motivado solo por el miedo a que te farolen.</p>
+<h2>Mantener la cabeza fría y distinguir entre call, fold y all-in</h2>
+<p>Acabas de perder varias manos y una mano mediana parece por fin darte la oportunidad de recuperarte. Es justo el momento de frenar. El <strong>ego</strong>, el aburrimiento o el <strong>tilt</strong> pueden convertir una decisión estratégica en una reacción a la mano anterior.</p>
+<p>Antes de un call grande, resume en pocas palabras la secuencia del rival, las manos de valor posibles y los faroles creíbles. Si no encuentras casi ninguna mano peor que la tuya, o si el precio que te piden supera tu estimación de equity, foldea. Si quieres <a href="/blog/comment-gerer-ses-emotions-au-poker/" hreflang="fr">gestionar mejor tus emociones en la mesa</a>, haz de esa pausa un hábito y no una reacción tardía.</p>
+<p>Tampoco confundas pagar un all-in con hacer tu propio all-in. Al pagar, comparas tu equity con el precio del call. Al empujar, añades la posibilidad de que el rival foldee, lo que se llama <strong>fold equity</strong>. Un artículo de estrategia de <a href="https://www.cardplayer.com/wp-content/uploads/2026/02/39_04_web.pdf#page=50" rel="noopener noreferrer" target="_blank">Card Player</a> formaliza esta diferencia distinguiendo los escenarios en los que los rivales foldean de aquellos en los que pagan.</p>
+<p>En torneo, el tamaño de tu stack y las consecuencias de una eliminación también influyen en la elección. Un stack corto no significa que debas pagar cualquier apuesta, y un fold no siempre es mejor que una jugada agresiva. Evalúa las opciones disponibles según la posición, los stacks efectivos y la presión de las ciegas, sin aplicar mecánicamente una regla pensada para el cash game.</p>
+<section class="article-conclusion"><h2>Un método sencillo antes de foldear</h2><p>Para decidir si foldeas, parte de tu posición, de la acción y de las manos que el rival puede representar. Después del flop, compara tu equity estimada con el precio del call y ten en cuenta las apuestas que aún pueden llegar. Si tu razonamiento se apoya sobre todo en las fichas ya invertidas, en el ego o en las ganas de recuperarte, haz una pausa y vuelve a evaluar la mano.</p></section>
+<section class="brand-cta"><h2>Estructura tus decisiones en la mesa</h2><p>Un error aislado rara vez es el único problema: las pérdidas repetidas suelen venir de un rango mal evaluado, de un cálculo incompleto o de una reacción emocional. Para trabajar estas decisiones, nuestro enfoque une estrategia, lectura de rivales y preparación mental, según el formato que juegas.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Sala del Tiempo es un programa de mentoría con acompañamiento individual, contenido estructurado y una comunidad de jugadores. El acceso es por solicitud, empezando por el diagnóstico gratis, para ver si encaja con tus objetivos. Puedes empezar por <a href="/es/diagnostico/">hacer un balance de tu juego con un diagnóstico de póker</a> y después ver si un programa de mentoría personalizado es para ti. La progresión depende de tu compromiso y de cómo apliques el método, y no se garantiza ningún resultado económico.</p></section>
+<section class="article-faq"><h2>Preguntas frecuentes</h2><h3>¿Cuándo foldear preflop?</h3><p>Foldea las manos débiles cuando tu posición, las subidas previas o el riesgo de quedar dominado hagan difícil jugar la mano. Ten en cuenta también el formato y los perfiles que hay en la mesa.</p><h3>¿Hay que foldear un top pair ante una apuesta grande?</h3><p>No automáticamente. Vuelve a leer el board y toda la secuencia, y pregúntate con qué manos peores puede apostar así el rival.</p><h3>¿Cómo saber si un call es rentable?</h3><p>Compara la equity estimada de tu mano contra el rango del rival con la equity mínima que exige el precio del call. Incluye las apuestas futuras cuando todavía puedan cambiar el costo real de la decisión.</p><h3>¿Foldear significa que el rival me hizo un farol?</h3><p>No. A veces nunca sabrás qué cartas tenía. Un fold se juzga por la información que tenías al decidir, no por lo que se revele después.</p><h3>¿Puede un programa de mentoría ayudarte a decidir mejor?</h3><p>La Sala del Tiempo ofrece un programa de mentoría con acompañamiento individual, contenido estructurado y preparación mental para distintos formatos de póker. El acceso es por solicitud, empezando por el diagnóstico gratis, y los resultados dependen de tu compromiso.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">¿Qué fuga te cuesta más dinero?</p>
+        <p>El diagnóstico gratis en 9 preguntas: tu fuga n.º 1 al instante, y después tu clasificación completa y la guía de las 7 fugas.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/es/">Vincent Coach Poker</a>
+        <p>Mi misión: ayudar a los jugadores de póker a generar un ingreso regular y duradero en las mesas con el método de la Ecuación 3D.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/mi-historia/">Mi historia</a></li>
+          <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+          <li><a href="/es/coaching-poker/" data-seo="coaching">Coaching de póker</a></li>
+          <li><a href="/es/testimonios/">Testimonios</a></li>
+          <li><a href="/es/blog/">Artículos</a></li>
+          <li><a href="/es/guia-fugas-poker/">Guía de las 7 fugas</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condiciones de venta (en francés)</a> · <a href="/mentions-legales/" hreflang="fr">Aviso legal (en francés)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
