@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ポーカー プッシュフォールドチャートの見方とレンジの使い方 · Vincent Coach Poker</title>
+<meta name="description" content="ポーカーのプッシュフォールドチャートで、ポジション、ブラインド、アンテ、ICMに応じたオールインかフォールドかの判断を解説します。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/push-fold-chart/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/push-fold-chart/">
+<meta property="og:title" content="ポーカー プッシュフォールドチャートの見方とレンジの使い方">
+<meta property="og:description" content="ポーカーのプッシュフォールドチャートで、ポジション、ブラインド、アンテ、ICMに応じたオールインかフォールドかの判断を解説します。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ポーカー プッシュフォールドチャートの見方とレンジの使い方", "description": "ポーカーのプッシュフォールドチャートで、ポジション、ブラインド、アンテ、ICMに応じたオールインかフォールドかの判断を解説します。", "url": "https://vincentcoachpoker.com/ja/blog/push-fold-chart/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/push-fold-chart/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "ja", "datePublished": "2026-12-26T13:31:48Z", "dateModified": "2026-12-26T13:31:48Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/tableau-push-or-fold/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ポーカー プッシュフォールドチャートの見方とレンジの使い方", "item": "https://vincentcoachpoker.com/ja/blog/push-fold-chart/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/tableau-push-or-fold/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/push-fold-chart/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/tabla-push-or-fold/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/tabela-push-or-fold/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/push-fold-chart/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/tableau-push-or-fold/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どのくらいのスタックからプッシュフォールドチャートを使えばいい?", "acceptedAnswer": {"@type": "Answer", "text": "通常のレイズがフロップ後に打ちにくくなるほど、スタックが浅くなったときに役立ちます。正確な目安は、ポジション、アンテ、戦略に残しておく選択肢によって変わります。"}}, {"@type": "Question", "name": "シャブレンジはどのポジションでも同じ?", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。アーリーポジションでは後ろに残るプレイヤーが多く、ボタンでは少なくなります。そのため、ポジションによってオールインが有効なハンドは変わります。"}}, {"@type": "Question", "name": "6maxと9maxで同じチャートを使える?", "acceptedAnswer": {"@type": "Answer", "text": "前提を確認せずに使うことはできません。席数によって、ポジションとまだアクションできる相手の数が変わります。"}}, {"@type": "Question", "name": "コールレンジとシャブレンジはなぜ違う?", "acceptedAnswer": {"@type": "Answer", "text": "オールインは全員が降りればポットを取れますが、コールはショーダウンで勝たなければなりません。オールインするのに十分なハンドが、相手のオールインにコールするほど強いとは限りません。"}}, {"@type": "Question", "name": "プッシュフォールドのレンジを、サポートを受けながら練習するには?", "acceptedAnswer": {"@type": "Answer", "text": "時の部屋は、プレイヤーの形式と課題に合わせたマンツーマン指導を提供します。表を暗記するだけでなく、判断とその実践に取り組めます。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/tableau-push-or-fold/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/push-fold-chart/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/tabla-push-or-fold/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pl/blog/tabela-push-or-fold/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月26日公開</span>
+      <h1>ポーカー プッシュフォールドチャートの見方とレンジの使い方</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="にぎやかなポーカールームでテーブルを囲んで座るプレイヤーたち" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約:</strong> プッシュフォールドチャートは、ポジションとスタックの深さに応じて、どのハンドでオールインし、どのハンドでフォールドするかを示します。プリフロップの目安として役立ちますが、前提の確認が欠かせません。すでに入っているアクション、アンテ、プレイヤー数、ICMの影響をチェックしましょう。レンジはどんな場面にも通用する指示ではなく、状況に合わせて調整する出発点です。</div>
+<p>10BBのとき、ボタンならプレイできるハンドでも、アーリーポジションではフォールドになることがあります。ポジションによってコールされる可能性のある相手の数が変わり、オールインの価値も変わるからです。こうしたプリフロップの判断を練習するには、<a href="/ja/blog/open-shove-poker/">ポーカーのオープンシャブのチャート</a>の記事も参考になります。オープンシャブの場面を解説していて、プッシュフォールドの目安を補ってくれます。</p>
+<p><strong>プッシュフォールドチャート</strong>は、スタックが浅くて通常のレイズが打ちにくいときに役立ちます。ただし、チャートはバブルや相手のタイプ、取りうるすべてのアクションを自動で反映してくれるわけではありません。レンジを使う前に、そのチャートが何を前提にしているのかを知っておく必要があります。大切なのは、ハンドの一覧を丸暗記することではなく、場面を正確に見極めて、それに合ったチャートを使うことです。</p>
+<h2>プッシュフォールドチャートは何のために使う?</h2>
+<p>最初にアクションするプレイヤーで、スタックが浅い。判断が、オールインかフォールドかの二択になることがあります。この二択がプリフロップの<strong>プッシュフォールド</strong>です。オールインすれば、ブラインドとアンテをすぐに獲得できますし、コールされたらショーダウンでポットを争います。フォールドすれば残りのチップは守れますが、すでにあるポットは諦めることになります。</p>
+<p>チャートは、場面ごとに<strong>シャブレンジ</strong>を割り当てています。シャブレンジとは、推奨アクションがオールインになるハンドの集まりのことです。レイズ後に残るスタックが少ないとき、その場の思いつきで判断してしまうのを防ぐのが主な役割です。スタックが浅いときに判断がどう変わるかを知りたい方は、<a href="/blog/le-jeu-en-tournoi-a-moins-de-13bb/" hreflang="fr">13BB未満のトーナメントの戦い方</a>の記事もご覧ください。</p>
+<p>「<a href="https://upswingpoker.com/push-fold-tournament-strategy-charts/" target="_blank" rel="noopener noreferrer">プッシュフォールドチャート</a>」とは、一般にポジションとスタックの深さごとのハンドの表を指します。マスはペア、スーテッド、オフスーツの組み合わせに対応しています。チャートによっては、あるマスがオールインかフォールドかを示し、別の表ではオールインにコールできるハンドを示します。見ているのがどのアクションの表なのかを必ず確認してください。プッシュする判断とコールする判断は同じではありません。</p>
+<h2>ポジションとスタックに応じてレンジをどう読む?</h2>
+<p>まず自分のスタックを<strong>ビッグブラインド</strong>の数で数え直し、次に自分のポジションと自分より前のアクションを確認します。オープンシャブのチャートが使えるのは、自分の番まで誰もレイズしていない場合だけです。オープンやオールインが先に入っているときは、その流れに合ったレンジを見る必要があります。相手の数も、コールに必要な額も変わるからです。</p>
+<p>ポジションが重要なのは、アーリーポジションのほうがボタンよりも後ろにアクションするプレイヤーが多いからです。後ろに残る人数が多いほど、オールインしたあとで強いハンドに当たるリスクが高まります。そのため、同じスタックなら、<a href="https://fr.pokernews.com/strategie/statistiques-poker-evaluer-ranges-preflop-pfr-position-12031.htm" target="_blank" rel="noopener noreferrer">シャブレンジ</a>は一般にアーリーポジションで絞られ、レイトポジションに向かって広がります。スモールブラインドでは、ビッグブラインドの存在とその打ち方によっても判断が変わります。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="室内のポーカーテーブルでピンクのチップを手にしている人" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>10BBの「プッシュフォールドレンジ」は、ポジションと直前のアクションを確認せずに、どの場面にもそのままコピーできるわけではありません。同じスタックの深さでも、あるハンドがボタンならオールイン、ラウンドの早い段階ならフォールドということがあります。こうした判断をプリフロップのハンド全体の中に位置づけるには、<a href="/blog/tableau-de-range-poker/" hreflang="fr">ポーカーのレンジ表</a>の記事も参考になります。</p>
+<p>トーナメント用のプッシュフォールドチャートは、テーブルの形式にも合っている必要があります。9人用に計算された表を、6人のゲームにそのまま当てはめることはできません。ポジションも、自分の後ろにいるプレイヤーの数も違うからです。正確なスタックの深さも確認しましょう。5BBのレンジは、10BBや15BBのレンジと入れ替えられません。</p>
+<h2>チャートを使う前に、どんな前提を確認する?</h2>
+<p>ハンドを選ぶ前に、次の4つを確認します。スタックの大きさ、ポジション、すでに入っているアクション、そしてアンテです。アンテがあると、コールされずに獲得できるポットが大きくなります。アンテありで計算されたチャートは、アンテなしのチャートとは違うレンジを示すことがあります。</p>
+<p>そのチャートがチップ単位で考えているのか、賞金の配分まで考慮しているのかも見てください。<strong>チップEV</strong>のレンジは、得るチップと失うチップで判断を評価します。バブルや大きなペイジャンプが近づくと、<strong>ポーカーのICM</strong>が加わり、脱落がトーナメントの賞金価値に与える影響が反映されます。同じオールインでも、ほかのプレイヤーのスタックが短いときなどは、魅力が下がることがあります。</p>
+<p>最後に、シャブレンジとコールレンジを区別してください。オールインする側は、相手が降りれば勝てます。一方、コールする側はショーダウンで勝たなければなりません。オールインのレンジに入っているハンドが、相手のオールインにコールできるほど強いとは限りません。迷ったときは、2つの表を比べる前に前提を読み直しましょう。</p>
+<h2>どんなときにプッシュフォールドの枠を超える?</h2>
+<p>二択のチャートは、オールインかフォールドかの判断をシンプルにしてくれます。ただし、すべてのスタックの深さが、この2つの選択肢だけで済むわけではありません。スタックが増えるにつれて、ポジションや状況によっては、小さめのレイズやリンプも戦略に入ってくることがあります。それらの選択肢が重要になる深さで、シャブの表を完全な戦略として使うと、大事な判断を見落とすおそれがあります。</p>
+<p>テーブルの流れも大切です。自分の後ろのプレイヤーがよくコールしてくるなら、オールインが対決なしでポットを取れる可能性は下がります。逆に、よくフォールドする相手なら、オールインの圧力の価値は上がります。こうした調整は基本のレンジに取って代わるものではなく、基本のレンジを実際のハンドの状況に近づけるためのものです。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-b2eb9702-d707-419d-a538-3ac4fb4ee9f0-img-2.webp" alt="ポジション、スタック、直前のアクション、アンテまたはICMを確認する4ステップの図解" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>適切な<strong>レンジ表</strong>を選ぶには、ポジション、スタックの深さ、出発点となる前提が明記されているかを確認してください。<a href="/blog/ranges-poker-pdf/" hreflang="fr">ポーカーのレンジのPDF</a>は復習用の資料として使えますが、印刷した表はあくまで土台です。アクションとトーナメントの状況の分析に代わるものではありません。</p>
+<h2>レンジを確かな判断につなげるには?</h2>
+<p>長いリストを一度に覚えようとせず、何度も出てくる場面から練習しましょう。ポジションとスタックの深さを1つ選び、オールインとフォールドの境目に近いハンドを見つけて、自分の前のアクションが表の想定と合っているかを確認します。この方法なら、読み間違いに気づきやすくなります。</p>
+<p>複数の選択肢の間で何度も迷うなら、自分の形式に合ったサポートが役に立つかもしれません。マスを暗唱するのではなく、自分の判断を分析できるからです。時の部屋は、マンツーマン指導、体系立てたコンテンツ、確率に基づく判断の方法を備えたメンタリングプログラムです。Vincent Bellepaumeは、2025年にテーブルで100,000ユーロ以上の利益を出したと述べています。これは本人の結果であり、指導を受けるプレイヤーへの結果の約束ではありません。</p>
+<section class="article-conclusion"><h2>プッシュフォールドチャートのまとめ</h2><p>自分のポジション、スタック、いまのアクションに合ったチャートを選べば、<strong>プッシュフォールドチャート</strong>はプリフロップの目安になります。アンテの有無と、チップEVで考えているのかICMで考えているのかを確認しましょう。リンプ、レイズ、相手のタイプによって場面が変わるときは、マスをそのまま機械的に当てはめず、自分の判断を調整してください。</p></section>
+<section class="brand-cta"><h2>ポーカーの上達を体系立てる</h2><p>レンジを知っているだけでは、トーナメントをうまく戦うには足りないことがあります。そのレンジが当てはまる場面を見分け、ICMの圧力の影響を測り、テーブルのプレイヤーの癖を理解することも必要です。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>時の部屋は、コーチによるメンタリング、マンツーマン指導、そして各プレイヤーの形式と課題に合わせた方法を組み合わせたプログラムです。参加は申し込み制で、まず無料診断から始まります。このメンタリングプログラムが自分の目標に合うか知りたい方は、<a href="/ja/poker-coaching/">時の部屋をご覧ください</a>。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>どのくらいのスタックからプッシュフォールドチャートを使えばいい?</h3><p>通常のレイズがフロップ後に打ちにくくなるほど、スタックが浅くなったときに役立ちます。正確な目安は、ポジション、アンテ、戦略に残しておく選択肢によって変わります。</p><h3>シャブレンジはどのポジションでも同じ?</h3><p>いいえ。アーリーポジションでは後ろに残るプレイヤーが多く、ボタンでは少なくなります。そのため、ポジションによってオールインが有効なハンドは変わります。</p><h3>6maxと9maxで同じチャートを使える?</h3><p>前提を確認せずに使うことはできません。席数によって、ポジションとまだアクションできる相手の数が変わります。</p><h3>コールレンジとシャブレンジはなぜ違う?</h3><p>オールインは全員が降りればポットを取れますが、コールはショーダウンで勝たなければなりません。オールインするのに十分なハンドが、相手のオールインにコールするほど強いとは限りません。</p><h3>プッシュフォールドのレンジを、サポートを受けながら練習するには?</h3><p>時の部屋は、プレイヤーの形式と課題に合わせたマンツーマン指導を提供します。表を暗記するだけでなく、判断とその実践に取り組めます。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

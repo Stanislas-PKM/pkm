@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ポーカーのポットオッズとエクイティの計算方法 · Vincent Coach Poker</title>
+<meta name="description" content="ポーカーのポットオッズとエクイティの計算方法を解説。アウツを数え、コールの価格と勝率を比べて、コールが割に合うか判断します。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/pot-odds-equity-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/pot-odds-equity-poker/">
+<meta property="og:title" content="ポーカーのポットオッズとエクイティの計算方法">
+<meta property="og:description" content="ポーカーのポットオッズとエクイティの計算方法を解説。アウツを数え、コールの価格と勝率を比べて、コールが割に合うか判断します。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ポーカーのポットオッズとエクイティの計算方法", "description": "ポーカーのポットオッズとエクイティの計算方法を解説。アウツを数え、コールの価格と勝率を比べて、コールが割に合うか判断します。", "url": "https://vincentcoachpoker.com/ja/blog/pot-odds-equity-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/pot-odds-equity-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp", "inLanguage": "ja", "datePublished": "2026-12-26T13:31:48Z", "dateModified": "2026-12-26T13:31:48Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ポーカーのポットオッズとエクイティの計算方法", "item": "https://vincentcoachpoker.com/ja/blog/pot-odds-equity-poker/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/calcular-equity-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/pot-odds-e-equity-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/pot-odds-equity-berechnen/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/calcolare-pot-odds-equity-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/shansy-banka-i-ekviti-v-pokere/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/pot-odds-equity-poker/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/pot-odds-equity-poker/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ポットオッズを計算する式は何ですか。", "acceptedAnswer": {"@type": "Answer", "text": "コールする額を、コール後の総ポットで割ります。単純化した計算では、パーセントで出た結果が、必要なエクイティの基準になります。"}}, {"@type": "Question", "name": "ポーカーでアウツはどう数えますか。", "acceptedAnswer": {"@type": "Answer", "text": "最高のハンドになる可能性が高い残りのカードを数えます。相手も強くするカードは除き、複数のドローで共有されるアウツを二重に数えないようにします。"}}, {"@type": "Question", "name": "4倍と2倍のルールはいつ使いますか。", "acceptedAnswer": {"@type": "Answer", "text": "フロップではリバーまでに引ける確率を見積もるために4を掛け、ターンではリバーのために2を掛けます。結果はあくまで近似で、レンジに対する自分のエクイティを完全に測ったものではありません。"}}, {"@type": "Question", "name": "ポットオッズだけでコールを決めてよいですか。", "acceptedAnswer": {"@type": "Answer", "text": "ポットオッズは、コールの価格と最終ポットから必要な基準を示します。相手のレンジ、汚れたアウツ、あとのラウンドで来うるベットによって、判断が変わることもあります。"}}, {"@type": "Question", "name": "時の部屋はこうした判断をどう扱いますか。", "acceptedAnswer": {"@type": "Answer", "text": "時の部屋は、一人ひとりに合わせたサポート、確率に基づく意思決定の方法、プレイヤーのコミュニティを組み合わせます。指導は、プレイ形式や参加者の課題に合わせて調整できます。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/calculer-sa-cote-et-son-equite/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/es/blog/calcular-equity-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/pot-odds-e-equity-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/pot-odds-equity-berechnen/" hreflang="de" lang="de" data-flag="de">Deutsch</a><a href="/it/blog/calcolare-pot-odds-equity-poker/" hreflang="it" lang="it" data-flag="it">Italiano</a><a href="/ru/blog/shansy-banka-i-ekviti-v-pokere/" hreflang="ru" lang="ru" data-flag="ru">Русский</a><a href="/pl/blog/pot-odds-equity-poker/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月26日公開</span>
+      <h1>ポーカーのポットオッズとエクイティの計算方法</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="ポーカーテーブルでピンクのチップを持って座っている人。" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>ポーカーのポットオッズとエクイティを計算するには、ハンドの推定エクイティを、コールする額と最終的なポットから決まる必要エクイティと比べます。まず有効なアウツを数え、残りのカードに応じて4倍または2倍のルールを使い、そのうえで相手のレンジや汚れたアウツを考慮して見積もりを調整します。</div>
+<p>フラッシュドローは本当にコールして割に合うのでしょうか。直感だけに頼らず<strong>ポットオッズとエクイティを計算する</strong>には、コールのコストと自分が勝つ確率を分けて考えます。<a href="/blog/calcul-proba-poker/" hreflang="fr">ポーカーの確率、アウツ、オッズの計算</a>の記事が、この考え方の土台になります。</p>
+<p>やり方は単純に見えますが、自分のハンドを改善するアウツが相手も助けることがあります。さらに、フロップでの見積もりは、ターンとリバーを無料で見られるという意味ではありません。PokerNewsのオッズ解説も、コールに必要な額と獲得できるポットを比べるという原則を示しています。</p>
+<h2>ハンドのエクイティとは何を測るのか</h2>
+<p>ワンペア、ドロー、完成したハンドのいずれでも、<strong>ハンドのエクイティ</strong>は、相手のカードと残りのカードに対して、そのハンドがポットのどれだけを理論上得られるかを表します。勝ちだけでなく、ポットの分割も含まれます。エクイティが40%なら、同じ状況が何度も繰り返されたとき、平均してポットの40%を得られるという意味です。</p>
+<p>エクイティは常に、誰を相手にしているかで変わります。特定のハンドが相手の場合と、<strong>相手のレンジ</strong>（相手が持ちうるハンドの集まり）が相手の場合とでは、自分のハンドの価値が違います。相手のカードはわからないので、そのアクション、ポジション、ハンドの流れからレンジを推定します。</p>
+<p>アウツによる計算は、ドローを追うときに便利な近道です。勝てるカードを引く確率を見積もれますが、レンジに対するエクイティ全体やポットが分割される可能性まで自動的に測れるわけではありません。</p>
+<h2>ドローを過大評価せずにアウツを数える</h2>
+<p>たとえばフロップでのフラッシュドローは、通常9枚のカードでフラッシュが完成します。オープンエンドのストレートドローは多くの場合8アウツ、ガットショット（1つの数字だけでストレートが完成するドロー）は4アウツです。<a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" target="_blank" rel="noopener noreferrer">World Poker Federation</a>はこれらの目安を示したうえで、アウツの質はボードと相手によって変わると指摘しています。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c79200ea-62d1-4af0-89df-c7554f564bf8-img-1.webp" alt="ポーカーマットの上でカードとチップのそばに置かれたプレイヤーの手。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>ただし数えるのは<strong>クリーンなアウツ</strong>だけです。フラッシュを完成させるカードが、相手により強いフラッシュを与えることもあります。ストレートを完成させるカードが、相手にさらに強いストレートを残すこともあります。2つのドローが同じカードを共有している場合、そのカードは1回だけ数えます。</p>
+<p>アウツの数は、具体的な問いに答えるものでなければなりません。残りのカードのうち、推定した相手のレンジに対して本当に勝てるハンドになるのはどれか、ということです。ガットショットなら、コールが割に合うかを決める前に<a href="/ja/blog/gutshot-poker/">ガットショットのオッズ</a>を確認するとよいでしょう。</p>
+<h2>ポットオッズとコールに必要なエクイティを計算する</h2>
+<p>ベットの前にポットが80チップあるとします。相手が40をベットし、あなたはコールするために40を払います。コール前のポットは120、コール後は160になります。したがって<strong>コールに必要なエクイティ</strong>は40 ÷ 160、つまり25%です。</p>
+<p>一般的な式は「コールする額 ÷ コール後の最終ポット」です。この例のポットオッズは、120対40、つまり3対1の比率でも表せます。PokerNewsのオッズ解説では、この比率からパーセントへの変換が説明されています。</p>
+<p>エクイティが25%の基準を超えていれば、支払うべきベットがもう残っておらずショーダウンまで進むという単純化した計算では、そのコールは有利です。あとで新たなベットが来る可能性があるなら、この計算だけですべては決まりません。状況、残りのカード、求められる額を改めて評価し直す必要があります。</p>
+<h2>4倍と2倍のルールは慎重に使う</h2>
+<p>テーブルでは、<strong>4倍と2倍のルール</strong>を使えば、アウツをすばやく確率の見積もりに変えられます。フロップではアウツに4を掛けると、リバーまでに引ける確率の目安になります。ターンでは2を掛けると、リバーで引ける確率の目安になります。</p>
+<p>フロップで9アウツなら、この近道ではリバーまでで約36%です。ターンで同じ9アウツなら、次のカードで約18%になります。<a href="https://nyccami.org/wp-content/uploads/2016/02/Mathematics-of-Poker-Basic-Equity-Calculations-and-Estimates1.pdf#page=6" target="_blank" rel="noopener noreferrer">ポーカーの応用数学の資料</a>では、こうした簡易的な見積もりを正確な組み合わせ計算と突き合わせています。</p>
+<p>この近道が見積もるのは、アウツを引く確率であり、相手のレンジ全体に対する実際のエクイティとは限りません。アウツの多いドローでは過大評価になることもあります。フロップで、ターンまでしか見られないコールに対して、リバーまでの2枚分の見積もりをそのまま当てはめてはいけません。2枚分の近道が向いているのは、オールインのときや、残りのベットがないときです。</p>
+<h2>レンジとハンドのその後に合わせて計算を調整する</h2>
+<p>フラッシュが完成したものの、そのカードが相手にも有利に働くアウツだったとします。このとき実際のエクイティは、自分のアウツだけで出した見積もりより低くなることがあります。<strong>相手のレンジ</strong>、ブロッカー、ポットが分割される可能性が、ドローの価値を変えます。</p>
+<p>ハンドを振り返るときは、次の順番で進めます。</p>
+<ol>
+<li>観察したアクションから相手のレンジを推定する。</li>
+<li>本当に勝てるハンドになるアウツを数える。</li>
+<li>コール後のポットに対するコールの価格を計算する。</li>
+<li>その基準を自分のエクイティと比べ、次のカードでハンドを評価し直す。</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c79200ea-62d1-4af0-89df-c7554f564bf8-img-2.webp" alt="アウツを数え、コールを計算し、エクイティを比べ、ターンで再評価する手順を示したチェックリストのイラスト。" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>そのあとは、エクイティ計算ツールを使えば、あるハンドと別のハンド、またはレンジとの正確なエクイティを確認できます。確率を実際の判断に生かす練習には、<a href="/blog/comment-prendre-des-decisions-grace-aux-probabilites-au-poker/" hreflang="fr">確率を使ってより良い判断をする方法</a>の記事が、このハンドの振り返りの方法をさらに深めてくれます。</p>
+<section class="article-conclusion"><h2>コールするかどうかを決める基本の習慣</h2><p>有効なアウツを数え、自分のベットを最終ポットに含めてコールの価格を計算し、その基準を相手のレンジに対する自分のエクイティと比べます。4倍と2倍のルールはすばやい見積もりになりますが、ベット、アウツ、残りのカードが変わったときの再評価の代わりにはなりません。</p></section>
+<section class="brand-cta"><h2>判断の方法をさらに磨く</h2><p>一度きりの計算を超えて進みたいなら、私たちのマンツーマン指導が、ハンドの各段階で確率、相手の読み、判断をつなげます。時の部屋は、一人ひとりに合わせたサポート、方法論のコンテンツ、コミュニティを組み合わせ、キャッシュゲーム、トーナメント、その他の形式に合わせた取り組みを行います。参加は申し込み制で、無料診断から始まります。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Vincent Bellepaumeの経歴には、マイクロステークスのNL2とNL5でのグラインドが含まれます。本人は2025年にテーブルで10万ユーロ以上の利益を上げたと述べていますが、これは個人の結果であり、あなたの結果を保証するものではありません。目標や判断について整理したい方は、<a href="/ja/diagnostic/">ポーカーのプレイを無料診断でチェックする</a>ことができます。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>ポットオッズを計算する式は何ですか。</h3><p>コールする額を、コール後の総ポットで割ります。単純化した計算では、パーセントで出た結果が、必要なエクイティの基準になります。</p><h3>ポーカーでアウツはどう数えますか。</h3><p>最高のハンドになる可能性が高い残りのカードを数えます。相手も強くするカードは除き、複数のドローで共有されるアウツを二重に数えないようにします。</p><h3>4倍と2倍のルールはいつ使いますか。</h3><p>フロップではリバーまでに引ける確率を見積もるために4を掛け、ターンではリバーのために2を掛けます。結果はあくまで近似で、レンジに対する自分のエクイティを完全に測ったものではありません。</p><h3>ポットオッズだけでコールを決めてよいですか。</h3><p>ポットオッズは、コールの価格と最終ポットから必要な基準を示します。相手のレンジ、汚れたアウツ、あとのラウンドで来うるベットによって、判断が変わることもあります。</p><h3>時の部屋はこうした判断をどう扱いますか。</h3><p>時の部屋は、一人ひとりに合わせたサポート、確率に基づく意思決定の方法、プレイヤーのコミュニティを組み合わせます。指導は、プレイ形式や参加者の課題に合わせて調整できます。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
