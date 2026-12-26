@@ -59,11 +59,12 @@
   },
   "62578187-8abb-495c-aabd-0d3b59b2595d": {
     "image_alt": "Belebter Pokerraum mit einem Spieler im Vordergrund und weiteren Tischen im Hintergrund.",
-    "meta_description": "Gutshot Poker erklärt: Outs, Wahrscheinlichkeiten und Pot Odds eines inneren Straight Draws, damit du auf dem Flop richtig über den Call entscheidest.",
+    "meta_description": "Gutshot Poker erklärt: Outs und Wahrscheinlichkeiten eines inneren Straight Draws und wann ein Call auf dem Flop profitabel ist.",
     "published_at": "2026-12-24T09:33:03.389448Z",
     "slug": "gutshot-poker",
-    "source_revision": "1795079378370458",
-    "title": "Gutshot Poker: Outs, Odds und wann sich ein Call lohnt"
+    "source_revision": "1798225612322901",
+    "title": "Gutshot Poker: Definition, Odds und Outs",
+    "updated_at": "2026-12-26T09:34:38.674822Z"
   },
   "661cb3da-da2d-41c0-86e1-161d50def6de": {
     "image_alt": "Ein überfüllter Pokerraum, im Vordergrund hebt ein Spieler eine Hand.",
@@ -72,6 +73,14 @@
     "slug": "lag-poker",
     "source_revision": "1797722084787409",
     "title": "LAG Poker: Bedeutung, Strategie und Unterschied zu TAG"
+  },
+  "6713b0ae-3b5a-45b8-8dd4-fb3dff83133f": {
+    "image_alt": "Volle Pokerhalle mit mehreren Tischen und einem Spieler im Vordergrund",
+    "meta_description": "Poker Strategie an Loose-Tischen: Passe Ranges, Einsätze und Bluffs an, um passive und aggressive Gegner auszunutzen.",
+    "published_at": "2026-12-26T09:34:38.675722Z",
+    "slug": "poker-strategie-loose-tische",
+    "source_revision": "1797636220279712",
+    "title": "Poker Strategie an Loose-Tischen: Wichtige Anpassungen"
   },
   "7f832c2e-a890-44e2-87b2-cbb28645db73": {
     "image_alt": "Belebter Pokerraum, im Vordergrund eine Person und im Hintergrund mehrere Tische.",
@@ -114,6 +123,22 @@
     "source_revision": "1797419142339433",
     "title": "Turnierstrategie Poker: Spiel an jede Phase anpassen"
   },
+  "c79200ea-62d1-4af0-89df-c7554f564bf8": {
+    "image_alt": "Person hält rosa Chips an einem Pokertisch.",
+    "meta_description": "Pot Odds berechnen leicht gemacht: Zähle deine Outs und vergleiche deine Equity mit dem Preis des Calls, um zu entscheiden, ob Mitgehen sich lohnt.",
+    "published_at": "2026-12-26T09:34:38.676256Z",
+    "slug": "pot-odds-equity-berechnen",
+    "source_revision": "1798184411371641",
+    "title": "Pot Odds und Equity berechnen: So geht's beim Poker"
+  },
+  "cdeef3a1-1101-4ea7-abf9-d95ff3b836aa": {
+    "image_alt": "Mehrere Spieler hantieren in einem Pokerraum mit Chips und Karten an einem Tisch.",
+    "meta_description": "Bankroll Management Poker: Es gibt kein universell gutes BRM. So passt du Grenzen an Format, Varianz und dein Risiko an.",
+    "published_at": "2026-12-26T09:34:38.676809Z",
+    "slug": "bankroll-management-poker-brm",
+    "source_revision": "1797664828037816",
+    "title": "Bankroll Management Poker: Gibt es ein richtiges BRM?"
+  },
   "d65ab0e1-e483-4464-a174-0ca73406e828": {
     "image_alt": "Gut besuchter Pokerraum mit einem Spieler im Vordergrund und weiteren Tischen im Hintergrund.",
     "meta_description": "Tilt im Poker erkennen und vermeiden: Auslöser finden, früh pausieren und mit einer Routine impulsive Entscheidungen am Tisch stoppen.",
@@ -121,6 +146,14 @@
     "slug": "tilt-poker-vermeiden",
     "source_revision": "1797348129002365",
     "title": "Tilt im Poker vermeiden: So behältst du die Nerven"
+  },
+  "e084f935-95dd-4a50-8c11-44d92805c952": {
+    "image_alt": "Mehrere Spieler an Pokertischen, einige halten Karten und Chips in den Händen.",
+    "meta_description": "Flop Strategie im Poker strukturieren: Ranges, Board-Textur und einfache Orientierungspunkte, ohne wichtige Entscheidungen zu opfern.",
+    "published_at": "2026-12-26T09:34:38.677202Z",
+    "slug": "flop-strategie-poker-vereinfachen",
+    "source_revision": "1798154147371158",
+    "title": "Flop Strategie Poker: vereinfachen, ohne Value zu verlieren"
   },
   "ff392c70-28bb-4101-96af-7b8810b64641": {
     "image_alt": "Belebter Pokersaal mit einer Person im Vordergrund und mehreren besetzten Tischen.",

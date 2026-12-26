@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker Strategie an Loose-Tischen: Wichtige Anpassungen · Vincent Coach Poker</title>
+<meta name="description" content="Poker Strategie an Loose-Tischen: Passe Ranges, Einsätze und Bluffs an, um passive und aggressive Gegner auszunutzen.">
+<link rel="canonical" href="https://vincentcoachpoker.com/de/blog/poker-strategie-loose-tische/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/de/blog/poker-strategie-loose-tische/">
+<meta property="og:title" content="Poker Strategie an Loose-Tischen: Wichtige Anpassungen">
+<meta property="og:description" content="Poker Strategie an Loose-Tischen: Passe Ranges, Einsätze und Bluffs an, um passive und aggressive Gegner auszunutzen.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker Strategie an Loose-Tischen: Wichtige Anpassungen", "description": "Poker Strategie an Loose-Tischen: Passe Ranges, Einsätze und Bluffs an, um passive und aggressive Gegner auszunutzen.", "url": "https://vincentcoachpoker.com/de/blog/poker-strategie-loose-tische/", "mainEntityOfPage": "https://vincentcoachpoker.com/de/blog/poker-strategie-loose-tische/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "de", "datePublished": "2026-12-26T09:34:38Z", "dateModified": "2026-12-26T09:34:38Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/de/mein-weg/", "jobTitle": "Poker Coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://vincentcoachpoker.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker Strategie an Loose-Tischen: Wichtige Anpassungen", "item": "https://vincentcoachpoker.com/de/blog/poker-strategie-loose-tische/"}]}]}</script>
+<script src="/assets/i18n/de.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/loose-table-poker-strategy/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/estrategia-mesas-loose-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/estrategia-poker-mesas-loose/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/poker-strategie-loose-tische/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/strategia-pokera-luzne-stoly/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/loose-table-poker-strategy/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/texas-holdem-loose-table-strategy/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Sollte man an einem Loose-Tisch immer enger spielen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein, du solltest vor allem die marginalen Hände reduzieren, die gegen mehrere Gegner schwer zu spielen sind. Manche spekulativen Hände behalten ihren Reiz in Position, zu niedrigem Preis und mit ausreichenden Implied Odds."}}, {"@type": "Question", "name": "Wie erkennt man einen passiven Loose-Spieler?", "acceptedAnswer": {"@type": "Answer", "text": "Er geht in viele Pots, limpt, checkt oder callt aber öfter, als er raist. Bestätige dieses Profil anhand seiner gezeigten Hände und, wenn du einen Tracker nutzt, anhand der Differenz zwischen seinem VPIP und PFR."}}, {"@type": "Question", "name": "Sind Bluffs gegen Calling Stations verboten?", "acceptedAnswer": {"@type": "Answer", "text": "Sie sind nicht verboten, aber ihre Fold Equity ist meist zu gering, um dein Hauptplan zu sein. Bevorzuge Value-Bets und bewerte deine Hand neu, wenn dieses Profil ungewöhnliche Aggressivität zeigt."}}, {"@type": "Question", "name": "Sind kleine Paare in Multiway-Pots profitabel?", "acceptedAnswer": {"@type": "Answer", "text": "Sie können es werden, wenn der Call wenig kostet, die Stacks tief sind und deine Gegner deine Sets bezahlen. Vermeide dennoch Situationen, in denen ein Raise hinter dir oder dominierte Draws deinen Erwartungswert stark verschlechtern."}}, {"@type": "Question", "name": "Wie strukturierst du deinen Fortschritt an diesen Tischen?", "acceptedAnswer": {"@type": "Answer", "text": "Arbeite jeweils an einer Anpassung anhand tatsächlich gespielter Hände und prüfe dann, ob sich deine Hypothese bestätigt. Unser Mentoring-Programm, der Raum der Zeit, verbindet die Diagnose deiner Leaks, das Lesen der Gegner und eine Entscheidungsmatrix in persönlicher Betreuung. Der Zugang erfolgt auf Bewerbung, mit einer Betreuung, die zu deinem Format passt."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/de/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/de/">Startseite</a></li>
+      <li><a href="/de/mein-weg/">Mein Weg</a></li>
+      <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+      <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+      <li><a href="/de/blog/">Blog</a></li>
+      <li><a class="btn" href="/de/diagnose/">Kostenlose Diagnose</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Sprache : Deutsch"><span data-flag="de">DE</span></summary><span class="lang-list"><a href="/blog/comment-ajuster-votre-strategie-sur-des-tables-de-poker-loose/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/loose-table-poker-strategy/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/estrategia-mesas-loose-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/estrategia-poker-mesas-loose/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><span lang="de" data-flag="de" aria-current="true">Deutsch</span><a href="/pl/blog/strategia-pokera-luzne-stoly/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/loose-table-poker-strategy/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/texas-holdem-loose-table-strategy/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Veröffentlicht am 26. Dezember 2026</span>
+      <h1>Poker Strategie an Loose-Tischen: Wichtige Anpassungen</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Volle Pokerhalle mit mehreren Tischen und einem Spieler im Vordergrund" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Zusammenfassung:</strong> Am Loose-Tisch solltest du marginale Hände enger spielen, deine Raise-Größen anpassen und Value-Bets gegenüber Bluffs bevorzugen. Gegen passive Spieler lässt du dominierte Hände zahlen und nutzt deine Implied Odds in Position. Gegen aggressive Profile wählst du deine Calls genauer aus und lässt ihre Einsätze deine starken Pots füllen.</div>
+<p>Warum verlieren deine üblichen Raises an Wirkung, wenn fast alle mitgehen? An einem Loose-Tisch liegt das Problem nicht an deinen Karten, sondern an einer <strong>Poker-Strategie für Loose-Tische</strong>, die die Profile der Gegner ignoriert. Um deine Antworten zu strukturieren, kannst du dir unsere Methode ansehen, wie du <a href="/blog/comment-exploiter-les-fish/" hreflang="fr" title="Comment exploiter un fish au poker avec méthode et sang-froid">Loose-Spieler mit Methode ausnutzt</a>.</p>
+<p>Wer an einem Loose-Tisch spielt, muss die Anzahl der gespielten Hände von der tatsächlichen Aggressivität trennen. Ein Spieler, der oft limpt und callt, stellt dich vor andere Probleme als ein Gegner, der ständig raist. Deine Position, die Zahl der Beteiligten und die Stack-Tiefe bestimmen dann, wie profitabel jede Entscheidung ist.</p>
+<h2>Passive und aggressive Loose-Spieler unterscheiden</h2>
+<p>Die erste Beobachtung gilt der vorherrschenden Aktion, nicht einem allgemeinen Etikett. Passive Loose-Spieler gehen in viele Pots, limpen dann, checken oder callen. Aggressive Loose-Spieler spielen ebenfalls viele Hände, raisen und setzen aber deutlich häufiger.</p>
+<p>Diese Unterscheidung zwischen passiven und aggressiven Tischen, die <a href="https://www.thepokerbank.com/strategy/general/loose-table/" rel="noopener noreferrer" target="_blank">The Poker Bank</a> erläutert, verhindert, dass du zwei gegensätzliche Dynamiken mit derselben Korrektur behandelst. An einem passiven Tisch werden Pots oft kaum geraist und sind stark umkämpft. An einem aggressiven Tisch wachsen sie schneller und Re-Raises sind häufig.</p>
+<table>
+<tbody><tr><th>Profil</th><th>Beobachtbare Anzeichen</th><th>Wichtigste Anpassung</th></tr>
+<tr><td>Loose-passiv</td><td>Häufige Limps und Calls, wenige Raises</td><td>Value-Bets, weniger Bluffs</td></tr>
+<tr><td>Loose-aggressiv</td><td>Raises, 3-Bets und wiederholte Einsätze</td><td>Selektive Calls, Fallen mit starken Händen</td></tr>
+</tbody></table>
+<p>Um diese Einschätzung zu schärfen, hilft dir unser Leitfaden, <a href="/blog/comment-detecter-rapidement-un-recreatif-dun-reg-highlights-128/" hreflang="fr" title="Comment détecter rapidement un joueur récréatif au poker">Freizeitspieler schnell zu erkennen</a>, und zwar anhand ihrer sichtbaren Gewohnheiten. Achte vor allem auf die Hände, die am Showdown gezeigt werden, denn sie bestätigen oder korrigieren deinen ersten Eindruck.</p>
+<h2>Preflop-Ranges und Raise-Größen anpassen</h2>
+<p>Du raist mit Pocket Assen und vier Gegner callen. Deine Hand bleibt stark, aber der Flop wird gefährlicher und dein Raise hat den Pot nicht isoliert. Das <strong>Sizing</strong> muss deshalb einem klaren Ziel dienen.</p>
+<p>Gegen passive Profile kann ein größerer Raise den Value deiner starken Hände erhöhen. Du solltest ihn nicht mit der unrealistischen Hoffnung begründen, alle anderen zum Fold zu bringen. Mit dominierten Mittelhänden, etwa einem Ass mit schwachem Kicker, engst du deine Range einfach ein.</p>
+<p>Gegen einen aggressiven Spieler bevorzugst du Hände, die einen Re-Raise gut aushalten. Deine 4-Bets bleiben selektiv und hängen von seiner 3-Bet-Frequenz, euren Positionen und den effektiven Stacks ab. Eine spekulative Hand verliert oft an Wert, wenn hinter dir mehrere Raises möglich bleiben.</p>
+<p>In beiden Fällen empfehlen wir dir, <a href="/blog/le-jeu-serre-aggressif-en-holdem-nl-shorthanded/" hreflang="fr" title="Jeu serré-agressif en Hold’em NL shorthanded : méthode">einen tight-aggressiven Ansatz zu wählen</a>, ohne aus Selektivität Passivität zu machen. Um dein Spiel anzupassen, notiere das Ergebnis jedes Sizings, statt eine automatische Regel anzuwenden.</p>
+<h2>Multiway-Pots und spekulative Hände verstehen</h2>
+<p>Ein Multiway-Pot vereint mindestens drei Spieler. Kleine Paare und suited Connectors können dort an Wert gewinnen, weil ein Set oder ein starker Draw manchmal besser bezahlt wird. Diese Aufwertung macht aber keinen Call automatisch richtig.</p>
+<p>Auf dem Button mit 6♥ 5♥ kannst du nach zwei Limps einen Call in Betracht ziehen, wenn der Preis niedrig ist. Diese Option wird weniger attraktiv, wenn hinter dir ein Raise wahrscheinlich bleibt. Aus früher Position setzt dich dieselbe Hand außerdem mehreren Gegnern ohne Position aus.</p>
+<p>Berücksichtige auch die <strong>umgekehrten Implied Odds</strong>. Ein Draw kann eine Hand vervollständigen, die trotzdem dominiert bleibt, und ein Set kann gegen ein höheres Set verlieren. Die Postflop-Spielbarkeit zählt genauso viel wie der Name deiner Starthand.</p>
+<h2>Position, Pot Odds und Implied Odds nutzen</h2>
+<p>Die Rechnung beginnt mit dem unmittelbaren Preis. Wenn der Pot 12 bb enthält und du 4 bb zahlen musst, entspricht dein Call 25 % des finalen Pots von 16 bb. Du brauchst also mindestens 25 % Equity, um auf der Gewinnschwelle zu liegen, ohne künftige Gewinne und Positionseffekte.</p>
+<p>Die Analyse von <a href="https://combinaisonpoker.fr/strategie/multiway/" rel="noopener noreferrer" target="_blank">Combinaison Poker</a> hebt hervor, dass Multiway-Pots die direkten Odds, die Implied Odds und die <strong>Fold Equity</strong> verändern. Implied Odds bestehen also nicht darin, sich einen großen Gewinn vorzustellen. Sie setzen voraus, dass du einschätzt, wer mit welcher Hand zahlt und welcher Stack tatsächlich gewinnbar ist.</p>
+<p>In später <strong>Position</strong> erhältst du mehr Informationen, bevor du entscheidest. Du kannst außerdem den Preis kontrollieren, indem du hinten checkst. Im Cash Game verstärken tiefe Stacks den Reiz mancher spekulativer Hände. Im Turnier verlangen der Blind-Druck und der Wert der Chips mehr Vorsicht.</p>
+<h2>Value-Bets bevorzugen und Bluffs begrenzen</h2>
+<p>Gegen eine Calling Station muss dein Bluff eine Hand zum Fold bringen, die zu oft zahlt. Die Fold Equity ist also gering. Deine besten Hände und etwas dünnere <strong>Value-Bets</strong> werden zur Hauptquelle deines Profits.</p>
+<p>Wähle eine Größe, die schwächere Hände tatsächlich zahlen können. Es ist sinnlos, nur zum „Schützen“ groß zu setzen, wenn der Gegner ohnehin nicht foldet. Umgekehrt solltest du einem unerwarteten Raise eines sonst passiven Spielers Glauben schenken.</p>
+<p>Gegen aggressive Loose-Spieler ändert sich die Anpassung. Deine Bluff-Catcher dürfen häufiger callen, wenn ihre Bluff-Ranges wirklich breit sind. Mit einer sehr starken Hand lässt du sie manchmal zuerst setzen, bevor du raist.</p>
+<p>Unser Artikel zu diesem Profil erklärt, wie du <a href="/blog/pourquoi-vous-perdez-trop-souvent-contre-les-fishs-calling-stations/" hreflang="fr" title="Pourquoi perdez-vous contre une calling station au poker ?">dein Spiel gegen eine Calling Station anpasst</a>. So kannst du jeden Einsatz an eine beobachtete Tendenz knüpfen, statt an eine automatische Gewohnheit.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/vqcYgshGZNg?rel=0&amp;playsinline=1" title="Les Secrets Pour Gagner Gros au Poker : Stratégies Simples qui Rapportent" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Les Secrets Pour Gagner Gros au Poker : Stratégies Simples qui Rapportent</figcaption></figure>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Spieler mit rosa Chips an einem Pokertisch in einem schwach beleuchteten Raum" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Varianz und Bankroll am Loose-Tisch managen</h2>
+<p>Multiway-Pots erhöhen die Häufigkeit von Bad Beats und die Größe der Schwankungen. Ein schlechtes Ergebnis in einer Hand beweist also nicht, dass deine Anpassung schlecht war. Beurteile zuerst die Qualität der Entscheidung anhand der verfügbaren Informationen.</p>
+<p>Lege deine Poker-<strong>Bankroll</strong> getrennt von deinen persönlichen Ausgaben fest. Bestimme im Voraus das Limit und die Zahl der Buy-ins, die du zu riskieren bereit bist. Wenn eine Session deine Konzentration verschlechtert, verlasse den Tisch, statt zu versuchen, das Verlorene zurückzuholen.</p>
+<p>Markiere nach der Session drei Arten von Händen: verpassten Value, wenig glaubwürdige Bluffs und zu weite Calls. Dieser kurze Rückblick verhindert, dass du nur aus dem gewonnenen oder verlorenen Betrag Schlüsse ziehst. Er liefert dir außerdem konkrete Beispiele zum Nacharbeiten.</p>
+<h2>Deinen Anpassungsplan während der Session umsetzen</h2>
+<p>Ein einfacher Plan hindert dich daran, nach jedem Bad Beat deinen Stil zu ändern. Er muss flexibel genug bleiben, um neue Beobachtungen aufzunehmen. Vier Kontrollpunkte genügen, um deine nächste Session zu strukturieren.</p>
+<ol>
+<li>Beobachte, wer limpt, wer callt und wer raist, und notiere die gezeigten Hände.</li>
+<li>Passe deine Ranges und Sizings an Position und Zahl der Gegner an.</li>
+<li>Bevorzuge Value gegen passive Profile und wähle deine Bluff-Catcher gegen aggressive Profile sorgfältig aus.</li>
+<li>Überprüfe nach der Session einige Entscheidungen, ohne deinen ganzen Plan wegen eines einzigen Ergebnisses zu ändern.</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-6713b0ae-3b5a-45b8-8dd4-fb3dff83133f-img-2.webp" alt="Checkliste in vier Schritten, um die Strategie an einem Loose-Pokertisch anzupassen" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<section class="article-conclusion"><h2>Eine dauerhafte Anpassung aufbauen</h2><p>Eine wirksame <strong>Poker-Strategie für Loose-Tische</strong> beginnt mit einer genauen Einschätzung der Profile. Sie verbindet angepasste Ranges, ein begründetes Sizing und die Nutzung der Odds, ohne jeden Multiway-Pot zur Einladung für einen Bluff zu machen. Dein bester Anhaltspunkt bleibt die Entscheidung: Wenn du erklären kannst, warum du setzt, callst oder foldest, bist du auf dem richtigen Weg.</p></section>
+<section class="brand-cta"><h2>Finde das Leak, das dein Spiel am meisten kostet</h2><p>Wenn sich deine Anpassungen noch darauf beschränken, enger zu spielen, ohne genaue Analyse, kann das Problem in deiner Handauswahl, deiner Einschätzung der Profile oder deinem Umgang mit Multiway-Pots liegen. Eine Diagnose verknüpft diese Symptome mit deinen tatsächlichen Entscheidungen, im Live-Cash-Game wie online.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Unsere kostenlose Diagnose besteht aus 9 Fragen und zeigt dir sofort dein wichtigstes Leak, ohne E-Mail-Adresse. Außerdem erhältst du dein Ranking der 7 Leaks und einen PDF-Leitfaden. Für persönliche Betreuung verbindet unser Mentoring-Programm, der Raum der Zeit, individuelles Coaching, eine Community und die 3D-Gleichung, nur auf Bewerbung. Du kannst <a href="/de/diagnose/">die kostenlose Diagnose deiner Poker-Strategie machen</a>.</p></section>
+<section class="article-faq"><h2>Häufig gestellte Fragen</h2>
+<h3>Sollte man an einem Loose-Tisch immer enger spielen?</h3>
+<p>Nein, du solltest vor allem die marginalen Hände reduzieren, die gegen mehrere Gegner schwer zu spielen sind. Manche spekulativen Hände behalten ihren Reiz in Position, zu niedrigem Preis und mit ausreichenden Implied Odds.</p>
+<h3>Wie erkennt man einen passiven Loose-Spieler?</h3>
+<p>Er geht in viele Pots, limpt, checkt oder callt aber öfter, als er raist. Bestätige dieses Profil anhand seiner gezeigten Hände und, wenn du einen Tracker nutzt, anhand der Differenz zwischen seinem VPIP und PFR.</p>
+<h3>Sind Bluffs gegen Calling Stations verboten?</h3>
+<p>Sie sind nicht verboten, aber ihre Fold Equity ist meist zu gering, um dein Hauptplan zu sein. Bevorzuge Value-Bets und bewerte deine Hand neu, wenn dieses Profil ungewöhnliche Aggressivität zeigt.</p>
+<h3>Sind kleine Paare in Multiway-Pots profitabel?</h3>
+<p>Sie können es werden, wenn der Call wenig kostet, die Stacks tief sind und deine Gegner deine Sets bezahlen. Vermeide dennoch Situationen, in denen ein Raise hinter dir oder dominierte Draws deinen Erwartungswert stark verschlechtern.</p>
+<h3>Wie strukturierst du deinen Fortschritt an diesen Tischen?</h3>
+<p>Arbeite jeweils an einer Anpassung anhand tatsächlich gespielter Hände und prüfe dann, ob sich deine Hypothese bestätigt. Unser Mentoring-Programm, der Raum der Zeit, verbindet die Diagnose deiner Leaks, das Lesen der Gegner und eine Entscheidungsmatrix in persönlicher Betreuung. Der Zugang erfolgt auf Bewerbung, mit einer Betreuung, die zu deinem Format passt.</p>
+</section>
+
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Welcher Leak kostet dich am meisten?</p>
+        <p>Die kostenlose Diagnose in 9 Fragen: sofort dein Leak Nr. 1, danach deine vollständige Rangliste und der Guide zu den 7 Leaks.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/de/">Vincent Coach Poker</a>
+        <p>Meine Mission: Pokerspielern zu helfen, mit der Methode der 3D-Gleichung ein regelmäßiges, dauerhaftes Einkommen am Tisch aufzubauen.</p>
+      </div>
+      <div>
+        <h3>Netzwerke</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/de/">Startseite</a></li>
+          <li><a href="/de/mein-weg/">Mein Weg</a></li>
+          <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+          <li><a href="/de/poker-coaching/" data-seo="coaching">Poker Coaching</a></li>
+          <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+          <li><a href="/de/blog/">Blog</a></li>
+          <li><a href="/de/poker-leaks-ratgeber/">Guide zu den 7 Leaks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">AGB (auf Französisch)</a> · <a href="/mentions-legales/" hreflang="fr">Impressum (auf Französisch)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

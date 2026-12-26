@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Pot Odds und Equity berechnen: So geht&#x27;s beim Poker · Vincent Coach Poker</title>
+<meta name="description" content="Pot Odds berechnen leicht gemacht: Zähle deine Outs und vergleiche deine Equity mit dem Preis des Calls, um zu entscheiden, ob Mitgehen sich lohnt.">
+<link rel="canonical" href="https://vincentcoachpoker.com/de/blog/pot-odds-equity-berechnen/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/de/blog/pot-odds-equity-berechnen/">
+<meta property="og:title" content="Pot Odds und Equity berechnen: So geht&#x27;s beim Poker">
+<meta property="og:description" content="Pot Odds berechnen leicht gemacht: Zähle deine Outs und vergleiche deine Equity mit dem Preis des Calls, um zu entscheiden, ob Mitgehen sich lohnt.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Pot Odds und Equity berechnen: So geht's beim Poker", "description": "Pot Odds berechnen leicht gemacht: Zähle deine Outs und vergleiche deine Equity mit dem Preis des Calls, um zu entscheiden, ob Mitgehen sich lohnt.", "url": "https://vincentcoachpoker.com/de/blog/pot-odds-equity-berechnen/", "mainEntityOfPage": "https://vincentcoachpoker.com/de/blog/pot-odds-equity-berechnen/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp", "inLanguage": "de", "datePublished": "2026-12-26T09:34:38Z", "dateModified": "2026-12-26T09:34:38Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/de/mein-weg/", "jobTitle": "Poker Coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://vincentcoachpoker.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Pot Odds und Equity berechnen: So geht's beim Poker", "item": "https://vincentcoachpoker.com/de/blog/pot-odds-equity-berechnen/"}]}]}</script>
+<script src="/assets/i18n/de.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/calcular-equity-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/pot-odds-e-equity-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/pot-odds-equity-berechnen/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Welche Formel nutze ich, um die Pot Odds zu berechnen?", "acceptedAnswer": {"@type": "Answer", "text": "Teile den zu zahlenden Betrag durch den Gesamtpot nach deinem Call. Das Ergebnis in Prozent entspricht der Equity-Schwelle, die du in einer vereinfachten Rechnung erreichen musst."}}, {"@type": "Question", "name": "Wie zählt man seine Outs beim Poker?", "acceptedAnswer": {"@type": "Answer", "text": "Zähle die verbleibenden Karten, die dir wahrscheinlich die beste Hand geben. Streiche Karten, die auch den Gegner verbessern, und zähle ein Out, das mehrere Draws teilen, nicht doppelt."}}, {"@type": "Question", "name": "Wann nutzt man die Viererregel und die Zweierregel?", "acceptedAnswer": {"@type": "Answer", "text": "Nutze den Multiplikator vier auf dem Flop, um die Chance bis zum River zu schätzen, und zwei auf dem Turn für den River. Das Ergebnis bleibt eine Näherung und keine vollständige Messung deiner Equity gegen eine Range."}}, {"@type": "Question", "name": "Reichen die Pot Odds, um zu entscheiden, ob man mitgeht?", "acceptedAnswer": {"@type": "Answer", "text": "Sie liefern die nötige Schwelle aus dem Preis des Calls und dem finalen Pot. Die gegnerische Range, verunreinigte Outs und mögliche Wetten auf den späteren Straßen können die Entscheidung ebenfalls ändern."}}, {"@type": "Question", "name": "Wie geht der Raum der Zeit an diese Entscheidungen heran?", "acceptedAnswer": {"@type": "Answer", "text": "Der Raum der Zeit verbindet persönliche Betreuung, eine auf Wahrscheinlichkeiten gestützte Entscheidungsmethode und eine Community von Spielern. Die Betreuung kann an das Spielformat und an die Schwierigkeiten des Teilnehmers angepasst werden."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/de/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/de/">Startseite</a></li>
+      <li><a href="/de/mein-weg/">Mein Weg</a></li>
+      <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+      <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+      <li><a href="/de/blog/">Blog</a></li>
+      <li><a class="btn" href="/de/diagnose/">Kostenlose Diagnose</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Sprache : Deutsch"><span data-flag="de">DE</span></summary><span class="lang-list"><a href="/blog/calculer-sa-cote-et-son-equite/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/es/blog/calcular-equity-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/pot-odds-e-equity-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><span lang="de" data-flag="de" aria-current="true">Deutsch</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Veröffentlicht am 26. Dezember 2026</span>
+      <h1>Pot Odds und Equity berechnen: So geht&#x27;s beim Poker</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Person hält rosa Chips an einem Pokertisch." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Zusammenfassung:</strong> Um Pot Odds und Equity zu berechnen, vergleichst du die geschätzte Equity deiner Hand mit der Schwelle, die sich aus dem Betrag zum Mitgehen und dem finalen Pot ergibt. Zähle zuerst die nützlichen Outs, wende die Viererregel oder die Zweierregel je nach verbleibenden Karten an und passe die Schätzung dann an die gegnerische Range und mögliche verunreinigte Outs an.</div>
+<p>Gibt dir ein Flush Draw wirklich den richtigen Preis zum Mitgehen? Wenn du <strong>Pot Odds und Equity berechnen</strong> willst, ohne dich nur auf dein Bauchgefühl zu verlassen, trenne die Kosten des Calls von deiner Gewinnwahrscheinlichkeit. Unser Beitrag zum <a href="/blog/calcul-proba-poker/" hreflang="fr">Berechnen von Wahrscheinlichkeiten, Outs und Pot Odds beim Poker</a> legt die Grundlagen für diese Überlegung.</p>
+<p>Das Vorgehen wirkt einfach, aber ein Out, das deine Hand verbessert, kann auch dem Gegner helfen. Außerdem heißt eine Schätzung auf dem Flop nicht immer, dass du Turn und River gratis siehst. Der Pot-Odds-Leitfaden von PokerNews erklärt das Prinzip: Setze die Kosten fürs Mitgehen ins Verhältnis zum Pot, den du gewinnen könntest.</p>
+<h2>Was misst die Equity einer Hand?</h2>
+<p>Du hältst ein Paar, einen Draw oder eine fertige Hand: Die <strong>Equity deiner Hand</strong> drückt ihren theoretischen Anteil am Pot gegenüber den gegnerischen Karten und den noch auszuteilenden Karten aus. Sie berücksichtigt Siege und geteilte Pots. Eine Equity von 40 % bedeutet, dass deine Hand in dieser Situation im Durchschnitt 40 % des Pots erhält, wenn sie sich wiederholen würde.</p>
+<p>Die Equity hängt immer davon ab, wogegen du spielst. Deine Hand kann gegen eine bestimmte Hand einen anderen Wert haben als gegen eine <strong>gegnerische Range</strong>, also die Gesamtheit der Hände, die der andere Spieler plausibel halten kann. Da du seine Karten nicht kennst, schätzt du diese Range anhand seiner Aktion, seiner Position und des Verlaufs der Hand.</p>
+<p>Die Berechnung auf Basis der Outs ist eine nützliche Abkürzung, wenn du einem Draw nachläufst. Sie schätzt deine Chance, eine Karte zu treffen, die dich gewinnen lässt, misst aber nicht automatisch deine gesamte Equity gegen eine Range und auch nicht die Möglichkeit eines Split Pots.</p>
+<h2>Outs zählen, ohne den Draw zu überschätzen</h2>
+<p>Ein Flush Draw auf dem Flop hat zum Beispiel in der Regel neun Karten, die deinen Flush vervollständigen. Ein offener Straight Draw hat oft acht Outs, ein Gutshot, bei dem nur ein einziger Kartenwert die Straße komplettiert, hat vier. Die <a href="https://worldpokerfederation.org/poker/how-to-play-poker/strategy/pot-odds-in-poker-complete-guide/" target="_blank" rel="noopener noreferrer">World Poker Federation</a> stellt diese Richtwerte vor und erinnert daran, dass die Qualität der Outs vom Board und vom Gegner abhängt.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c79200ea-62d1-4af0-89df-c7554f564bf8-img-1.webp" alt="Hand eines Spielers neben Karten und Chips auf einem Pokertisch." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>Zähle aber nur die <strong>sauberen Outs</strong>. Eine Karte, die deinen Flush komplettiert, kann dem Gegner auch einen höheren Flush geben. Eine Karte, die deine Straße komplettiert, kann manchmal eine noch höhere Straße beim Gegner hinterlassen. Wenn zwei Draws gemeinsame Karten haben, zähle jede Karte nur einmal.</p>
+<p>Die Anzahl der Outs muss also eine konkrete Frage beantworten: Welche verbleibenden Karten geben dir tatsächlich eine gewinnende Hand gegen die geschätzte Range? Bei einem Gutshot kannst du außerdem <a href="/de/blog/gutshot-poker/">die Odds eines Gutshots verstehen</a>, bevor du entscheidest, ob sich der Preis fürs Mitgehen rechtfertigt.</p>
+<h2>Pot Odds und die nötige Equity zum Mitgehen berechnen</h2>
+<p>Angenommen, im Pot liegen vor dem Einsatz 80 Chips. Dein Gegner setzt 40 und du musst 40 zahlen, um mitzugehen. Der Pot beträgt vor deinem Call 120 und danach 160. Deine <strong>nötige Equity zum Mitgehen</strong> beträgt also 40 ÷ 160, das sind 25 %.</p>
+<p>Die allgemeine Formel lautet: zu zahlender Betrag ÷ finaler Pot nach deinem Call. In diesem Beispiel lassen sich die Pot Odds auch als Verhältnis von 120 zu 40 ausdrücken, also 3 zu 1. Der Pot-Odds-Leitfaden von PokerNews erklärt den Übergang vom Verhältnis zum Prozentwert.</p>
+<p>Liegt deine Equity über der Schwelle von 25 %, ist der Call in einer vereinfachten Rechnung profitabel, in der kein weiterer Einsatz mehr kommt und die Hand zum Showdown geht. Kann später noch ein Einsatz kommen, entscheidet diese Rechnung nicht allein: Du musst die Situation, die verbleibenden Karten und den geforderten Betrag neu bewerten.</p>
+<h2>Die Viererregel und die Zweierregel mit Vorsicht nutzen</h2>
+<p>Am Tisch verwandelt die <strong>Viererregel und Zweierregel</strong> Outs schnell in eine Schätzung. Auf dem Flop multiplizierst du die Outs mit vier, um deine Chance zu schätzen, bis zum River zu treffen. Auf dem Turn multiplizierst du sie mit zwei, um deine Chance auf dem River zu schätzen.</p>
+<p>Mit neun Outs auf dem Flop ergibt die Abkürzung etwa 36 % bis zum River. Mit denselben neun Outs auf dem Turn ergibt sie etwa 18 % für die nächste Karte. Ein Skript zur <a href="https://nyccami.org/wp-content/uploads/2016/02/Mathematics-of-Poker-Basic-Equity-Calculations-and-Estimates1.pdf#page=6" target="_blank" rel="noopener noreferrer">angewandten Mathematik des Pokers</a> stellt diese schnellen Schätzungen den exakten kombinatorischen Berechnungen gegenüber.</p>
+<p>Diese Abkürzung schätzt die Wahrscheinlichkeit, deine Outs zu treffen, nicht unbedingt deine tatsächliche Equity gegen die gesamte gegnerische Range. Bei Draws mit vielen Outs kann sie die Chance außerdem überschätzen. Vergleiche auf dem Flop die Schätzung für zwei Karten nicht automatisch mit einem Call, der dir nur den Turn sichert. Die Abkürzung über zwei Karten passt vor allem dann, wenn du All-in bist oder die Wetten beendet sind.</p>
+<h2>Die Berechnung an die Range und den weiteren Verlauf anpassen</h2>
+<p>Stell dir vor, du triffst deinen Flush, aber eine Karte auf dem Board erscheint als günstiges Out für den Gegner. Deine tatsächliche Equity kann dann niedriger sein als die Schätzung allein anhand deiner Outs. Die <strong>gegnerische Range</strong>, Blocker und Split-Möglichkeiten verändern den Wert des Draws.</p>
+<p>Um eine Hand nachzubereiten, gehst du so vor:</p>
+<ol>
+<li>Schätze die gegnerische Range anhand der beobachteten Aktion.</li>
+<li>Zähle die Outs, die dir tatsächlich eine gewinnende Hand geben.</li>
+<li>Berechne den Preis des Calls im Verhältnis zum Pot nach deinem Mitgehen.</li>
+<li>Vergleiche die Schwelle mit deiner Equity und bewerte die Hand bei der nächsten Karte neu.</li>
+</ol>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c79200ea-62d1-4af0-89df-c7554f564bf8-img-2.webp" alt="Illustrierte Checkliste zum Zählen der Outs, Berechnen des Calls, Vergleichen der Equity und Neubewerten auf dem Turn." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>Ein Equity-Rechner kann anschließend die exakte Equity einer Hand gegen eine andere Hand oder gegen eine Range überprüfen. Wenn du üben willst, Wahrscheinlichkeiten auf Entscheidungen am Tisch anzuwenden, vertieft unser Artikel über <a href="/blog/comment-prendre-des-decisions-grace-aux-probabilites-au-poker/" hreflang="fr">bessere Entscheidungen dank Wahrscheinlichkeiten</a> diese Methode der Nachbereitung.</p>
+<section class="article-conclusion"><h2>Der richtige Reflex für die Entscheidung zum Mitgehen</h2><p>Zähle die nützlichen Outs, berechne den Preis des Calls, nachdem du deinen Einsatz in den finalen Pot eingerechnet hast, und vergleiche diese Schwelle dann mit deiner Equity gegen die gegnerische Range. Die Viererregel und die Zweierregel liefern eine schnelle Schätzung, ersetzen aber keine Neubewertung, wenn sich der Einsatz, die Outs oder die verbleibenden Karten ändern.</p></section>
+<section class="brand-cta"><h2>Bring deine Entscheidungsmethode voran</h2><p>Wenn du über die einzelne Berechnung hinauswillst: Unsere Betreuung verbindet Wahrscheinlichkeiten, das Lesen der Gegner und Entscheidungen in jedem Schritt der Hand. Der Raum der Zeit vereint persönliche Betreuung, Methodeninhalte und Community, mit einer Arbeit, die auf Cash Game, Turniere oder andere Formate zugeschnitten ist. Der Zugang erfolgt auf Bewerbung.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Zu Vincent Bellepaumes Werdegang gehört das Grinden auf den Mikrolimits NL2 und NL5. Er gibt an, 2025 am Tisch mehr als 100.000 € Gewinn erzielt zu haben, ein persönliches Ergebnis, das nichts über deines aussagt. Um dein Spiel einzuordnen, kannst du die <a href="/de/diagnose/">kostenlose Diagnose deines Pokerspiels</a> machen.</p></section>
+<section class="article-faq"><h2>Häufig gestellte Fragen</h2><h3>Welche Formel nutze ich, um die Pot Odds zu berechnen?</h3><p>Teile den zu zahlenden Betrag durch den Gesamtpot nach deinem Call. Das Ergebnis in Prozent entspricht der Equity-Schwelle, die du in einer vereinfachten Rechnung erreichen musst.</p><h3>Wie zählt man seine Outs beim Poker?</h3><p>Zähle die verbleibenden Karten, die dir wahrscheinlich die beste Hand geben. Streiche Karten, die auch den Gegner verbessern, und zähle ein Out, das mehrere Draws teilen, nicht doppelt.</p><h3>Wann nutzt man die Viererregel und die Zweierregel?</h3><p>Nutze den Multiplikator vier auf dem Flop, um die Chance bis zum River zu schätzen, und zwei auf dem Turn für den River. Das Ergebnis bleibt eine Näherung und keine vollständige Messung deiner Equity gegen eine Range.</p><h3>Reichen die Pot Odds, um zu entscheiden, ob man mitgeht?</h3><p>Sie liefern die nötige Schwelle aus dem Preis des Calls und dem finalen Pot. Die gegnerische Range, verunreinigte Outs und mögliche Wetten auf den späteren Straßen können die Entscheidung ebenfalls ändern.</p><h3>Wie geht der Raum der Zeit an diese Entscheidungen heran?</h3><p>Der Raum der Zeit verbindet persönliche Betreuung, eine auf Wahrscheinlichkeiten gestützte Entscheidungsmethode und eine Community von Spielern. Die Betreuung kann an das Spielformat und an die Schwierigkeiten des Teilnehmers angepasst werden.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Welcher Leak kostet dich am meisten?</p>
+        <p>Die kostenlose Diagnose in 9 Fragen: sofort dein Leak Nr. 1, danach deine vollständige Rangliste und der Guide zu den 7 Leaks.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/de/">Vincent Coach Poker</a>
+        <p>Meine Mission: Pokerspielern zu helfen, mit der Methode der 3D-Gleichung ein regelmäßiges, dauerhaftes Einkommen am Tisch aufzubauen.</p>
+      </div>
+      <div>
+        <h3>Netzwerke</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/de/">Startseite</a></li>
+          <li><a href="/de/mein-weg/">Mein Weg</a></li>
+          <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+          <li><a href="/de/poker-coaching/" data-seo="coaching">Poker Coaching</a></li>
+          <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+          <li><a href="/de/blog/">Blog</a></li>
+          <li><a href="/de/poker-leaks-ratgeber/">Guide zu den 7 Leaks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">AGB (auf Französisch)</a> · <a href="/mentions-legales/" hreflang="fr">Impressum (auf Französisch)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
