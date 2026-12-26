@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Tabela push or fold: jak czytać zakresy w turnieju · Vincent Coach Poker</title>
+<meta name="description" content="Tabela push or fold pomaga zdecydować, czy wrzucić all-in, czy spasować, zależnie od pozycji, blindów, ante i presji ICM w turnieju pokerowym.">
+<link rel="canonical" href="https://vincentcoachpoker.com/pl/blog/tabela-push-or-fold/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/pl/blog/tabela-push-or-fold/">
+<meta property="og:title" content="Tabela push or fold: jak czytać zakresy w turnieju">
+<meta property="og:description" content="Tabela push or fold pomaga zdecydować, czy wrzucić all-in, czy spasować, zależnie od pozycji, blindów, ante i presji ICM w turnieju pokerowym.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Tabela push or fold: jak czytać zakresy w turnieju", "description": "Tabela push or fold pomaga zdecydować, czy wrzucić all-in, czy spasować, zależnie od pozycji, blindów, ante i presji ICM w turnieju pokerowym.", "url": "https://vincentcoachpoker.com/pl/blog/tabela-push-or-fold/", "mainEntityOfPage": "https://vincentcoachpoker.com/pl/blog/tabela-push-or-fold/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "pl", "datePublished": "2026-12-26T12:32:41Z", "dateModified": "2026-12-26T12:32:41Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/pl/moja-historia/", "jobTitle": "Trener pokera", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/tableau-push-or-fold/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://vincentcoachpoker.com/pl/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/pl/blog/"}, {"@type": "ListItem", "position": 3, "name": "Tabela push or fold: jak czytać zakresy w turnieju", "item": "https://vincentcoachpoker.com/pl/blog/tabela-push-or-fold/"}]}]}</script>
+<script src="/assets/i18n/pl.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/tableau-push-or-fold/">
+<link rel="alternate" hreflang="en" href="https://vincentcoachpoker.com/en/blog/push-fold-chart/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/tabla-push-or-fold/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/tabela-push-or-fold/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/tableau-push-or-fold/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Od jakiego stacka warto używać tabeli push or fold?", "acceptedAnswer": {"@type": "Answer", "text": "Staje się przydatna, gdy Twój stack jest na tyle krótki, że zwykłe podbicia trudno rozegrać po flopie. Dokładny próg zależy od pozycji, ante i opcji, które zachowujesz w strategii."}}, {"@type": "Question", "name": "Czy range shove jest taki sam na każdej pozycji?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. Na wczesnej pozycji za Tobą zostaje więcej graczy, a na buttonie mniej. Pozycja zmienia więc ręce, z którymi shove ma sens."}}, {"@type": "Question", "name": "Czy można używać tej samej tabeli w 6-max i 9-max?", "acceptedAnswer": {"@type": "Answer", "text": "Nie bez sprawdzenia jej założeń. Liczba miejsc zmienia pozycje i liczbę rywali, którzy jeszcze mogą się odezwać."}}, {"@type": "Question", "name": "Dlaczego zakres call różni się od zakresu shove?", "acceptedAnswer": {"@type": "Answer", "text": "Shove może wygrać pulę, jeśli wszyscy spasują, a call musi wygrać na showdownie. Ręka wystarczająco dobra do all-ina nie zawsze jest więc dość mocna, żeby sprawdzić cudzego all-ina."}}, {"@type": "Question", "name": "Jak pracować nad zakresami push or fold z opieką trenera?", "acceptedAnswer": {"@type": "Answer", "text": "Komnata Czasu oferuje indywidualną opiekę dopasowaną do formatu gry i trudności gracza. Pozwala pracować nad decyzjami i ich zastosowaniem, a nie tylko zapamiętywać tabelę."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/pl/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Otwórz menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/pl/">Strona główna</a></li>
+      <li><a href="/pl/moja-historia/">Moja historia</a></li>
+      <li><a href="/pl/nauka-pokera/">Komnata Czasu</a></li>
+      <li><a href="/pl/opinie/">Opinie</a></li>
+      <li><a href="/pl/blog/">Blog</a></li>
+      <li><a class="btn" href="/pl/diagnoza/">Darmowa diagnoza</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Odkryj kanał na YouTube (po francusku)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Język : Polski"><span data-flag="pl">PL</span></summary><span class="lang-list"><a href="/blog/tableau-push-or-fold/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/en/blog/push-fold-chart/" hreflang="en" lang="en" data-flag="gb">English</a><a href="/es/blog/tabla-push-or-fold/" hreflang="es" lang="es" data-flag="es">Español</a><span lang="pl" data-flag="pl" aria-current="true">Polski</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Opublikowano 26 grudnia 2026</span>
+      <h1>Tabela push or fold: jak czytać zakresy w turnieju</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Gracze siedzą przy stołach w ruchliwej sali pokerowej." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Podsumowanie:</strong> Tabela push or fold pokazuje, jakie ręce wrzucać all-in, a jakie pasować, zależnie od pozycji i głębokości stacka. To punkt odniesienia na preflopie, pod warunkiem że sprawdzisz jej założenia: akcję przed Tobą, ante, liczbę graczy i presję ICM. Zakres nie jest więc uniwersalnym poleceniem, tylko punktem wyjścia, który trzeba dopasować do sytuacji.</div>
+<p>Przy 10 BB ręka grywalna na buttonie może stać się pasem na wczesnej pozycji. Pozycja zmienia liczbę rywali, którzy mogą Cię sprawdzić, a więc opłacalność wrzucenia all-ina. Żeby przećwiczyć takie decyzje preflop, nasza <a href="/pl/blog/open-shove-poker/">tabela open shove w pokerze</a> uzupełnia wskazówki push or fold o opis sytuacji open shove.</p>
+<p><strong>Tabela push or fold</strong> przydaje się wtedy, gdy krótki stack utrudnia zwykłe podbicia. Siatka nie uwzględnia jednak automatycznie bańki, profili rywali ani wszystkich możliwych akcji. Trzeba więc wiedzieć, co modeluje, zanim zastosujesz zakres. Dobry nawyk to rozpoznać dokładną sytuację i użyć odpowiadającej jej tabeli, zamiast uczyć się na pamięć listy pojedynczych rąk.</p>
+<h2>Do czego służy tabela push or fold?</h2>
+<p>Mówisz pierwszy, a Twój stack jest krótki: decyzja sprowadza się czasem do wrzucenia all-ina albo pasa. <strong>Push or fold</strong> to właśnie ta alternatywa na preflopie. Wrzucając wszystko, możesz od razu zgarnąć blindy i ante albo zostać sprawdzony i rozegrać pulę na showdownie. Pasując, zachowujesz pozostałe żetony, ale rezygnujesz z puli, która już powstała.</p>
+<p>Siatka przypisuje sytuacji <strong>range shove</strong>, czyli zestaw rąk, z którymi zalecaną akcją jest all-in. Służy głównie do tego, by unikać improwizowanych decyzji, gdy po podbiciu zostaje niewiele żetonów. Jeśli chcesz zrozumieć, jak te wybory zmieniają się przy małym stacku, przeczytaj też nasz artykuł o <a href="/blog/le-jeu-en-tournoi-a-moins-de-13bb/" hreflang="fr">grze turniejowej poniżej 13 BB</a>.</p>
+<p>„<a href="https://upswingpoker.com/push-fold-tournament-strategy-charts/" target="_blank" rel="noopener noreferrer">Tabela push fold w pokerze</a>” to zwykle siatka rąk według pozycji i głębokości. Pola odpowiadają możliwym kombinacjom: parom, rękom w tym samym kolorze i rękom różnokolorowym. W jednej tabeli pole oznacza all-in albo pas, a inna siatka może pokazywać ręce, z którymi sprawdza się all-ina. Zawsze upewnij się, jaką akcję analizujesz: wrzucenie all-ina i sprawdzenie go to nie ta sama decyzja.</p>
+<h2>Jak czytać zakresy zależnie od pozycji i stacka?</h2>
+<p>Zacznij od przeliczenia stacka na <strong>duże blindy</strong>, potem sprawdź swoją pozycję i akcję przed Tobą. Siatka open shove obowiązuje tylko wtedy, gdy nikt nie podbił przed Twoją kolejką. Wobec otwarcia lub all-ina trzeba użyć zakresu dopasowanego do tej sekwencji, bo zmienia się liczba rywali i cena, którą trzeba zapłacić.</p>
+<p>Pozycja ma znaczenie, ponieważ na wczesnej pozycji zostaje do mówienia więcej graczy niż na buttonie. Im więcej ich zostaje, tym większe ryzyko, że po Twoim all-inie trafisz na mocną rękę. Przy tym samym stacku <a href="https://fr.pokernews.com/strategie/statistiques-poker-evaluer-ranges-preflop-pfr-position-12031.htm" target="_blank" rel="noopener noreferrer">range shove</a> jest więc zwykle bardziej selektywny na wczesnej pozycji i poszerza się w stronę ostatnich pozycji. Na small blindzie decyzja zależy też od obecności big blinda i jego zachowania.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Osoba trzyma różowe żetony przy stole pokerowym w pomieszczeniu." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>Przy 10 BB „range push fold 10 BB” nie może więc być kopiowany z jednej sytuacji do drugiej bez sprawdzenia pozycji i poprzedniej akcji. Przy tej samej głębokości ta sama ręka może być all-inem na buttonie i pasem wcześniej w rozdaniu. Żeby umieścić te decyzje wśród wszystkich rąk preflop, zajrzyj też do naszej <a href="/blog/tableau-de-range-poker/" hreflang="fr">tabeli zakresów w pokerze</a>.</p>
+<p>Tabela push fold do turniejów musi też pasować do formatu stołu. Siatka policzona dla dziewięciu graczy nie przenosi się mechanicznie na grę sześcioosobową, w której pozycje i liczba graczy za Tobą są inne. Sprawdź również dokładną głębokość: zakres dla 5 BB nie zastąpi zakresu dla 10 BB ani 15 BB.</p>
+<h2>Jakie założenia sprawdzić, zanim użyjesz siatki?</h2>
+<p>Zanim wybierzesz rękę, sprawdź cztery rzeczy: wielkość stacka, pozycję, akcję, która już się odbyła, i ante. Ante zwiększają pulę, którą możesz zdobyć bez sprawdzenia. Siatka policzona z ante może więc proponować inny zakres niż siatka przygotowana bez nich.</p>
+<p>Zobacz też, czy tabela liczy w żetonach, czy uwzględnia strukturę wypłat. Zakres w <strong>chip EV</strong> ocenia decyzję według wygranych i przegranych żetonów. Przy zbliżaniu się do bańki lub ważnego progu <strong>ICM w pokerze</strong> dodaje wpływ eliminacji na wartość pieniężną turnieju. Ten sam all-in może wtedy być mniej opłacalny, zwłaszcza gdy ryzykujesz odpadnięcie, a inni gracze mają krótsze stacki.</p>
+<p>Wreszcie rozróżniaj zakresy shove i zakresy call. Ten, kto wrzuca all-ina, może wygrać, jeśli rywale spasują, a ten, kto sprawdza, musi wygrać na showdownie. Ręka z zakresu all-in nie jest więc automatycznie dość mocna, żeby sprawdzić cudzego all-ina. W razie wątpliwości przeczytaj założenia jeszcze raz, zanim porównasz obie siatki.</p>
+<h2>Kiedy wyjść poza schemat all-in albo pas?</h2>
+<p>Siatka binarna upraszcza wybór między all-inem a pasem, ale nie każda głębokość ogranicza się do tych dwóch opcji. Wraz ze wzrostem stacka do planu mogą wejść mniejsze podbicie lub limp, zależnie od pozycji i sytuacji. Używanie tabeli shove jako kompletnej strategii na głębokości, na której te opcje mają znaczenie, grozi przeoczeniem ważnych decyzji.</p>
+<p>Liczy się także dynamika stołu. Jeśli gracze za Tobą często sprawdzają, Twój all-in ma mniejsze szanse na zgarnięcie puli bez konfrontacji. Przeciwnie, wobec rywali, którzy dużo pasują, presja wywierana przez shove jest więcej warta. Te korekty nie zastępują bazowego zakresu: służą do tego, by zbliżyć go do rzeczywistych warunków rozdania.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-b2eb9702-d707-419d-a538-3ac4fb4ee9f0-img-2.webp" alt="Infografika w czterech krokach: sprawdź pozycję, stack, wcześniejszą akcję oraz ante lub ICM." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<p>Żeby wybrać odpowiednią <strong>tabelę zakresów</strong>, upewnij się, że podaje pozycje, głębokości i założenia wyjściowe. Nasze <a href="/blog/ranges-poker-pdf/" hreflang="fr">zakresy pokerowe w PDF</a> mogą posłużyć do powtórek, ale wydrukowana siatka to tylko baza: nie zastępuje analizy akcji i kontekstu turnieju.</p>
+<h2>Jak zamienić zakresy w pewne decyzje?</h2>
+<p>Zamiast uczyć się długiej listy za jednym razem, pracuj nad sytuacjami, które się powtarzają. Wybierz pozycję i głębokość, znajdź ręce leżące blisko granicy między shove a pasem, a potem sprawdź, czy akcja przed Tobą naprawdę odpowiada scenariuszowi z tabeli. Dzięki temu łatwiej wyłapać błędy w odczytaniu sytuacji.</p>
+<p>Jeśli regularnie wahasz się między kilkoma opcjami, opieka dopasowana do Twojego formatu pomoże analizować decyzje, zamiast recytować pola tabeli. Komnata Czasu to program mentoringowy z indywidualną opieką, uporządkowanymi treściami i metodą decyzyjną opartą na prawdopodobieństwie. Vincent Bellepaume podaje, że w 2025 roku zarobił przy stołach ponad 100 000 € zysku. To jego osobisty wynik, a nie obietnica dla graczy, z którymi pracuje.</p>
+<section class="article-conclusion"><h2>Najważniejsze o tabeli push or fold</h2><p><strong>Tabela push or fold</strong> daje punkt odniesienia na preflopie, pod warunkiem że wybierzesz siatkę odpowiadającą Twojej pozycji, stackowi i trwającej akcji. Sprawdź ante oraz to, czy tabela zakłada żetony, czy ICM. Gdy limp, podbicie lub profile rywali zmieniają sytuację, dostosuj decyzję, zamiast mechanicznie stosować jedno pole.</p></section>
+<section class="brand-cta"><h2>Uporządkuj swój rozwój w pokerze</h2><p>Znajomość zakresów nie zawsze wystarcza, żeby dobrze zagrać turniej. Trzeba też rozpoznawać sytuacje, w których ma zastosowanie, ocenić wpływ presji ICM i zrozumieć nawyki graczy przy stole.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:100%;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;aspect-ratio:1440/810;margin:0 auto;object-fit:contain" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Komnata Czasu łączy mentoring prowadzony przez trenera, indywidualną opiekę i metodę dopasowaną do formatu gry oraz słabych punktów każdego gracza. Dostęp jest na zgłoszenie, od darmowej diagnozy. Żeby sprawdzić, czy ten program mentoringowy odpowiada Twoim celom, <a href="/pl/nauka-pokera/">poznaj Komnatę Czasu</a>.</p></section>
+<section class="article-faq"><h2>Najczęściej zadawane pytania</h2><h3>Od jakiego stacka warto używać tabeli push or fold?</h3><p>Staje się przydatna, gdy Twój stack jest na tyle krótki, że zwykłe podbicia trudno rozegrać po flopie. Dokładny próg zależy od pozycji, ante i opcji, które zachowujesz w strategii.</p><h3>Czy range shove jest taki sam na każdej pozycji?</h3><p>Nie. Na wczesnej pozycji za Tobą zostaje więcej graczy, a na buttonie mniej. Pozycja zmienia więc ręce, z którymi shove ma sens.</p><h3>Czy można używać tej samej tabeli w 6-max i 9-max?</h3><p>Nie bez sprawdzenia jej założeń. Liczba miejsc zmienia pozycje i liczbę rywali, którzy jeszcze mogą się odezwać.</p><h3>Dlaczego zakres call różni się od zakresu shove?</h3><p>Shove może wygrać pulę, jeśli wszyscy spasują, a call musi wygrać na showdownie. Ręka wystarczająco dobra do all-ina nie zawsze jest więc dość mocna, żeby sprawdzić cudzego all-ina.</p><h3>Jak pracować nad zakresami push or fold z opieką trenera?</h3><p>Komnata Czasu oferuje indywidualną opiekę dopasowaną do formatu gry i trudności gracza. Pozwala pracować nad decyzjami i ich zastosowaniem, a nie tylko zapamiętywać tabelę.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Który leak kosztuje cię najwięcej?</p>
+        <p>Darmowa diagnoza w 9 pytaniach: od razu twój leak nr 1, potem pełny ranking i przewodnik po 7 leakach.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/pl/diagnoza/">Zrób darmową diagnozę</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Odkryj kanał na YouTube (po francusku)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/pl/">Vincent Coach Poker</a>
+        <p>Moja misja: pomagać pokerzystom budować regularny i trwały dochód przy stołach dzięki metodzie Równania 3D.</p>
+      </div>
+      <div>
+        <h3>Social media</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Linki</h3>
+        <ul>
+          <li><a href="/pl/">Strona główna</a></li>
+          <li><a href="/pl/moja-historia/">Moja historia</a></li>
+          <li><a href="/pl/nauka-pokera/">Komnata Czasu</a></li>
+          <li><a href="/pl/nauka-pokera/" data-seo="coaching">Coaching pokerowy</a></li>
+          <li><a href="/pl/opinie/">Opinie</a></li>
+          <li><a href="/pl/blog/">Blog</a></li>
+          <li><a href="/pl/poradnik-leaki-poker/">Przewodnik po 7 leakach</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Regulamin sprzedaży</a> · <a href="/mentions-legales/" hreflang="fr">Informacje prawne</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/pl/diagnoza/">Zrób darmową diagnozę</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

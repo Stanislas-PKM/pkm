@@ -16,13 +16,13 @@
     "title": "Poker online a życie prywatne: jak pogodzić jedno z drugim"
   },
   "1a6ce45d-c8c5-4ece-aaaa-c14e2dcbf3f8": {
-    "image_alt": "Zatłoczona sala pokerowa, w której ludzie siedzą przy kilku stołach.",
-    "meta_description": "Multitabling w pokerze wymaga metody: oceń koncentrację, jakość decyzji i zarobek na godzinę, zanim dodasz kolejny stół. Sprawdź, jak zwiększać wolumen.",
+    "image_alt": "Gwarna sala pokerowa z ludźmi wokół kilku stołów.",
+    "meta_description": "Multitabling w pokerze wymaga metody: sprawdź koncentrację, jakość decyzji i zarobek na godzinę, zanim dodasz kolejny stół. Plan krok po kroku.",
     "published_at": "2026-12-21T12:33:31.400163Z",
     "slug": "multitabling-poker",
-    "source_revision": "1797970754405592",
-    "title": "Multitabling w pokerze: ile stołów grać naraz?",
-    "updated_at": "2026-12-23T12:32:34.585683Z"
+    "source_revision": "1798283155074371",
+    "title": "Multitabling w pokerze: ile stołów grać?",
+    "updated_at": "2026-12-26T12:32:41.349018Z"
   },
   "1f54cf88-077a-452e-8189-7cc201c0833a": {
     "image_alt": "Karty i żetony na stole pokerowym, symbol zrównoważonej decyzji strategicznej.",
@@ -73,13 +73,22 @@
     "source_revision": "1797837583159306",
     "title": "Obrona przed 3-betem: cutoff vs button w pokerze"
   },
+  "5a13b364-bc32-43a1-8a6b-c5f15376a192": {
+    "image_alt": "Kilku graczy rozgrywa ręce i porusza kartami oraz żetonami przy stole pokerowym.",
+    "meta_description": "Jak wzmocnić koncentrację w pokerze: prosta rutyna, mniej rozpraszaczy i przerwy, które pomagają lepiej decydować podczas sesji.",
+    "published_at": "2026-12-26T12:32:41.349853Z",
+    "slug": "koncentracja-w-pokerze",
+    "source_revision": "1798240979981777",
+    "title": "Koncentracja w pokerze: metody i rutyny, które działają"
+  },
   "62578187-8abb-495c-aabd-0d3b59b2595d": {
-    "image_alt": "Pełna sala pokerowa z graczem siedzącym na pierwszym planie i kolejnymi stołami w tle.",
-    "meta_description": "Gutshot w pokerze: ile ma outów, jakie są szanse na trafienie i kiedy call na flopie z drawem od środka się opłaca. Przykłady i pot odds.",
+    "image_alt": "Tętniąca życiem sala pokerowa z graczem siedzącym na pierwszym planie i innymi stołami w tle.",
+    "meta_description": "Gutshot w pokerze: ile masz outów, jakie są szanse na strita i kiedy call na flopie się opłaca. Wyjaśniamy pot odds na prostych przykładach.",
     "published_at": "2026-12-22T12:33:45.249580Z",
     "slug": "gutshot-poker",
-    "source_revision": "1795079378370458",
-    "title": "Gutshot w pokerze: outy, szanse i kiedy dopłacać"
+    "source_revision": "1798225612322901",
+    "title": "Gutshot w pokerze: szanse, outy i kiedy płacić",
+    "updated_at": "2026-12-26T12:32:41.350457Z"
   },
   "661cb3da-da2d-41c0-86e1-161d50def6de": {
     "image_alt": "Zatłoczona sala pokerowa, a na pierwszym planie gracz podnoszący rękę.",
@@ -138,6 +147,14 @@
     "source_revision": "1797347826755876",
     "title": "Wariancja w pokerze: jak chronić bankroll i nie tiltować"
   },
+  "b2eb9702-d707-419d-a538-3ac4fb4ee9f0": {
+    "image_alt": "Gracze siedzą przy stołach w ruchliwej sali pokerowej.",
+    "meta_description": "Tabela push or fold pomaga zdecydować, czy wrzucić all-in, czy spasować, zależnie od pozycji, blindów, ante i presji ICM w turnieju pokerowym.",
+    "published_at": "2026-12-26T12:32:41.351509Z",
+    "slug": "tabela-push-or-fold",
+    "source_revision": "1797376740759638",
+    "title": "Tabela push or fold: jak czytać zakresy w turnieju"
+  },
   "c4576c25-ed2d-49c0-97f2-46118bd3ccac": {
     "image_alt": "Zatłoczona pokerowa sala, gracz na pierwszym planie podnosi rękę, a wokół stołów stoją inne osoby.",
     "meta_description": "Strategia turniejowa w pokerze: dopasuj grę do blindów, głębokości stacka, profili rywali i presji skoków wypłat. Praktyczne wskazówki dla graczy.",
@@ -145,6 +162,14 @@
     "slug": "strategia-turniejowa-poker",
     "source_revision": "1797419142339433",
     "title": "Strategia turniejowa w pokerze: dopasuj grę do fazy"
+  },
+  "c79200ea-62d1-4af0-89df-c7554f564bf8": {
+    "image_alt": "Osoba siedząca przy stole pokerowym z różowymi żetonami w dłoni.",
+    "meta_description": "Pot odds i equity w pokerze: policz outy, porównaj swoje szanse z ceną calla i sprawdź, czy dołożenie żetonów się opłaca. Metoda krok po kroku.",
+    "published_at": "2026-12-26T12:32:41.352101Z",
+    "slug": "pot-odds-equity-poker",
+    "source_revision": "1798184411371641",
+    "title": "Jak obliczyć pot odds i equity w pokerze"
   },
   "cdeef3a1-1101-4ea7-abf9-d95ff3b836aa": {
     "image_alt": "Kilku graczy manipuluje żetonami i kartami przy stole w sali pokerowej.",
