@@ -1060,12 +1060,36 @@
   </url>
   <url>
     <loc>https://vincentcoachpoker.com/blog/alternative-a-pokerskills/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/alternative-a-pokerskills/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/alternativas-pokerskills/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/alternative-a-pokerskills/"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/es/blog/alternativas-pokerskills/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/alternative-a-pokerskills/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/alternativas-pokerskills/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/alternative-a-pokerskills/"/>
     <lastmod>2026-12-26</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://vincentcoachpoker.com/blog/muscler-sa-concentration-au-poker/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/muscler-sa-concentration-au-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/concentracion-poker/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/kontsentratsiya-v-pokere/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/koncentracja-w-pokerze/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-concentration/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/poker-concentration-training/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/muscler-sa-concentration-au-poker/"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/es/blog/concentracion-poker/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/muscler-sa-concentration-au-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/concentracion-poker/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/kontsentratsiya-v-pokere/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/koncentracja-w-pokerze/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-concentration/"/>
@@ -1077,6 +1101,7 @@
   <url>
     <loc>https://vincentcoachpoker.com/ru/blog/kontsentratsiya-v-pokere/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/muscler-sa-concentration-au-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/concentracion-poker/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/kontsentratsiya-v-pokere/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/koncentracja-w-pokerze/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-concentration/"/>
@@ -1088,6 +1113,7 @@
   <url>
     <loc>https://vincentcoachpoker.com/pl/blog/koncentracja-w-pokerze/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/muscler-sa-concentration-au-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/concentracion-poker/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/kontsentratsiya-v-pokere/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/koncentracja-w-pokerze/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-concentration/"/>
@@ -1099,6 +1125,7 @@
   <url>
     <loc>https://vincentcoachpoker.com/ja/blog/poker-concentration/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/muscler-sa-concentration-au-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/concentracion-poker/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/kontsentratsiya-v-pokere/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/koncentracja-w-pokerze/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-concentration/"/>
@@ -1110,6 +1137,7 @@
   <url>
     <loc>https://vincentcoachpoker.com/zh/blog/poker-concentration-training/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/muscler-sa-concentration-au-poker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/concentracion-poker/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/kontsentratsiya-v-pokere/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/koncentracja-w-pokerze/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-concentration/"/>
