@@ -2225,5 +2225,17 @@
     },
     "revision": "1798326853254217",
     "operation_id": "efa04986afa841c6ecc3f855dde439907fdf5872def99762f0700f22ed377f25"
+  },
+  "cc32b1ff-160a-483e-a68c-c69b9d1c3bf1": {
+    "slug": "comment-etudier-son-jeu-en-tournoi-online",
+    "published_at": "2026-12-27T19:07:46.856Z",
+    "title": "Comment étudier son jeu en tournoi online avec méthode",
+    "meta_description": "Apprenez comment etudier son jeu en tournoi online : EV chips, profondeur des tapis, revue de mains et décisions ICM, avec une méthode claire.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Joueurs réunis autour de tables dans une salle de poker intérieure"
+    },
+    "revision": "1798355862366354",
+    "operation_id": "3e6bac43e5512ded57bc0fa848ffa5def146d8374d44f8874cb92a2d861fed1a"
   }
 }
