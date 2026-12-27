@@ -34,12 +34,13 @@
     "updated_at": "2026-12-23T12:32:34.587355Z"
   },
   "21587c0f-3262-4394-a811-61ae9be00d60": {
-    "image_alt": "Kilku graczy siedzących i stojących przy stołach w ruchliwej sali pokerowej.",
-    "meta_description": "Kiedy podbijać w pokerze? Od preflopu do rivera oceń pozycję, akcję rywali, pulę i stacki, zanim zwiększysz stawkę. Praktyczne wskazówki dla graczy.",
+    "image_alt": "Kilku graczy siedzi lub stoi przy stołach w ruchliwej sali pokerowej.",
+    "meta_description": "Kiedy podbijać w pokerze? Sprawdź pozycję, akcję rywali, pulę i stacki, zanim podbijesz na preflopie, flopie, turnie i riverze.",
     "published_at": "2026-12-23T12:32:34.587928Z",
     "slug": "kiedy-podbijac-w-pokerze",
-    "source_revision": "1797505391812191",
-    "title": "Kiedy podbijać w pokerze: jasne zasady od preflopu do rivera"
+    "source_revision": "1798369484418240",
+    "title": "Kiedy podbijać w pokerze: zasady od preflopu do rivera",
+    "updated_at": "2026-12-27T12:31:57.670261Z"
   },
   "302b1c57-b301-4324-b23b-9e24a9fb137f": {
     "image_alt": "Kilku graczy trzyma karty i żetony przy stołach pokerowych w sali wewnątrz budynku.",
@@ -124,12 +125,13 @@
     "title": "Jak wykorzystać fisha w pokerze: metoda i zimna krew"
   },
   "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
-    "image_alt": "Stół pokerowy z graczami, żetonami i kartami w sali pokerowej",
-    "meta_description": "Jak blefować w pokerze: obserwuj przeciwnika, stół i equity, żeby wybrać spójną linię i ograniczyć kosztowne blefy. Czysty blef kontra semi-blef.",
+    "image_alt": "Gracze przy stole pokerowym podczas rozdania",
+    "meta_description": "Jak blefować w pokerze? Sprawdź rywala, stół i equity, żeby wybrać spójną linię i ograniczyć kosztowne blefy. Czysty blef kontra semiblef.",
     "published_at": "2026-12-21T12:33:31.401206Z",
     "slug": "jak-blefowac-w-pokerze",
-    "source_revision": "1797348177614728",
-    "title": "Jak blefować w pokerze: kiedy i jaką linią"
+    "source_revision": "1798369470323537",
+    "title": "Jak blefować w pokerze: kiedy i z jaką ręką",
+    "updated_at": "2026-12-27T12:31:57.671147Z"
   },
   "8eb52c05-58f1-4f5a-9190-a77bfd1b2621": {
     "image_alt": "Ożywiona sala pokerowa z graczem na pierwszym planie i zajętymi stołami w tle.",
@@ -178,6 +180,14 @@
     "slug": "zarzadzanie-bankrollem-poker",
     "source_revision": "1797664828037816",
     "title": "Zarządzanie bankrollem w pokerze: nie ma jednego BRM"
+  },
+  "d4024de3-f642-4726-9c49-417aaa113273": {
+    "image_alt": "Gracz siedzący przy stole pokerowym trzyma różowe żetony.",
+    "meta_description": "Alternatywa dla PokerSkills? Porównaj trenera pokera, kursy i sesje grupowe według formatu, poziomu i opieki, jakiej szukasz.",
+    "published_at": "2026-12-27T12:31:57.672107Z",
+    "slug": "alternatywa-dla-pokerskills",
+    "source_revision": "1798269430757143",
+    "title": "Alternatywy dla PokerSkills: 5 sposobów na naukę pokera"
   },
   "d65ab0e1-e483-4464-a174-0ca73406e828": {
     "image_alt": "Zatłoczona sala pokerowa z graczem siedzącym na pierwszym planie i innymi stołami w tle.",
