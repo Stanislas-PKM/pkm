@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Bluff au poker : quand miser et comment limiter les risques · Vincent Coach Poker</title>
+<meta name="description" content="Le bluff au poker se prépare : cible, texture du tableau, taille de mise et plan de secours déterminent si la pression peut devenir rentable.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/bluff/">
+<meta name="sorank-operation-id" content="efa04986afa841c6ecc3f855dde439907fdf5872def99762f0700f22ed377f25">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<!-- seo:head -->
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/blog/bluff/">
+<meta property="og:title" content="Bluff au poker : quand miser et comment limiter les risques">
+<meta property="og:description" content="Le bluff au poker se prépare : cible, texture du tableau, taille de mise et plan de secours déterminent si la pression peut devenir rentable.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Bluff au poker : quand miser et comment limiter les risques", "description": "Le bluff au poker se prépare : cible, texture du tableau, taille de mise et plan de secours déterminent si la pression peut devenir rentable.", "url": "https://vincentcoachpoker.com/blog/bluff/", "mainEntityOfPage": "https://vincentcoachpoker.com/blog/bluff/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "fr-FR", "datePublished": "2026-12-27T11:01:46Z", "dateModified": "2026-12-27T11:01:46Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/mon-parcours/", "jobTitle": "Coach poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://vincentcoachpoker.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Bluff au poker : quand miser et comment limiter les risques", "item": "https://vincentcoachpoker.com/blog/bluff/"}]}]}</script>
+<!-- /seo:head -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qu’est-ce qu’un bluff au poker ?", "acceptedAnswer": {"@type": "Answer", "text": "C’est une mise ou une relance avec une main qui ne gagnerait probablement pas à l’abattage. Vous cherchez à faire passer une main meilleure que la vôtre."}}, {"@type": "Question", "name": "Comment savoir si un bluff peut être rentable ?", "acceptedAnswer": {"@type": "Answer", "text": "Évaluez si l’adversaire peut passer, si votre ligne paraît crédible et si la mise est proportionnée au pot. Avec un bluff pur, votre calcul doit aussi tenir compte de la fréquence à laquelle l’adversaire abandonne."}}, {"@type": "Question", "name": "Quelle est la différence entre un bluff pur et un semi-bluff ?", "acceptedAnswer": {"@type": "Answer", "text": "Un bluff pur dépend principalement du fold de l’adversaire. Un semi-bluff utilise un tirage qui peut améliorer votre main si vous êtes suivi."}}, {"@type": "Question", "name": "Faut-il bluffer plusieurs adversaires à la fois ?", "acceptedAnswer": {"@type": "Answer", "text": "Chaque adversaire supplémentaire rend plus difficile de faire passer tout le monde. Privilégiez une cible identifiable et évitez les bluffs sans équité dans un pot très disputé."}}, {"@type": "Question", "name": "Comment travailler ses décisions de bluff ?", "acceptedAnswer": {"@type": "Answer", "text": "Après les coups, notez la main représentée, les actions qui la rendaient crédible et le plan prévu si vous étiez suivi. La Salle du Temps propose un mentorat personnalisé pour structurer l’analyse de vos décisions et de vos adversaires."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 27 décembre 2026</span>
+      <h1>Bluff au poker&nbsp;: quand miser et comment limiter les risques</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Plusieurs joueurs manipulent des cartes et des jetons autour d’une table dans une salle de poker intérieure." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Au poker, un bluff consiste à miser ou relancer pour faire passer une main meilleure que la vôtre. Pour choisir le bon moment, évaluez la capacité de l’adversaire à se coucher, la cohérence de votre ligne et le montant engagé. Avec un tirage, le semi-bluff ajoute une autre chance de remporter le pot si vous êtes suivi.</div>
+<p>Pourquoi risquer des jetons sans main gagnante ? Le <strong>bluff au poker</strong> peut vous faire remporter un pot en poussant une meilleure main à passer, mais une mise audacieuse n’est pas forcément une bonne décision. Pour réfléchir au timing et à la ligne de mise, consultez <a href="https://vincentcoachpoker.com/blog/comment-bluffer-au-poker/">Comment bluffer au poker au bon moment</a>.</p>
+<p>Un bluff rentable commence par une question concrète : quelles mains plus fortes votre adversaire peut-il abandonner, et pourquoi le ferait-il maintenant ? La réponse dépend de la situation, pas seulement de vos cartes. Le nombre de joueurs dans le coup, le tableau et vos actions précédentes influencent tous la crédibilité de votre mise.</p>
+<h2>Que signifie bluffer au poker ?</h2>
+<p>Bluffer, c’est miser ou relancer avec une main qui ne gagnerait probablement pas à l’abattage, afin de faire coucher une main supérieure. Vous ne cherchez donc pas à être payé par moins bien. Vous cherchez à faire abandonner mieux, contrairement à une mise de valeur, qui vise précisément à être suivie par une main plus faible.</p>
+<p><a href="https://inflexions.net/la-revue/50/dossier/holeindre-jean-vincent-le-bluff-au-coeur-de-laction-strategique" target="_blank" rel="noopener noreferrer">Le bluff a aussi un rôle stratégique</a>. Si vous ne misez qu’avec des mains fortes, vos adversaires peuvent plus facilement passer lorsqu’ils sont derrière et vous payer lorsqu’ils vous battent. Une <strong>range de mise équilibrée</strong>, qui contient des mains fortes et des bluffs dans certaines situations, rend vos choix moins faciles à lire. Une étude universitaire sur le poker décrit le bluff comme un outil stratégique dans un jeu où chaque joueur dispose d’informations incomplètes.</p>
+<h2>Quels éléments rendent un bluff crédible ?</h2>
+<p>Imaginez que vous relanciez avant le flop, puis misiez sur un tableau comportant un as. Cette ligne peut représenter une main forte si votre range contient des as crédibles. Mais si plusieurs adversaires ont suivi et que vous n’aviez pas montré de force jusque-là, la même mise risque de convaincre beaucoup moins.</p>
+<p>Commencez par cibler un adversaire susceptible de passer. Un joueur qui suit fréquemment avec une paire marginale offre moins de fold equity qu’un joueur capable d’abandonner face à une pression cohérente. Dans un pot où plusieurs adversaires sont encore présents, votre mise doit convaincre chacun d’eux, ce qui rend généralement le bluff plus difficile.</p>
+<p>Regardez ensuite la <strong>texture du tableau</strong> et les actions précédentes. Une carte qui complète une couleur ou une quinte peut renforcer une histoire si vos mises antérieures correspondent à ce tirage. À l’inverse, miser soudainement très cher sur une rivière qui ne change rien au tableau peut sembler peu crédible si vous n’avez jamais représenté une main forte.</p>
+<p>Votre position compte aussi. Agir après l’adversaire vous permet d’observer s’il mise ou passe avant de décider. Pour organiser vos mises et relances autour de ce type de pression, vous pouvez <a href="https://vincentcoachpoker.com/blog/strategie-de-poker-agressif/">Adopter une stratégie agressive au poker</a>, en gardant une raison précise pour chaque action.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c1b7f2b3-e567-4458-8d9e-33ea9bc86166-img-1.webp" alt="Mains d’un joueur de poker hésitant avant de pousser des jetons sur la table." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Bluff pur ou semi-bluff : quelle différence ?</h2>
+<p>Un <strong>bluff pur</strong> a peu ou pas de chances de s’améliorer si vous êtes suivi. Votre seule façon de gagner le coup est donc que l’adversaire passe. Il est particulièrement coûteux lorsqu’il échoue, car vous n’avez généralement pas d’issue favorable à l’abattage.</p>
+<p>Le <strong>semi-bluff au poker</strong> consiste à miser avec un tirage qui n’est pas encore une main forte, mais qui peut le devenir. Vous pouvez alors remporter le pot immédiatement si votre adversaire passe, ou toucher votre tirage plus tard s’il suit. Cette seconde possibilité ne rend pas le coup automatiquement rentable : elle ajoute de l’équité, dont la valeur dépend des cartes restantes et des mains adverses.</p>
+<p>Un tirage couleur ou quinte peut ainsi justifier une mise ou une relance lorsque votre ligne reste crédible. Au PLO, le check-raise avec une main qui peut s’améliorer demande une analyse adaptée aux cartes et aux ranges de cette variante. Pour approfondir ce cas précis, voyez <a href="https://vincentcoachpoker.com/blog/le-check-raise-light-en-plo/">Bluffer avec un check-raise léger au PLO</a>.</p>
+<h2>Comment évaluer le montant de votre mise ?</h2>
+<p>Le montant engagé détermine la fréquence à laquelle votre bluff doit faire passer l’adversaire pour ne pas perdre d’argent à long terme. Dans un modèle simplifié de bluff pur, si le pot contient 100 jetons et que vous misez 50, votre adversaire doit passer plus d’un tiers du temps pour que la mise soit rentable avant les autres coûts. Ce calcul ne tient pas compte d’une équité lorsque vous êtes suivi, de relances, ni de situations avec plusieurs adversaires.</p>
+<p>Pour décider de suivre, l’adversaire, lui aussi, compare sa mise à ce qu’il peut gagner. Une étude publiée le 10 décembre 2026 examine dans un modèle de poker simplifié comment le montant d’une relance influence les stratégies d’appel. Ce résultat illustre l’effet de la taille de mise dans ce modèle précis, mais ne fournit pas de fréquence universelle pour toutes les mains ou variantes.</p>
+<p>Choisissez une mise cohérente avec les mains fortes que vous pourriez jouer de la même façon. Une mise trop faible laisse souvent de bonnes cotes à l’adversaire ; une mise trop grosse vous fait risquer davantage lorsque vous êtes suivi. L’<a href="https://vincentcoachpoker.com/blog/overbet/">overbet comme bluff au poker</a> est donc à réserver aux situations où votre ligne représente une main forte et où l’adversaire peut encore passer.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/WXpinB8Em0o?rel=0&amp;playsinline=1" title="Bluff 2x pot qui passe ?! #poker #cashgame #stratégiepoker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Bluff 2x pot qui passe ?! #poker #cashgame #stratégiepoker</figcaption></figure>
+<h2>Pourquoi préparer la suite de votre ligne ?</h2>
+<p>Un bluff est une suite d’actions, pas seulement une mise isolée. Avant de miser au flop, demandez-vous ce que vous ferez si l’adversaire suit. Une carte favorable au turn peut vous donner un tirage ou renforcer la main que vous représentez ; une carte défavorable peut imposer d’arrêter le coup.</p>
+<p>Cette préparation évite de poursuivre automatiquement après un premier échec. Si l’adversaire suit sur un tableau qui complète plusieurs tirages, sa range peut contenir des mains capables de continuer face à une autre mise. Miser encore sans savoir quelles mains doivent passer transforme une ligne réfléchie en tentative coûteuse.</p>
+<p>Une <strong>ligne cohérente</strong> relie votre action avant le flop, vos mises sur les cartes communes et la main que vous prétendez représenter. Une publication consacrée à la stratégie au poker rappelle l’importance de la cohérence entre ces actions. Si votre ligne manque de logique, la taille de la mise ne suffira pas à la rendre crédible.</p>
+<h2>Quand faut-il renoncer au bluff ou payer ?</h2>
+<p>Vous devriez souvent renoncer si votre adversaire suit trop souvent, si plusieurs joueurs restent dans le coup ou si vous ne pouvez pas expliquer quelle meilleure main passera. Renoncer est aussi pertinent quand votre main peut battre des bluffs à l’abattage : miser peut alors faire coucher des mains que vous dominiez déjà.</p>
+<p>Face à une mise adverse, ne payez pas simplement par curiosité ou pour récupérer les jetons déjà engagés. Comparez le montant à ajouter au pot final et estimez combien de bluffs votre adversaire peut raisonnablement avoir. Des recherches présentées en 2013 lors d’un atelier de l’AAAI étudient la <a href="https://cdn.aaai.org/ocs/ws/ws1038/7109-30520-1-PB.pdf" target="_blank" rel="noopener noreferrer">détection du bluff</a> au no-limit Texas Hold’em à partir de caractéristiques du jeu. Cela souligne l’intérêt d’examiner les actions et leur contexte, plutôt que de décider à partir d’un signe isolé.</p>
+<p>Avant d’agir, vérifiez trois points : l’adversaire peut-il passer, votre ligne est-elle plausible, et que ferez-vous s’il suit ? Ce filtre aide à distinguer une mise calculée d’un coup lancé par frustration. Il sert aussi à décider si votre main est un candidat au bluff ou si elle vaut mieux un check.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c1b7f2b3-e567-4458-8d9e-33ea9bc86166-img-2.webp" alt="Infographie avec trois vérifications avant un bluff : adversaire, cohérence de la ligne et plan en cas de suivi." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<section class="article-conclusion"><h2>Retenir une méthode simple pour bluffer</h2><p>Un bluff ne se justifie pas parce que votre main est faible. Il se justifie lorsque votre adversaire peut passer, que vos actions représentent une main crédible et que la mise correspond au risque pris. Avec un tirage, le semi-bluff ajoute une possibilité de gagner si vous êtes suivi. Sans cible ni plan pour la suite, mieux vaut souvent abandonner.</p></section>
+<section class="brand-cta"><h2>Structurez vos décisions à la table</h2><p>Lorsque vos bluffs dépendent du feeling, il devient difficile de savoir si l’échec vient du choix de l’adversaire, du tableau ou de votre ligne. Notre mentorat La Salle du Temps s’appuie sur un suivi personnalisé et une méthode qui relie diagnostic des leaks, lecture des adversaires et décisions du préflop à la river. L’accompagnement s’adresse aux joueurs motivés, après candidature et entretien.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Notre coach Vincent Bellepaume indique avoir réalisé plus de 100 000 € de profit aux tables en 2025. Ce résultat personnel ne constitue pas une garantie pour les joueurs accompagnés. Pour examiner votre jeu et déterminer vos priorités de travail, <a href="https://vincentcoachpoker.com/diagnostic/">Faire un diagnostic de votre jeu au poker</a>.</p></section>
+<section class="article-faq"><h2>Questions fréquemment posées</h2><h3>Qu’est-ce qu’un bluff au poker ?</h3><p>C’est une mise ou une relance avec une main qui ne gagnerait probablement pas à l’abattage. Vous cherchez à faire passer une main meilleure que la vôtre.</p><h3>Comment savoir si un bluff peut être rentable ?</h3><p>Évaluez si l’adversaire peut passer, si votre ligne paraît crédible et si la mise est proportionnée au pot. Avec un bluff pur, votre calcul doit aussi tenir compte de la fréquence à laquelle l’adversaire abandonne.</p><h3>Quelle est la différence entre un bluff pur et un semi-bluff ?</h3><p>Un bluff pur dépend principalement du fold de l’adversaire. Un semi-bluff utilise un tirage qui peut améliorer votre main si vous êtes suivi.</p><h3>Faut-il bluffer plusieurs adversaires à la fois ?</h3><p>Chaque adversaire supplémentaire rend plus difficile de faire passer tout le monde. Privilégiez une cible identifiable et évitez les bluffs sans équité dans un pot très disputé.</p><h3>Comment travailler ses décisions de bluff ?</h3><p>Après les coups, notez la main représentée, les actions qui la rendaient crédible et le plan prévu si vous étiez suivi. La Salle du Temps propose un mentorat personnalisé pour structurer l’analyse de vos décisions et de vos adversaires.</p></section>
+<!-- seo:fin -->
+<nav class="seo-lire" aria-label="Lire aussi"><h2>Lire aussi</h2><ul><li><a href="/blog/peut-on-vraiment-vivre-du-poker-en/">Peut-on vivre du poker en 2026 ? Revenus, risques et réalité</a></li><li><a href="/blog/lart-de-rendre-son-adversaire-pot-comitted/">Pot committed au poker : miser pour faire payer au bon prix</a></li><li><a href="/blog/strategie-de-poker-agressif/">Stratégie agressive au poker : quand miser et relancer</a></li></ul></nav>
+<!-- /seo:fin -->
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/la-salle-du-temps/" data-seo="coaching">Coaching poker</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>

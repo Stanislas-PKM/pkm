@@ -2213,5 +2213,17 @@
     },
     "revision": "1798269430757143",
     "operation_id": "ada5ddc9110455cba85291d4ff1fbd723eb24103a957bba368bc0adf88721a33"
+  },
+  "c1b7f2b3-e567-4458-8d9e-33ea9bc86166": {
+    "slug": "bluff",
+    "published_at": "2026-12-27T11:01:46.481Z",
+    "title": "Bluff au poker : quand miser et comment limiter les risques",
+    "meta_description": "Le bluff au poker se prépare : cible, texture du tableau, taille de mise et plan de secours déterminent si la pression peut devenir rentable.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Plusieurs joueurs manipulent des cartes et des jetons autour d’une table dans une salle de poker intérieure."
+    },
+    "revision": "1798326853254217",
+    "operation_id": "efa04986afa841c6ecc3f855dde439907fdf5872def99762f0700f22ed377f25"
   }
 }
