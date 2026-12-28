@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Блеф в покере: когда ставить и как снизить риски · Vincent Coach Poker</title>
+<meta name="description" content="Блеф в покере требует подготовки: цель, текстура борда, размер ставки и запасной план определяют, станет ли давление прибыльным.">
+<link rel="canonical" href="https://vincentcoachpoker.com/ru/blog/blef-v-pokere/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ru/blog/blef-v-pokere/">
+<meta property="og:title" content="Блеф в покере: когда ставить и как снизить риски">
+<meta property="og:description" content="Блеф в покере требует подготовки: цель, текстура борда, размер ставки и запасной план определяют, станет ли давление прибыльным.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Блеф в покере: когда ставить и как снизить риски", "description": "Блеф в покере требует подготовки: цель, текстура борда, размер ставки и запасной план определяют, станет ли давление прибыльным.", "url": "https://vincentcoachpoker.com/ru/blog/blef-v-pokere/", "mainEntityOfPage": "https://vincentcoachpoker.com/ru/blog/blef-v-pokere/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "ru", "datePublished": "2026-12-28T11:32:08Z", "dateModified": "2026-12-28T11:32:08Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ru/moya-istoriya/", "jobTitle": "Покерный тренер", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/bluff/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vincentcoachpoker.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://vincentcoachpoker.com/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Блеф в покере: когда ставить и как снизить риски", "item": "https://vincentcoachpoker.com/ru/blog/blef-v-pokere/"}]}]}</script>
+<script src="/assets/i18n/ru.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/bluff/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/farol-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/blefe-no-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/blef-v-pokere/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/bluff/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что такое блеф в покере?", "acceptedAnswer": {"@type": "Answer", "text": "Это ставка или рейз рукой, которая, скорее всего, не выиграла бы на вскрытии. Вы пытаетесь заставить сбросить руку сильнее вашей."}}, {"@type": "Question", "name": "Как понять, что блеф может быть прибыльным?", "acceptedAnswer": {"@type": "Answer", "text": "Оцените, может ли соперник сбросить, выглядит ли ваша линия правдоподобно и соразмерна ли ставка банку. При чистом блефе в расчёте нужно учитывать и то, как часто соперник фолдит."}}, {"@type": "Question", "name": "Чем чистый блеф отличается от полублефа?", "acceptedAnswer": {"@type": "Answer", "text": "Чистый блеф зависит главным образом от фолда соперника. Полублеф использует дро, которое может улучшить вашу руку, если вас заколлируют."}}, {"@type": "Question", "name": "Стоит ли блефовать сразу нескольким соперникам?", "acceptedAnswer": {"@type": "Answer", "text": "Каждый дополнительный соперник усложняет задачу заставить сбросить всех. Выбирайте понятную цель и избегайте блефов без эквити в банке, за который борются многие."}}, {"@type": "Question", "name": "Как прорабатывать решения о блефе?", "acceptedAnswer": {"@type": "Answer", "text": "После раздач записывайте, какую руку вы изображали, какие действия делали её правдоподобной и какой план у вас был на случай колла. «Комната времени» предлагает индивидуальное менторство, которое помогает структурировать анализ ваших решений и соперников."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ru/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ru/">Главная</a></li>
+      <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+      <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+      <li><a href="/ru/otzyvy/">Отзывы</a></li>
+      <li><a href="/ru/blog/">Блог</a></li>
+      <li><a class="btn" href="/ru/diagnostika/">Бесплатная диагностика</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Язык : Русский"><span data-flag="ru">RU</span></summary><span class="lang-list"><a href="/blog/bluff/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/es/blog/farol-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/blefe-no-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><span lang="ru" data-flag="ru" aria-current="true">Русский</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Опубликовано 28 декабря 2026</span>
+      <h1>Блеф в покере: когда ставить и как снизить риски</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Несколько игроков с картами и фишками за столом в помещении покерного клуба." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Кратко:</strong> В покере блеф означает ставку или рейз, с помощью которого вы заставляете сбросить руку сильнее вашей. Чтобы выбрать подходящий момент, оцените, способен ли соперник сфолдить, насколько последовательна ваша линия и сколько фишек вы вкладываете. С дро полублеф даёт ещё один шанс забрать банк, если вас заколлируют.</div>
+<p>Зачем рисковать фишками без выигрышной руки? <strong>Блеф в покере</strong> может принести вам банк, заставив более сильную руку сбросить карты, но смелая ставка не всегда означает хорошее решение. Чтобы продумать тайминг и линию ставок, прочитайте статью <a href="/ru/blog/kak-blefovat-v-pokere/">Как блефовать в покере в нужный момент</a>.</p>
+<p>Прибыльный блеф начинается с конкретного вопроса: какие более сильные руки соперник способен сбросить и почему он сделает это именно сейчас? Ответ зависит от ситуации, а не только от ваших карт. Число игроков в раздаче, борд и ваши предыдущие действия влияют на то, насколько правдоподобной выглядит ставка.</p>
+<h2>Что значит блефовать в покере?</h2>
+<p>Блефовать означает ставить или рейзить рукой, которая, скорее всего, не выиграла бы на вскрытии, чтобы заставить сбросить руку сильнее. Вы не рассчитываете, что вас заколлирует более слабая рука. Вы хотите, чтобы сбросила более сильная. В этом отличие от вэлью-ставки, цель которой как раз в том, чтобы её заколлировала рука послабее.</p>
+<p><a href="https://inflexions.net/la-revue/50/dossier/holeindre-jean-vincent-le-bluff-au-coeur-de-laction-strategique" target="_blank" rel="noopener noreferrer">У блефа есть и стратегическая роль</a>. Если вы ставите только сильными руками, соперникам проще сбрасывать, когда они позади, и коллировать, когда они вас бьют. <strong>Сбалансированный рейндж ставок</strong>, в котором в определённых ситуациях есть и сильные руки, и блефы, делает ваши решения менее читаемыми. В одном университетском исследовании о покере блеф описывается как стратегический инструмент в игре, где у каждого игрока неполная информация.</p>
+<h2>Что делает блеф правдоподобным?</h2>
+<p>Представьте, что вы сделали рейз на префлопе, а затем поставили на флопе с тузом на борде. Такая линия может изображать сильную руку, если в вашем рейндже есть правдоподобные тузы. Но если коллировали несколько соперников, а до этого вы не показывали силу, та же ставка убедит гораздо меньше.</p>
+<p>Для начала выберите цель: соперника, который способен сфолдить. Игрок, часто коллирующий слабой парой, даёт меньше фолд-эквити, чем тот, кто способен сбросить под последовательным давлением. В банке с несколькими соперниками ваша ставка должна убедить каждого из них, поэтому блефовать, как правило, сложнее.</p>
+<p>Затем посмотрите на <strong>текстуру борда</strong> и на предыдущие действия. Карта, закрывающая флеш или стрит, может подкрепить вашу историю, если ваши прежние ставки соответствуют этому дро. И наоборот, внезапная крупная ставка на ривере, который ничего не меняет на борде, выглядит неубедительно, если вы ни разу не изображали сильную руку.</p>
+<p>Важна и позиция. Если вы действуете после соперника, вы видите, ставит он или сбрасывает, прежде чем принять решение. Чтобы выстраивать ставки и рейзы вокруг такого давления, можно <a href="/blog/strategie-de-poker-agressif/" hreflang="fr">освоить агрессивную стратегию в покере</a>, сохраняя чёткую причину для каждого действия.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c1b7f2b3-e567-4458-8d9e-33ea9bc86166-img-1.webp" alt="Руки игрока в покер, который колеблется перед тем, как двинуть фишки на стол." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Чистый блеф и полублеф: в чём разница?</h2>
+<p>У <strong>чистого блефа</strong> мало шансов улучшиться или вообще нет, если вас заколлировали. Значит, выиграть раздачу можно только если соперник сбросит. Если блеф не проходит, он обходится особенно дорого, ведь на вскрытии у вас, как правило, нечем выигрывать.</p>
+<p><strong>Полублеф в покере</strong> означает ставку с дро, которое пока не является сильной рукой, но может ею стать. Вы можете выиграть банк сразу, если соперник сбросит, или добрать своё дро позже, если он заколлирует. Эта вторая возможность не делает раздачу автоматически прибыльной: она добавляет эквити, ценность которого зависит от оставшихся карт и рук соперника.</p>
+<p>Так, флеш-дро или стрит-дро могут оправдать ставку или рейз, пока ваша линия остаётся правдоподобной. В PLO чек-рейз рукой, которая может улучшиться, требует анализа с учётом карт и рейнджей именно этого варианта игры. Подробнее об этом случае читайте в статье <a href="/blog/le-check-raise-light-en-plo/" hreflang="fr">Блеф лёгким чек-рейзом в PLO</a>.</p>
+<h2>Как оценить размер ставки?</h2>
+<p><a href="/blog/poker-comment-miser/" hreflang="fr">Размер ставки</a> определяет, как часто ваш блеф должен заставлять соперника сбрасывать, чтобы в долгосрочной перспективе не терять деньги. В упрощённой модели чистого блефа, если в банке 100 фишек и вы ставите 50, соперник должен сбрасывать чаще трети случаев, чтобы ставка окупалась до учёта прочих издержек. Этот расчёт не учитывает эквити, когда вас коллируют, рейзы и ситуации с несколькими соперниками.</p>
+<p>Решая, коллировать ли, соперник тоже сравнивает свою ставку с тем, что может выиграть. В исследовании, опубликованном 10 декабря 2026 года, на упрощённой модели покера изучается, как размер рейза влияет на стратегии колла. Этот результат показывает влияние размера ставки в данной конкретной модели, но не даёт универсальной частоты для всех рук и вариантов игры.</p>
+<p>Выбирайте ставку, согласованную с сильными руками, которые вы могли бы сыграть так же. Слишком маленькая ставка часто даёт сопернику хорошие шансы банка, а слишком большая заставляет рисковать больше, когда вас коллируют. Поэтому <a href="/ru/blog/overbet-v-pokere/">овербет как блеф в покере</a> стоит оставлять для ситуаций, когда ваша линия изображает сильную руку и соперник ещё может сбросить.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/WXpinB8Em0o?rel=0&amp;playsinline=1" title="Блеф 2x пот прошёл?! #poker #cashgame #стратегияпокера" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Блеф 2x пот прошёл?! #poker #cashgame #стратегияпокера</figcaption></figure>
+<h2>Зачем планировать продолжение линии?</h2>
+<p>Блеф представляет собой цепочку действий, а не одну изолированную ставку. Прежде чем ставить на флопе, спросите себя, что вы будете делать, если соперник заколлирует. Удачная карта на терне может дать вам дро или усилить руку, которую вы изображаете, а неудачная может заставить остановиться.</p>
+<p>Такая подготовка помогает не продолжать автоматически после первой неудачи. Если соперник коллирует на борде, где закрываются сразу несколько дро, в его рейндже могут быть руки, способные продолжать и против следующей ставки. Ставить снова, не зная, какие руки должны сбросить, значит превращать продуманную линию в дорогостоящую попытку.</p>
+<p><strong>Последовательная линия</strong> связывает ваше действие на префлопе, ставки на общих картах и руку, которую вы изображаете. В одной публикации о стратегии покера напоминается, как важна согласованность этих действий. Если в вашей линии нет логики, размер ставки не сделает её правдоподобной.</p>
+<h2>Когда стоит отказаться от блефа или заколлировать?</h2>
+<p>Часто стоит отказаться, если соперник слишком часто коллирует, если в раздаче остаются несколько игроков или если вы не можете объяснить, какая именно лучшая рука сбросит. Отказ уместен и тогда, когда ваша рука может побеждать блефы на вскрытии: ставка тогда заставит сбросить руки, которые вы и так обыгрывали.</p>
+<p>Когда соперник ставит, не коллируйте из простого любопытства или ради уже вложенных фишек. Сравните сумму, которую нужно добавить, с итоговым банком и прикиньте, сколько блефов у соперника может быть разумно. Исследования, представленные в 2013 году на семинаре AAAI, посвящены <a href="https://cdn.aaai.org/ocs/ws/ws1038/7109-30520-1-PB.pdf" target="_blank" rel="noopener noreferrer">обнаружению блефа</a> в no-limit Texas Hold’em по характеристикам игры. Это подчёркивает важность анализа действий и их контекста вместо решения по единственному признаку.</p>
+<p>Перед действием проверьте три момента: может ли соперник сбросить, правдоподобна ли ваша линия и что вы будете делать, если он заколлирует. Этот фильтр помогает отличить расчётную ставку от раздачи, сыгранной из досады. Он же помогает решить, годится ли ваша рука для блефа или лучше сыграть чек.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c1b7f2b3-e567-4458-8d9e-33ea9bc86166-img-2.webp" alt="Инфографика с тремя проверками перед блефом: соперник, последовательность линии и план на случай колла." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<section class="article-conclusion"><h2>Простой метод блефа, который стоит запомнить</h2><p>Блеф оправдан не тем, что ваша рука слабая. Он оправдан, когда соперник способен сбросить, ваши действия изображают правдоподобную руку, а ставка соответствует принятому риску. С дро полублеф добавляет возможность выиграть, если вас заколлируют. Без цели и плана на продолжение чаще лучше отказаться.</p></section>
+<section class="brand-cta"><h2>Структурируйте свои решения за столом</h2><p>Когда ваши блефы строятся на ощущениях, трудно понять, в чём причина неудачи: в выборе соперника, в борде или в вашей линии. Наше менторство «Комната времени» опирается на индивидуальное сопровождение и метод, который связывает диагностику ликов, чтение соперников и решения от префлопа до ривера. Сопровождение рассчитано на мотивированных игроков и проходит по заявке, начиная с бесплатной диагностики.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Наш тренер Винсент Беллепом сообщает, что в 2025 году заработал за столами более 100 000 € прибыли. Этот личный результат не является гарантией для игроков, с которыми он работает. Чтобы разобрать вашу игру и определить приоритеты в работе, <a href="/ru/diagnostika/">пройдите бесплатную диагностику вашей игры в покер</a>.</p></section>
+<section class="article-faq"><h2>Часто задаваемые вопросы</h2><h3>Что такое блеф в покере?</h3><p>Это ставка или рейз рукой, которая, скорее всего, не выиграла бы на вскрытии. Вы пытаетесь заставить сбросить руку сильнее вашей.</p><h3>Как понять, что блеф может быть прибыльным?</h3><p>Оцените, может ли соперник сбросить, выглядит ли ваша линия правдоподобно и соразмерна ли ставка банку. При чистом блефе в расчёте нужно учитывать и то, как часто соперник фолдит.</p><h3>Чем чистый блеф отличается от полублефа?</h3><p>Чистый блеф зависит главным образом от фолда соперника. Полублеф использует дро, которое может улучшить вашу руку, если вас заколлируют.</p><h3>Стоит ли блефовать сразу нескольким соперникам?</h3><p>Каждый дополнительный соперник усложняет задачу заставить сбросить всех. Выбирайте понятную цель и избегайте блефов без эквити в банке, за который борются многие.</p><h3>Как прорабатывать решения о блефе?</h3><p>После раздач записывайте, какую руку вы изображали, какие действия делали её правдоподобной и какой план у вас был на случай колла. «Комната времени» предлагает индивидуальное менторство, которое помогает структурировать анализ ваших решений и соперников.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Какой лик обходится вам дороже всего?</p>
+        <p>Бесплатная диагностика из 9 вопросов: сразу ваш лик №1, затем полный рейтинг и руководство по 7 ликам.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ru/">Vincent Coach Poker</a>
+        <p>Моя миссия: помогать игрокам в покер выстроить стабильный, долгосрочный доход за столами с помощью метода «Уравнение 3D».</p>
+      </div>
+      <div>
+        <h3>Соцсети</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ссылки</h3>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+          <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+          <li><a href="/ru/trener-po-pokeru/" data-seo="coaching">Коучинг по покеру</a></li>
+          <li><a href="/ru/otzyvy/">Отзывы</a></li>
+          <li><a href="/ru/blog/">Блог</a></li>
+          <li><a href="/ru/gid-po-likam/">Руководство по 7 ликам</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Условия продажи (на французском)</a> · <a href="/mentions-legales/" hreflang="fr">Юридическая информация (на французском)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
