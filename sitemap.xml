@@ -1065,6 +1065,17 @@
   </url>
   <url>
     <loc>https://vincentcoachpoker.com/blog/bluff/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/bluff/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/farol-poker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/bluff/"/>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vincentcoachpoker.com/es/blog/farol-poker/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/bluff/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/farol-poker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/bluff/"/>
     <lastmod>2026-12-27</lastmod>
     <priority>0.6</priority>
   </url>

@@ -38,8 +38,9 @@
     "meta_description": "Cuándo subir la apuesta en el póker, del preflop al river: evalúa posición, acción rival, bote y stacks antes de apostar más.",
     "published_at": "2026-12-23T07:33:27.073577Z",
     "slug": "cuando-subir-apuesta-poker",
-    "source_revision": "1797505391812191",
-    "title": "Cuándo subir la apuesta en el póker: guía preflop a river"
+    "source_revision": "1798369484418240",
+    "title": "Cuándo subir la apuesta en el póker: guía preflop a river",
+    "updated_at": "2026-12-28T07:32:57.985710Z"
   },
   "302b1c57-b301-4324-b23b-9e24a9fb137f": {
     "image_alt": "Varios jugadores manejan cartas y fichas alrededor de mesas de póker en una sala interior.",
@@ -124,12 +125,13 @@
     "title": "Cómo jugar contra un fish en el póker con método"
   },
   "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
-    "image_alt": "",
-    "meta_description": "Cómo hacer un farol en póker: observa al rival, la mesa y la equity para elegir una línea coherente y limitar los faroles costosos.",
+    "image_alt": "Jugadores de póker sentados en una mesa con fichas y cartas en una sala de juego",
+    "meta_description": "Cómo hacer un farol en póker: observa al rival, la mesa y la equity para elegir una línea coherente y limitar los faroles que salen caros.",
     "published_at": "2026-12-21T12:19:07.239750Z",
     "slug": "como-hacer-farol-poker",
-    "source_revision": "1797348177614728",
-    "title": "Cómo hacer un farol en póker: momento y línea correctos"
+    "source_revision": "1798369470323537",
+    "title": "Cómo hacer un farol en póker: cuándo y con qué línea",
+    "updated_at": "2026-12-28T07:32:57.986220Z"
   },
   "8eb52c05-58f1-4f5a-9190-a77bfd1b2621": {
     "image_alt": "Sala de póker animada, con un jugador en primer plano y mesas ocupadas al fondo.",
@@ -155,6 +157,14 @@
     "slug": "tabla-push-or-fold",
     "source_revision": "1797376740759638",
     "title": "Tabla push or fold: cómo leer los rangos en torneos"
+  },
+  "c1b7f2b3-e567-4458-8d9e-33ea9bc86166": {
+    "image_alt": "Varios jugadores manejan cartas y fichas alrededor de una mesa en una sala de póker interior.",
+    "meta_description": "Farol en el póker: cómo elegir el momento, la cantidad y el rival para que la presión sea rentable, y qué plan tener si te pagan.",
+    "published_at": "2026-12-28T07:32:57.986665Z",
+    "slug": "farol-poker",
+    "source_revision": "1798326853254217",
+    "title": "Farol en el póker: cuándo apostar y cómo limitar el riesgo"
   },
   "c4576c25-ed2d-49c0-97f2-46118bd3ccac": {
     "image_alt": "Sala de póker interior llena de gente: un jugador en primer plano levanta la mano mientras otras personas rodean las mesas.",
