@@ -26,12 +26,13 @@
     "updated_at": "2026-12-23T08:32:35.477016Z"
   },
   "21587c0f-3262-4394-a811-61ae9be00d60": {
-    "image_alt": "Vários jogadores sentados ou em pé ao redor de mesas em uma sala de poker movimentada.",
+    "image_alt": "Uma pessoa sentada a uma mesa de poker segura fichas rosa, com uma sala de jogo desfocada ao fundo.",
     "meta_description": "Saiba quando dar raise no poker, do pré-flop ao river: avalie posição, ação adversária, pote e stacks antes de aumentar a aposta.",
     "published_at": "2026-12-25T08:33:05.594149Z",
     "slug": "quando-dar-raise-no-poker",
-    "source_revision": "1797505391812191",
-    "title": "Quando dar raise no poker: guia do pré-flop ao river"
+    "source_revision": "1798369484418240",
+    "title": "Quando dar raise no poker: guia do pré-flop ao river",
+    "updated_at": "2026-12-28T08:31:57.515818Z"
   },
   "302b1c57-b301-4324-b23b-9e24a9fb137f": {
     "image_alt": "Vários jogadores manuseiam cartas e fichas em volta de mesas de poker em um salão interno.",
@@ -100,12 +101,13 @@
     "updated_at": "2026-12-25T08:33:05.596777Z"
   },
   "8d67cec3-3069-4ba5-98d0-8e9e50afadc9": {
-    "image_alt": "Mesa de poker em uma sala com jogadores sentados, fichas e cartas, representando a decisão de blefar",
+    "image_alt": "Mesa de poker em uma sala com jogadores segurando fichas e cartas",
     "meta_description": "Como blefar no poker: observe o adversário, o board e a equity para escolher uma linha coerente e evitar blefes caros.",
     "published_at": "2026-12-23T08:32:35.477764Z",
     "slug": "como-blefar-no-poker",
-    "source_revision": "1797348177614728",
-    "title": "Como blefar no poker: quando e qual linha escolher"
+    "source_revision": "1798369470323537",
+    "title": "Como blefar no poker: quando e qual linha escolher",
+    "updated_at": "2026-12-28T08:31:57.516488Z"
   },
   "8eb52c05-58f1-4f5a-9190-a77bfd1b2621": {
     "image_alt": "Sala de poker movimentada, com um jogador em primeiro plano e mesas ocupadas ao fundo.",
@@ -122,6 +124,14 @@
     "slug": "variancia-poker",
     "source_revision": "1797347826755876",
     "title": "Variância no poker: como lidar e proteger a bankroll"
+  },
+  "c1b7f2b3-e567-4458-8d9e-33ea9bc86166": {
+    "image_alt": "Vários jogadores manuseiam cartas e fichas ao redor de uma mesa em uma sala de poker.",
+    "meta_description": "Blefe no poker: veja como escolher o alvo, ler o board, definir o tamanho da aposta e ter um plano de saída para blefar com menos risco.",
+    "published_at": "2026-12-28T08:31:57.517142Z",
+    "slug": "blefe-no-poker",
+    "source_revision": "1798326853254217",
+    "title": "Blefe no poker: quando blefar e como limitar o risco"
   },
   "c4576c25-ed2d-49c0-97f2-46118bd3ccac": {
     "image_alt": "Salão de poker lotado, com um jogador em primeiro plano levantando a mão enquanto outras pessoas cercam as mesas.",
