@@ -2255,5 +2255,17 @@
     },
     "revision": "1798453296061468",
     "operation_id": "7e403cb9b5a26ec1674d309cf2e61d52c454c53a421115f80a24ea1a2c9f5545"
+  },
+  "44c7b6a1-aef6-4c5a-bcce-754d8c7d40e4": {
+    "slug": "le-check-raise-dans-tous-ses-etats-partie-2",
+    "published_at": "2026-12-29T11:01:15.431Z",
+    "title": "Check-raise au poker : value, semi-bluff et décisions river",
+    "meta_description": "Utilisez le check-raise au poker pour miser pour la value, semi-bluffer ou représenter une main forte selon le board et l’adversaire.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Plusieurs joueurs autour d’une table de poker, avec cartes et jetons."
+    },
+    "revision": "1798500155969762",
+    "operation_id": "98a092574bfad37028f9469ebb4fcc64d705dec87c71a6005d0ec0c17fe71d3e"
   }
 }
