@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Faut-il jouer un 55/45 au poker en début de tournoi ? · Vincent Coach Poker</title>
+<meta name="description" content="Pour jouer 55/45 au poker en début de tournoi, évaluez l’équité, la profondeur du tapis, l’EV du coup et le coût d’une élimination.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/le-debat-du-jour-faut-il-jouer-un-55-45-en-debut-de-tournoi/">
+<meta name="sorank-operation-id" content="23005ff06b71e26d888a3dfeb879e449d9623ba3e56ebef27acab3010646b62a">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<!-- seo:head -->
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/blog/le-debat-du-jour-faut-il-jouer-un-55-45-en-debut-de-tournoi/">
+<meta property="og:title" content="Faut-il jouer un 55/45 au poker en début de tournoi ?">
+<meta property="og:description" content="Pour jouer 55/45 au poker en début de tournoi, évaluez l’équité, la profondeur du tapis, l’EV du coup et le coût d’une élimination.">
+<meta property="og:image" content="https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Faut-il jouer un 55/45 au poker en début de tournoi ?", "description": "Pour jouer 55/45 au poker en début de tournoi, évaluez l’équité, la profondeur du tapis, l’EV du coup et le coût d’une élimination.", "url": "https://vincentcoachpoker.com/blog/le-debat-du-jour-faut-il-jouer-un-55-45-en-debut-de-tournoi/", "mainEntityOfPage": "https://vincentcoachpoker.com/blog/le-debat-du-jour-faut-il-jouer-un-55-45-en-debut-de-tournoi/", "image": "https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg", "inLanguage": "fr-FR", "datePublished": "2026-12-29T19:03:37Z", "dateModified": "2026-12-29T19:03:37Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/mon-parcours/", "jobTitle": "Coach poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://vincentcoachpoker.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Faut-il jouer un 55/45 au poker en début de tournoi ?", "item": "https://vincentcoachpoker.com/blog/le-debat-du-jour-faut-il-jouer-un-55-45-en-debut-de-tournoi/"}]}]}</script>
+<!-- /seo:head -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Faut-il toujours payer avec 55 % d’équité ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Le call dépend du montant à payer, de la taille du pot et du contexte de tournoi, pas seulement de votre équité brute."}}, {"@type": "Question", "name": "Un 55/45 est-il rentable loin de la bulle ?", "acceptedAnswer": {"@type": "Answer", "text": "Il peut être positif en jetons si le prix du call est suffisamment bas. L’ICM pèse généralement moins loin des gains, mais le format de paiement et les tapis restent à examiner."}}, {"@type": "Question", "name": "Faut-il éviter les coin flips en début de tournoi ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas automatiquement. Évitez de risquer votre tapis sans avantage suffisant, mais ne refusez pas un spot rentable uniquement pour rester en jeu."}}, {"@type": "Question", "name": "Comment calculer l’équité d’une main ?", "acceptedAnswer": {"@type": "Answer", "text": "Comparez votre main à la range probable de l’adversaire et estimez la part des résultats où vous remportez le pot, égalités comprises. Puis comparez ce chiffre au seuil imposé par le prix du call."}}, {"@type": "Question", "name": "Le mentorat peut-il aider à analyser ces spots ?", "acceptedAnswer": {"@type": "Answer", "text": "Dans notre mentorat La Salle du Temps, nous travaillons la prise de décision, la lecture des adversaires et les aspects psychologiques. L’accompagnement commence par une candidature et un entretien pour évaluer l’adéquation avec vos besoins."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 29 décembre 2026</span>
+      <h1>Faut-il jouer un 55/45 au poker en début de tournoi&nbsp;?</h1>
+    </div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Oui, jouer un 55/45 peut être correct en début de tournoi si votre équité estimée dépasse le seuil requis et si l’espérance du coup est positive. Mais 55 % d’équité ne rend pas automatiquement un call rentable : la profondeur effective, les jetons à investir et le contexte du tournoi changent la décision.</div>
+<p>Un avantage de 55 % suffit-il pour risquer tout votre tapis dès les premiers niveaux ? Pas à lui seul. La réponse dépend des jetons à investir, du pot à gagner et des options de jeu qui vous resteront ensuite. Pour replacer la décision dans son contexte de profondeur, consultez aussi <a href="https://vincentcoachpoker.com/blog/le-jeu-en-tournoi-avec-un-tapis-de-30-40bb/" title="Comment jouer en tournoi avec 30 à 40 BB de tapis effectif">Jouer avec un tapis de 30 à 40 BB en tournoi</a>.</p>
+<p>Un spot 55/45 en tournoi de poker oppose souvent deux intuitions : préserver son tapis ou accepter un avantage statistique. Les deux demandent davantage qu’une estimation de la main. Une analyse publiée en 2025 par <a href="https://blog.gtowizard.com/how-icm-quietly-shapes-postflop-strategy-from-the-start/" rel="noopener noreferrer" target="_blank">GTO Wizard</a> calcule une prime de risque de 1,8 % dès la première main, dans un scénario précis de tournoi à 200 joueurs. L’ICM pèse donc parfois même au départ, mais son effet dépend du modèle de paiement retenu.</p>
+<h2>Un 55/45 est-il déjà rentable ?</h2>
+<p>Imaginez que les cartes soient révélées et que votre main gagne 55 % du temps contre celle de l’adversaire. Cela décrit l’<strong>équité au poker</strong> dans ce duel, pas la rentabilité automatique de votre décision. Le résultat dépend aussi du montant déjà engagé, du pot accessible et de ce que vous devez encore payer.</p>
+<p>Si deux joueurs mettent chacun 100 grosses blindes à tapis, sans autre jeton dans le pot ni égalité, votre gain net est de 100 BB quand vous gagnez et votre perte de 100 BB quand vous perdez. L’espérance du coup est donc de 0,55 × 100 moins 0,45 × 100, soit +10 BB. Dans ce modèle simplifié, le 55/45 est positif en jetons.</p>
+<p>Mais si vous devez payer une mise supplémentaire, comparez votre équité au seuil imposé par le prix du call. Une main à 55 % peut être profitable face à une mise raisonnable, puis devenir perdante si le montant à payer est trop élevé par rapport au pot. Pour travailler ce calcul, <a href="https://vincentcoachpoker.com/blog/calculer-sa-cote-et-son-equite/" title="Comment calculer sa cote et son équité au poker efficacement">Calculer l’équité d’une main au poker</a> aide à distinguer la force estimée de la main et le prix demandé.</p>
+<p>Enfin, 55 % doit venir d’une estimation crédible de la range adverse, et non d’une impression. Si vous ne connaissez pas les cartes, votre calcul porte sur les mains possibles de l’adversaire. Une erreur de range peut transformer un avantage supposé en décision négative.</p>
+<h2>Prenons un cas chiffré pour séparer équité et prix</h2>
+<p>Vous êtes face à un tapis adverse et devez choisir entre payer ou passer. Avant de regarder le pourcentage de victoire, calculez le montant à ajouter et la taille du pot final. Le seuil de rentabilité correspond au call divisé par le pot après votre call, en tenant compte des mises déjà présentes.</p>
+<p>Par exemple, si vous devez payer 100 pour remporter un pot final de 200, il vous faut 50 % d’équité pour atteindre l’équilibre en jetons, hors autres considérations. À 55 %, le call a alors une marge positive. Si le pot final ne vaut que 170, le seuil dépasse 58 %, et 55 % ne suffit plus.</p>
+<p>Un tapis lancé par vous-même ajoute une autre composante : les adversaires peuvent se coucher. Votre espérance comprend alors les fois où vous remportez le pot sans abattage, en plus de votre équité lorsque votre mise est payée. Un « 55/45 » à l’abattage ne résume donc pas la valeur totale d’un shove.</p>
+<p>Ne comptez pas les jetons déjà investis comme s’ils pouvaient être récupérés en passant. Ils font partie du pot, mais la décision porte sur les gains et pertes à venir. Cette règle évite de payer uniquement parce que vous avez déjà engagé une part importante de votre tapis.</p>
+<h2>La profondeur effective change le coût du risque</h2>
+<p>Imaginez que vous ayez 100 BB et que votre adversaire n’en ait que 25. Le montant maximal que vous pouvez perdre contre lui est limité à 25 BB, même si votre tapis est plus profond. C’est ce montant commun qui détermine le <strong>tapis effectif</strong> du coup.</p>
+<p>À tapis profond, un all-in engage une grande partie de votre capacité à jouer les mains suivantes. Un call perdant vous élimine si les tapis sont équivalents, tandis qu’un pot remporté peut vous donner davantage de marge. À faible profondeur, les décisions préflop deviennent plus contraignantes et les possibilités de manœuvre après le flop diminuent.</p>
+
+<p>La profondeur ne dicte pas à elle seule un fold ou un call. Elle précise le coût de l’erreur et les options futures. Si vous étudiez les zones intermédiaires, ce travail sur 30 à 40 BB permet de situer le spot dans une stratégie de tapis plutôt que de le traiter comme un pile ou face isolé.</p>
+<h2>L’ICM modifie la décision quand les gains se rapprochent</h2>
+<p>À mesure que les places payées ou les paliers approchent, la valeur des jetons n’est plus simplement proportionnelle à leur nombre. L’<strong>ICM</strong> estime la part du prize pool associée aux tapis et à la structure de paiement. Un call peut gagner des jetons en moyenne tout en exposant une part importante de votre valeur de tournoi.</p>
+<p>Cette pression dépend de votre tapis, de ceux des adversaires, du nombre de joueurs restants et des écarts de gains. Elle est généralement moins forte loin des places payées, mais ne disparaît pas nécessairement dès la première main. L’exemple publié par GTO Wizard en 2025 illustre un cas de risque modeste au départ, pas une règle universelle pour tous les tournois.</p>
+<p>Un travail empirique mis en ligne sur <a href="https://arxiv.org/abs/2506.00180" rel="noopener noreferrer" target="_blank">arXiv en 2025</a>, fondé sur les résultats de plus de 10 000 tournois, relève que l’ICM sous-estime les performances ultérieures des joueurs à gros tapis et surestime celles des joueurs à petit tapis. Ce résultat rappelle qu’un modèle éclaire une décision sans décrire parfaitement tous les écarts de niveau ou les situations futures.</p>
+<p>Pour appliquer ce principe, identifiez d’abord le moment du tournoi et les conséquences d’une élimination. Un 55/45 loin des gains ne se traite pas exactement comme un call à la bulle ou à une table finale. <a href="https://vincentcoachpoker.com/blog/strategie-de-tournoi/" title="Stratégie de tournoi de poker : adapter son jeu à chaque phase">Adapter son jeu à chaque phase d’un tournoi</a> aide à replacer le spot dans cette progression.</p>
+<h2>Attendre un meilleur spot : prudence ou occasion manquée ?</h2>
+<p>Vous avez un avantage estimé de 5 points, mais vous pensez pouvoir exploiter des adversaires moins solides plus tard. Attendre peut se défendre si une autre ligne offre une meilleure espérance en argent ou si les facteurs de tournoi justifient de réduire le risque. Refuser le spot uniquement parce qu’une élimination serait frustrante n’est pas, en revanche, un calcul.</p>
+<p>En 2024, une étude portant sur 25 tournois WSOP Circuit et 17 852 entrées a observé que les joueurs atteignant la table finale avaient, après le premier jour, environ 50 % de jetons de plus que le tapis moyen. Cette association souligne le lien entre l’accumulation de jetons et les résultats, sans démontrer que chaque confrontation serrée soit rentable ou souhaitable. </p>
+<p>Votre avantage futur compte aussi, mais il doit être concret : position, profils identifiés, qualité de décision et tapis restant. Une vague conviction que « le spot viendra » ne remplace pas une comparaison des options. Pour mieux supporter les fluctuations d’un tournoi, <a href="https://vincentcoachpoker.com/blog/comment-gerer-la-variance/" title="Comment gérer la variance au poker et protéger sa bankroll">Gérer la variance au poker</a> aide à séparer la qualité d’une décision du résultat d’une main.</p>
+<p>La <strong>variance au poker en tournoi</strong> signifie qu’un bon choix peut perdre sur une main isolée. Elle ne justifie ni de rechercher chaque confrontation ni d’éviter systématiquement les coups à tapis. Le bon repère reste la comparaison entre l’espérance du spot, sa valeur de tournoi et les alternatives réellement disponibles.</p>
+<h2>Une méthode rapide avant de payer un tapis</h2>
+<p>Au moment de cliquer sur call, passez par quatre questions dans le même ordre. Cette routine oblige à vérifier la range, le prix, le tapis effectif et le contexte de paiement, plutôt que de décider à partir du seul pourcentage affiché.</p>
+
+
+<ol>
+<li><strong>Estimez la range</strong> adverse et votre équité contre elle. Si l’estimation est fragile, ne traitez pas 55 % comme une certitude.</li>
+<li><strong>Calculez le prix</strong> du call à partir du pot final. Séparez les jetons déjà engagés de la somme qu’il reste à payer.</li>
+<li><strong>Vérifiez le tapis effectif</strong> et la part de votre stack réellement exposée. Tenez compte des joueurs encore à parler et du risque de sur-relance.</li>
+<li><strong>Situez l’ICM</strong>, les paliers et votre avantage futur. Comparez le call à la meilleure option de fold ou de jeu sans tapis.</li>
+</ol>
+<p>Un 55/45 mérite donc une réponse conditionnelle. Jouez-le lorsque l’avantage est fiable et que le prix ainsi que la valeur de tournoi rendent la décision profitable. Passez si le seuil n’est pas atteint ou si le contexte transforme ce gain en jetons en perte de valeur de tournoi.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/BOAaVqByTuA?rel=0&amp;playsinline=1" title="Je Fold KK Préflop ? Les Joueurs Sont Choqués !" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Je Fold KK Préflop ? Les Joueurs Sont Choqués !</figcaption></figure>
+<section class="article-conclusion"><h2>La bonne décision dépend du spot, pas du seul 55/45</h2><p>En début de tournoi, un 55/45 peut produire une espérance positive en jetons, mais seulement si l’équité estimée dépasse le seuil du pot. Vérifiez ensuite la profondeur effective, le risque d’élimination, les paliers et les opportunités futures. Ne confondez pas la qualité mathématique de la décision avec le résultat de la main.</p></section>
+<section class="brand-cta"><h2>Faire le point sur votre stratégie en tournoi</h2><p>Si vous hésitez souvent entre préserver votre tapis et prendre un avantage limité, un diagnostic de vos décisions aide à repérer les erreurs de calcul, de range et de gestion du risque. L’objectif est de construire une méthode qui tient compte de votre format et de votre niveau.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"/></div><p>Notre mentorat La Salle du Temps associe suivi personnalisé, travail technique et préparation mentale, avec une méthode structurée du préflop à la river. Vincent Bellepaume indique avoir réalisé plus de 100 000 € de profit aux tables en 2025 ; ce résultat individuel fait partie de son parcours et ne garantit pas celui d’un joueur accompagné. L’accès au mentorat passe par une candidature et un entretien. <a href="https://vincentcoachpoker.com/diagnostic/">Faire un diagnostic de son jeu au poker</a> pour examiner vos décisions et déterminer si cet accompagnement correspond à votre situation.</p></section>
+<section class="article-faq"><h2>Questions fréquemment posées</h2><h3>Faut-il toujours payer avec 55 % d’équité ?</h3><p>Non. Le call dépend du montant à payer, de la taille du pot et du contexte de tournoi, pas seulement de votre équité brute.</p><h3>Un 55/45 est-il rentable loin de la bulle ?</h3><p>Il peut être positif en jetons si le prix du call est suffisamment bas. L’ICM pèse généralement moins loin des gains, mais le format de paiement et les tapis restent à examiner.</p><h3>Faut-il éviter les coin flips en début de tournoi ?</h3><p>Pas automatiquement. Évitez de risquer votre tapis sans avantage suffisant, mais ne refusez pas un spot rentable uniquement pour rester en jeu.</p><h3>Comment calculer l’équité d’une main ?</h3><p>Comparez votre main à la range probable de l’adversaire et estimez la part des résultats où vous remportez le pot, égalités comprises. Puis comparez ce chiffre au seuil imposé par le prix du call.</p><h3>Le mentorat peut-il aider à analyser ces spots ?</h3><p>Dans notre mentorat La Salle du Temps, nous travaillons la prise de décision, la lecture des adversaires et les aspects psychologiques. L’accompagnement commence par une candidature et un entretien pour évaluer l’adéquation avec vos besoins.</p></section>
+<!-- seo:fin -->
+<nav class="seo-lire" aria-label="Lire aussi"><h2>Lire aussi</h2><ul><li><a href="/blog/quest-ce-quun-tournoi-ko-progressif/">Qu’est-ce qu’un tournoi KO progressif et comment le jouer ?</a></li><li><a href="/blog/le-jeu-en-tournoi-a-moins-de-13bb/">Comment jouer un tournoi de poker avec moins de 13 BB</a></li><li><a href="/blog/le-jeu-en-tournoi-avec-un-tapis-de-30-40bb/">Comment jouer en tournoi avec 30 à 40 BB de tapis effectif</a></li></ul></nav>
+<!-- /seo:fin -->
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/la-salle-du-temps/" data-seo="coaching">Coaching poker</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
