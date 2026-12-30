@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Как разбирать свою игру в онлайн-турнирах по покеру · Vincent Coach Poker</title>
+<meta name="description" content="Как разобрать свою игру в онлайн-турнирах: EV chips, глубина стеков, разбор раздач и решения по ICM. Понятный метод для тех, кто учится играть в МТТ.">
+<link rel="canonical" href="https://vincentcoachpoker.com/ru/blog/razbor-igry-v-onlayn-turnirah-po-pokeru/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ru/blog/razbor-igry-v-onlayn-turnirah-po-pokeru/">
+<meta property="og:title" content="Как разбирать свою игру в онлайн-турнирах по покеру">
+<meta property="og:description" content="Как разобрать свою игру в онлайн-турнирах: EV chips, глубина стеков, разбор раздач и решения по ICM. Понятный метод для тех, кто учится играть в МТТ.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Как разбирать свою игру в онлайн-турнирах по покеру", "description": "Как разобрать свою игру в онлайн-турнирах: EV chips, глубина стеков, разбор раздач и решения по ICM. Понятный метод для тех, кто учится играть в МТТ.", "url": "https://vincentcoachpoker.com/ru/blog/razbor-igry-v-onlayn-turnirah-po-pokeru/", "mainEntityOfPage": "https://vincentcoachpoker.com/ru/blog/razbor-igry-v-onlayn-turnirah-po-pokeru/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "ru", "datePublished": "2026-12-30T11:32:02Z", "dateModified": "2026-12-30T11:32:02Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ru/moya-istoriya/", "jobTitle": "Покерный тренер", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-etudier-son-jeu-en-tournoi-online/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vincentcoachpoker.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://vincentcoachpoker.com/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Как разбирать свою игру в онлайн-турнирах по покеру", "item": "https://vincentcoachpoker.com/ru/blog/razbor-igry-v-onlayn-turnirah-po-pokeru/"}]}]}</script>
+<script src="/assets/i18n/ru.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-etudier-son-jeu-en-tournoi-online/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/razbor-igry-v-onlayn-turnirah-po-pokeru/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-etudier-son-jeu-en-tournoi-online/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Какую статистику смотреть в МТТ в первую очередь?", "acceptedAnswer": {"@type": "Answer", "text": "Начните с показателя, который отвечает на ваш вопрос, а затем проверьте раздачи, стоящие за цифрой. Общего среднего недостаточно, чтобы определить, над какой стадией или глубиной нужно работать."}}, {"@type": "Question", "name": "Хватает ли EV chips, чтобы оценить свою игру?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, он даёт взгляд в фишках и не отражает всё качество ваших решений. Сопоставляйте его с блайндами, глубинами и разбором соответствующих раздач."}}, {"@type": "Question", "name": "Нужно ли пересматривать только самые крупные банки?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Большой банк привлекает внимание, но решение, повторяющееся в более скромном банке, тоже может выявить проблему. Включайте выигранные и проигранные раздачи, чтобы не отбирать только яркие результаты."}}, {"@type": "Question", "name": "Как разбирать решение рядом с баблом?", "acceptedAnswer": {"@type": "Answer", "text": "Восстановите стеки, призы, позиции и действия, прежде чем сравнивать варианты. Различайте ценность в фишках и ценность, связанную с призовыми турнира."}}, {"@type": "Question", "name": "Может ли тренер помочь разбирать раздачи в МТТ?", "acceptedAnswer": {"@type": "Answer", "text": "Да, индивидуальное сопровождение помогает выстроить разборы и связать повторяющиеся ошибки с планом работы. Комната времени адаптирует менторство под формат и потребности игрока."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ru/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ru/">Главная</a></li>
+      <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+      <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+      <li><a href="/ru/otzyvy/">Отзывы</a></li>
+      <li><a href="/ru/blog/">Блог</a></li>
+      <li><a class="btn" href="/ru/diagnostika/">Бесплатная диагностика</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Язык : Русский"><span data-flag="ru">RU</span></summary><span class="lang-list"><a href="/blog/comment-etudier-son-jeu-en-tournoi-online/" hreflang="fr" lang="fr" data-flag="fr">Français</a><span lang="ru" data-flag="ru" aria-current="true">Русский</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Опубликовано 30 декабря 2026</span>
+      <h1>Как разбирать свою игру в онлайн-турнирах по покеру</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Игроки за столами в покерном зале" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Кратко:</strong> чтобы разобрать свою игру в онлайн-турнирах, сопоставьте статистику результатов с целевым разбором раздач. Разбейте базу по глубине стеков, отделите EV в фишках от EV в блайндах и пересматривайте отдельно решения рядом с баблом и на финальном столе. Затем запишите одну поправку, которую применяете в следующей сессии.</div>
+<p>Растущая кривая прибыли сама по себе не отвечает на вопрос «хорошо ли я играл?». В турнире глубина стеков и ставки меняются вместе с блайндами. Поэтому, чтобы оценить решение, нужно смотреть на его контекст и стадию турнира. Можно также <a href="/ru/blog/strategiya-turnirnogo-pokera/" title="Стратегия в покерных турнирах: как адаптировать игру к каждой стадии">разбирать свою игру на каждой стадии турнира</a>, а не читать все результаты как однородную массу.</p>
+<p>Чтобы понять, <strong>как разбирать свою игру в онлайн-турнирах</strong>, начните с точного вопроса, а затем ищите раздачи и цифры, которые на него отвечают. EV в фишках показывает, как накапливаются фишки, а EV в блайндах помогает сравнивать некоторые решения относительно размера блайндов. Ни то, ни другое не заменяет разбор раздач. Целевой пересмотр позволяет проверить, соответствует ли статистический перекос повторяющейся ошибке, особой ситуации или просто слишком маленькой выборке.</p>
+<h2>Какие показатели смотреть, не путая результат и качество игры?</h2>
+<p>Два турнира могут дать совершенно разный результат при похожих решениях. И наоборот, одна и та же общая кривая может скрывать повторяющиеся ошибки на определённых стадиях. Начните с того, чтобы отделить наблюдаемый результат от качества принятых решений.</p>
+<p><strong>EV chips</strong> оценивает теоретический результат в фишках для некоторых ситуаций, прежде всего для столкновений в олл-ине, которые учитывает расчёт трекера. Он не исправляет автоматически каждую стратегическую ошибку и не измеряет напрямую ваш денежный выигрыш. Проверьте, что именно корректирует ваша программа, прежде чем толковать её график.</p>
+<p><strong>EV bb/100</strong> выражает скорректированное значение в блайндах на объём раздач. В МТТ его трактовка зависит от встречавшихся глубин и от распределения раздач по стадиям. Общее среднее может скрывать зону игры, над которой стоит поработать. Это не окончательный рейтинг вашего уровня.</p>
+<p>Исследование 2025 года о визуализации раздач отмечает, что реплееры помогают пересматривать розыгрыши, но хуже показывают общую картину результатов. Поэтому разумно сочетать просмотр по раздачам и сводные отчёты, а не ограничиваться чем-то одним. <a href="https://s-agarwl.github.io/publications/Dotzler2025Poker/Dotzler2025Poker.pdf#page=1" rel="noopener noreferrer" target="_blank">Это исследование о раздачах</a> посвящено именно такой трудности.</p>
+<h2>Зачем анализировать результаты по глубине стека?</h2>
+<p>Игрок может уверенно чувствовать себя с глубоким стеком, но играть менее точно, когда остаётся всего несколько блайндов. Общий отчёт смешивает эти ситуации. Фильтруйте раздачи по диапазонам стеков, которые соответствуют вашей игре, и сохраняйте те же фильтры, когда сравниваете разные периоды.</p>
+<p>Для каждого диапазона смотрите объём раздач, позиции, блайнды и частые решения. Затем отмечайте расхождения, которые стоит проверить. Отдельная цифра это подсказка, а не диагноз: прежде чем менять стратегию, проверьте сами раздачи.</p>
+<p>Не делайте твёрдых выводов из почти пустого фильтра. Раздач с коротким стеком или на поздних стадиях обычно меньше, чем всей вашей базы. Если выборка маленькая, запишите гипотезу и продолжайте собирать сопоставимые раздачи, прежде чем превращать её в правило.</p>
+<p>Чтобы углубить такую сегментацию, <a href="/blog/le-processus-de-reflexion-au-poker/" hreflang="fr" title="Процесс мышления в покере: как принимать лучшие решения">улучшение вашего мыслительного процесса в покере</a> означает ещё и разбор причин каждого действия, а не только итоговой цифры. Связывайте статистику с позициями, предполагаемыми диапазонами и тенденциями соперников.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cc32b1ff-160a-483e-a68c-c69b9d1c3bf1-img-1.webp" alt="Человек пересматривает онлайн-раздачу в покере на компьютере" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Как выбрать раздачи для пересмотра после сессии?</h2>
+<p>Возьмите решение, над которым вы сомневались, даже если банк был не самым большим за сессию. Сначала запишите своё исходное рассуждение: как вы оценили диапазон соперника, какие варианты рассматривали и какой информации вам не хватало. Этот шаг не даёт переписать собственную логику после того, как стал известен результат.</p>
+<p>Для <strong>разбора раздач в МТТ</strong> затем восстановите позиции, эффективные стеки, блайнды, анте, ставки и предыдущие действия. Добавьте формат и важные особенности турнира. Обзор <a href="https://www.pokerstrategy.com/fr/strategy/various-poker/mener-revue-session/" rel="noopener noreferrer" target="_blank">PokerStrategy о разборе сессии</a> тоже подчёркивает значение контекста раздачи, в том числе позиций и размеров стеков.</p>
+<p>После этого сравните своё решение с гипотезой о диапазоне соперника, не приписывая ему конкретных рук без оснований. Спросите себя, что изменилось бы, будь его диапазон шире или уже. По каждой раздаче оставляйте один технический вопрос и одно практическое правило, например: «Какие дро продолжают против этой ставки?»</p>
+<p><strong>Анализ онлайн-турнира по покеру</strong> приносит больше пользы, когда вы включаете и выигранные, и проигранные раздачи. Выигранная раздача может показать упущенную вэлью-ставку, а проигранный банк мог быть сыгран правильно. Не отбирайте только эффектные розыгрыши: повторяющиеся и трудные решения часто дают более точную работу.</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain"-placeholder></img-placeholder>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)</figcaption></figure>
+<h2>Зачем отдельно разбирать решения рядом с баблом и на финальном столе?</h2>
+<p>На баббле два решения с одинаковой эквити в фишках могут по-разному влиять на вашу долю призовых. Раздача, сыгранная далеко от призовых мест, читается не так, как колл, который может закончить ваш турнир. Прежде чем пересматривать розыгрыш, запишите оставшиеся места, призы, стеки и позиции.</p>
+<p>ICM оценивает ценность стеков по количеству фишек и структуре призов. Чтобы разобрать спот, сравните результаты в chip EV и в турнирной ценности, сохраняя те же гипотезы о диапазонах. <a href="https://pokercorner.io/fr/strategies/icm-bulle-table-finale" rel="noopener noreferrer" target="_blank">Это объяснение ICM</a> напоминает, почему фишки и ценность призов не одно и то же.</p>
+<p>Храните раздачи с бабла и финального стола в отдельном фильтре. Калькулятор может подсветить варианты, но не заменяет реалистичных предположений о соперниках и стеках. Запишите, что склоняет решение в ту или иную сторону, а потом проверьте, повторяется ли тот же фактор в других раздачах.</p>
+<h2>Как превратить разбор в измеримый прогресс?</h2>
+<p>После сессии выберите один рабочий вопрос. Например, проверьте, не слишком ли сильно меняется ваша защита большого блайнда в зависимости от глубины, или не слишком ли часто вы коллируете олл-ины рядом с баблом. Найдите несколько сопоставимых раздач и сформулируйте поправку, которую проверите в ближайших сессиях.</p>
+<p>Ведите короткую запись: дата, тип турнира, глубина, ситуация, ваше решение и вынесенный урок. На следующем разборе посмотрите, узнали ли вы такой же спот и применили ли своё правило. Эта привычка полезнее длинного списка статистик без чёткого вопроса.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cc32b1ff-160a-483e-a68c-c69b9d1c3bf1-img-2.webp" alt="Иллюстрированный чек-лист: отфильтровать, переиграть, сравнить и записать раздачу в покере" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Если вам нужен взгляд со стороны, мы можем разобрать ваши решения, а также технические и психологические ошибки в рамках индивидуального сопровождения по турнирам. Винсент Беллепом сообщает о более чем 100 000 € прибыли за столами в 2025 году. Этот личный результат не предсказывает ваш, но его путь питает метод работы, который применяется к конкретным раздачам и решениям. Вы можете <a href="/blog/coaching-poker-tournoi/" hreflang="fr" title="Тренер по покеру в турнирах: прогресс с чётким методом">прогрессировать с тренером по покеру в турнирах</a>, связав анализ с планом, подходящим именно вашей игре.</p>
+<section class="article-conclusion"><h2>Запомнить простой и регулярный метод</h2><p>Чтобы разбирать свою игру в онлайн-турнирах, сочетайте статистику с разборами раздач в контексте. Разделяйте данные по глубине и по стадии, а накопление фишек отделяйте от решений, связанных с призами. Один чёткий вопрос, одна восстановленная раздача и одна поправка для проверки делают каждую учебную сессию полезнее.</p></section>
+<section class="brand-cta"><h2>Оцените свои решения в турнирах</h2><p>Одной кривой не всегда хватает, чтобы найти решение, которое тормозит ваш прогресс. Если вы хотите разобрать свои раздачи взглядом со стороны, наша программа менторства сочетает индивидуальное сопровождение, метод принятия решений и работу под ваш формат игры.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Комната времени подходит мотивированным игрокам, которые хотят выстроить свой прогресс в турнирах или в другом формате. Доступ открывается по заявке. Вы можете <a href="/ru/diagnostika/">оценить свою игру с помощью бесплатной диагностики по покеру</a> и только потом решить, подходит ли вам такое сопровождение.</p></section>
+<section class="article-faq"><h2>Часто задаваемые вопросы</h2><h3>Какую статистику смотреть в МТТ в первую очередь?</h3><p>Начните с показателя, который отвечает на ваш вопрос, а затем проверьте раздачи, стоящие за цифрой. Общего среднего недостаточно, чтобы определить, над какой стадией или глубиной нужно работать.</p><h3>Хватает ли EV chips, чтобы оценить свою игру?</h3><p>Нет, он даёт взгляд в фишках и не отражает всё качество ваших решений. Сопоставляйте его с блайндами, глубинами и разбором соответствующих раздач.</p><h3>Нужно ли пересматривать только самые крупные банки?</h3><p>Нет. Большой банк привлекает внимание, но решение, повторяющееся в более скромном банке, тоже может выявить проблему. Включайте выигранные и проигранные раздачи, чтобы не отбирать только яркие результаты.</p><h3>Как разбирать решение рядом с баблом?</h3><p>Восстановите стеки, призы, позиции и действия, прежде чем сравнивать варианты. Различайте ценность в фишках и ценность, связанную с призовыми турнира.</p><h3>Может ли тренер помочь разбирать раздачи в МТТ?</h3><p>Да, индивидуальное сопровождение помогает выстроить разборы и связать повторяющиеся ошибки с планом работы. Комната времени адаптирует менторство под формат и потребности игрока.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Какой лик обходится вам дороже всего?</p>
+        <p>Бесплатная диагностика из 9 вопросов: сразу ваш лик №1, затем полный рейтинг и руководство по 7 ликам.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ru/">Vincent Coach Poker</a>
+        <p>Моя миссия: помогать игрокам в покер выстроить стабильный, долгосрочный доход за столами с помощью метода «Уравнение 3D».</p>
+      </div>
+      <div>
+        <h3>Соцсети</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ссылки</h3>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+          <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+          <li><a href="/ru/trener-po-pokeru/" data-seo="coaching">Коучинг по покеру</a></li>
+          <li><a href="/ru/otzyvy/">Отзывы</a></li>
+          <li><a href="/ru/blog/">Блог</a></li>
+          <li><a href="/ru/gid-po-likam/">Руководство по 7 ликам</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Условия продажи (на французском)</a> · <a href="/mentions-legales/" hreflang="fr">Юридическая информация (на французском)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
