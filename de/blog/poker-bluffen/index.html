@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker bluffen: Wann setzen und Risiko begrenzen · Vincent Coach Poker</title>
+<meta name="description" content="Poker bluffen will vorbereitet sein: Ziel, Board-Textur, Bet-Size und Plan B entscheiden, ob Druck profitabel werden kann.">
+<link rel="canonical" href="https://vincentcoachpoker.com/de/blog/poker-bluffen/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/de/blog/poker-bluffen/">
+<meta property="og:title" content="Poker bluffen: Wann setzen und Risiko begrenzen">
+<meta property="og:description" content="Poker bluffen will vorbereitet sein: Ziel, Board-Textur, Bet-Size und Plan B entscheiden, ob Druck profitabel werden kann.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker bluffen: Wann setzen und Risiko begrenzen", "description": "Poker bluffen will vorbereitet sein: Ziel, Board-Textur, Bet-Size und Plan B entscheiden, ob Druck profitabel werden kann.", "url": "https://vincentcoachpoker.com/de/blog/poker-bluffen/", "mainEntityOfPage": "https://vincentcoachpoker.com/de/blog/poker-bluffen/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "de", "datePublished": "2026-12-30T09:32:51Z", "dateModified": "2026-12-30T09:32:51Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/de/mein-weg/", "jobTitle": "Poker Coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/bluff/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://vincentcoachpoker.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker bluffen: Wann setzen und Risiko begrenzen", "item": "https://vincentcoachpoker.com/de/blog/poker-bluffen/"}]}]}</script>
+<script src="/assets/i18n/de.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/bluff/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/farol-poker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/blefe-no-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/poker-bluffen/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/blef-v-pokere/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/bluff-w-pokerze/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-bluff/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/poker-bluff/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/bluff/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ist ein Bluff beim Poker?", "acceptedAnswer": {"@type": "Answer", "text": "Ein Bet oder Raise mit einer Hand, die am Showdown wahrscheinlich nicht gewinnen würde. Du willst eine bessere Hand zum Fold bringen."}}, {"@type": "Question", "name": "Woran erkenne ich, ob ein Bluff profitabel sein kann?", "acceptedAnswer": {"@type": "Answer", "text": "Prüfe, ob der Gegner folden kann, ob deine Line glaubwürdig wirkt und ob der Bet im Verhältnis zum Pot steht. Bei einem reinen Bluff musst du außerdem berücksichtigen, wie oft der Gegner aufgibt."}}, {"@type": "Question", "name": "Was ist der Unterschied zwischen einem reinen Bluff und einem Semibluff?", "acceptedAnswer": {"@type": "Answer", "text": "Ein reiner Bluff hängt hauptsächlich vom Fold des Gegners ab. Ein Semibluff nutzt einen Draw, der deine Hand verbessern kann, wenn du gecallt wirst."}}, {"@type": "Question", "name": "Sollte man mehrere Gegner gleichzeitig bluffen?", "acceptedAnswer": {"@type": "Answer", "text": "Mit jedem zusätzlichen Gegner wird es schwerer, alle zum Fold zu bringen. Such dir lieber ein klares Ziel und vermeide Bluffs ohne Equity in einem stark umkämpften Pot."}}, {"@type": "Question", "name": "Wie arbeite ich an meinen Bluff-Entscheidungen?", "acceptedAnswer": {"@type": "Answer", "text": "Notiere dir nach den Händen die dargestellte Hand, die Aktionen, die sie glaubwürdig gemacht haben, und den geplanten Weg für den Fall eines Calls. „Der Raum der Zeit“ bietet ein persönliches Mentoring, um die Analyse deiner Entscheidungen und deiner Gegner zu strukturieren."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/de/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/de/">Startseite</a></li>
+      <li><a href="/de/mein-weg/">Mein Weg</a></li>
+      <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+      <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+      <li><a href="/de/blog/">Blog</a></li>
+      <li><a class="btn" href="/de/diagnose/">Kostenlose Diagnose</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Sprache : Deutsch"><span data-flag="de">DE</span></summary><span class="lang-list"><a href="/blog/bluff/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/es/blog/farol-poker/" hreflang="es" lang="es" data-flag="es">Español</a><a href="/pt/blog/blefe-no-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><span lang="de" data-flag="de" aria-current="true">Deutsch</span><a href="/ru/blog/blef-v-pokere/" hreflang="ru" lang="ru" data-flag="ru">Русский</a><a href="/pl/blog/bluff-w-pokerze/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/poker-bluff/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/poker-bluff/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Veröffentlicht am 30. Dezember 2026</span>
+      <h1>Poker bluffen: Wann setzen und Risiko begrenzen</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Mehrere Spieler halten Karten und Chips an einem Tisch in einem Pokerraum." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Zusammenfassung:</strong> Beim Poker bedeutet bluffen, zu setzen oder zu raisen, damit ein Gegner mit der besseren Hand foldet. Um den richtigen Moment zu finden, prüfst du, ob dein Gegner folden kann, ob deine Line stimmig ist und wie viel du riskierst. Mit einem Draw bringt der Semibluff eine zweite Chance, den Pot zu gewinnen, wenn du gecallt wirst.</div>
+<p>Warum Chips riskieren, ohne die beste Hand zu haben? Der <strong>Bluff beim Poker</strong> kann dir einen Pot einbringen, indem er eine bessere Hand zum Fold bringt, doch ein mutiger Bet ist nicht automatisch eine gute Entscheidung. Zu Timing und Bet-Line findest du mehr in <a href="/de/blog/bluffen-beim-poker/">Beim Poker im richtigen Moment bluffen</a>.</p>
+<p>Ein profitabler Bluff beginnt mit einer konkreten Frage: Welche stärkeren Hände kann dein Gegner weglegen, und warum sollte er es ausgerechnet jetzt tun? Die Antwort hängt von der Situation ab, nicht nur von deinen Karten. Die Zahl der Spieler im Pot, das Board und deine vorherigen Aktionen bestimmen, wie glaubwürdig dein Bet wirkt.</p>
+<h2>Was bedeutet bluffen beim Poker?</h2>
+<p>Bluffen heißt, mit einer Hand zu setzen oder zu raisen, die am Showdown wahrscheinlich nicht gewinnen würde, um eine bessere Hand zum Fold zu bringen. Du willst also nicht von einer schlechteren Hand gecallt werden, sondern eine bessere Hand zum Aufgeben bewegen. Ein Value-Bet ist das Gegenteil: Er soll genau von einer schwächeren Hand gecallt werden.</p>
+<p><a href="https://inflexions.net/la-revue/50/dossier/holeindre-jean-vincent-le-bluff-au-coeur-de-laction-strategique" target="_blank" rel="noopener noreferrer">Der Bluff hat auch eine strategische Rolle</a>. Wenn du nur mit starken Händen setzt, können deine Gegner leichter folden, wenn sie hinten liegen, und dich callen, wenn sie vorne liegen. Eine <strong>ausgewogene Betting-Range</strong>, die in bestimmten Situationen starke Hände und Bluffs enthält, macht deine Entscheidungen schwerer lesbar. Eine wissenschaftliche Studie zum Poker beschreibt den Bluff als strategisches Werkzeug in einem Spiel, in dem jeder Spieler nur unvollständige Informationen hat.</p>
+<h2>Was macht einen Bluff glaubwürdig?</h2>
+<p>Stell dir vor, du raist preflop und setzt dann auf einem Board mit einem Ass. Diese Line kann eine starke Hand darstellen, wenn deine Range glaubwürdige Asse enthält. Haben aber mehrere Gegner gecallt und du hast bisher keine Stärke gezeigt, überzeugt derselbe Bet deutlich weniger.</p>
+<p>Such dir zuerst einen Gegner aus, der folden kann. Ein Spieler, der häufig mit einem schwachen Paar callt, gibt dir weniger Fold-Equity als jemand, der vor konsequentem Druck aufgibt. In einem Pot mit mehreren Gegnern muss dein Bet jeden Einzelnen überzeugen, was den Bluff in der Regel schwieriger macht.</p>
+<p>Schau dir danach die <strong>Board-Textur</strong> und die bisherigen Aktionen an. Eine Karte, die einen Flush oder eine Straße vervollständigt, kann eine Story stärken, wenn deine früheren Bets zu diesem Draw passen. Wenn du dagegen plötzlich sehr groß auf einem River setzt, der am Board nichts verändert, wirkt das wenig glaubwürdig, sobald du nie eine starke Hand dargestellt hast.</p>
+<p>Auch deine Position zählt. Wenn du nach dem Gegner agierst, siehst du, ob er setzt oder checkt, bevor du entscheidest. Wie du Bets und Raises rund um diese Art von Druck aufbaust, erfährst du in <a href="/blog/strategie-de-poker-agressif/" hreflang="fr">Eine aggressive Pokerstrategie spielen</a>. Wichtig ist, dass du für jede Aktion einen klaren Grund hast.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c1b7f2b3-e567-4458-8d9e-33ea9bc86166-img-1.webp" alt="Hände eines Pokerspielers, der zögert, bevor er Chips auf den Tisch schiebt." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Reiner Bluff oder Semibluff: Wo liegt der Unterschied?</h2>
+<p>Ein <strong>reiner Bluff</strong> hat kaum oder gar keine Chance, sich zu verbessern, wenn du gecallt wirst. Du gewinnst den Pot also nur, wenn der Gegner foldet. Wenn er scheitert, ist er besonders teuer, weil du am Showdown in der Regel nichts mehr in der Hand hast.</p>
+<p>Der <strong>Semibluff beim Poker</strong> bedeutet, mit einem Draw zu setzen, der noch keine starke Hand ist, aber eine werden kann. Du kannst den Pot sofort gewinnen, wenn der Gegner foldet, oder später deinen Draw treffen, wenn er callt. Diese zweite Möglichkeit macht den Spot nicht automatisch profitabel: Sie bringt Equity, deren Wert von den verbleibenden Karten und den gegnerischen Händen abhängt.</p>
+<p>Ein Flush- oder Straight-Draw kann deshalb einen Bet oder Raise rechtfertigen, solange deine Line glaubwürdig bleibt. Im PLO verlangt der <a href="/blog/le-check-raise-dans-tous-ses-etats-partie-2/" hreflang="fr">Check-Raise mit einer Hand</a>, die sich noch verbessern kann, eine Analyse, die zu den Karten und Ranges dieser Variante passt. Mehr zu diesem speziellen Fall findest du in <a href="/blog/le-check-raise-light-en-plo/" hreflang="fr">Mit einem Light-Check-Raise im PLO bluffen</a>.</p>
+<h2>Wie wählst du die richtige Bet-Size für deinen Bluff?</h2>
+<p>Der <a href="/blog/poker-comment-miser/" hreflang="fr">eingesetzte Betrag</a> bestimmt, wie oft dein Bluff den Gegner zum Fold bringen muss, damit du langfristig kein Geld verlierst. In einem vereinfachten Modell mit einem reinen Bluff gilt: Enthält der Pot 100 Chips und du setzt 50, muss dein Gegner öfter als ein Drittel der Zeit folden, damit der Bet vor weiteren Kosten profitabel ist. Diese Rechnung berücksichtigt weder Equity, wenn du gecallt wirst, noch Raises oder Situationen mit mehreren Gegnern.</p>
+<p>Auch der Gegner vergleicht beim Call seinen Einsatz mit dem, was er gewinnen kann. Eine am 10. Dezember 2026 veröffentlichte Studie untersucht in einem vereinfachten Pokermodell, wie die Größe eines Raises die Call-Strategien beeinflusst. Das Ergebnis zeigt den Effekt der Bet-Size in genau diesem Modell, liefert aber keine universelle Frequenz für alle Hände oder Varianten.</p>
+<p>Wähle eine Größe, die zu den starken Händen passt, die du genauso spielen würdest. Ein zu kleiner Bet gibt dem Gegner oft gute Odds, ein zu großer lässt dich mehr riskieren, wenn du gecallt wirst. Der <a href="/de/blog/overbet-poker/">Overbet als Bluff beim Poker</a> gehört deshalb in Spots, in denen deine Line eine starke Hand darstellt und der Gegner noch folden kann.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/WXpinB8Em0o?rel=0&amp;playsinline=1" title="Bluff 2x pot qui passe ?! #poker #cashgame #stratégiepoker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Bluff 2x Pot, der durchgeht?! #poker #cashgame #pokerstrategie</figcaption></figure>
+<h2>Warum solltest du den Rest deiner Line vorbereiten?</h2>
+<p>Ein Bluff ist eine Abfolge von Aktionen, nicht nur ein einzelner Bet. Frag dich vor dem Bet am Flop, was du tust, wenn der Gegner callt. Eine passende Turn-Karte kann dir einen Draw geben oder die dargestellte Hand stärken, eine schlechte Karte kann bedeuten, dass du den Spot aufgeben musst.</p>
+<p>Diese Vorbereitung verhindert, dass du nach dem ersten Fehlschlag automatisch weitermachst. Callt der Gegner auf einem Board, das mehrere Draws vervollständigt, kann seine Range Hände enthalten, die auch gegen einen weiteren Bet weitergehen. Noch einmal zu setzen, ohne zu wissen, welche Hände folden sollen, macht aus einer durchdachten Line einen teuren Versuch.</p>
+<p>Eine <strong>stimmige Line</strong> verbindet deine Aktion preflop, deine Bets auf den Gemeinschaftskarten und die Hand, die du darstellen willst. Eine Publikation zur Pokerstrategie betont, wie wichtig die Stimmigkeit zwischen diesen Aktionen ist. Fehlt deiner Line die Logik, macht auch die Bet-Size sie nicht glaubwürdig.</p>
+<h2>Wann verzichtest du besser auf den Bluff oder callst?</h2>
+<p>Du solltest oft verzichten, wenn dein Gegner zu häufig callt, wenn mehrere Spieler im Pot bleiben oder wenn du nicht erklären kannst, welche bessere Hand folden soll. Verzichten ist auch sinnvoll, wenn deine Hand am Showdown gegen Bluffs gewinnen kann: Ein Bet bringt dann Hände zum Fold, die du ohnehin schon geschlagen hattest.</p>
+<p>Wenn dein Gegner setzt, callst du nicht einfach aus Neugier oder nur, um die bereits investierten Chips zurückzuholen. Vergleiche den Betrag, den du zahlen musst, mit dem finalen Pot und schätze ein, wie viele Bluffs dein Gegner realistisch haben kann. Forschungsarbeiten, die 2013 auf einem AAAI-Workshop vorgestellt wurden, untersuchen die <a href="https://cdn.aaai.org/ocs/ws/ws1038/7109-30520-1-PB.pdf" target="_blank" rel="noopener noreferrer">Erkennung von Bluffs</a> im No-Limit Texas Hold’em anhand von Spielmerkmalen. Das unterstreicht, wie wichtig es ist, Aktionen und ihren Kontext zu betrachten, statt aus einem einzelnen Hinweis zu entscheiden.</p>
+<p>Prüfe vor jeder Aktion drei Punkte: Kann der Gegner folden, ist deine Line plausibel, und was tust du, wenn er callt? Dieser Filter hilft dir, einen kalkulierten Bet von einem Frust-Bet zu unterscheiden. Er zeigt dir auch, ob deine Hand ein Bluff-Kandidat ist oder ob ein Check besser ist.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-c1b7f2b3-e567-4458-8d9e-33ea9bc86166-img-2.webp" alt="Infografik mit drei Prüfungen vor einem Bluff: Gegner, Stimmigkeit der Line und Plan für den Fall eines Calls." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<section class="article-conclusion"><h2>Eine einfache Methode für den Bluff</h2><p>Ein Bluff ist nicht deshalb gerechtfertigt, weil deine Hand schwach ist. Er ist gerechtfertigt, wenn dein Gegner folden kann, deine Aktionen eine glaubwürdige Hand darstellen und die Bet-Size zum eingegangenen Risiko passt. Mit einem Draw bringt der Semibluff eine zusätzliche Gewinnchance, wenn du gecallt wirst. Ohne Ziel und ohne Plan für den weiteren Verlauf ist es oft besser, aufzugeben.</p></section>
+<section class="brand-cta"><h2>Bring Struktur in deine Entscheidungen am Tisch</h2><p>Wenn deine Bluffs vom Bauchgefühl abhängen, lässt sich kaum sagen, ob ein Misserfolg an der Wahl des Gegners, am Board oder an deiner Line lag. Unser Mentoring „Der Raum der Zeit“ setzt auf persönliche Betreuung und eine Methode, die die Diagnose deiner Leaks, das Lesen der Gegner und die Entscheidungen von preflop bis zum River verbindet. Die Betreuung richtet sich an motivierte Spieler und läuft über eine Bewerbung.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Unser Coach Vincent Bellepaume gibt an, 2025 am Tisch mehr als 100.000 € Profit erzielt zu haben. Dieses persönliche Ergebnis ist keine Garantie für die betreuten Spieler. Um dein Spiel zu analysieren und deine Prioritäten festzulegen, <a href="/de/diagnose/">mach die kostenlose Diagnose deines Pokerspiels</a>.</p></section>
+<section class="article-faq"><h2>Häufig gestellte Fragen</h2><h3>Was ist ein Bluff beim Poker?</h3><p>Ein Bet oder Raise mit einer Hand, die am Showdown wahrscheinlich nicht gewinnen würde. Du willst eine bessere Hand zum Fold bringen.</p><h3>Woran erkenne ich, ob ein Bluff profitabel sein kann?</h3><p>Prüfe, ob der Gegner folden kann, ob deine Line glaubwürdig wirkt und ob der Bet im Verhältnis zum Pot steht. Bei einem reinen Bluff musst du außerdem berücksichtigen, wie oft der Gegner aufgibt.</p><h3>Was ist der Unterschied zwischen einem reinen Bluff und einem Semibluff?</h3><p>Ein reiner Bluff hängt hauptsächlich vom Fold des Gegners ab. Ein Semibluff nutzt einen Draw, der deine Hand verbessern kann, wenn du gecallt wirst.</p><h3>Sollte man mehrere Gegner gleichzeitig bluffen?</h3><p>Mit jedem zusätzlichen Gegner wird es schwerer, alle zum Fold zu bringen. Such dir lieber ein klares Ziel und vermeide Bluffs ohne Equity in einem stark umkämpften Pot.</p><h3>Wie arbeite ich an meinen Bluff-Entscheidungen?</h3><p>Notiere dir nach den Händen die dargestellte Hand, die Aktionen, die sie glaubwürdig gemacht haben, und den geplanten Weg für den Fall eines Calls. „Der Raum der Zeit“ bietet ein persönliches Mentoring, um die Analyse deiner Entscheidungen und deiner Gegner zu strukturieren.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Welcher Leak kostet dich am meisten?</p>
+        <p>Die kostenlose Diagnose in 9 Fragen: sofort dein Leak Nr. 1, danach deine vollständige Rangliste und der Guide zu den 7 Leaks.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/de/">Vincent Coach Poker</a>
+        <p>Meine Mission: Pokerspielern zu helfen, mit der Methode der 3D-Gleichung ein regelmäßiges, dauerhaftes Einkommen am Tisch aufzubauen.</p>
+      </div>
+      <div>
+        <h3>Netzwerke</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/de/">Startseite</a></li>
+          <li><a href="/de/mein-weg/">Mein Weg</a></li>
+          <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+          <li><a href="/de/poker-coaching/" data-seo="coaching">Poker Coaching</a></li>
+          <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+          <li><a href="/de/blog/">Blog</a></li>
+          <li><a href="/de/poker-leaks-ratgeber/">Guide zu den 7 Leaks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">AGB (auf Französisch)</a> · <a href="/mentions-legales/" hreflang="fr">Impressum (auf Französisch)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
