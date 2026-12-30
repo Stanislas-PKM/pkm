@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Quand miser au poker : value, bluff et décisions utiles · Vincent Coach Poker</title>
+<meta name="description" content="Comprenez quand miser au poker pour extraire de la value, bluffer avec cohérence, protéger votre main et choisir entre mise, check ou abandon.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/pourquoi-et-quand-miser-au-poker/">
+<meta name="sorank-operation-id" content="a6bd590e08c3bfe2b4dd74e520669d708ee6d6881220121b08f166e57c8909f9">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<!-- seo:head -->
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/blog/pourquoi-et-quand-miser-au-poker/">
+<meta property="og:title" content="Quand miser au poker : value, bluff et décisions utiles">
+<meta property="og:description" content="Comprenez quand miser au poker pour extraire de la value, bluffer avec cohérence, protéger votre main et choisir entre mise, check ou abandon.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Quand miser au poker : value, bluff et décisions utiles", "description": "Comprenez quand miser au poker pour extraire de la value, bluffer avec cohérence, protéger votre main et choisir entre mise, check ou abandon.", "url": "https://vincentcoachpoker.com/blog/pourquoi-et-quand-miser-au-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/blog/pourquoi-et-quand-miser-au-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "fr-FR", "datePublished": "2026-12-30T11:00:53Z", "dateModified": "2026-12-30T11:00:53Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/mon-parcours/", "jobTitle": "Coach poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://vincentcoachpoker.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Quand miser au poker : value, bluff et décisions utiles", "item": "https://vincentcoachpoker.com/blog/pourquoi-et-quand-miser-au-poker/"}]}]}</script>
+<!-- /seo:head -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quelles sont les principales raisons de miser au poker ?", "acceptedAnswer": {"@type": "Answer", "text": "Vous pouvez miser pour être payé par une main moins forte, faire folder une main meilleure ou limiter l’équité d’un tirage adverse. Choisissez un objectif clair avant d’engager vos jetons."}}, {"@type": "Question", "name": "Quand faut-il checker plutôt que miser ?", "acceptedAnswer": {"@type": "Answer", "text": "Checker convient lorsque les mains moins bonnes passent et que les mains meilleures continuent, ou lorsque vous souhaitez contrôler la taille du pot. Évaluez aussi ce que vous ferez face à une mise adverse."}}, {"@type": "Question", "name": "La cote du pot indique-t-elle quand miser ?", "acceptedAnswer": {"@type": "Answer", "text": "Elle mesure principalement le prix d’un call face à une mise adverse. Pour décider de miser, analysez plutôt l’objectif de votre mise et la manière dont votre adversaire répondra."}}, {"@type": "Question", "name": "Faut-il miser avec un tirage couleur ?", "acceptedAnswer": {"@type": "Answer", "text": "Un tirage peut soutenir un semi-bluff si l’adversaire peut passer et que vous avez encore des chances d’améliorer votre main. Si votre adversaire suit presque toujours, misez moins souvent en bluff."}}, {"@type": "Question", "name": "Comment progresser dans les décisions de mise ?", "acceptedAnswer": {"@type": "Answer", "text": "Notez vos décisions et examinez l’objectif, les ranges et le sizing après chaque coup important. La Salle du Temps propose un mentorat personnalisé qui travaille notamment ces décisions du préflop à la river."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 30 décembre 2026</span>
+      <h1>Quand miser au poker&nbsp;: value, bluff et décisions utiles</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Salle de poker animée avec une personne assise à une table au premier plan." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Au poker, misez avec un objectif identifiable : obtenir un paiement d’une main moins bonne, faire passer une main meilleure ou gagner immédiatement grâce à la fold equity. La décision dépend aussi de votre position, du tableau, des ranges adverses et du montant du pot. Si aucun objectif ne tient, checker préserve souvent vos jetons.</div>
+<p>Une mise sans objectif transforme souvent une main jouable en pot inutilement cher. Pour savoir <strong>quand miser au poker</strong>, partez de ce que vous voulez obtenir et de la réponse probable de votre adversaire. Notre ressource sur <a href="https://vincentcoachpoker.com/blog/poker-comment-miser/">comment miser au bon moment et choisir le bon montant</a> complète cette réflexion sans remplacer l’analyse du coup.</p>
+<p>Une bonne main ne suffit donc pas, à elle seule, à justifier une mise. Votre position, le nombre d’adversaires, les cartes communes et les actions précédentes changent la valeur de votre décision. À chaque street, demandez-vous si miser rapporte davantage que checker, puis choisissez un montant cohérent avec cet objectif.</p>
+<h2>Commencez par définir le but de votre mise</h2>
+<p>Imaginez que vous avez une paire solide au flop. Votre adversaire checke. Avant d’engager des jetons, cherchez une raison précise : voulez-vous être payé par une main moins bonne, faire passer une main qui vous bat, ou limiter les chances qu’un tirage adverse s’améliore gratuitement ?</p>
+<p>La <strong>mise pour la valeur</strong> cherche un call de mains moins fortes. Le bluff cherche plutôt à faire folder une main meilleure. Une mise dite de protection vise à faire payer des tirages ou à réduire leur équité, mais elle doit rester cohérente avec les mains que votre adversaire peut continuer à jouer. Une mise ne devient pas bonne simplement parce qu’elle paraît agressive.</p>
+<p>Un <a href="https://www.cardplayer.com/fr/poker-en-ligne/miser-au-poker" rel="noopener noreferrer" target="_blank">guide de stratégie</a> de Card Player présente ces objectifs parmi les repères utiles pour choisir entre mise, relance et check. Gardez une question simple en tête : quelles mains moins bonnes me paieront, ou quelles mains meilleures peuvent passer ? Si vous ne trouvez pas de réponse crédible, vous manquez probablement d’argument pour miser.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Joueurs autour d’une table de poker, manipulant des cartes et des jetons." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>Misez pour la valeur lorsque des mains moins bonnes paient</h2>
+<p>Vous avez souvent intérêt à miser lorsque votre main devance une partie des mains avec lesquelles l’adversaire suivra. Il ne s’agit pas de prouver que vous avez la meilleure main avec certitude, mais d’estimer quelles mains peuvent vous payer et à quelle fréquence.</p>
+<p>Par exemple, vous avez top paire sur un flop sans tirage évident. Un adversaire qui suit volontiers avec une paire inférieure, une paire moyenne ou un tirage faible peut vous payer. La mise construit alors le pot quand vous êtes devant. À l’inverse, si les seules mains qui continuent sont plus fortes, miser pour la valeur perd son sens.</p>
+<p>Réévaluez la situation à chaque carte. Une turn qui complète une couleur ou une quinte peut renforcer la range adverse et rendre une nouvelle mise moins profitable. Une carte anodine peut au contraire laisser plusieurs mains moins fortes dans son éventail. Votre <strong>stratégie de mise au poker</strong> doit donc tenir compte du tableau et de l’action précédente, pas seulement de la force nominale de votre paire.</p>
+<h2>Bluffez seulement avec une histoire crédible</h2>
+<p>Un bluff est pertinent si votre adversaire peut réellement folder des mains, et si votre séquence d’actions représente une main plausible. Il est généralement plus difficile de faire coucher tout un groupe que de convaincre un seul joueur. La texture du tableau, les cartes qui tombent et le profil adverse comptent autant que votre propre main.</p>
+<p>Un <strong>semi-bluff</strong> ajoute une issue de secours : vous pouvez gagner tout de suite si l’adversaire passe, ou améliorer votre main si vous êtes payé. Un tirage couleur au flop, par exemple, peut fournir cette équité supplémentaire. Évitez toutefois de miser automatiquement parce que vous avez un tirage. Si votre adversaire paie presque toujours, la valeur de la fold equity diminue.</p>
+<p>Pour travailler la sélection des situations et la cohérence de vos bluffs, vous pouvez lire notre ressource sur <a href="https://vincentcoachpoker.com/blog/bluff/">quand miser en bluff et limiter les risques</a>. Le principe pratique reste le même : choisissez une cible, identifiez les mains qu’elle peut coucher et évitez de poursuivre un bluff lorsque le tableau ou l’action rendent votre histoire peu crédible.</p>
+<h2>Checker est préférable quand une mise ne gagne rien</h2>
+<p>Checker n’est pas renoncer par défaut. Si votre main possède une valeur à l’abattage, mais que les mains moins bonnes se couchent et que les meilleures vous paient, le check peut éviter de transformer une main correcte en bluff coûteux.</p>
+<p>La différence entre <strong>miser ou checker au poker</strong> se joue souvent dans les réponses adverses. Demandez-vous si vous pouvez être payé par moins bien, si une main meilleure peut passer et ce qui arrivera après un call. Si aucune de ces réponses ne justifie la mise, gardez le pot plus petit et réévaluez à la carte suivante.</p>
+<p>Checker peut également protéger votre range : si vous misez chaque fois que vous avez une main forte, vos adversaires peuvent plus facilement deviner votre jeu. Inclure parfois de bonnes mains dans votre range de check rend vos décisions moins prévisibles et vous permet de conserver des mains avec lesquelles suivre une mise ultérieure.</p>
+<h2>La cote du pot éclaire le prix d’un call</h2>
+<p>La <strong>cote du pot au poker</strong> sert d’abord à évaluer le prix d’un call, et non à décider mécaniquement si vous devez miser. Si le pot contient 60 jetons avant la mise adverse et que votre adversaire mise 30, vous devez payer 30 pour un pot final de 120. Il vous faut alors gagner au moins 25 % du temps pour que le call soit à l’équilibre, sans tenir compte d’autres facteurs.</p>
+<p>Un guide de la World Poker Federation, mis à jour en octobre 2026, formule le calcul comme le montant à payer divisé par le pot final après le call. Comparez ce seuil à votre équité estimée, c’est-à-dire à vos chances de gagner à l’abattage. Un tirage couleur avec neuf outs au flop représente environ 35 % d’équité jusqu’à la river si les deux cartes restent à venir, mais ce chiffre ne s’applique pas lorsque vous ne pouvez payer que pour voir une seule carte. <a href="https://worldpokerfederation.org/fr/poker/comment-jouer-a-poker/strategie/guide-complet-des-cotes-du-pot-dans-poker/" rel="noopener noreferrer" target="_blank">Le guide sur les cotes du pot</a> détaille ce raisonnement.</p>
+<p>Pour choisir de miser, posez une autre question : combien l’adversaire doit-il folder pour que votre bluff soit rentable ? Pour un bluff sans équité, la fréquence minimale de folds correspond à votre mise divisée par le pot avant la mise plus votre mise. Miser 60 dans un pot de 60 demande donc que l’adversaire passe plus de la moitié du temps pour être rentable immédiatement.</p>
+<h2>Adaptez la mise à la position et aux cartes communes</h2>
+<p>La position vous indique quand vous agissez par rapport aux autres joueurs. Agir après eux donne davantage d’informations : vous pouvez voir s’ils checkent ou misent avant de décider. Hors position, vous devez prendre votre décision avec moins d’indices et rester attentif aux mises qui peuvent suivre.</p>
+<p>La texture du tableau compte aussi. Sur un flop sec, avec peu de tirages possibles, une petite mise peut suffire à faire passer des mains faibles ou à obtenir un call léger. Sur un tableau chargé en tirages, une mise plus importante peut mieux convenir si des mains moins bonnes continuent. Ces repères ne sont pas des règles fixes : la composition des ranges et le nombre de joueurs changent le choix.</p>
+<p>Lorsque vous relancez préflop puis misez au flop, vous avez l’initiative, mais cela ne vous oblige pas à faire un continuation bet à chaque fois. Contre plusieurs joueurs ou sur un tableau qui favorise leurs ranges, checker peut être plus judicieux. Pour approfondir les situations où l’agression a du sens, consultez <a href="https://vincentcoachpoker.com/blog/strategie-de-poker-agressif/">les situations pour miser et relancer de façon agressive</a>.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)</figcaption></figure>
+<h2>Choisissez un montant qui sert votre objectif</h2>
+<p>Le montant de la mise modifie la réponse que vous proposez à l’adversaire. Pour la valeur, cherchez le montant que des mains moins fortes accepteront de payer. En bluff, choisissez une mise suffisante pour rendre le call difficile, sans risquer plus que nécessaire. Un sizing important n’est pas automatiquement plus convaincant ni plus profitable.</p>
+<p>Le même raisonnement vaut aux streets suivantes. À la turn, vérifiez quelles cartes améliorent votre main et lesquelles renforcent la range adverse. À la river, il n’y a plus de carte à venir : la mise doit obtenir un call d’une main moins bonne ou faire coucher une meilleure main. Notre ressource explique comment <a href="https://vincentcoachpoker.com/blog/le-bon-sizing-pour-se-faire-caller-highlights-133/">choisir le bon sizing pour obtenir un call</a>.</p>
+<p>Avant de miser, appliquez cette courte vérification :</p>
+<ol>
+<li><strong>Objectif :</strong> value, bluff ou pression sur l’équité adverse ?</li>
+<li><strong>Réponse probable :</strong> quelles mains paient, et lesquelles passent ?</li>
+<li><strong>Contexte :</strong> quelle est votre position, et que raconte le tableau ?</li>
+<li><strong>Montant :</strong> quel sizing accomplit le mieux votre objectif ?</li>
+</ol>
+<p>Un support pédagogique de mathématiques consacré au poker rappelle que la décision se juge aussi à l’espérance de gain sur la durée, et pas uniquement au résultat d’un coup isolé. <a href="https://www.lyceedadultes.fr/sitepedagogique/documents/math/math1S/08_probabilite/08_coup_de_poker.pdf#page=3" rel="noopener noreferrer" target="_blank">Ce support sur les probabilités</a> aide à distinguer une décision raisonnée d’un résultat ponctuel favorable ou défavorable.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Personne à une table de poker tenant des jetons roses." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<section class="article-conclusion"><h2>Retenez un objectif avant chaque mise</h2><p>Pour décider <strong>quand miser</strong>, commencez par les mains que vous voulez faire payer ou folder. Évaluez ensuite la position, les cartes communes, les ranges adverses et le montant nécessaire pour atteindre ce but. Si la mise ne produit aucun résultat favorable identifiable, checker reste une décision active, pas une occasion manquée.</p></section>
+<section class="brand-cta"><h2>Structurez vos décisions de mise</h2><p>Si vous avez du mal à relier les ranges, les probabilités et les réactions adverses dans un même coup, un cadre de décision peut rendre votre jeu plus cohérent. Notre accompagnement s’adresse aux joueurs motivés, qu’ils débutent ou stagnent, et adapte le travail à leur format et à leurs difficultés.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Salle du Temps associe suivi personnalisé, contenu structuré et communauté de joueurs. Sa méthode, l’Équation 3D, articule le diagnostic des leaks, la lecture des patterns adverses et une matrice décisionnelle du préflop à la river. L’accès se fait sur candidature et après un entretien. <a href="https://vincentcoachpoker.com/la-salle-du-temps/">Découvrir la Salle du Temps</a>.</p></section>
+<section class="article-faq"><h2>Questions fréquemment posées</h2><h3>Quelles sont les principales raisons de miser au poker ?</h3><p>Vous pouvez miser pour être payé par une main moins forte, faire folder une main meilleure ou limiter l’équité d’un tirage adverse. Choisissez un objectif clair avant d’engager vos jetons.</p><h3>Quand faut-il checker plutôt que miser ?</h3><p>Checker convient lorsque les mains moins bonnes passent et que les mains meilleures continuent, ou lorsque vous souhaitez contrôler la taille du pot. Évaluez aussi ce que vous ferez face à une mise adverse.</p><h3>La cote du pot indique-t-elle quand miser ?</h3><p>Elle mesure principalement le prix d’un call face à une mise adverse. Pour décider de miser, analysez plutôt l’objectif de votre mise et la manière dont votre adversaire répondra.</p><h3>Faut-il miser avec un tirage couleur ?</h3><p>Un tirage peut soutenir un semi-bluff si l’adversaire peut passer et que vous avez encore des chances d’améliorer votre main. Si votre adversaire suit presque toujours, misez moins souvent en bluff.</p><h3>Comment progresser dans les décisions de mise ?</h3><p>Notez vos décisions et examinez l’objectif, les ranges et le sizing après chaque coup important. La Salle du Temps propose un mentorat personnalisé qui travaille notamment ces décisions du préflop à la river.</p></section>
+<!-- seo:fin -->
+<nav class="seo-lire" aria-label="Lire aussi"><h2>Lire aussi</h2><ul><li><a href="/blog/le-check-raise-dans-tous-ses-etats-partie-2/">Check-raise au poker : value, semi-bluff et décisions river</a></li><li><a href="/blog/bluff/">Bluff au poker : quand miser et comment limiter les risques</a></li><li><a href="/blog/muscler-sa-concentration-au-poker/">Muscler sa concentration au poker : méthodes et routines utiles</a></li></ul></nav>
+<!-- /seo:fin -->
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/la-salle-du-temps/" data-seo="coaching">Coaching poker</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
