@@ -2289,5 +2289,17 @@
     },
     "revision": "1798586035195100",
     "operation_id": "a6bd590e08c3bfe2b4dd74e520669d708ee6d6881220121b08f166e57c8909f9"
+  },
+  "2033c6a2-22c1-4233-a9dd-740553c386e5": {
+    "slug": "introduction-au-jeu-short-stack-en-plo",
+    "published_at": "2026-12-30T19:01:52.069Z",
+    "title": "Introduction au jeu short stack en PLO : stratégie à 40 BB",
+    "meta_description": "introduction au jeu short stack en plo : repères à 40 blindes, choix des mains, calcul du SPR et décisions postflop face aux tapis profonds.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp",
+      "alt": "Une personne en haut noir est assise au premier plan d’une salle de poker fréquentée."
+    },
+    "revision": "1798614888404239",
+    "operation_id": "5b0832ca0c4617d71fca18af8c0b64782fd88bbdd20e79718afcf47ea7896df7"
   }
 }
