@@ -2301,5 +2301,17 @@
     },
     "revision": "1798614888404239",
     "operation_id": "5b0832ca0c4617d71fca18af8c0b64782fd88bbdd20e79718afcf47ea7896df7"
+  },
+  "68070ff7-15c2-4f70-8be4-378893e06059": {
+    "slug": "comment-ameliorer-sa-lecture-des-ranges-de-mains-au-poker",
+    "published_at": "2026-12-31T11:03:36.728Z",
+    "title": "Comment améliorer la lecture des ranges au poker efficacement",
+    "meta_description": "Améliorez la lecture des ranges au poker : reliez position, actions et cartes communes pour estimer les mains possibles et affiner vos décisions.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp",
+      "alt": "Salle de poker vue depuis le bord d’une table, avec des joueurs, des cartes et des jetons."
+    },
+    "revision": "1798676054319441",
+    "operation_id": "8a5e47e89c1a190b6389a99991601a547c24083f28d495b8aaf440cc78a215af"
   }
 }

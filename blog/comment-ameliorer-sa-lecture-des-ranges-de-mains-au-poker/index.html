@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Comment améliorer la lecture des ranges au poker efficacement · Vincent Coach Poker</title>
+<meta name="description" content="Améliorez la lecture des ranges au poker : reliez position, actions et cartes communes pour estimer les mains possibles et affiner vos décisions.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/comment-ameliorer-sa-lecture-des-ranges-de-mains-au-poker/">
+<meta name="sorank-operation-id" content="8a5e47e89c1a190b6389a99991601a547c24083f28d495b8aaf440cc78a215af">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<!-- seo:head -->
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/blog/comment-ameliorer-sa-lecture-des-ranges-de-mains-au-poker/">
+<meta property="og:title" content="Comment améliorer la lecture des ranges au poker efficacement">
+<meta property="og:description" content="Améliorez la lecture des ranges au poker : reliez position, actions et cartes communes pour estimer les mains possibles et affiner vos décisions.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Comment améliorer la lecture des ranges au poker efficacement", "description": "Améliorez la lecture des ranges au poker : reliez position, actions et cartes communes pour estimer les mains possibles et affiner vos décisions.", "url": "https://vincentcoachpoker.com/blog/comment-ameliorer-sa-lecture-des-ranges-de-mains-au-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/blog/comment-ameliorer-sa-lecture-des-ranges-de-mains-au-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "fr-FR", "datePublished": "2026-12-31T11:03:36Z", "dateModified": "2026-12-31T11:03:36Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/mon-parcours/", "jobTitle": "Coach poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://vincentcoachpoker.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Comment améliorer la lecture des ranges au poker efficacement", "item": "https://vincentcoachpoker.com/blog/comment-ameliorer-sa-lecture-des-ranges-de-mains-au-poker/"}]}]}</script>
+<!-- /seo:head -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qu’est-ce qu’une range au poker ?", "acceptedAnswer": {"@type": "Answer", "text": "Une range rassemble les mains qu’un joueur peut avoir compte tenu de sa position et de ses actions. Elle sert à raisonner sur plusieurs possibilités plutôt que de deviner une main exacte."}}, {"@type": "Question", "name": "Comment commencer à lire une range adverse ?", "acceptedAnswer": {"@type": "Answer", "text": "Partez de sa position et de son action préflop pour établir un éventail plausible. Révisez ensuite cette estimation selon les mises et les cartes communes."}}, {"@type": "Question", "name": "Faut-il compter toutes les combinaisons à la table ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, concentrez le calcul sur les décisions importantes ou les ranges proches. Le comptage sert à vérifier si les mains fortes, les tirages et les bluffs sont présents en proportions plausibles."}}, {"@type": "Question", "name": "Une mise importante indique-t-elle toujours une main forte ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, sa signification dépend du joueur, du tableau et de la ligne précédente. Comparez les mains de valeur et les bluffs possibles au lieu d’interpréter le sizing seul."}}, {"@type": "Question", "name": "Comment s’entraîner à suivre une range ?", "acceptedAnswer": {"@type": "Answer", "text": "Reconstituez quelques mains après chaque session et comparez vos hypothèses aux cartes révélées. Dans La Salle du Temps, nous travaillons aussi la lecture des profils adverses et la prise de décision tout au long du coup."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 31 décembre 2026</span>
+      <h1>Comment améliorer la lecture des ranges au poker efficacement</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Salle de poker vue depuis le bord d’une table, avec des joueurs, des cartes et des jetons." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Améliorer la lecture des ranges au poker consiste à estimer un éventail de mains plausible, puis à le réviser selon la position, les mises et les cartes communes. En comptant les combinaisons et en vérifiant vos hypothèses après les mains révélées, vous remplacez la devinette par une méthode reproductible.</div>
+<p>Une grosse mise ne révèle jamais une main à elle seule : elle modifie la probabilité des mains encore possibles. La <strong>lecture des ranges au poker</strong> devient plus fiable lorsque vous partez de la position et des actions observées, plutôt que d’une intuition isolée. Pour établir une base préflop, vous pouvez <a href="https://vincentcoachpoker.com/blog/tableau-de-range-poker/">apprendre à lire et adapter un tableau de range au poker</a>, puis l’ajuster au profil adverse et au format joué.</p>
+<p>L’objectif n’est pas de deviner les deux cartes exactes, mais de déterminer quelles mains peuvent suivre la ligne observée. Vous affinez ensuite cette estimation à chaque carte commune et à chaque décision. Cette démarche rend vos analyses plus cohérentes et vous donne des hypothèses vérifiables après la main.</p>
+<h2>Qu’est-ce que lire une range signifie vraiment ?</h2>
+<p>Imaginez qu’un joueur relance avant le flop depuis une position précoce. Lui attribuer une seule main, comme as-roi, serait prématuré. Une <strong>range adverse</strong> regroupe plutôt les mains qu’il pourrait jouer ainsi, avec des probabilités différentes selon ses habitudes et le contexte.</p>
+<p>Une étude présentée à l’AAAI en 1998 distingue les 1 326 combinaisons possibles des 169 types de mains préflop. Cette différence aide à raisonner en possibilités concrètes plutôt qu’en simples noms de mains, comme le montre ce <a href="https://cdn.aaai.org/AAAI/1998/AAAI98-070.pdf#page=3" rel="noopener noreferrer" target="_blank">travail AAAI de 1998</a>.</p>
+<p>Les paires comptent 6 combinaisons, une main assortie en compte 4 et une main dépareillée en compte 12. Ainsi, AKo représente davantage de possibilités qu’AKs. Les cartes de votre main et celles du tableau retirent également des combinaisons disponibles. Ces <strong>cartes bloquantes</strong> changent donc la composition de la range, même si l’action reste identique.</p>
+<h2>Construisez une base préflop adaptée à la situation</h2>
+<p>À six joueurs, une relance en début de parole et une relance au bouton ne décrivent pas le même éventail. Le bouton parle tard et n’a que deux joueurs derrière lui, tandis qu’une position précoce laisse davantage d’adversaires à parler. Pour lire une range, partez donc de la position, puis tenez compte du format et des tapis.</p>
+<p>Un tableau préflop fournit un repère, pas une réponse universelle. Les ranges varient selon que vous jouez en cash game ou en tournoi, selon la profondeur des tapis et selon l’action précédente. Un cours de stratégie de Georgia Tech relie lui aussi les choix préflop aux cartes détenues et à leur potentiel, dans ce <a href="https://mccuan.math.gatech.edu/courses/3215/HenrikssonPoker.pdf#page=1" rel="noopener noreferrer" target="_blank">cours Georgia Tech</a>.</p>
+<p>Commencez par noter les mains plausibles pour l’action observée, puis regroupez-les par familles : paires, as assortis, broadways et mains connectées. Pour structurer vos propres repères, notre ressource explique comment <a href="https://vincentcoachpoker.com/blog/comment-creer-ses-ranges-et-pourquoi/">créer ses ranges pour mieux décider</a>. Si vous jouez en 6-max, vous pouvez aussi <a href="https://vincentcoachpoker.com/blog/range-poker-6-max/">consulter des ranges de poker en 6-max</a>.</p>
+<p>Les chiffres d’un HUD ne remplacent pas cette base. Une tendance répétée dans des situations comparables vaut davantage qu’une statistique isolée. Notez les comportements observés, sans transformer quelques mains en certitude sur le jeu d’un adversaire.</p>
+<h2>Réévaluez la range à chaque nouvelle street</h2>
+<p>Supposons que vous défendiez la grosse blinde contre une ouverture au bouton. Le flop vient K♠ 8♦ 3♣. Vous checkez, le bouton mise petit et vous payez. Votre éventail peut encore contenir des paires de rois, des huit, des petites paires, des tirages et des mains qui ont payé avec un projet.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-68070ff7-15c2-4f70-8be4-378893e06059-img-1.webp" alt="Une personne étudie des cartes et des jetons lors d’une revue de main." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>La turn apporte ensuite une nouvelle carte, puis le bouton mise à nouveau et vous payez. Certaines mains prennent de la valeur, d’autres deviennent moins plausibles, et de nouveaux tirages peuvent apparaître. Vous ne supprimez pas automatiquement une main parce qu’elle semble inhabituelle : vous réduisez plutôt son poids si cette ligne correspond rarement à son comportement observé.</p>
+<p>Pour <strong>lire une range au poker</strong>, séparez les mains possibles en groupes : mains fortes, paires intermédiaires, tirages et bluffs. Après chaque action, demandez-vous quelles mains continueraient de cette façon. Un check, un call ou une relance renseigne sur la range, mais ne révèle jamais une catégorie unique à tous les joueurs.</p>
+<h2>Interprétez les mises sans leur attribuer une règle fixe</h2>
+<p>Face à une mise, considérez d’abord le montant par rapport au pot, au tableau et à la ligne suivie jusque-là. Un petit sizing peut être utilisé avec de nombreuses mains dans certains spots. Ailleurs, il peut surtout représenter une sélection plus resserrée. Le profil et les habitudes du joueur déterminent comment pondérer ces possibilités.</p>
+<p>Votre estimation sert ensuite à comparer votre main à la range restante. Par exemple, dans un pot de 100 unités, si l’adversaire mise 50 et qu’il faut payer 50, votre équité requise est de 25 %. Ce seuil vient du coût du call divisé par le pot final après votre paiement. Il ne suffit pas de trouver quelques bluffs : estimez leur proportion parmi toutes les mains plausibles.</p>
+<p>Si vous avez besoin de relier votre lecture aux décisions de mise, notre article aide à <a href="https://vincentcoachpoker.com/blog/range-et-sizing-etes-vous-un-joueur-equilibre/">comprendre les ranges et les sizings au poker</a>. Une mise ne prend son sens qu’au regard de ce que votre adversaire peut avoir et de ce que vous battez.</p>
+<p>Dans un pot 3-bet, cette réflexion reste particulièrement utile : la position, l’action préflop et le tableau orientent les mains qui peuvent continuer. Pour prolonger cette analyse des pots 3-bet, vous pouvez regarder la vidéo suivante.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)</figcaption></figure>
+<h2>Vérifiez vos hypothèses après la session</h2>
+<p>Une main révélée au showdown permet de comparer votre estimation à un résultat concret. Un travail universitaire consacré aux stratégies du poker rappelle que les décisions se prennent avec des informations incomplètes jusqu’à la révélation des cartes. C’est l’un des enjeux de cette <a href="https://www.math.vu.nl/~sbhulai/papers/paper-alons.pdf#page=17" rel="noopener noreferrer" target="_blank">analyse universitaire du poker</a>.</p>
+<p>Après une session, choisissez quelques mains incertaines et reconstruisez la range à chaque étape. Notez ce que vous attribuiez à l’adversaire avant le flop, puis après chaque mise et carte commune. Comparez enfin votre hypothèse à sa main révélée, sans conclure qu’une seule main suffit à établir une tendance.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-68070ff7-15c2-4f70-8be4-378893e06059-img-2.webp" alt="Infographie en quatre étapes : position, actions, cartes communes et révision." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Pour améliorer votre <strong>lecture de range poker</strong>, consignez aussi les mains auxquelles vous n’aviez pas pensé et l’action qui vous les a fait écarter. Répétez cette revue régulièrement. Les mains montrées constituent un échantillon particulier : lorsqu’un adversaire se couche, ses cartes restent inconnues, et votre analyse doit conserver cette part d’incertitude.</p>
+<p>Si vous avez du mal à relier les ranges, les profils et les décisions de mise, notre mentorat travaille ces éléments ensemble. La méthode de La Salle du Temps articule le diagnostic des leaks, la lecture des patterns adverses et une matrice de décision du préflop à la river.</p>
+<section class="article-conclusion"><h2>Retenez une méthode, pas une main exacte</h2><p>Une <strong>lecture des ranges au poker</strong> solide commence par la position et l’action préflop, puis évolue avec les mises et les cartes communes. Comptez les combinaisons lorsque cela clarifie le spot, pesez les mains plausibles et révisez vos hypothèses après la session. La répétition transforme ce raisonnement en routine vérifiable.</p></section>
+<section class="brand-cta"><h2>Faites analyser vos décisions avec un regard structuré</h2><p>Lorsque vous savez nommer les mains possibles mais hésitez encore sur leur poids, une revue structurée peut éclairer vos décisions. Nous travaillons sur les ranges, les profils adverses et les choix du préflop à la river, en tenant compte de votre format et de vos difficultés.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Salle du Temps est un mentorat personnalisé avec suivi humain, contenu et communauté de joueurs. L’Équation 3D relie le diagnostic des leaks techniques et psychologiques, la détection des patterns adverses et une matrice décisionnelle. L’accès commence par une candidature et un entretien. Pour <a href="https://vincentcoachpoker.com/diagnostic/">faire le point sur votre jeu avec un diagnostic poker</a>, présentez votre situation et vos objectifs.</p></section>
+<section class="article-faq"><h2>Questions fréquemment posées</h2><h3>Qu’est-ce qu’une range au poker ?</h3><p>Une range rassemble les mains qu’un joueur peut avoir compte tenu de sa position et de ses actions. Elle sert à raisonner sur plusieurs possibilités plutôt que de deviner une main exacte.</p><h3>Comment commencer à lire une range adverse ?</h3><p>Partez de sa position et de son action préflop pour établir un éventail plausible. Révisez ensuite cette estimation selon les mises et les cartes communes.</p><h3>Faut-il compter toutes les combinaisons à la table ?</h3><p>Non, concentrez le calcul sur les décisions importantes ou les ranges proches. Le comptage sert à vérifier si les mains fortes, les tirages et les bluffs sont présents en proportions plausibles.</p><h3>Une mise importante indique-t-elle toujours une main forte ?</h3><p>Non, sa signification dépend du joueur, du tableau et de la ligne précédente. Comparez les mains de valeur et les bluffs possibles au lieu d’interpréter le sizing seul.</p><h3>Comment s’entraîner à suivre une range ?</h3><p>Reconstituez quelques mains après chaque session et comparez vos hypothèses aux cartes révélées. Dans La Salle du Temps, nous travaillons aussi la lecture des profils adverses et la prise de décision tout au long du coup.</p></section>
+<!-- seo:fin -->
+<nav class="seo-lire" aria-label="Lire aussi"><h2>Lire aussi</h2><ul><li><a href="/blog/un-conseil-sur-les-ranges-dopen-en-nl2-highlights-159/">Ranges d’open en NL2 : repères simples selon la position</a></li><li><a href="/blog/tableau-push-or-fold/">Tableau push or fold : lire les ranges d’un tournoi</a></li><li><a href="/blog/comment-creer-ses-ranges-et-pourquoi/">Comment créer ses ranges au poker pour mieux décider</a></li></ul></nav>
+<!-- /seo:fin -->
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/la-salle-du-temps/" data-seo="coaching">Coaching poker</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
