@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Le kicker au poker : comprendre cette carte de départage · Vincent Coach Poker</title>
+<meta name="description" content="Comprenez le kicker in poker, son rôle pour départager deux mains et les cas où le tableau neutralise votre carte de départage.">
+<link rel="canonical" href="https://vincentcoachpoker.com/blog/kicker-in-poker/">
+<meta name="sorank-operation-id" content="b4f3d98c4f1dac27f40b1f6c10d68e08f1b8ff74b4ef709c97c5011c8177ef6d">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<!-- seo:head -->
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/blog/kicker-in-poker/">
+<meta property="og:title" content="Le kicker au poker : comprendre cette carte de départage">
+<meta property="og:description" content="Comprenez le kicker in poker, son rôle pour départager deux mains et les cas où le tableau neutralise votre carte de départage.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Le kicker au poker : comprendre cette carte de départage", "description": "Comprenez le kicker in poker, son rôle pour départager deux mains et les cas où le tableau neutralise votre carte de départage.", "url": "https://vincentcoachpoker.com/blog/kicker-in-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/blog/kicker-in-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp", "inLanguage": "fr-FR", "datePublished": "2026-12-31T19:01:56Z", "dateModified": "2026-12-31T19:01:56Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/mon-parcours/", "jobTitle": "Coach poker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://vincentcoachpoker.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Le kicker au poker : comprendre cette carte de départage", "item": "https://vincentcoachpoker.com/blog/kicker-in-poker/"}]}]}</script>
+<!-- /seo:head -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Le kicker est-il toujours ma deuxième carte privative ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Le kicker est la carte retenue parmi les cinq meilleures pour compléter la combinaison, qu’elle vienne de votre main ou du tableau. Une carte privative peut ne pas jouer du tout."}}, {"@type": "Question", "name": "Comment départager deux joueurs avec la même paire ?", "acceptedAnswer": {"@type": "Answer", "text": "Comparez les cartes restantes de leurs mains finales, de la plus haute à la plus basse. La première différence détermine le gagnant."}}, {"@type": "Question", "name": "Un kicker peut-il départager une double paire ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, si les deux paires sont identiques chez les joueurs concernés. La cinquième carte de leur meilleure main départage alors la double paire."}}, {"@type": "Question", "name": "Le kicker compte-t-il pour une quinte ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Une quinte utilise déjà cinq cartes, et sa hauteur dépend de la carte la plus élevée de la suite. Une carte privative qui n’entre pas dans cette suite ne départage pas la main."}}, {"@type": "Question", "name": "Comment progresser dans la lecture des kickers ?", "acceptedAnswer": {"@type": "Answer", "text": "À chaque abattage, reconstruisez les cinq cartes de chaque joueur avant de regarder les cartes privatives inutilisées. Dans La Salle du Temps, nous travaillons cette lecture dans le cadre d’un accompagnement personnalisé, adapté au jeu du participant."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/mon-parcours/">Mon parcours</a></li>
+      <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+      <li><a href="/temoignages/">Témoignages</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a class="btn" href="/diagnostic/">Diagnostic offert</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publié le 31 décembre 2026</span>
+      <h1>Le kicker au poker&nbsp;: comprendre cette carte de départage</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Une personne assise à une table de poker tient des jetons roses." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Résumé :</strong> Au poker, le kicker est une carte de complément qui départage deux joueurs lorsque leurs combinaisons principales ont le même rang. Au Texas Hold’em, il faut comparer les cinq meilleures cartes de chacun : la carte décisive peut venir de votre main ou du tableau. Si les cinq cartes finales sont identiques, le pot est partagé.</div>
+<p>Deux joueurs affichent une paire d’As, mais un seul remporte le pot : quelle carte tranche ? Le <strong>kicker au poker</strong> est une carte de complément qui départage deux mains autrement équivalentes. Pour situer ce terme parmi les expressions de table, consultez <a href="https://vincentcoachpoker.com/blog/le-vocabulaire-au-poker/" title="Le vocabulaire au poker : les termes essentiels expliqués">le vocabulaire essentiel du poker</a>. Le kicker ne forme pas une combinaison à lui seul et ne joue que s’il entre dans les cinq cartes comparées.</p>
+<p>Cette distinction évite une erreur classique : croire que votre deuxième carte fermée compte toujours. Au Texas Hold’em, vous composez votre meilleure main de cinq cartes avec vos cartes privatives et les cinq cartes communes. Le kicker peut donc venir de votre main ou du tableau. On parle aussi de <strong>carte de départage au poker</strong>, car sa valeur départage les mains en cas d’égalité sur la combinaison principale.</p>
+
+<h2>Qu’est-ce qu’un kicker au poker ?</h2>
+<p>Imaginez que le tableau affiche A♣ 9♦ 7♠ 4♥ 2♣. Vous avez A♦ K♦ et votre adversaire A♥ Q♥. Vous partagez la paire d’As, mais vos cinq meilleures cartes sont A-A-K-9-7, contre A-A-Q-9-7 pour l’autre joueur. Votre Roi est le <strong>kicker décisif</strong> : il bat la Dame et vous donne le pot.</p>
+<p>Le kicker est la carte qui accompagne une combinaison sans en changer le rang. Ici, les deux mains restent une paire d’As. C’est seulement après avoir identifié la meilleure combinaison de chaque joueur que l’on compare les cartes restantes, de la plus haute à la plus basse. Cette logique apparaît aussi dans le <a href="https://www2.gnb.ca/content/dam/gnb/Departments/ps-sp/pdf/Publications/texas-hold-em-poker-tournament-licensing-policy.pdf#page=5" rel="noopener noreferrer" target="_blank">règlement du Nouveau-Brunswick</a>, qui décrit le kicker comme une carte de départage lorsque les combinaisons sont égales.</p>
+<p>Un kicker n’est pas forcément votre deuxième carte privative. Il s’agit de la carte retenue dans les cinq cartes finales après comparaison de toutes les options possibles. Vous pouvez donc avoir une carte fermée plus forte que celle de l’adversaire sans qu’elle soit utile au classement de votre main.</p>
+
+<h2>Dans quelles mains le kicker compte-t-il ?</h2>
+<p>Supposons que deux joueurs aient la même paire. Il reste alors trois cartes pour compléter chaque main de cinq cartes. Comparez-les dans l’ordre : le premier kicker, puis le suivant si le premier est égal, puis le troisième si nécessaire. La première différence détermine le gagnant.</p>
+<p>Le nombre de cartes de départage dépend de la combinaison. Une paire laisse trois cartes à comparer, un brelan en laisse deux, et une double paire ou un carré en laisse une. Pour une double paire, vérifiez d’abord les deux paires : le kicker ne compte qu’après leur égalité. Le classement des combinaisons reste prioritaire sur toute carte complémentaire.</p>
+<p>Les cartes de départage font aussi la différence lorsqu’aucun joueur n’a de paire : les cinq cartes de chaque main sont alors comparées par ordre décroissant. Pour revoir l’ordre des combinaisons avant de comparer les cartes, nous détaillons <a href="https://vincentcoachpoker.com/blog/les-regles-du-jeu-la-valeur-des-mains-au-poker-debutant/" title="Valeur des mains au poker : règles et classement pour débuter">le classement et la valeur des mains au poker</a>. Un <a href="https://www.cardplayer.com/rules-of-poker/glossary/kicker-in-poker" rel="noopener noreferrer" target="_blank">glossaire de CardPlayer</a> présente également le kicker comme une carte utilisée pour départager des mains de même rang.</p>
+
+<h2>Quand le kicker ne joue-t-il pas ?</h2>
+<p>Regardez maintenant un tableau K♠ K♦ Q♥ Q♣ J♠. Vous avez 8♣ 3♦ et votre adversaire 10♥ 9♥. Les deux mains finales sont K-K-Q-Q-J : les cartes privatives sont moins fortes que le Valet commun et restent en dehors des cinq meilleures cartes. Le pot est donc partagé.</p>
+<p>Cette situation montre pourquoi le tableau peut neutraliser un kicker. Au Texas Hold’em, chaque joueur forme la meilleure main de cinq cartes parmi ses cartes fermées et les cartes communes. Si le tableau fournit déjà les cinq meilleures cartes, votre main privative ne change rien à l’abattage.</p>
+<p>Une quinte, une couleur, un full ou une quinte flush utilise déjà cinq cartes pour définir la main. On compare alors les cartes qui forment la combinaison selon son rang, et non une carte supplémentaire appelée kicker. Pour un full, par exemple, le brelan est comparé en premier, puis la paire. Une carte privative inutilisée ne peut pas départager une combinaison finale qui est déjà complète.</p>
+
+<h2>Comment vérifier si votre kicker est retenu ?</h2>
+<p>À l’abattage, reconstruisez d’abord la meilleure main de cinq cartes de chaque joueur. Ensuite, comparez le rang de la combinaison, puis les cartes restantes dans l’ordre. Ce calcul simple évite de décider trop vite que votre carte privative la plus haute est forcément celle qui compte.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cbd86c03-9262-4e77-af4a-6feb2debb45b-img-1.webp" alt="Deux joueurs comparent leurs cartes privatives au tableau commun sur une table de poker." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Avant de conclure qu’un kicker vous fait gagner, vérifiez ces trois points :</p>
+<ul>
+<li>La combinaison principale est-elle de même rang chez les deux joueurs ?</li>
+<li>Votre carte de complément entre-t-elle bien dans vos cinq meilleures cartes ?</li>
+<li>Une carte plus haute du tableau remplace-t-elle votre kicker ?</li>
+</ul>
+<p>Si l’une des réponses modifie la main finale, refaites la comparaison carte par carte. Pour revoir les bases de la construction d’une main avant de les appliquer à une décision, nous avons aussi rassemblé <a href="https://vincentcoachpoker.com/blog/debuter-poker/" title="Débuter au poker : règles et conseils pour bien commencer">les règles et conseils pour débuter au poker</a>.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cbd86c03-9262-4e77-af4a-6feb2debb45b-img-2.webp" alt="Checklist en trois étapes pour former les cinq cartes, comparer les rangs et partager en cas d’égalité." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<h2>Comment jouer une main avec un kicker faible ?</h2>
+<p>Vous avez A-6 sur un flop A-10-4. Votre paire d’As est forte en apparence, mais une main A-Q adverse possède un meilleur kicker si aucune carte ultérieure ne change les cinq cartes finales. Votre carte ne suffit toutefois pas, à elle seule, à décider s’il faut suivre ou se coucher : prenez aussi en compte le tableau, l’action et les mains possibles chez l’adversaire.</p>
+<p>Un <strong>kicker faible</strong> invite surtout à évaluer les risques avant d’investir davantage. Une paire accompagnée d’un petit kicker peut être dominée par une paire identique avec une carte complémentaire supérieure. Mais si les mises et le tableau ne suggèrent pas une main adverse plus forte, la situation n’est pas automatiquement perdante. Le kicker aide à lire l’abattage, il ne remplace pas l’analyse du coup.</p>
+<p>Si les cinq cartes retenues restent parfaitement identiques, aucun joueur ne gagne grâce à une carte non utilisée. Le règlement de poker publié par l’agence du Maryland prévoit également le partage de la part du pot lorsque plusieurs joueurs ont une main haute à égalité, comme l’expliquent les <a href="https://www.mdgaming.com/wp-content/uploads/Poker-Standard-Rules-Final.pdf#page=50" rel="noopener noreferrer" target="_blank">règles de l’agence du Maryland</a>.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/t8wLLDA3SSM?rel=0&amp;playsinline=1" title="Spot du jour : provoquer des bluffs chez nos adversaires ! 🙌 #cashgamepoker #poker" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot du jour : provoquer des bluffs chez nos adversaires ! 🙌 #cashgamepoker #poker</figcaption></figure>
+
+<section class="article-conclusion"><h2>À retenir sur le kicker</h2><p>Le kicker départage des mains dont la combinaison principale est de même rang, mais seulement s’il fait partie des cinq meilleures cartes. Comparez les mains complètes, vérifiez si le tableau fournit une carte supérieure et poursuivez jusqu’à la première différence. Si les cinq cartes finales sont identiques, le pot est partagé.</p></section>
+
+<section class="brand-cta"><h2>Structurez vos décisions au poker</h2><p>Comprendre une carte de départage est une étape; l’intégrer à une décision demande aussi de lire le tableau, les mains adverses et la situation. Notre mentorat La Salle du Temps associe suivi personnel, méthode de décision fondée sur les probabilités et communauté de joueurs.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Le parcours de Vincent Bellepaume comprend le grind en micro-limites NL2 et NL5, puis une pratique à Montréal, Vegas et Malte. Il revendique plus de 100 000 € de profit aux tables en 2025; ce résultat personnel ne prédit pas celui d’un autre joueur. Si vous souhaitez travailler vos décisions avec un accompagnement adapté à votre format, <a href="https://vincentcoachpoker.com">découvrez notre accompagnement en poker</a>.</p></section>
+
+<section class="article-faq"><h2>Questions fréquemment posées</h2>
+<h3>Le kicker est-il toujours ma deuxième carte privative ?</h3>
+<p>Non. Le kicker est la carte retenue parmi les cinq meilleures pour compléter la combinaison, qu’elle vienne de votre main ou du tableau. Une carte privative peut ne pas jouer du tout.</p>
+<h3>Comment départager deux joueurs avec la même paire ?</h3>
+<p>Comparez les cartes restantes de leurs mains finales, de la plus haute à la plus basse. La première différence détermine le gagnant.</p>
+<h3>Un kicker peut-il départager une double paire ?</h3>
+<p>Oui, si les deux paires sont identiques chez les joueurs concernés. La cinquième carte de leur meilleure main départage alors la double paire.</p>
+<h3>Le kicker compte-t-il pour une quinte ?</h3>
+<p>Non. Une quinte utilise déjà cinq cartes, et sa hauteur dépend de la carte la plus élevée de la suite. Une carte privative qui n’entre pas dans cette suite ne départage pas la main.</p>
+<h3>Comment progresser dans la lecture des kickers ?</h3>
+<p>À chaque abattage, reconstruisez les cinq cartes de chaque joueur avant de regarder les cartes privatives inutilisées. Dans La Salle du Temps, nous travaillons cette lecture dans le cadre d’un accompagnement personnalisé, adapté au jeu du participant.</p>
+</section>
+<!-- seo:fin -->
+<nav class="seo-lire" aria-label="Lire aussi"><h2>Lire aussi</h2><ul><li><a href="/blog/stake-poker/">Le stake au poker : comprendre les limites, blindes et buy-in</a></li><li><a href="/blog/les-positions-et-leur-importance-dans-le-poker/">Positions au poker : comprendre leur ordre et leur importance</a></li><li><a href="/blog/gto-poker/">GTO au poker : comprendre l’équilibre et mieux décider</a></li></ul></nav>
+<!-- /seo:fin -->
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Quelle fuite te coûte le plus cher&nbsp;?</p>
+        <p>Le diagnostic offert en 9 questions&nbsp;: ta fuite n°1 tout de suite, puis le guide des 7 fuites et un audit avec Vincent.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/diagnostic/">Faire le diagnostic offert</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Découvrir la chaîne YouTube</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/">Vincent Coach Poker</a>
+        <p>Ma mission, aider les joueurs de poker à générer un revenu régulier et durable aux tables grâce à la méthode de L'Équation 3D.</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liens</h3>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/mon-parcours/">Mon parcours</a></li>
+          <li><a href="/la-salle-du-temps/">La Salle du Temps</a></li>
+          <li><a href="/la-salle-du-temps/" data-seo="coaching">Coaching poker</a></li>
+          <li><a href="/temoignages/">Témoignages</a></li>
+          <li><a href="/blog/">Articles</a></li>
+          <li><a href="/guide-7-fuites/">Guide des 7 fuites</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/">CGV</a> · <a href="/mentions-legales/">Mentions légales</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/diagnostic/">Faire le diagnostic offert</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
