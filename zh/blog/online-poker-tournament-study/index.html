@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>德州扑克线上锦标赛：怎样有方法地复盘自己的打法 · Vincent Coach Poker</title>
+<meta name="description" content="德州扑克线上锦标赛怎么复盘？用筹码EV、筹码深度、手牌回顾和ICM决策，建立一套清晰的方法，每次只改一个问题。">
+<link rel="canonical" href="https://vincentcoachpoker.com/zh/blog/online-poker-tournament-study/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/zh/blog/online-poker-tournament-study/">
+<meta property="og:title" content="德州扑克线上锦标赛：怎样有方法地复盘自己的打法">
+<meta property="og:description" content="德州扑克线上锦标赛怎么复盘？用筹码EV、筹码深度、手牌回顾和ICM决策，建立一套清晰的方法，每次只改一个问题。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "德州扑克线上锦标赛：怎样有方法地复盘自己的打法", "description": "德州扑克线上锦标赛怎么复盘？用筹码EV、筹码深度、手牌回顾和ICM决策，建立一套清晰的方法，每次只改一个问题。", "url": "https://vincentcoachpoker.com/zh/blog/online-poker-tournament-study/", "mainEntityOfPage": "https://vincentcoachpoker.com/zh/blog/online-poker-tournament-study/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "zh", "datePublished": "2026-12-31T14:31:31Z", "dateModified": "2026-12-31T14:31:31Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/zh/my-story/", "jobTitle": "扑克教练", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-etudier-son-jeu-en-tournoi-online/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://vincentcoachpoker.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "博客", "item": "https://vincentcoachpoker.com/zh/blog/"}, {"@type": "ListItem", "position": 3, "name": "德州扑克线上锦标赛：怎样有方法地复盘自己的打法", "item": "https://vincentcoachpoker.com/zh/blog/online-poker-tournament-study/"}]}]}</script>
+<script src="/assets/i18n/zh.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-etudier-son-jeu-en-tournoi-online/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/estudar-poker-torneio-online/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/poker-turnier-analysieren/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/come-studiare-il-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/razbor-igry-v-onlayn-turnirah-po-pokeru/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/nauka-turniejow-pokerowych-online/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-tournament-study-online/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/online-poker-tournament-study/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-etudier-son-jeu-en-tournoi-online/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "打MTT时，应该先看哪项统计？", "acceptedAnswer": {"@type": "Answer", "text": "先看能回答你问题的那项指标，再去核对数字背后的手牌。总体平均值不足以告诉你该练哪个阶段或哪种筹码深度。"}}, {"@type": "Question", "name": "只看筹码EV足以评估自己的打法吗？", "acceptedAnswer": {"@type": "Answer", "text": "不够，它只是从筹码角度提供一个视角，并不能概括你决策的全部质量。请把它和盲注、筹码深度以及相关手牌的分析结合起来看。"}}, {"@type": "Question", "name": "是不是只需要复盘最大的底池？", "acceptedAnswer": {"@type": "Answer", "text": "不是，大底池更容易吸引注意，但在较小底池里反复出现的决策，也可能暴露问题。把赢下的和输掉的手牌都放进来，避免只挑出引人注目的结果。"}}, {"@type": "Question", "name": "怎样研究接近泡沫圈的决策？", "acceptedAnswer": {"@type": "Answer", "text": "先还原筹码、奖金、位置和之前的行动，再比较各个选项。要把筹码价值和与锦标赛奖金相关的价值区分开。"}}, {"@type": "Question", "name": "教练指导能帮我分析MTT手牌吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，一对一指导能让复盘更有条理，并把反复出现的失误和一份练习计划联系起来。时光屋会根据玩家的赛制和需求来调整导师计划。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/zh/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/my-story/">我的故事</a></li>
+      <li><a href="/zh/poker-coaching/">时光屋</a></li>
+      <li><a href="/zh/testimonials/">学员见证</a></li>
+      <li><a href="/zh/blog/">博客</a></li>
+      <li><a class="btn" href="/zh/diagnostic/">免费诊断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="语言 : 简体中文"><span data-flag="cn">ZH</span></summary><span class="lang-list"><a href="/blog/comment-etudier-son-jeu-en-tournoi-online/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/pt/blog/estudar-poker-torneio-online/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/poker-turnier-analysieren/" hreflang="de" lang="de" data-flag="de">Deutsch</a><a href="/it/blog/come-studiare-il-poker/" hreflang="it" lang="it" data-flag="it">Italiano</a><a href="/ru/blog/razbor-igry-v-onlayn-turnirah-po-pokeru/" hreflang="ru" lang="ru" data-flag="ru">Русский</a><a href="/pl/blog/nauka-turniejow-pokerowych-online/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/poker-tournament-study-online/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><span lang="zh-Hans" data-flag="cn" aria-current="true">简体中文</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">发布于2026年12月31日</span>
+      <h1>德州扑克线上锦标赛：怎样有方法地复盘自己的打法</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="玩家们围坐在室内扑克室的牌桌旁" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>摘要：</strong>想复盘自己的德州扑克线上锦标赛打法，就要把成绩统计和有针对性的手牌分析结合起来。先按有效筹码深度分组，区分筹码EV和大盲EV，再把接近泡沫圈或桌面决赛圈的决策单独拿出来复盘。最后只写下一条修正，留到下一次比赛时执行。</div>
+<p>一条向上的收益曲线，并不能单独回答“我打得好不好”这个问题。锦标赛里，筹码深度和决策的分量会随着盲注上涨而变化。要判断一手牌打得对不对，就得先看它所处的背景和阶段。你也可以<a href="/zh/blog/poker-tournament-strategy/" title="扑克锦标赛策略：针对每个阶段调整打法">按锦标赛的不同阶段来分析自己的打法</a>，而不是把全部成绩当成一个整体来看。</p>
+<p>想系统地做<strong>德州扑克线上锦标赛</strong>复盘，先从一个具体的问题出发，再去找能回答它的手牌和数据。筹码EV反映的是筹码积累的角度，大盲EV则帮助你把某些决策放在盲注的尺度下比较。两者都不能代替手牌复盘。有针对性的复盘，可以帮你验证某个统计趋势，到底是反复出现的失误、某种特殊情况，还是样本太小造成的假象。</p>
+<h2>怎样看数据，才不会把结果和打法质量混为一谈？</h2>
+<p>两场锦标赛的结果可能天差地别，决策却很相似。反过来，同一条总曲线也可能掩盖某些阶段里反复出现的失误。第一步，先把“看到的结果”和“决策本身的质量”分开。</p>
+<p><strong>筹码EV</strong>估算的是某些局面下理论上的筹码收益，尤其是追踪软件能计算的全下对决。它不会自动修正每一个策略失误，也不能直接衡量你的实际收益。解读曲线之前，先确认你的软件到底调整了哪些内容。</p>
+<p><strong>大盲EV（bb/100）</strong>表示在一定手数内，按大盲换算后的调整价值。在多桌锦标赛（MTT）里，怎么解读它取决于你遇到的筹码深度，以及各阶段的手牌分布。整体平均值很可能掩盖了某个需要练习的区域，所以不要把它当成你水平的最终排名。</p>
+<p>2025年一项关于手牌可视化的研究指出，回放工具有助于复盘单手牌，但会让整体表现变得不那么直观。这说明应当把逐手牌视图和汇总报告结合起来用，而不是只依赖其中一种。<a href="https://s-agarwl.github.io/publications/Dotzler2025Poker/Dotzler2025Poker.pdf#page=1" rel="noopener noreferrer" target="_blank">这篇关于手牌的研究</a>谈的正是这个难题。</p>
+<h2>为什么要按有效筹码深度分析成绩？</h2>
+<p>有的玩家在深筹码时游刃有余，但只剩几个大盲时就不够精准。总报告把这些局面混在了一起。请按与你打法相符的筹码区间过滤手牌，在比较不同时期时，也要保持相同的过滤条件。</p>
+<p>对每个区间，看手数、位置、盲注和常见决策，再找出值得核对的差异。孤立的一个数字只是线索，不是诊断：调整策略之前，先去看对应的手牌。</p>
+<p>不要因为一个几乎没有数据的过滤条件就下定论。短筹码或锦标赛后期打的手牌，通常比你整个数据库里的总量少得多。样本很小的时候，先记下一个假设，继续收集可比较的手牌，再决定要不要把它变成规则。</p>
+<p>想把这种分组做得更深入，可以<a href="/blog/le-processus-de-reflexion-au-poker/" hreflang="fr" title="扑克思考流程：帮你做出更好的决策">改进你在扑克中的思考流程</a>：要看每个行动背后的理由，而不只是最后的数字。把统计数据和位置、你设想的范围以及对手的倾向联系起来。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cc32b1ff-160a-483e-a68c-c69b9d1c3bf1-img-1.webp" alt="一个人在电脑上复盘一手线上扑克牌" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>一场比赛后，怎样挑出要复盘的手牌？</h2>
+<p>挑一手让你犹豫过的决策，哪怕它不是这场比赛里最大的底池。先写下你当时的思路：你对对手范围的判断、考虑过的选项，以及你缺少的信息。这一步可以避免你在看到结果之后，改写自己的逻辑。</p>
+<p>要做好<strong>MTT手牌复盘</strong>，接着还原位置、有效筹码、盲注、前注、下注额和之前的所有行动。再补上赛制和比赛的关键特征。PokerStrategy上一篇<a href="https://www.pokerstrategy.com/fr/strategy/various-poker/mener-revue-session/" rel="noopener noreferrer" target="_blank">关于如何做牌局复盘的文章</a>也强调了手牌背景的重要性，包括位置和筹码量。</p>
+<p>然后把你的决策和一个对手范围的假设做比较，不要在没有依据的情况下，替对手安排具体的手牌。想一想：如果他的范围更宽或更紧，结果会有什么不同？每一手牌都留下一个技术问题和一条实用规则，例如：“面对这个下注，哪些听牌还应该继续？”</p>
+<p>当你把赢下的和输掉的手牌都放进去时，<strong>线上锦标赛分析</strong>才会更有用。赢下的一手牌，可能暴露你漏掉的价值下注；输掉的底池，也可能其实打得没问题。不要只挑那些惊心动魄的牌：反复出现又很难的决策，往往能带来更有针对性的练习。</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain"-placeholder></img-placeholder>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)</figcaption></figure>
+<h2>为什么要把接近泡沫圈和桌面决赛圈的决策单独拿出来？</h2>
+<p>在泡沫圈，两个筹码权益相近的决策，对你奖金份额的影响可能完全不同。离钱圈还很远时打的一手牌，和可能让你直接出局的一次跟注，不能用同样的方式去读。复盘前，先记下剩余名次、奖金、筹码量和位置。</p>
+<p>ICM会根据持有的筹码和奖金结构，来估算每个筹码量的价值。研究某个局面时，请在相同的范围假设下，对比<strong>筹码EV</strong>和锦标赛价值。<a href="https://pokercorner.io/fr/strategies/icm-bulle-table-finale" rel="noopener noreferrer" target="_blank">这篇ICM讲解</a>说明了为什么筹码和奖金价值不能混为一谈。</p>
+<p>把泡沫圈和桌面决赛圈的手牌放进单独的过滤器。计算器可以帮你理清选项，但不能代替对对手和筹码量的合理假设。记下是什么因素让你的决策发生了转变，再去看同样的因素是否在其他手牌里也反复出现。</p>
+<h2>怎样把复盘变成可衡量的进步？</h2>
+<p>每场比赛结束后，只选一个要研究的问题。比如，检查你在大盲位的防守是否会随着筹码深度变化过大，或者在接近泡沫圈时，是否太常跟注别人的全下。找几手可比较的牌，然后提出一条在接下来几场比赛中测试的修正。</p>
+<p>保留一张简短的记录卡，写上日期、比赛类型、筹码深度、局面、你的决策和得到的教训。下一次复盘时，看看你有没有认出同样的局面，有没有用上自己定下的规则。这样的习惯，比一长串没有具体问题的统计数据有用得多。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cc32b1ff-160a-483e-a68c-c69b9d1c3bf1-img-2.webp" alt="用于筛选、回放、比较和记录一手扑克牌的复盘清单插图" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>当你想要外部的反馈时，我们可以通过针对锦标赛的一对一指导，一起处理你在决策上以及技术和心理上的失误。Vincent Bellepaume 2025年在牌桌上的利润超过100000欧元。这是他个人的成绩，并不能预测你的结果，但他的经历为一套方法提供了基础，这套方法针对的是具体的手牌和决策。你可以<a href="/blog/coaching-poker-tournoi/" hreflang="fr" title="扑克锦标赛教练：用方法取得进步">通过锦标赛扑克教练指导取得进步</a>，把分析和适合你打法的计划结合起来。</p>
+<section class="article-conclusion"><h2>记住一个简单而稳定的方法</h2><p>想复盘自己的线上锦标赛打法，就要把统计数据和结合背景的手牌复盘结合起来。按深度和阶段分组，再把筹码积累和与奖金相关的决策分开。一个明确的问题、一手还原好的牌、一条要测试的修正，会让每一次复盘都更有价值。</p></section>
+<section class="brand-cta"><h2>来梳理一下你在锦标赛中的决策</h2><p>一条曲线并不总能帮你找出拖慢进步的那个决策。如果你想让别人以外部视角看看你的手牌，我们的导师计划把一对一指导、决策方法和适合你赛制的练习结合在一起。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>时光屋面向有动力的玩家，帮助他们在锦标赛或其他赛制中系统地提高。入选采用申请制，从免费诊断开始。你可以先<a href="/zh/diagnostic/">做一次免费的扑克诊断，了解自己的打法</a>，再判断这套指导是否适合你。</p></section>
+<section class="article-faq"><h2>常见问题</h2><h3>打MTT时，应该先看哪项统计？</h3><p>先看能回答你问题的那项指标，再去核对数字背后的手牌。总体平均值不足以告诉你该练哪个阶段或哪种筹码深度。</p><h3>只看筹码EV足以评估自己的打法吗？</h3><p>不够，它只是从筹码角度提供一个视角，并不能概括你决策的全部质量。请把它和盲注、筹码深度以及相关手牌的分析结合起来看。</p><h3>是不是只需要复盘最大的底池？</h3><p>不是，大底池更容易吸引注意，但在较小底池里反复出现的决策，也可能暴露问题。把赢下的和输掉的手牌都放进来，避免只挑出引人注目的结果。</p><h3>怎样研究接近泡沫圈的决策？</h3><p>先还原筹码、奖金、位置和之前的行动，再比较各个选项。要把筹码价值和与锦标赛奖金相关的价值区分开。</p><h3>教练指导能帮我分析MTT手牌吗？</h3><p>可以，一对一指导能让复盘更有条理，并把反复出现的失误和一份练习计划联系起来。时光屋会根据玩家的赛制和需求来调整导师计划。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">哪个漏洞让你亏得最多？</p>
+        <p>9个问题的免费诊断：马上找出你的头号漏洞，然后获得完整排名和7大漏洞指南。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/zh/diagnostic/">开始免费诊断</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">前往YouTube频道（法语）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/zh/">Vincent Coach Poker</a>
+        <p>我的使命：帮助扑克玩家借助3D方程式方法，在牌桌上获得稳定而长久的收入。</p>
+      </div>
+      <div>
+        <h3>社交媒体</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>链接</h3>
+        <ul>
+          <li><a href="/zh/">首页</a></li>
+          <li><a href="/zh/my-story/">我的故事</a></li>
+          <li><a href="/zh/poker-coaching/">时光屋</a></li>
+          <li><a href="/zh/poker-coaching/" data-seo="coaching">扑克培训</a></li>
+          <li><a href="/zh/testimonials/">学员见证</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+          <li><a href="/zh/poker-leaks-guide/">7大漏洞指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">销售条款（法语）</a> · <a href="/mentions-legales/" hreflang="fr">法律声明（法语）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/zh/diagnostic/">开始免费诊断</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
