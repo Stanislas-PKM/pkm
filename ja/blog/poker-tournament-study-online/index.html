@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>ポーカー上達方法：オンライントーナメントのプレー検証術 · Vincent Coach Poker</title>
+<meta name="description" content="ポーカー上達方法として、オンライントーナメントの検証手順を解説。チップEV、スタックの深さ、ハンドの見直し、ICMの判断を、分かりやすい方法で整理します。">
+<link rel="canonical" href="https://vincentcoachpoker.com/ja/blog/poker-tournament-study-online/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ja/blog/poker-tournament-study-online/">
+<meta property="og:title" content="ポーカー上達方法：オンライントーナメントのプレー検証術">
+<meta property="og:description" content="ポーカー上達方法として、オンライントーナメントの検証手順を解説。チップEV、スタックの深さ、ハンドの見直し、ICMの判断を、分かりやすい方法で整理します。">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "ポーカー上達方法：オンライントーナメントのプレー検証術", "description": "ポーカー上達方法として、オンライントーナメントの検証手順を解説。チップEV、スタックの深さ、ハンドの見直し、ICMの判断を、分かりやすい方法で整理します。", "url": "https://vincentcoachpoker.com/ja/blog/poker-tournament-study-online/", "mainEntityOfPage": "https://vincentcoachpoker.com/ja/blog/poker-tournament-study-online/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "ja", "datePublished": "2026-12-31T13:31:32Z", "dateModified": "2026-12-31T13:31:32Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ja/my-story/", "jobTitle": "ポーカーコーチ", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-etudier-son-jeu-en-tournoi-online/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://vincentcoachpoker.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ブログ", "item": "https://vincentcoachpoker.com/ja/blog/"}, {"@type": "ListItem", "position": 3, "name": "ポーカー上達方法：オンライントーナメントのプレー検証術", "item": "https://vincentcoachpoker.com/ja/blog/poker-tournament-study-online/"}]}]}</script>
+<script src="/assets/i18n/ja.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-etudier-son-jeu-en-tournoi-online/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/estudar-poker-torneio-online/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/poker-turnier-analysieren/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/come-studiare-il-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/razbor-igry-v-onlayn-turnirah-po-pokeru/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/nauka-turniejow-pokerowych-online/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-tournament-study-online/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-etudier-son-jeu-en-tournoi-online/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "MTTでは、まずどの統計を見ればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "自分の問いに答えてくれる指標から始め、その数字の裏にあるハンドを確認してください。全体の平均だけでは、取り組むべきフェーズや深さは特定できません。"}}, {"@type": "Question", "name": "チップEVだけでプレーを評価できますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。チップEVはチップ上の一つの視点であり、判断の質のすべてを表すわけではありません。ブラインド、スタックの深さ、該当するハンドの分析と組み合わせてください。"}}, {"@type": "Question", "name": "大きなポットだけを見直せばよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。大きなポットは目を引きますが、小さめのポットで繰り返される判断にも問題が表れることがあります。印象的な結果ばかりを選ばないよう、勝ったハンドと負けたハンドの両方を入れてください。"}}, {"@type": "Question", "name": "バブル付近の判断はどう検証すればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "選択肢を比べる前に、スタック、賞金、ポジション、アクションを再現しましょう。チップ上の価値と、トーナメントの賞金に結びつく価値を区別してください。"}}, {"@type": "Question", "name": "コーチングはMTTのハンド分析に役立ちますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。マンツーマン指導は、見直しを体系立て、繰り返すミスを学習計画につなげてくれます。時の部屋では、プレイヤーのフォーマットとニーズに合わせてメンタリングを行います。"}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ja/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ja/">ホーム</a></li>
+      <li><a href="/ja/my-story/">私の歩み</a></li>
+      <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+      <li><a href="/ja/testimonials/">受講生の声</a></li>
+      <li><a href="/ja/blog/">ブログ</a></li>
+      <li><a class="btn" href="/ja/diagnostic/">無料診断</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="言語 : 日本語"><span data-flag="jp">JA</span></summary><span class="lang-list"><a href="/blog/comment-etudier-son-jeu-en-tournoi-online/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/pt/blog/estudar-poker-torneio-online/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/poker-turnier-analysieren/" hreflang="de" lang="de" data-flag="de">Deutsch</a><a href="/it/blog/come-studiare-il-poker/" hreflang="it" lang="it" data-flag="it">Italiano</a><a href="/ru/blog/razbor-igry-v-onlayn-turnirah-po-pokeru/" hreflang="ru" lang="ru" data-flag="ru">Русский</a><a href="/pl/blog/nauka-turniejow-pokerowych-online/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><span lang="ja" data-flag="jp" aria-current="true">日本語</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">2026年12月31日公開</span>
+      <h1>ポーカー上達方法：オンライントーナメントのプレー検証術</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="屋内のポーカールームでテーブルを囲むプレイヤーたち" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>要約：</strong>オンライントーナメントで自分のプレーを検証するには、成績の統計とハンド単位の分析を組み合わせます。データベースをスタックの深さで分け、チップEVとブラインド換算のEVを区別し、バブルやファイナルテーブル付近の判断は別に見直してください。そのうえで、次のセッションで試す修正を1つだけ書き留めましょう。</div>
+<p>右肩上がりの収支グラフだけでは、「うまくプレーできたのか」という問いには答えられません。トーナメントでは、ブラインドが上がるにつれてスタックの深さも状況も変わります。ひとつの判断を評価するには、その場面とフェーズを見る必要があります。成績全体をひとかたまりとして読むのではなく、<a href="/ja/blog/poker-tournament-strategy/" title="トーナメント戦略：フェーズごとにプレーを合わせる">トーナメントのフェーズごとにプレーを検証する</a>ことをおすすめします。</p>
+<p><strong>オンライントーナメントの上達方法</strong>として、まず具体的な問いを立て、その答えになりうるハンドと数字を探します。チップEVはチップの積み上げを見る手がかりになり、ブラインド換算のEVは、ブラインドに対する一部の判断を比べるのに役立ちます。ただし、どちらもハンドの検証の代わりにはなりません。対象を絞って見直せば、統計上の傾向が繰り返しているミスなのか、特殊な状況なのか、単にサンプルが少ないだけなのかを確かめられます。</p>
+<h2>結果とプレーの質を混同せずに、どの指標を見るべきか</h2>
+<p>判断がほとんど同じでも、2つのトーナメントの結果が大きく違うことはあります。逆に、全体のグラフが同じでも、特定のフェーズで同じミスが繰り返されていることもあります。まずは、観察された結果と判断の質を切り分けましょう。</p>
+<p><strong>チップEV</strong>は、トラッカーの計算が対象とするオールイン同士の勝負など、一部の場面でのチップ上の理論値を推定したものです。戦略上のミスをすべて自動的に補正するわけではなく、金銭的な収益を直接示すものでもありません。グラフを解釈する前に、お使いのソフトが実際に何を補正しているかを確認してください。</p>
+<p><strong>EV bb/100</strong>は、一定のハンド数あたりのブラインド換算の調整後の値です。MTTでは、どのスタックの深さで、どのフェーズに何ハンド配分されたかによって読み方が変わります。そのため、全体の平均が、取り組むべき弱点を隠すことがあります。あなたの実力の最終的な順位づけとして読むべきではありません。</p>
+<p>2025年のハンド可視化に関する研究では、リプレイヤーはプレーの見直しに役立つ一方で、全体のパフォーマンスは見えにくくなると指摘されています。だからこそ、ハンド単位の画面と集計レポートを組み合わせるほうがよく、どちらか一方に頼るべきではありません。<a href="https://s-agarwl.github.io/publications/Dotzler2025Poker/Dotzler2025Poker.pdf#page=1" rel="noopener noreferrer" target="_blank">このハンドに関する研究</a>は、まさにこの課題を扱っています。</p>
+<h2>なぜスタックの深さ別に成績を分析するのか</h2>
+<p>深いスタックでは快適にプレーできても、残りが数ブラインドになると精度が落ちるプレイヤーもいます。全体のレポートでは、こうした状況が混ざってしまいます。自分のプレーに合ったスタックの区分でハンドを絞り込み、複数の期間を比べるときは同じフィルターを使い続けましょう。</p>
+<p>区分ごとに、ハンド数、ポジション、ブラインド、よく出る判断を確認します。そのうえで、確かめる価値のある差を見つけてください。単独の統計は手がかりであって診断ではありません。戦略を変える前に、必ずハンドを確認しましょう。</p>
+<p>ほとんど空のフィルターから、はっきりした結論を引き出すのは避けましょう。ショートスタックや終盤でプレーしたハンドは、通常、データベース全体より少なくなります。サンプルが少ないときは、仮説として記録し、比較できるハンドを集め続けてから、ルールにしてください。</p>
+<p>この分け方を深めるには、<a href="/blog/le-processus-de-reflexion-au-poker/" hreflang="fr" title="ポーカーの思考プロセスでより良く判断する">ポーカーの思考プロセスを改善する</a>ことが役立ちます。最終的な数字だけでなく、各アクションの理由も検討するということです。統計を、ポジション、想定するレンジ、相手の傾向と結びつけましょう。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cc32b1ff-160a-483e-a68c-c69b9d1c3bf1-img-1.webp" alt="パソコンでオンラインポーカーのハンドを見直している人" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>セッション後に見直すハンドをどう選ぶか</h2>
+<p>セッション中で最大のポットでなくても、迷った判断を選んでください。まず、そのときの考えを書き留めます。相手のレンジの読み、検討した選択肢、足りなかった情報です。この手順を踏めば、結果を知ったあとで自分の理屈を書き換えてしまうことを防げます。</p>
+<p><strong>MTTのハンド検証</strong>では、次にポジション、有効スタック、ブラインド、アンティ、ベット額、それ以前のアクションを再現します。トーナメントのフォーマットや重要な特徴も加えましょう。<a href="https://www.pokerstrategy.com/fr/strategy/various-poker/mener-revue-session/" rel="noopener noreferrer" target="_blank">PokerStrategyのセッション振り返りの記事</a>も、ポジションやスタックサイズを含むハンドの状況が大切だと述べています。</p>
+<p>そのうえで、自分の判断を相手のレンジの仮説と比べます。根拠がないのに、相手に特定のハンドを割り当ててはいけません。相手のレンジがもっと広かったら、あるいは狭かったら、何が変わるかを考えてください。ハンドごとに、技術的な問いを1つと、実践的なルールを1つ持ち帰りましょう。たとえば「このベットに対して、どのドローが続けるか」といった問いです。</p>
+<p><strong>オンライントーナメントの分析</strong>は、勝ったハンドと負けたハンドの両方を入れると、より役に立ちます。勝ったハンドから、取り損ねたバリューベットが見つかることもあれば、負けたポットが実は正しくプレーされていたこともあります。派手な場面ばかりを選ばないでください。繰り返し現れる難しい判断のほうが、より的を絞った学習材料になることが多いのです。</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain"-placeholder></img-placeholder>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)</figcaption></figure>
+<h2>なぜバブルとファイナルテーブル付近の判断を切り分けるのか</h2>
+<p>バブル付近では、チップ上のエクイティが同じ程度の2つの判断でも、賞金の取り分への影響は異なることがあります。入賞圏から遠い場面でプレーしたハンドは、トーナメントが終わるかもしれないコールとまったく同じには読めません。ハンドを見直す前に、残り人数、賞金、スタック、ポジションを書き留めましょう。</p>
+<p>ICMは、保有チップと賞金構造をもとに、スタックの価値を推定するものです。ひとつの場面を検証するときは、相手のレンジの仮定を同じに保ったまま、<strong>チップEV</strong>とトーナメントでの価値を比べてください。<a href="https://pokercorner.io/fr/strategies/icm-bulle-table-finale" rel="noopener noreferrer" target="_blank">このICMの解説</a>は、チップと賞金の価値が同じではない理由を示しています。</p>
+<p>バブルとファイナルテーブルのハンドは、別のフィルターにまとめておきましょう。計算ツールは選択肢を整理してくれますが、相手とスタックについての現実的な仮定の代わりにはなりません。判断を分けた要因を書き留め、同じ要因がほかのハンドにも出てくるかを確認してください。</p>
+<h2>見直しを測れる上達につなげるには</h2>
+<p>セッションのあとは、取り組む問いを1つだけ選びます。たとえば、ビッグブラインドのディフェンスが深さによって変わりすぎていないか、バブル付近で相手のオールインにコールしすぎていないかを確かめます。比較できるハンドをいくつか探し、次のセッションで試す修正を1つ決めましょう。</p>
+<p>日付、トーナメントの種類、深さ、状況、自分の判断、得た教訓を書いた短いメモを残してください。次の見直しでは、同じ場面に気づけたか、自分のルールを使えたかを確認します。この習慣は、明確な問いのない長い統計リストよりも役に立ちます。</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cc32b1ff-160a-483e-a68c-c69b9d1c3bf1-img-2.webp" alt="ポーカーのハンドを絞り込み、再生し、比較し、記録するための図解チェックリスト" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>第三者の意見がほしいときは、トーナメント向けのマンツーマン指導で、判断や技術的・心理的なミスに取り組むことができます。ヴァンサン・ベルポームは、2025年にテーブルで10万ユーロ以上の利益を出したと述べています。この個人的な結果があなたの結果を予測するものではありませんが、彼の経歴は、実際のハンドと具体的な判断に当てはめる学習方法の土台になっています。<a href="/blog/coaching-poker-tournoi/" hreflang="fr" title="トーナメントのポーカーコーチング：メソッドで上達する">トーナメントのポーカーコーチングで上達する</a>ことで、分析をあなたのプレーに合った計画につなげられます。</p>
+<section class="article-conclusion"><h2>シンプルで定期的な方法を身につける</h2><p>オンライントーナメントで自分のプレーを検証するには、統計と状況を踏まえたハンドの見直しを組み合わせます。スタックの深さとフェーズで分け、チップの積み上げと賞金に関わる判断を切り分けましょう。明確な問い、再現したハンド1つ、試す修正1つがあれば、毎回の学習がより活きたものになります。</p></section>
+<section class="brand-cta"><h2>トーナメントでの判断を点検しましょう</h2><p>グラフだけでは、上達を妨げている判断を見つけられないことがあります。第三者の目でハンドを見直したいなら、私たちのメンタリングプログラムが、マンツーマン指導、判断の方法、プレーするフォーマットに合わせた取り組みを組み合わせます。</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>時の部屋は、トーナメントやほかのフォーマットで、上達を体系立てたい意欲のあるプレイヤーのためのプログラムです。参加は応募制で、無料診断から始まります。このコーチングが自分に合うかを考える前に、<a href="/ja/diagnostic/">ポーカー無料診断で自分のプレーを点検</a>してみてください。</p></section>
+<section class="article-faq"><h2>よくある質問</h2><h3>MTTでは、まずどの統計を見ればよいですか？</h3><p>自分の問いに答えてくれる指標から始め、その数字の裏にあるハンドを確認してください。全体の平均だけでは、取り組むべきフェーズや深さは特定できません。</p><h3>チップEVだけでプレーを評価できますか？</h3><p>いいえ。チップEVはチップ上の一つの視点であり、判断の質のすべてを表すわけではありません。ブラインド、スタックの深さ、該当するハンドの分析と組み合わせてください。</p><h3>大きなポットだけを見直せばよいですか？</h3><p>いいえ。大きなポットは目を引きますが、小さめのポットで繰り返される判断にも問題が表れることがあります。印象的な結果ばかりを選ばないよう、勝ったハンドと負けたハンドの両方を入れてください。</p><h3>バブル付近の判断はどう検証すればよいですか？</h3><p>選択肢を比べる前に、スタック、賞金、ポジション、アクションを再現しましょう。チップ上の価値と、トーナメントの賞金に結びつく価値を区別してください。</p><h3>コーチングはMTTのハンド分析に役立ちますか？</h3><p>はい。マンツーマン指導は、見直しを体系立て、繰り返すミスを学習計画につなげてくれます。時の部屋では、プレイヤーのフォーマットとニーズに合わせてメンタリングを行います。</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">いちばん損をしているリークはどれですか？</p>
+        <p>9つの質問の無料診断：リーク第1位がすぐにわかり、続いて完全なランキングと7つのリークガイドが届きます。</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ja/diagnostic/">無料診断を受ける</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">YouTubeチャンネルを見る（フランス語）</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ja/">Vincent Coach Poker</a>
+        <p>私のミッションは、3D方程式のメソッドで、ポーカープレイヤーがテーブルから安定した収入を長く得られるようサポートすることです。</p>
+      </div>
+      <div>
+        <h3>SNS</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>リンク</h3>
+        <ul>
+          <li><a href="/ja/">ホーム</a></li>
+          <li><a href="/ja/my-story/">私の歩み</a></li>
+          <li><a href="/ja/poker-coaching/">時の部屋</a></li>
+          <li><a href="/ja/poker-coaching/" data-seo="coaching">ポーカーコーチング</a></li>
+          <li><a href="/ja/testimonials/">受講生の声</a></li>
+          <li><a href="/ja/blog/">ブログ</a></li>
+          <li><a href="/ja/poker-leaks-guide/">7つのリークガイド</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">販売条件（フランス語）</a> · <a href="/mentions-legales/" hreflang="fr">法的表示（フランス語）</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ja/diagnostic/">無料診断を受ける</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
