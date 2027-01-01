@@ -2338,5 +2338,17 @@
     },
     "revision": "1798766325310311",
     "operation_id": "22cb4a1f3a668bbf3068bd37a0e2826cb7c400f230ac2e859aa2e629353fa2f5"
+  },
+  "892c9250-c269-41c5-8e8c-061230c78fc6": {
+    "slug": "alternative-a-run-it-once",
+    "published_at": "2027-01-01T21:02:47.254Z",
+    "title": "Quelle alternative à Run It Once pour se former au poker ?",
+    "meta_description": "Choisir une alternative à Run It Once dépend de votre besoin : vidéos autonomes, ressources en français ou mentorat personnalisé.",
+    "featured_image": {
+      "url": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp",
+      "alt": "Une personne tient des jetons roses à une table de poker."
+    },
+    "revision": "1798795023469609",
+    "operation_id": "b83d070e200ebf14e7607c55da4e3af82cf9f0bbc612eb8c1014959139dc1538"
   }
 }
