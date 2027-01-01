@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Poker richtig setzen: Wann und wie viel setzen? · Vincent Coach Poker</title>
+<meta name="description" content="Poker richtig setzen: Lerne, wann du setzt, wie du die Einsatzgröße nach dem Pot wählst und Value Bet, Bluff und Check unterscheidest.">
+<link rel="canonical" href="https://vincentcoachpoker.com/de/blog/poker-richtig-setzen/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/de/blog/poker-richtig-setzen/">
+<meta property="og:title" content="Poker richtig setzen: Wann und wie viel setzen?">
+<meta property="og:description" content="Poker richtig setzen: Lerne, wann du setzt, wie du die Einsatzgröße nach dem Pot wählst und Value Bet, Bluff und Check unterscheidest.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Poker richtig setzen: Wann und wie viel setzen?", "description": "Poker richtig setzen: Lerne, wann du setzt, wie du die Einsatzgröße nach dem Pot wählst und Value Bet, Bluff und Check unterscheidest.", "url": "https://vincentcoachpoker.com/de/blog/poker-richtig-setzen/", "mainEntityOfPage": "https://vincentcoachpoker.com/de/blog/poker-richtig-setzen/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp", "inLanguage": "de", "datePublished": "2027-01-01T09:36:02Z", "dateModified": "2027-01-01T09:36:02Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/de/mein-weg/", "jobTitle": "Poker Coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/poker-comment-miser/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://vincentcoachpoker.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Poker richtig setzen: Wann und wie viel setzen?", "item": "https://vincentcoachpoker.com/de/blog/poker-richtig-setzen/"}]}]}</script>
+<script src="/assets/i18n/de.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/poker-comment-miser/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/como-apostar-no-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/poker-richtig-setzen/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/stavki-v-pokere/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/poker-comment-miser/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Warum setzt man beim Poker?", "acceptedAnswer": {"@type": "Answer", "text": "Ein Einsatz kann Value von schwächeren Händen holen oder bessere Hände zum Aussteigen bringen. Bestimme das Ziel, bevor du den Betrag wählst."}}, {"@type": "Question", "name": "Wie viel sollte man auf dem Flop setzen?", "acceptedAnswer": {"@type": "Answer", "text": "Der Betrag hängt von Pot, Board, Ranges und deinem Ziel ab. Auf manchen Boards kann ein kleiner Einsatz reichen, während ein größerer Einsatz mehr Druck ausüben oder den Pot aufbauen kann."}}, {"@type": "Question", "name": "Muss man immer eine Continuation Bet setzen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein, ein Raise vor dem Flop rechtfertigt nicht automatisch einen Einsatz auf dem Flop. Berücksichtige die Zahl der Gegner, die Gemeinschaftskarten und die Range, die mitgehen kann."}}, {"@type": "Question", "name": "Wann sollte man die Potgröße kontrollieren?", "acceptedAnswer": {"@type": "Answer", "text": "Pot Control ist nützlich, wenn deine Hand vorne liegen kann, aber große Einsätze über mehrere Straßen schlecht verträgt. Ein Check kann dann verhindern, dass der Pot anschwillt, ohne auf den Wert deiner Hand zu verzichten."}}, {"@type": "Question", "name": "Wie lernt man, seine Einsätze besser zu wählen?", "acceptedAnswer": {"@type": "Answer", "text": "Notiere nach jeder Hand dein Ziel, die Hände, die mitgehen konnten, und den geplanten Ablauf für die nächsten Straßen. Der Raum der Zeit arbeitet diese Entscheidungen in einem persönlichen Mentoring-Programm durch, das zu Format und Bedürfnissen des Spielers passt."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/de/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/de/">Startseite</a></li>
+      <li><a href="/de/mein-weg/">Mein Weg</a></li>
+      <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+      <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+      <li><a href="/de/blog/">Blog</a></li>
+      <li><a class="btn" href="/de/diagnose/">Kostenlose Diagnose</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Sprache : Deutsch"><span data-flag="de">DE</span></summary><span class="lang-list"><a href="/blog/poker-comment-miser/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/pt/blog/como-apostar-no-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><span lang="de" data-flag="de" aria-current="true">Deutsch</span><a href="/ru/blog/stavki-v-pokere/" hreflang="ru" lang="ru" data-flag="ru">Русский</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Veröffentlicht am 1. Januar 2027</span>
+      <h1>Poker richtig setzen: Wann und wie viel setzen?</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Person an einem Pokertisch, die rosa Chips in der Hand hält, in einem Innenraum mit unscharfem Hintergrund." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Zusammenfassung:</strong> Um beim Poker richtig zu setzen, legst du zuerst fest, was dein Einsatz erreichen soll: Eine schwächere Hand soll zahlen, oder eine bessere Hand soll aussteigen. Danach wählst du einen Betrag, der zu Pot, Board, Stacks und Gegner passt. Passt keine dieser Absichten zu deiner Hand, ist Checken oft die bessere Wahl.</div>
+<p>Warum setzen, ohne erklären zu können, was du damit erreichen willst? Wer wissen will, <strong>wie man beim Poker richtig setzt</strong>, geht von einem klaren Ziel aus und passt den Einsatz dann an die Situation an, statt mechanisch einen Standardbetrag zu setzen. Wir erklären ausführlich, <a href="/blog/strategie-de-poker-agressif/" hreflang="fr">wann du aggressiv setzen und raisen solltest</a>, mit einem Grundsatz, der schon bei den ersten Entscheidungen hilft: Aggression soll einem Plan dienen und nicht das Nachdenken ersetzen.</p>
+<p>Ein Einsatz kann den Pot aufbauen, einen Fold erzwingen oder Druck auf einen Draw ausüben. Setzt du aber zu viel mit einer Hand, die bezahlt werden will, vertreibst du schwächere Hände. Setzt du umgekehrt zu wenig in einer riskanten Situation, gibst du dem Gegner manchmal einen guten Preis, um weiterzuspielen. Die <strong>Einsatzstrategie beim Poker</strong> besteht also darin, Ziel, Betrag und Fortgang der Hand miteinander zu verbinden.</p>
+
+<h2>Warum setzen: Fang mit dem Ziel an</h2>
+<p>Bevor du Chips in die Mitte schiebst, frag dich, was dein Gegner tun soll. Hoffst du, von schwächeren Händen bezahlt zu werden, setzt du <a href="/blog/pourquoi-et-quand-miser-au-poker/" hreflang="fr">für Value</a>. Willst du eine Hand zum Aussteigen bringen, die dich schlägt, ist dein Einsatz ein Bluff.</p>
+<p>Stell dir vor, du hältst auf dem Flop ein starkes Paar und der Gegner kann mit einem schwächeren Paar mitgehen. Dann kann ein Einsatz den Pot vergrößern und gleichzeitig Calls dominierter Hände einbringen. Um einen <strong>Value Bet</strong> zu beurteilen, reicht es nicht zu denken, dass deine Hand stark ist: Frag dich, welche schlechteren Hände tatsächlich mitgehen.</p>
+<p>Ein Bluff braucht dagegen ein glaubwürdiges Ziel. Er funktioniert eher gegen einen Spieler, der eine mittlere Hand weglegen kann, als gegen einen Gegner, der fast jeden Einsatz callt. Auch ein Draw kann einen aggressiven Einsatz rechtfertigen: Du hast dann die Chance, sofort zu gewinnen, und zusätzlich die Möglichkeit, später eine bessere Hand zu treffen. Das ist das Prinzip des <strong>Semi-Bluffs</strong>.</p>
+<p>Die <a href="https://www.pokerstars.fr/poker/learn/lesson/le-value-bet/" rel="noopener noreferrer" target="_blank">Lektion zum Value Bet</a> erinnert an eine wichtige Unterscheidung: Vor der gegnerischen Range zu liegen reicht nicht immer. Denk auch an die Hände, die deinen Einsatz callen werden, und vergleiche dieses Ergebnis mit dem eines Checks.</p>
+<p>Schutz ist kein Grund, der für sich allein immer einen Einsatz rechtfertigt. Er zählt vor allem dann, wenn kommende Karten gegnerische Draws verstärken können. In diesem Fall kann ein Einsatz gleichzeitig Value holen und die Draws zahlen lassen.</p>
+
+<h2>Wann setzen beim Poker: je nach Hand und Kontext</h2>
+<p>Du hast nach einem Preflop-Raise die Initiative, aber das heißt nicht, dass du auf jedem Flop setzen musst. Eine Continuation Bet kann den Pot ohne Gegenwehr gewinnen oder einen Call einer schwächeren Hand einbringen. Ob sie sinnvoll ist, hängt unter anderem vom Board, von der Zahl der Gegner und davon ab, wie ihre Ranges mit den Gemeinschaftskarten zusammenspielen.</p>
+<p>Auf einem trockenen Flop kann ein kleiner Einsatz genügen, um Druck aufzubauen. Auf einem koordinierten Board mit mehreren möglichen Draws musst du überlegen, welche Hände weiterspielen können und welchen Betrag sie zahlen. In einem Multiway-Pot steigt die Wahrscheinlichkeit, dass ein Gegner das Board getroffen hat. Bluffe deshalb weniger automatisch als Heads-up.</p>
+<p>Auf dem Turn solltest du deinen Bluff nicht nur deshalb fortsetzen, weil du schon auf dem Flop gesetzt hast. Frag dich, ob die neue Karte deine wahrgenommene Range verbessert, ob sie die des Gegners begünstigt und ob dieser noch aussteigen kann. Eine Karte, die einen gegnerischen Draw vervollständigt oder seine Paare stärkt, macht den Druck oft weniger glaubwürdig.</p>
+<p>Die Continuation Bet gehört in eine stimmige Abfolge und ist keine automatische Regel. Mit einer Hand, die du preflop geraist hast, kannst du je nach Karten und je nach den Händen, die du darstellst, zwischen Einsatz und Check wechseln. Die richtige Wahl hängt auch von den Reaktionen ab, die du bei deinem Gegner beobachtet hast.</p>
+
+<h2>Die richtige Einsatzgröße beim Poker wählen</h2>
+<p>Wie viel setzen? Bewerte den Betrag zuerst im Verhältnis zum Pot, statt nur in Chips zu denken. Die <strong>Einsatzgrößen beim Poker</strong> verändern den Preis für den Call und die Größe des Pots auf den folgenden Straßen. Sie müssen außerdem die verbleibenden Stacks berücksichtigen.</p>
+<p>Ein Beispiel: Liegen 100 Chips im Pot und du setzt 50, muss der Gegner 50 nachlegen, um einen Endpot von 200 zu erreichen. Er braucht also 25 % Equity, damit sein Call ausgeglichen ist, noch bevor künftige Einsätze berücksichtigt werden. Der <a href="https://worldpokerfederation.org/fr/poker/comment-jouer-a-poker/strategie/guide-complet-des-cotes-du-pot-dans-poker/" rel="noopener noreferrer" target="_blank">Leitfaden zu den Pot Odds</a> erklärt diesen Zusammenhang zwischen dem Preis, den man zahlt, und dem Pot, den man gewinnen kann.</p>
+<p>Ein kleiner Einsatz kann auf einem wenig vernetzten Board passen, wenn er dein Ziel erfüllt, ohne mehr zu riskieren. Ein größerer Einsatz kann dazu dienen, mit einer starken Hand einen großen Pot aufzubauen oder Draws teuer zahlen zu lassen. Diese Anhaltspunkte sind keine festen Beträge: Die Textur des Boards, die Ranges und die Reaktion des Gegners verändern die Rechnung.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-b1d47ae5-0b82-479b-ba07-9385b2ca6add-img-1.webp" alt="Chips an einem Pokertisch, um die Einsatzgröße konkret zu erklären." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Für einen Value Bet suchst du den Betrag, den schwächere Hände noch zahlen können. Für einen Bluff fragst du dich, welcher Betrag das anvisierte Ziel zum Aussteigen bringen kann. Größer zu setzen ist nicht automatisch besser: Callt der Gegner nur mit einer Range, die dich schlägt, nützt dir das zusätzlich eingesetzte Geld nichts.</p>
+<p>Wenn du deine <strong>Wahl der Einsatzgröße</strong> verfeinern willst, behandeln wir die Kriterien für den Betrag in unserem Artikel über <a href="/blog/le-bon-sizing-pour-se-faire-caller-highlights-133/" hreflang="fr">die richtige Einsatzgröße im Poker</a>. Vergleiche deine Absicht, die Range, die mitgehen kann, und den Preis, den du anbietest, bevor du handelst.</p>
+
+<h2>Continuation Bet und geraiste Pots: Automatismen vermeiden</h2>
+<p>Ein Gegner callt deinen Einsatz auf dem Flop. Die richtige Entscheidung auf dem Turn ist nicht zwingend, noch einmal zu setzen: Überprüfe neu, welche Hände er behalten haben kann und welche Karte gerade gefallen ist. Ein weiterer Einsatz überzeugt mehr, wenn er eine stimmige Geschichte erzählt und Hände unter Druck setzt, die aussteigen können.</p>
+<p>In einem 3-Bet-Pot gibt dir die Preflop-Initiative kein automatisches Recht, mehrmals zu setzen. Berücksichtige Ranges, Position und effektive Stacks. Steigt dein Gegner nicht oft genug aus oder begünstigt das Board seine Calling-Hände, kann die Fortsetzung des Bluffs einfach den verlorenen Betrag erhöhen.</p>
+<p>Diese Logik gilt auch für Continuation Bets: Manche bauen mit einer starken Hand den Pot auf, andere suchen einen Fold, und manche Hände spielt man besser mit einem Check. Wenn du solche Pots vertiefen willst: Das folgende Video behandelt das Spiel nach einem Preflop-3-Bet.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)</figcaption></figure>
+<p>Bevor du ein zweites Mal setzt, prüfe, ob der Turn dir noch einen strategischen Grund dafür liefert. Kannst du weder die Hände benennen, die aussteigen, noch die, die schlechter zahlen, kann ein Check deine Chips schützen.</p>
+
+<h2>Wann du checken, callen oder raisen solltest, statt zu setzen</h2>
+<p>Du musst nicht setzen, um die Initiative zu behalten. Checken kann die Potgröße mit einer mittleren Hand kontrollieren, deine Range schützen oder dich die gegnerische Aktion sehen lassen. Würde dich ein Einsatz vor allem dazu bringen, gegen einen Raise aufzugeben, kann der Check die klarere Option sein.</p>
+<p>Beim <strong>Pot Control</strong> vermeidest du, den Pot unnötig aufzublasen, wenn deine Hand ordentlich ist, aber mehrere große Einsätze schlecht verträgt. Wir erklären, wie du <a href="/blog/pot-control/" hreflang="fr">mit Pot Control den Pot klein hältst</a>, wenn die Stärke deiner Hand und die Situation dazu raten, weniger Chips zu investieren.</p>
+<p>Gegen einen gegnerischen Einsatz unterscheidest du zwischen Callen und Raisen. Callen hält den Pot kleiner und passt zu einer Hand, die am Showdown ihren Wert behält. Raisen bringt mehr Chips ins Spiel: Tu es, um von einer schlechteren Hand bezahlt zu werden, einen nützlichen Fold zu erzwingen oder eine bestimmte Situation auszunutzen, und nicht nur, um „zu wissen, wo du stehst“.</p><p>Ein <a href="/blog/le-check-raise-dans-tous-ses-etats-partie-2/" hreflang="fr">Check-Raise beim Poker</a> bedeutet, erst zu checken und nach einem gegnerischen Einsatz zu raisen. Auf dem River kann er nicht mehr auf die Equity eines kommenden Draws zählen: Sein Nutzen hängt von den schlechteren Händen ab, die zahlen, oder von den besseren, die aussteigen.</p>
+<p>Im Turnier können die Regeln zu Einsätzen und Ansagen vom jeweils geltenden Reglement abhängen. Die Fassung vom Februar 2025 des <a href="https://www.ffpoker.org/vos-outils/telechargements/4-general?download=20%3Aropta-modifications-en-evidence#page=27" rel="noopener noreferrer" target="_blank">ROPTA-Reglements der FFPoker</a> beschreibt unter anderem die Anforderungen an Gesten und Ansagen beim Setzen. Formuliere deine Aktion am Tisch klar und informiere dich über die Regeln des Turniers.</p>
+
+<h2>Eine einfache Routine vor jedem Einsatz</h2>
+<p>Eine kurze Routine verhindert Reflex-Einsätze. Bevor du Chips einsetzt, beantworte vier Fragen: Was ist mein Ziel, welche gegnerischen Hände können weiterspielen, welcher Betrag dient diesem Ziel, und was tue ich, wenn der Gegner callt oder raist?</p>
+<p>Achte auch auf Position, Spielerzahl und die Stacks, die noch im Spiel sind. Diese Faktoren verändern den Preis eines Einsatzes und die Möglichkeiten, die Hand fortzusetzen. Auf dem River, wenn keine Karte mehr kommt, konzentrierst du dich vor allem auf die Range, die zahlt oder aussteigt.</p>
+<p>Unsere Betreuung stützt sich auf Wahrscheinlichkeiten, das Lesen gegnerischer Profile und eine Entscheidungsmatrix vom Preflop bis zum River. Wer diese Elemente verbindet, kann besser analysieren, warum ein Einsatz gewählt wurde, statt die Hand nur nach ihrem Ergebnis zu beurteilen.</p>
+
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-b1d47ae5-0b82-479b-ba07-9385b2ca6add-img-2.webp" alt="Illustrierte Checkliste in vier Schritten: Ziel, gegnerische Range, Betrag und Fortgang der Hand." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+
+<section class="article-conclusion"><h2>Eine klare Logik für deine Einsätze</h2><p>Ein guter Einsatz verfolgt ein klares Ziel und passt zu Pot, Board, Stacks und den Händen, die weiterspielen können. Bevor du handelst, überlege, welche schlechteren Calls oder welche Folds du suchst, und wähle dann einen stimmigen Betrag. Findest du kein klares Ziel, kann Checken die beste Entscheidung sein.</p></section>
+
+<section class="brand-cta"><h2>Bring Struktur in deine Einsatzentscheidungen</h2><p>Wenn du die Grundsätze kennst, aber bei Value, Bluff und Check noch schwankst, kann dir eine methodische Analyse deiner Entscheidungen helfen, Automatismen zu erkennen. Die Arbeit an Ranges, Gegnern und Postflop-Situationen verbindet jeden Einsatz mit einem größeren Plan.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Der Raum der Zeit verbindet persönliche Betreuung, Arbeitsmaterial und Community, mit einer Begleitung, die zu deinem Format und deinen Schwierigkeiten passt. Der Zugang erfolgt auf Bewerbung, und der erste Schritt ist die kostenlose Diagnose. Um <a href="/de/diagnose/">deine Situation am Pokertisch einzuordnen</a>, kannst du die Diagnose starten. Der Fortschritt hängt von deinem Einsatz und von der konsequenten Anwendung der Methode ab; finanzielle Ergebnisse werden nicht garantiert.</p></section>
+
+<section class="article-faq"><h2>Häufig gestellte Fragen</h2><h3>Warum setzt man beim Poker?</h3><p>Ein Einsatz kann Value von schwächeren Händen holen oder bessere Hände zum Aussteigen bringen. Bestimme das Ziel, bevor du den Betrag wählst.</p><h3>Wie viel sollte man auf dem Flop setzen?</h3><p>Der Betrag hängt von Pot, Board, Ranges und deinem Ziel ab. Auf manchen Boards kann ein kleiner Einsatz reichen, während ein größerer Einsatz mehr Druck ausüben oder den Pot aufbauen kann.</p><h3>Muss man immer eine Continuation Bet setzen?</h3><p>Nein, ein Raise vor dem Flop rechtfertigt nicht automatisch einen Einsatz auf dem Flop. Berücksichtige die Zahl der Gegner, die Gemeinschaftskarten und die Range, die mitgehen kann.</p><h3>Wann sollte man die Potgröße kontrollieren?</h3><p>Pot Control ist nützlich, wenn deine Hand vorne liegen kann, aber große Einsätze über mehrere Straßen schlecht verträgt. Ein Check kann dann verhindern, dass der Pot anschwillt, ohne auf den Wert deiner Hand zu verzichten.</p><h3>Wie lernt man, seine Einsätze besser zu wählen?</h3><p>Notiere nach jeder Hand dein Ziel, die Hände, die mitgehen konnten, und den geplanten Ablauf für die nächsten Straßen. Der Raum der Zeit arbeitet diese Entscheidungen in einem persönlichen Mentoring-Programm durch, das zu Format und Bedürfnissen des Spielers passt.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Welcher Leak kostet dich am meisten?</p>
+        <p>Die kostenlose Diagnose in 9 Fragen: sofort dein Leak Nr. 1, danach deine vollständige Rangliste und der Guide zu den 7 Leaks.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/de/">Vincent Coach Poker</a>
+        <p>Meine Mission: Pokerspielern zu helfen, mit der Methode der 3D-Gleichung ein regelmäßiges, dauerhaftes Einkommen am Tisch aufzubauen.</p>
+      </div>
+      <div>
+        <h3>Netzwerke</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/de/">Startseite</a></li>
+          <li><a href="/de/mein-weg/">Mein Weg</a></li>
+          <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+          <li><a href="/de/poker-coaching/" data-seo="coaching">Poker Coaching</a></li>
+          <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+          <li><a href="/de/blog/">Blog</a></li>
+          <li><a href="/de/poker-leaks-ratgeber/">Guide zu den 7 Leaks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">AGB (auf Französisch)</a> · <a href="/mentions-legales/" hreflang="fr">Impressum (auf Französisch)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
