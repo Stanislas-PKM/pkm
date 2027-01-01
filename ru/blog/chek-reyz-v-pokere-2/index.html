@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Чек-рейз в покере: вэлью, полублеф и решения на ривере · Vincent Coach Poker</title>
+<meta name="description" content="Чек-рейз в покере: как использовать его для вэлью, полублефа или сильной линии в зависимости от борда и соперника.">
+<link rel="canonical" href="https://vincentcoachpoker.com/ru/blog/chek-reyz-v-pokere-2/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ru/blog/chek-reyz-v-pokere-2/">
+<meta property="og:title" content="Чек-рейз в покере: вэлью, полублеф и решения на ривере">
+<meta property="og:description" content="Чек-рейз в покере: как использовать его для вэлью, полублефа или сильной линии в зависимости от борда и соперника.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Чек-рейз в покере: вэлью, полублеф и решения на ривере", "description": "Чек-рейз в покере: как использовать его для вэлью, полублефа или сильной линии в зависимости от борда и соперника.", "url": "https://vincentcoachpoker.com/ru/blog/chek-reyz-v-pokere-2/", "mainEntityOfPage": "https://vincentcoachpoker.com/ru/blog/chek-reyz-v-pokere-2/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "ru", "datePublished": "2027-01-01T11:32:07Z", "dateModified": "2027-01-01T11:32:07Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ru/moya-istoriya/", "jobTitle": "Покерный тренер", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/le-check-raise-dans-tous-ses-etats-partie-2/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vincentcoachpoker.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://vincentcoachpoker.com/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Чек-рейз в покере: вэлью, полублеф и решения на ривере", "item": "https://vincentcoachpoker.com/ru/blog/chek-reyz-v-pokere-2/"}]}]}</script>
+<script src="/assets/i18n/ru.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/le-check-raise-dans-tous-ses-etats-partie-2/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/chek-reyz-v-pokere-2/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/le-check-raise-dans-tous-ses-etats-partie-2/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что такое чек-рейз?", "acceptedAnswer": {"@type": "Answer", "text": "Вы делаете чек, а затем рейзите после ставки соперника в том же круге торговли. Этот ход используют для вэлью, как полублеф или как чистый блеф."}}, {"@type": "Question", "name": "Когда рейзить ради вэлью?", "acceptedAnswer": {"@type": "Answer", "text": "Рейзите, когда более слабые руки могут заколлировать, а ваша рука выдерживает дальнейшее развитие раздачи. Учитывайте имеющиеся дро и стеки, которые ещё предстоит разыграть."}}, {"@type": "Question", "name": "Когда выбирать полублеф?", "acceptedAnswer": {"@type": "Answer", "text": "Выбирайте дро, которое сохраняет полезное эквити, если соперник коллирует. Ход интереснее, если ваш рейз может заставить сфолдить и более сильные руки."}}, {"@type": "Question", "name": "Может ли чек-рейз на ривере быть блефом?", "acceptedAnswer": {"@type": "Answer", "text": "Да, но у него уже нет эквити дро, и он целиком зависит от фолд-эквити. Убедитесь, что ваша линия представляет сильную руку и что соперник способен сбросить руку, которая вас обыгрывает."}}, {"@type": "Question", "name": "Как прорабатывать решения по чек-рейзу?", "acceptedAnswer": {"@type": "Answer", "text": "Пересматривайте раздачи, записывая свою цель, рейнджи, которые продолжают, и план на следующие улицы. Комната времени позволяет прорабатывать эти решения в менторстве, адаптированном под формат и проблемы игрока."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ru/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ru/">Главная</a></li>
+      <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+      <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+      <li><a href="/ru/otzyvy/">Отзывы</a></li>
+      <li><a href="/ru/blog/">Блог</a></li>
+      <li><a class="btn" href="/ru/diagnostika/">Бесплатная диагностика</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Язык : Русский"><span data-flag="ru">RU</span></summary><span class="lang-list"><a href="/blog/le-check-raise-dans-tous-ses-etats-partie-2/" hreflang="fr" lang="fr" data-flag="fr">Français</a><span lang="ru" data-flag="ru" aria-current="true">Русский</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Опубликовано 1 января 2027</span>
+      <h1>Чек-рейз в покере: вэлью, полублеф и решения на ривере</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Несколько игроков за покерным столом с картами и фишками." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Кратко:</strong> чек-рейз в покере: вы сначала делаете чек, а затем рейзите после ставки соперника в том же круге торговли. Чтобы играть его осознанно, разделяйте вэлью, полублеф и чистый блеф, а затем подстраивайте рейндж под борд, профиль соперника и стеки. На ривере карт больше не будет, поэтому особенно важен анализ предыдущих ставок и блокеров.</div>
+<p>Когда стоит дать сопернику поставить, прежде чем рейзить? Ответ зависит от вашей руки, но и от истории, которую вы хотите рассказать. Если вы играете в Омаху, наш разбор <a href="/blog/le-check-raise-light-en-plo/" hreflang="fr">лёгкого чек-рейза в PLO</a> показывает, какую роль играет контекст в этом выборе.</p>
+<p>Удачный <strong>чек-рейз в покере</strong> строится на простом вопросе: какие руки соперника продолжат против вашего рейза? Ответ зависит от борда, предыдущего действия и эффективных стеков. Сильной руке не всегда нужен рейз. А дро может выиграть сразу, если соперник сфолдит, или позже, если оно усилится. Это различие отделяет продуманную агрессию от импульсивного хода.</p>
+<h2>Какую цель преследует ваш рейз в чек-рейзе?</h2>
+<p>Представьте, что вы защищаете большой блайнд и на связанном флопе собрали две пары. Вы делаете чек, агрессор ставит, и вы рейзите. Ваше действие может быть нацелено на вэлью, на защиту руки или на то, чтобы заставить сфолдить более сильную руку. Прежде чем выбирать сайзинг, определите, какая из этих целей руководит вашим решением.</p>
+<h3>Рейз ради вэлью</h3>
+<p><strong>Вэлью</strong> означает наращивание банка против более слабых рук, которые могут заколлировать. Очень сильная рука часто может рейзить уже на флопе, особенно если на борде много дро. Но если вы всегда рейзите все сеты и две пары, ваши следующие чеки становятся уязвимее. Иногда оставляйте сильную руку в рейндже чек-колла, если это позволяют текстура борда и соперник.</p>
+<h3>Дро как полублеф</h3>
+<p><strong>Чек-рейз как полублеф</strong> даёт два шанса выиграть: соперник сдаётся, или ваше дро усиливается на следующей карте. Флеш-дро вместе с парой или крепкое стрит-дро даёт больше шансов, чем рука без возможности усилиться. Выбор зависит и от того, насколько соперник реально способен сфолдить против рейза.</p>
+<p>Чтобы лучше отбирать такие споты, нужно отличать дро с эквити от блефа без шансов на улучшение. В нашей статье рассказано, когда <a href="/ru/blog/blef-v-pokere/">блефовать в покере в подходящий момент</a> и как снизить риски.</p>
+<h3>Чистый блеф только против подходящих соперников</h3>
+<p><strong>Чек-рейз как блеф</strong> без дро выигрывает только тогда, когда соперник сбрасывает карты. Поэтому нужна правдоподобная история, борд, выгодный вашему рейнджу, и цель, способная отпустить среднюю руку. Если соперник слишком часто коллирует, отдавайте предпочтение вэлью и сокращайте такие блефы.</p>
+<p>Рейндж для рейза может объединять сильные руки и дро с высоким эквити, но не обязательно включать в него все естественные дро. Этот же принцип обсуждается в разборе <a href="https://www.2cardconfidence.com/blog/the-most-check-raised-flops" rel="noopener noreferrer" target="_blank">флопов, которые чаще всего получают чек-рейз</a>: там рассматриваются ответы в зависимости от текстуры и размера ставки соперника.</p>
+<h2>Что подсказывает текстура борда?</h2>
+<p>На низком связанном флопе, например 8♠ 7♦ 5♣, ваш рейндж защиты может содержать две пары, сеты и дро. Значит, рейз может представлять сразу несколько правдоподобных рук. На A♠ 7♦ 2♣ набор рук для вэлью может быть уже. Тогда не стоит добавлять блефы, которые не соответствуют вашей префлоп-защите.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Человек за покерным столом держит розовые фишки." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Сухие борды иногда кажутся привлекательными для блефа, потому что большая часть рук соперника флоп не попадает. Однако соперник может ставить очень часто широким рейнджем, а потом коллировать парами или руками с потенциалом. Поэтому одной текстуры недостаточно: проверьте, какие руки представляет ваш собственный рейндж и какие руки соперника могут продолжить.</p>
+<p>Против нескольких игроков ситуация меняется ещё сильнее. Вам нужно заставить сфолдить не одного соперника, а вероятность того, что кто-то попал в борд, растёт. Как правило, оставляйте рейзы для сильных рук и для дро, которые способны продолжить даже после колла.</p>
+<h2>Как подстроить стратегию под профиль соперника и стеки?</h2>
+<p>Против игрока, который часто ставит, а потом сдаётся при рейзе, можно добавить отобранные блефы. Против игрока, который коллирует многими парами, лучше увеличить количество рейзов ради вэлью. <strong>Фолд-эквити</strong> не абстрактное свойство раздачи: она зависит от рейнджа ставки соперника и от его наблюдаемых решений.</p>
+<p>Размер ставки тоже имеет значение. После маленькой с-беты умеренный рейз может создать достаточное давление, не рискуя лишними фишками. Против крупной ставки банк уже больше, а руки, которые продолжают, обычно сильнее. Учитывайте эффективную глубину стеков перед рейзом, а затем решите, что будете делать, если соперник сделает ре-рейз.</p>
+<p>Если соперник часто делает чек в ответ вместо ставки, чек-рейз бывает недоступен. Тогда прямая ставка может подойти лучше. Чтобы различать эти линии, прочитайте нашу статью о <a href="/blog/donk-bet/" hreflang="fr">решениях по донк-бету в покере</a>.</p>
+<h2>Что меняется на тёрне и ривере?</h2>
+<p>На тёрне чек-рейз работает лучше, когда карта меняет рейнджи или усиливает вашу руку. Например, флеш-дро, собравшееся на тёрне, может поддержать полублеф, если соперник снова ставит и способен сфолдить. Продумайте и риверы, которые позволят вам продолжить, замедлиться или сдаться.</p>
+<p>Статистика редких линий, в частности чек-рейзов на тёрне, требует внушительной выборки, прежде чем делать вывод о сопернике. Руководство по <a href="https://pokercopilot.com/assets/poker_statistics_guide.pdf#page=44" rel="noopener noreferrer" target="_blank">покерной статистике</a> подчёркивает это ограничение для данных по чек-рейзам. Нескольких случаев недостаточно, чтобы установить надёжную тенденцию.</p>
+<p>На ривере улучшения уже не будет, поэтому у блефа больше нет эквити полублефа. <strong>Чек-рейз на ривере</strong> нацелен в основном на руку для вэлью или на тщательно выбранный блеф. Спросите себя, может ли соперник поставить, какие более сильные руки он способен сбросить и блокируют ли ваши карты его коллы, не блокируя его неудавшиеся блефы.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/lYiQ0t8b1jk?rel=0&amp;playsinline=1" title="Спот дня: рейз на ривере? #cashgamepoker #poker #pokerstrategy" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Спот дня: рейз на ривере? #cashgamepoker #poker #pokerstrategy</figcaption></figure>
+<h2>Как сделать ваше решение воспроизводимым?</h2>
+<p>После сессии пересмотрите раздачи, в которых вы колебались между чек-коллом и чек-рейзом. Запишите свою цель, более слабые руки, которые могут заколлировать, и карты, меняющие ваш план. Так вы сможете отличить обдуманное решение от рейза, вызванного только раздражением.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-44c7b6a1-aef6-4c5a-bcce-754d8c7d40e4-img-2.webp" alt="Инфографика из четырёх шагов: проверить рейндж, эквити, профиль соперника и план перед рейзом." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Данные о частотах могут дать контекст, но не заменяют анализ вашей ситуации. В популяционном отчёте за 2026 год по играм GG Poker NL10-NL50 <a href="https://gtokiller.com/population-report/gtokiller-population-report-gg-nl10-50-2026.pdf#page=2" rel="noopener noreferrer" target="_blank">отчёт GTOkiller</a> показывает 13,1 % чек-рейзов против с-беты на низких связанных флопах и 5,1 % на бордах с тузом и бродвейными картами. Эти цифры описывают данный пул и данные текстуры, а не универсальную частоту.</p>
+<p>Чтобы структурировать размышления, задайте себе четыре вопроса: представляет ли мой рейндж сильную руку? Есть ли у меня эквити, если меня заколлируют? Умеет ли соперник сбрасывать? Каков мой план на следующей улице? Вы также можете проверить знания с помощью <a href="/blog/quiz-poker-cbet-donkbet-et-probe-bet/" hreflang="fr">квиза по с-бету, донк-бету и проб-бету</a>.</p>
+<section class="article-conclusion"><h2>Главное о чек-рейзе</h2><p><strong>Чек-рейз</strong> становится последовательнее, когда вы сначала выбираете между вэлью, полублефом и чистым блефом. Затем свяжите это намерение с текстурой борда, профилем соперника, глубиной стеков и будущими картами. На ривере рассуждайте без будущего эквити и отбирайте блефы по тем рукам, которые ваши блокеры действительно убирают.</p></section>
+<section class="brand-cta"><h2>Структурируйте свои решения после флопа</h2><p>Удачный чек-рейз зависит от последовательного чтения рейнджей, соперников и ваших собственных тенденций. Чтобы превратить эти разборы в метод, мы прорабатываем такие решения в Комнате времени, с сопровождением, адаптированным под ваш формат и ваши трудности.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Наша программа менторства сочетает диагностику ликов, чтение паттернов соперников и матрицу решений от префлопа до ривера. В него входят также индивидуальное сопровождение, рабочие материалы и сообщество игроков. Доступ открывается по заявке, начиная с бесплатной диагностики. Чтобы понять, с чего начать, вы можете <a href="/ru/diagnostika/">оценить свою игру в покер</a>.</p></section>
+<section class="article-faq"><h2>Часто задаваемые вопросы</h2><h3>Что такое чек-рейз?</h3><p>Вы делаете чек, а затем рейзите после ставки соперника в том же круге торговли. Этот ход используют для вэлью, как полублеф или как чистый блеф.</p><h3>Когда рейзить ради вэлью?</h3><p>Рейзите, когда более слабые руки могут заколлировать, а ваша рука выдерживает дальнейшее развитие раздачи. Учитывайте имеющиеся дро и стеки, которые ещё предстоит разыграть.</p><h3>Когда выбирать полублеф?</h3><p>Выбирайте дро, которое сохраняет полезное эквити, если соперник коллирует. Ход интереснее, если ваш рейз может заставить сфолдить и более сильные руки.</p><h3>Может ли чек-рейз на ривере быть блефом?</h3><p>Да, но у него уже нет эквити дро, и он целиком зависит от фолд-эквити. Убедитесь, что ваша линия представляет сильную руку и что соперник способен сбросить руку, которая вас обыгрывает.</p><h3>Как прорабатывать решения по чек-рейзу?</h3><p>Пересматривайте раздачи, записывая свою цель, рейнджи, которые продолжают, и план на следующие улицы. Комната времени позволяет прорабатывать эти решения в менторстве, адаптированном под формат и проблемы игрока.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Какой лик обходится вам дороже всего?</p>
+        <p>Бесплатная диагностика из 9 вопросов: сразу ваш лик №1, затем полный рейтинг и руководство по 7 ликам.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ru/">Vincent Coach Poker</a>
+        <p>Моя миссия: помогать игрокам в покер выстроить стабильный, долгосрочный доход за столами с помощью метода «Уравнение 3D».</p>
+      </div>
+      <div>
+        <h3>Соцсети</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ссылки</h3>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+          <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+          <li><a href="/ru/trener-po-pokeru/" data-seo="coaching">Коучинг по покеру</a></li>
+          <li><a href="/ru/otzyvy/">Отзывы</a></li>
+          <li><a href="/ru/blog/">Блог</a></li>
+          <li><a href="/ru/gid-po-likam/">Руководство по 7 ликам</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Условия продажи (на французском)</a> · <a href="/mentions-legales/" hreflang="fr">Юридическая информация (на французском)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
