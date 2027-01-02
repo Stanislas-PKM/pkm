@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Cómo estudiar póker para torneos online con método · Vincent Coach Poker</title>
+<meta name="description" content="Cómo estudiar póker para torneos online: EV en fichas, profundidad de stack, revisión de manos y decisiones ICM con un método claro.">
+<link rel="canonical" href="https://vincentcoachpoker.com/es/blog/como-estudiar-poker-torneos-online/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/es/blog/como-estudiar-poker-torneos-online/">
+<meta property="og:title" content="Cómo estudiar póker para torneos online con método">
+<meta property="og:description" content="Cómo estudiar póker para torneos online: EV en fichas, profundidad de stack, revisión de manos y decisiones ICM con un método claro.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Cómo estudiar póker para torneos online con método", "description": "Cómo estudiar póker para torneos online: EV en fichas, profundidad de stack, revisión de manos y decisiones ICM con un método claro.", "url": "https://vincentcoachpoker.com/es/blog/como-estudiar-poker-torneos-online/", "mainEntityOfPage": "https://vincentcoachpoker.com/es/blog/como-estudiar-poker-torneos-online/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp", "inLanguage": "es", "datePublished": "2027-01-02T07:36:21Z", "dateModified": "2027-01-02T07:36:21Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/es/mi-historia/", "jobTitle": "Coach de póker", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/comment-etudier-son-jeu-en-tournoi-online/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://vincentcoachpoker.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Cómo estudiar póker para torneos online con método", "item": "https://vincentcoachpoker.com/es/blog/como-estudiar-poker-torneos-online/"}]}]}</script>
+<script src="/assets/i18n/es.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/comment-etudier-son-jeu-en-tournoi-online/">
+<link rel="alternate" hreflang="es" href="https://vincentcoachpoker.com/es/blog/como-estudiar-poker-torneos-online/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/estudar-poker-torneio-online/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/poker-turnier-analysieren/">
+<link rel="alternate" hreflang="it" href="https://vincentcoachpoker.com/it/blog/come-studiare-il-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/razbor-igry-v-onlayn-turnirah-po-pokeru/">
+<link rel="alternate" hreflang="pl" href="https://vincentcoachpoker.com/pl/blog/nauka-turniejow-pokerowych-online/">
+<link rel="alternate" hreflang="ja" href="https://vincentcoachpoker.com/ja/blog/poker-tournament-study-online/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vincentcoachpoker.com/zh/blog/online-poker-tournament-study/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/comment-etudier-son-jeu-en-tournoi-online/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué estadística mirar primero en MTT?", "acceptedAnswer": {"@type": "Answer", "text": "Empieza por la medida que responda a tu pregunta y revisa después las manos que hay detrás del número. Un promedio global no basta para identificar la fase o la profundidad que hay que trabajar."}}, {"@type": "Question", "name": "¿Basta el EV en fichas para evaluar tu juego?", "acceptedAnswer": {"@type": "Answer", "text": "No, da una perspectiva en fichas y no resume toda la calidad de tus decisiones. Crúzalo con las ciegas, las profundidades y el análisis de las manos implicadas."}}, {"@type": "Question", "name": "¿Hay que revisar solo los botes más grandes?", "acceptedAnswer": {"@type": "Answer", "text": "No, un bote grande llama la atención, pero una decisión repetida en un bote más modesto también puede revelar un problema. Incluye manos ganadas y perdidas para no elegir solo los resultados llamativos."}}, {"@type": "Question", "name": "¿Cómo estudiar una decisión cerca de la burbuja?", "acceptedAnswer": {"@type": "Answer", "text": "Reconstruye los stacks, los premios, las posiciones y las acciones antes de comparar las opciones. Distingue el valor en fichas del valor ligado a los premios del torneo."}}, {"@type": "Question", "name": "¿Puede un coaching ayudar a analizar tus manos de MTT?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, un acompañamiento individual puede estructurar las revisiones y conectar los errores recurrentes con un plan de trabajo. La Sala del Tiempo adapta la mentoría al formato y a las necesidades del jugador."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/es/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir el menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/es/">Inicio</a></li>
+      <li><a href="/es/mi-historia/">Mi historia</a></li>
+      <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+      <li><a href="/es/testimonios/">Testimonios</a></li>
+      <li><a href="/es/blog/">Artículos</a></li>
+      <li><a class="btn" href="/es/diagnostico/">Diagnóstico gratis</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Idioma : Español"><span data-flag="es">ES</span></summary><span class="lang-list"><a href="/blog/comment-etudier-son-jeu-en-tournoi-online/" hreflang="fr" lang="fr" data-flag="fr">Français</a><span lang="es" data-flag="es" aria-current="true">Español</span><a href="/pt/blog/estudar-poker-torneio-online/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><a href="/de/blog/poker-turnier-analysieren/" hreflang="de" lang="de" data-flag="de">Deutsch</a><a href="/it/blog/come-studiare-il-poker/" hreflang="it" lang="it" data-flag="it">Italiano</a><a href="/ru/blog/razbor-igry-v-onlayn-turnirah-po-pokeru/" hreflang="ru" lang="ru" data-flag="ru">Русский</a><a href="/pl/blog/nauka-turniejow-pokerowych-online/" hreflang="pl" lang="pl" data-flag="pl">Polski</a><a href="/ja/blog/poker-tournament-study-online/" hreflang="ja" lang="ja" data-flag="jp">日本語</a><a href="/zh/blog/online-poker-tournament-study/" hreflang="zh-Hans" lang="zh-Hans" data-flag="cn">简体中文</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Publicado el 2 de enero de 2027</span>
+      <h1>Cómo estudiar póker para torneos online con método</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/06dc38f9-020e-495d-b50f-211b317ba6b6.webp" alt="Jugadores reunidos alrededor de mesas en una sala de póker interior" loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Resumen:</strong> Para estudiar póker en torneos online, cruza las estadísticas de resultados con un análisis dirigido de manos. Segmenta tu base de datos por profundidad de stack, distingue el EV en fichas del EV en ciegas y revisa por separado las decisiones cercanas a la burbuja o a una mesa final. Después anota una sola corrección para aplicar en tu próxima sesión.</div>
+<p>Una curva positiva no responde por sí sola a la pregunta «¿jugué bien?». En torneos, las profundidades de stack y lo que está en juego cambian con las ciegas. Para situar una decisión hay que examinar su contexto y la fase en la que se tomó. También puedes <a href="/es/blog/estrategia-de-torneo-poker/" title="Stratégie de tournoi de poker : adapter son jeu à chaque phase">analizar tu juego en cada fase de un torneo</a>, en lugar de leer todos tus resultados como un bloque homogéneo.</p>
+<p>Para <strong>estudiar póker en torneos online</strong>, parte de una pregunta precisa y busca después las manos y los números que puedan responderla. El EV en fichas da una perspectiva sobre la acumulación de fichas, mientras que el EV en ciegas ayuda a comparar ciertas decisiones en relación con las ciegas. Ninguno de los dos sustituye al estudio de manos. Una revisión dirigida permite comprobar si una tendencia estadística corresponde a un error repetido, a una situación particular o simplemente a una muestra demasiado pequeña.</p>
+<h2>¿Qué indicadores leer sin confundir resultado y calidad de juego?</h2>
+<p>Dos torneos pueden dar resultados muy distintos aunque las decisiones se parezcan. A la inversa, una misma curva global puede esconder errores repetidos en ciertas fases. Empieza separando el resultado observado de la calidad de las decisiones tomadas.</p>
+<p>El <strong>EV en fichas</strong> estima el resultado teórico en fichas de ciertas situaciones, sobre todo los enfrentamientos all-in que cubre el cálculo de tu tracker. No corrige automáticamente cada error estratégico y no mide directamente tus ganancias en dinero. Comprueba qué ajusta realmente tu software antes de interpretar su curva.</p>
+<p>El <strong>EV bb/100</strong> expresa un valor ajustado en ciegas para un volumen de manos. En MTT, su lectura depende de las profundidades encontradas y del reparto de manos entre las fases. Un promedio general puede ocultar una zona de juego que hay que trabajar. No debe interpretarse como una clasificación definitiva de tu nivel.</p>
+<p>Un estudio de 2025 dedicado a la visualización de manos señala que los replayers ayudan a revisar las jugadas, pero hacen menos visible el rendimiento de conjunto. Esto justifica cruzar las vistas por mano con los informes agregados, en lugar de limitarse a uno de los dos métodos. <a href="https://s-agarwl.github.io/publications/Dotzler2025Poker/Dotzler2025Poker.pdf#page=1" rel="noopener noreferrer" target="_blank">Esta investigación sobre las manos</a> trata precisamente esa dificultad.</p>
+<h2>¿Por qué analizar los resultados por profundidad de stack?</h2>
+<p>Un jugador puede sentirse cómodo con un stack profundo, pero ser menos preciso cuando solo le quedan unas pocas ciegas. El informe global mezcla esas situaciones. Filtra tus manos por tramos de stack coherentes con tu juego y mantén los mismos filtros cuando compares varios periodos.</p>
+<p>Para cada tramo, observa el volumen de manos, las posiciones, las ciegas y las decisiones frecuentes. Después localiza las diferencias que merecen una comprobación. Una estadística aislada es una pista, no un diagnóstico: revisa las manos antes de modificar tu estrategia.</p>
+<p>Evita sacar una conclusión firme de un filtro casi vacío. Las manos jugadas con stack corto o al final del torneo suelen ser menos numerosas que el conjunto de tu base. Si la muestra es pequeña, anota una hipótesis y sigue reuniendo manos comparables antes de convertirla en una regla.</p>
+<p>Para profundizar en esta segmentación, <a href="/blog/le-processus-de-reflexion-au-poker/" hreflang="fr" title="Le processus de réflexion au poker pour mieux décider">mejorar tu proceso de reflexión en el póker</a> consiste también en examinar las razones de cada acción, y no solo el número final. Relaciona las estadísticas con las posiciones, los rangos que consideras y las tendencias de tus rivales.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cc32b1ff-160a-483e-a68c-c69b9d1c3bf1-img-1.webp" alt="Una persona revisa una mano de póker online en pantalla" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<h2>¿Cómo elegir las manos que revisar después de la sesión?</h2>
+<p>Elige una decisión que te haya hecho dudar, aunque el bote no haya sido el más grande de la sesión. Anota primero tu razonamiento inicial: tu lectura del rango rival, las opciones que consideraste y la información que te faltaba. Este paso evita que reescribas tu lógica después de conocer el resultado.</p>
+<p>Para un <strong>estudio de manos de póker en MTT</strong>, reconstruye después las posiciones, los stacks efectivos, las ciegas, los antes, las apuestas y las acciones previas. Añade el formato y las características importantes del torneo. Un artículo de <a href="https://www.pokerstrategy.com/fr/strategy/various-poker/mener-revue-session/" rel="noopener noreferrer" target="_blank">PokerStrategy sobre la revisión de sesión</a> también insiste en el contexto de la mano, incluidas las posiciones y el tamaño de los stacks.</p>
+<p>Compara luego tu decisión con una hipótesis de rango rival, sin atribuir a tu oponente manos concretas si no tienes nada que lo justifique. Pregúntate qué cambiaría si su rango fuera más amplio o más cerrado. De cada mano, quédate con una pregunta técnica y una regla práctica, por ejemplo: «¿Qué proyectos siguen adelante frente a esta apuesta?»</p>
+<p>Un <strong>análisis de torneo de póker online</strong> resulta más útil cuando incluyes manos ganadas y perdidas. Una mano ganada puede revelar una apuesta de valor olvidada, mientras que un bote perdido puede haberse jugado correctamente. No elijas solo las jugadas espectaculares: las decisiones recurrentes y difíciles suelen darte un trabajo más enfocado.</p>
+<img style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain"-placeholder></img-placeholder>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/DV4o2jeRlbc?rel=0&amp;playsinline=1" title="TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>TU JOUES MAL TES POTS 3-BET ! Voici MA MÉTHODE SECRÈTE (en 4 étapes simples)</figcaption></figure>
+<h2>¿Por qué aislar las decisiones cercanas a la burbuja y a la mesa final?</h2>
+<p>En la burbuja, dos decisiones con una equity comparable en fichas pueden tener consecuencias distintas sobre tu parte de los premios. Una mano jugada lejos de los puestos pagados no se lee exactamente igual que pagar una apuesta que podría acabar con tu torneo. Anota los puestos restantes, los premios, los stacks y las posiciones antes de revisar la jugada.</p>
+<p>El ICM estima el valor de los stacks a partir de las fichas que tiene cada jugador y de la estructura de premios. Para estudiar un spot, compara los resultados en <strong>chip EV</strong> y en valor de torneo, manteniendo las mismas hipótesis de rangos. <a href="https://pokercorner.io/fr/strategies/icm-bulle-table-finale" rel="noopener noreferrer" target="_blank">Esta explicación del ICM</a> recuerda por qué las fichas y el valor de los premios no se confunden.</p>
+<p>Guarda las manos de burbuja y de mesa final en un filtro aparte. Una calculadora puede aclarar las opciones, pero no sustituye las hipótesis realistas sobre los rivales y los stacks. Anota qué hace inclinar tu decisión y comprueba después si el mismo factor reaparece en otras manos.</p>
+<h2>¿Cómo convertir una revisión en un progreso medible?</h2>
+<p>Después de una sesión, elige una sola pregunta de trabajo. Por ejemplo, comprueba si tus defensas de ciega grande cambian demasiado según la profundidad, o si pagas con demasiada frecuencia all-ins cerca de la burbuja. Busca algunas manos comparables y formula una corrección para probar en las próximas sesiones.</p>
+<p>Guarda una ficha breve con la fecha, el tipo de torneo, la profundidad, la situación, tu decisión y la lección aprendida. En la siguiente revisión, mira si reconociste el mismo spot y aplicaste tu regla. Esta rutina es más útil que una larga lista de estadísticas sin una pregunta precisa.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-cc32b1ff-160a-483e-a68c-c69b9d1c3bf1-img-2.webp" alt="Checklist ilustrada para filtrar, repetir, comparar y anotar una mano de póker" style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Si quieres una opinión externa, podemos trabajar las decisiones y los errores técnicos o psicológicos en un acompañamiento individual en torneos. Vincent Bellepaume declara más de 100 000 € de ganancias en las mesas en 2025. Ese resultado personal no predice los tuyos, pero su trayectoria alimenta un método de trabajo aplicado a las manos y a las decisiones concretas. Puedes <a href="/blog/coaching-poker-tournoi/" hreflang="fr" title="Coaching poker en tournoi : progresser avec une méthode">progresar con un coaching de póker en torneos</a> conectando el análisis con un plan adaptado a tu juego.</p>
+<section class="article-conclusion"><h2>Quédate con un método simple y regular</h2><p>Para estudiar tu juego en torneos online, cruza las estadísticas con revisiones de manos contextualizadas. Segmenta por profundidad y por fase, y separa la acumulación de fichas de las decisiones ligadas a los premios. Una pregunta precisa, una mano reconstruida y una sola corrección para probar hacen que cada sesión de estudio sea más aprovechable.</p></section>
+<section class="brand-cta"><h2>Haz un balance de tus decisiones en torneos</h2><p>Una curva no siempre basta para detectar la decisión que frena tu progreso. Si quieres examinar tus manos con una mirada externa, nuestro programa de mentoría combina acompañamiento individual, método de decisión y un trabajo adaptado a tu formato de juego.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>La Sala del Tiempo está pensada para jugadores motivados que quieren estructurar su progresión en torneos o en otro formato. El acceso es por solicitud, empezando por el diagnóstico gratis. Puedes <a href="/es/diagnostico/">hacer un balance de tu juego con un diagnóstico de póker gratis</a> antes de evaluar si este acompañamiento se ajusta a lo que necesitas.</p></section>
+<section class="article-faq"><h2>Preguntas frecuentes</h2><h3>¿Qué estadística mirar primero en MTT?</h3><p>Empieza por la medida que responda a tu pregunta y revisa después las manos que hay detrás del número. Un promedio global no basta para identificar la fase o la profundidad que hay que trabajar.</p><h3>¿Basta el EV en fichas para evaluar tu juego?</h3><p>No, da una perspectiva en fichas y no resume toda la calidad de tus decisiones. Crúzalo con las ciegas, las profundidades y el análisis de las manos implicadas.</p><h3>¿Hay que revisar solo los botes más grandes?</h3><p>No, un bote grande llama la atención, pero una decisión repetida en un bote más modesto también puede revelar un problema. Incluye manos ganadas y perdidas para no elegir solo los resultados llamativos.</p><h3>¿Cómo estudiar una decisión cerca de la burbuja?</h3><p>Reconstruye los stacks, los premios, las posiciones y las acciones antes de comparar las opciones. Distingue el valor en fichas del valor ligado a los premios del torneo.</p><h3>¿Puede un coaching ayudar a analizar tus manos de MTT?</h3><p>Sí, un acompañamiento individual puede estructurar las revisiones y conectar los errores recurrentes con un plan de trabajo. La Sala del Tiempo adapta la mentoría al formato y a las necesidades del jugador.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">¿Qué fuga te cuesta más dinero?</p>
+        <p>El diagnóstico gratis en 9 preguntas: tu fuga n.º 1 al instante, y después tu clasificación completa y la guía de las 7 fugas.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Descubrir el canal de YouTube (en francés)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/es/">Vincent Coach Poker</a>
+        <p>Mi misión: ayudar a los jugadores de póker a generar un ingreso regular y duradero en las mesas con el método de la Ecuación 3D.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="/es/">Inicio</a></li>
+          <li><a href="/es/mi-historia/">Mi historia</a></li>
+          <li><a href="/es/coaching-poker/">La Sala del Tiempo</a></li>
+          <li><a href="/es/coaching-poker/" data-seo="coaching">Coaching de póker</a></li>
+          <li><a href="/es/testimonios/">Testimonios</a></li>
+          <li><a href="/es/blog/">Artículos</a></li>
+          <li><a href="/es/guia-fugas-poker/">Guía de las 7 fugas</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Condiciones de venta (en francés)</a> · <a href="/mentions-legales/" hreflang="fr">Aviso legal (en francés)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/es/diagnostico/">Hacer el diagnóstico gratis</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
