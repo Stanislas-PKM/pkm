@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Check-Raise Poker: Value, Semi-Bluff und River-Spots · Vincent Coach Poker</title>
+<meta name="description" content="Check-Raise Poker richtig spielen: für Value, als Semi-Bluff oder Bluff, je nach Board und Gegner. Mit River-Tipps und Beispielen.">
+<link rel="canonical" href="https://vincentcoachpoker.com/de/blog/check-raise-poker/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/de/blog/check-raise-poker/">
+<meta property="og:title" content="Check-Raise Poker: Value, Semi-Bluff und River-Spots">
+<meta property="og:description" content="Check-Raise Poker richtig spielen: für Value, als Semi-Bluff oder Bluff, je nach Board und Gegner. Mit River-Tipps und Beispielen.">
+<meta property="og:image" content="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Check-Raise Poker: Value, Semi-Bluff und River-Spots", "description": "Check-Raise Poker richtig spielen: für Value, als Semi-Bluff oder Bluff, je nach Board und Gegner. Mit River-Tipps und Beispielen.", "url": "https://vincentcoachpoker.com/de/blog/check-raise-poker/", "mainEntityOfPage": "https://vincentcoachpoker.com/de/blog/check-raise-poker/", "image": "https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp", "inLanguage": "de", "datePublished": "2027-01-02T09:32:42Z", "dateModified": "2027-01-02T09:32:42Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/de/mein-weg/", "jobTitle": "Poker Coach", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/le-check-raise-dans-tous-ses-etats-partie-2/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://vincentcoachpoker.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://vincentcoachpoker.com/de/blog/"}, {"@type": "ListItem", "position": 3, "name": "Check-Raise Poker: Value, Semi-Bluff und River-Spots", "item": "https://vincentcoachpoker.com/de/blog/check-raise-poker/"}]}]}</script>
+<script src="/assets/i18n/de.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/le-check-raise-dans-tous-ses-etats-partie-2/">
+<link rel="alternate" hreflang="pt-BR" href="https://vincentcoachpoker.com/pt/blog/check-raise-poker/">
+<link rel="alternate" hreflang="de" href="https://vincentcoachpoker.com/de/blog/check-raise-poker/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/chek-reyz-v-pokere-2/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/le-check-raise-dans-tous-ses-etats-partie-2/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ist ein Check-Raise?", "acceptedAnswer": {"@type": "Answer", "text": "Du checkst und erhöhst dann nach dem Einsatz eines Gegners in derselben Setzrunde. Der Zug wird für Value, als Semi-Bluff oder als reiner Bluff eingesetzt."}}, {"@type": "Question", "name": "Wann erhöhst du für Value?", "acceptedAnswer": {"@type": "Answer", "text": "Erhöhe, wenn schwächere Hände mitgehen können und deine Hand den weiteren Verlauf verkraftet. Berücksichtige die vorhandenen Draws und die Stacks, die noch gespielt werden müssen."}}, {"@type": "Question", "name": "Wann wählst du einen Semi-Bluff?", "acceptedAnswer": {"@type": "Answer", "text": "Wähle einen Draw, der nützliche Equity behält, wenn der Gegner mitgeht. Der Zug ist interessanter, wenn deine Erhöhung auch bessere Hände zum Folden bringen kann."}}, {"@type": "Question", "name": "Kann ein Check-Raise auf dem River ein Bluff sein?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, aber er hat keine Draw-Equity mehr und hängt vollständig von der Fold Equity ab. Prüfe, ob deine Linie eine starke Hand darstellt und ob der Gegner eine Hand weglegen kann, die dich schlägt."}}, {"@type": "Question", "name": "Wie arbeitest du an deinen Check-Raise-Entscheidungen?", "acceptedAnswer": {"@type": "Answer", "text": "Sieh dir die Hände an und notiere dein Ziel, die weiterspielenden Ranges und deinen Plan für die nächsten Streets. Im Raum der Zeit arbeitest du an diesen Entscheidungen in einem Mentoring-Programm, das zu Format und Problemen des Spielers passt."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/de/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/de/">Startseite</a></li>
+      <li><a href="/de/mein-weg/">Mein Weg</a></li>
+      <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+      <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+      <li><a href="/de/blog/">Blog</a></li>
+      <li><a class="btn" href="/de/diagnose/">Kostenlose Diagnose</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Sprache : Deutsch"><span data-flag="de">DE</span></summary><span class="lang-list"><a href="/blog/le-check-raise-dans-tous-ses-etats-partie-2/" hreflang="fr" lang="fr" data-flag="fr">Français</a><a href="/pt/blog/check-raise-poker/" hreflang="pt-BR" lang="pt-BR" data-flag="br">Português</a><span lang="de" data-flag="de" aria-current="true">Deutsch</span><a href="/ru/blog/chek-reyz-v-pokere-2/" hreflang="ru" lang="ru" data-flag="ru">Русский</a></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Veröffentlicht am 2. Januar 2027</span>
+      <h1>Check-Raise Poker: Value, Semi-Bluff und River-Spots</h1>
+    </div>
+    <div class="post-cover"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/4a83639a-43eb-4917-997e-e8a8f4948b91.webp" alt="Mehrere Spieler an einem Pokertisch mit Karten und Chips." loading="lazy"></div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Zusammenfassung:</strong> Beim Check-Raise checkst du zuerst und erhöhst dann nach einem Einsatz des Gegners, und zwar in derselben Setzrunde. Um ihn methodisch zu spielen, unterscheidest du Value, Semi-Bluff und reinen Bluff und passt deine Range an Board, Gegnerprofil und Stacks an. Auf dem River, wenn keine Karte mehr kommt, gewinnen die bisherigen Einsätze und die Blocker besonders an Gewicht.</div>
+<p>Wann solltest du den Gegner setzen lassen, bevor du erhöhst? Die Antwort hängt von deiner Hand ab, aber auch von der Geschichte, die du erzählen willst. Wenn du Omaha spielst, zeigt unsere Analyse zum <a href="/blog/le-check-raise-light-en-plo/" hreflang="fr">leichten Check-Raise im PLO</a>, welche Rolle der Kontext bei dieser Entscheidung spielt.</p>
+<p>Ein gelungener <strong>Check-Raise im Poker</strong> beruht auf einer einfachen Frage: Welche Gegnerhände gehen mit, wenn du erhöhst? Die Antwort hängt vom Board, von der vorherigen Aktion und von den effektiven Stacks ab. Eine starke Hand braucht nicht immer eine Erhöhung. Ein Draw dagegen kann durch einen sofortigen Fold gewinnen oder indem er sich verbessert. Genau dieser Unterschied trennt durchdachte Aggression von einem impulsiven Zug.</p>
+<h2>Welches Ziel verfolgt deine Erhöhung beim Check-Raise?</h2>
+<p>Stell dir vor, du verteidigst den Big Blind und triffst auf einem verbundenen Flop zwei Paare. Du checkst, der Aggressor setzt, und du erhöhst. Deine Aktion kann Value holen, deine Hand schützen oder eine bessere Hand zum Folden bringen. Bevor du die Größe wählst, bestimme, welches dieser Ziele deine Entscheidung leitet.</p>
+<h3>Für Value erhöhen</h3>
+<p>Bei <strong>Value</strong> baust du den Pot gegen schwächere Hände auf, die noch mitgehen können. Eine sehr starke Hand kann oft schon auf dem Flop erhöhen, vor allem wenn das Board mehrere Draws bietet. Wenn du aber automatisch jeden Drilling und jedes Two Pair erhöhst, werden deine späteren Checks angreifbarer. Lass eine starke Hand gelegentlich in deiner Check-Call-Range, wenn Textur und Gegner das zulassen.</p>
+<h3>Einen Draw als Semi-Bluff nutzen</h3>
+<p>Ein <strong>Check-Raise als Semi-Bluff</strong> verbindet zwei Gewinnchancen: Der Gegner gibt auf, oder dein Draw kommt auf einer späteren Karte an. Ein Flush Draw mit einem Paar oder ein solider Straight Draw bietet mehr Auswege als eine Hand ohne Verbesserungsmöglichkeit. Deine Wahl hängt auch davon ab, ob der Gegner gegen eine Erhöhung wirklich folden kann.</p>
+<p>Um diese Spots besser auszuwählen, musst du einen Draw mit Equity von einem Bluff ohne Outs unterscheiden. Unser Artikel erklärt, wann du <a href="/de/blog/poker-bluffen/">im richtigen Moment blufft</a> und wie du die Risiken begrenzt.</p>
+<h3>Den reinen Bluff für die richtigen Gegner aufheben</h3>
+<p>Der <strong>Check-Raise als Bluff</strong> ohne Draw gewinnt nur, wenn der Gegner foldet. Du brauchst also eine glaubwürdige Geschichte, ein Board, das deine Range begünstigt, und einen Gegner, der eine mittlere Hand weglegen kann. Zahlt dein Gegner zu oft, setze lieber auf Value und reduziere diese Bluffs.</p>
+<p>Eine Erhöhungsrange kann starke Hände und Draws mit hoher Equity enthalten, ohne dass automatisch jeder natürliche Draw dazugehört. Darum geht es auch in dieser Analyse der <a href="https://www.2cardconfidence.com/blog/the-most-check-raised-flops" rel="noopener noreferrer" target="_blank">am häufigsten check-geraisten Flops</a>, die die Antworten nach Textur und gegnerischem Einsatz untersucht.</p>
+<h2>Was verrät dir die Board-Textur beim Check-Raise?</h2>
+<p>Auf einem niedrigen, verbundenen Flop wie 8♠ 7♦ 5♣ kann deine Verteidigungsrange Two Pair, Drillinge und Draws enthalten. Eine Erhöhung kann also mehrere glaubwürdige Hände darstellen. Auf A♠ 7♦ 2♣ ist dein Value-Bereich vielleicht enger. Dann solltest du keine Bluffs ergänzen, die nicht zu deiner Preflop-Verteidigung passen.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/image-gallery-public/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/assets/f7000a19-205f-47d1-8c25-a18f069e6966.webp" alt="Eine sitzende Person hält rosa Chips an einem Pokertisch." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Trockene Boards wirken manchmal verlockend für einen Bluff, weil ein großer Teil der gegnerischen Hände den Flop verfehlt. Trotzdem kann der Gegner mit einer breiten Range sehr oft setzen und danach mit Paaren oder Händen mit Potenzial mitgehen. Die Textur allein reicht also nicht: Prüfe, welche Hände deine eigene Range darstellt und welche gegnerischen Hände weiterspielen können.</p>
+<p>Gegen mehrere Gegner ändert sich die Lage noch einmal. Du musst mehr als einen Gegner zum Folden bringen, und die Wahrscheinlichkeit, dass jemand getroffen hat, steigt. Erhöhe deshalb meist nur mit starken Händen und mit Draws, die auch nach einem Call weiterspielen können.</p>
+<h2>Wie passt du deine Strategie an Gegnerprofil und Stacks an?</h2>
+<p>Gegen einen Spieler, der häufig setzt und gegen Erhöhungen aufgibt, kannst du ausgewählte Bluffs ergänzen. Gegen einen Spieler, der mit vielen Paaren mitgeht, erhöhst du besser häufiger für Value. Die <strong>Fold Equity</strong> ist keine abstrakte Eigenschaft des Spots: Sie hängt von der Einsatzrange des Gegners und seinen beobachteten Entscheidungen ab.</p>
+<p>Auch die Einsatzgröße zählt. Nach einer kleinen C-Bet kann eine moderate Erhöhung genug Druck ausüben, ohne unnötig Chips zu riskieren. Gegen einen großen Einsatz ist der Pot schon höher, und die Hände, die weiterspielen, sind oft stärker. Denk vor der Erhöhung an den effektiven Stack und entscheide, was du tust, wenn der Gegner re-raist.</p>
+<p>Wenn dein Gegner hinter dir oft nur checkt, statt zu setzen, steht dir der Check-Raise nicht immer zur Verfügung. Ein direkter Einsatz kann dann passender sein. Um diese Linien auseinanderzuhalten, lies unseren Artikel über <a href="/blog/donk-bet/" hreflang="fr">die Entscheidungen beim Donk Bet im Poker</a>.</p>
+<h2>Was ändert sich auf Turn und River beim Check-Raise?</h2>
+<p>Auf dem Turn funktioniert ein Check-Raise besser, wenn die Karte die Ranges verschiebt oder deine Hand verbessert. Ein Flush Draw, der auf dem Turn entstanden ist, kann zum Beispiel einen Semi-Bluff stützen, wenn dein Gegner erneut setzt und folden kann. Plane außerdem die Rivers, auf denen du weitermachen, bremsen oder aufgeben willst.</p>
+<p>Statistiken zu seltenen Linien, etwa Check-Raises auf dem Turn, brauchen eine große Stichprobe, bevor du Schlüsse über einen Gegner ziehst. Ein <a href="https://pokercopilot.com/assets/poker_statistics_guide.pdf#page=44" rel="noopener noreferrer" target="_blank">Leitfaden zu Poker-Statistiken</a> weist bei den Check-Raise-Daten auf diese Grenze hin. Ein paar Vorkommnisse reichen nicht, um eine verlässliche Tendenz zu belegen.</p>
+<p>Auf dem River gibt es keine Verbesserung mehr: Ein Bluff hat also nicht mehr die Equity eines Semi-Bluffs. Der <strong>Check-Raise auf dem River</strong> zielt vor allem auf eine Value-Hand oder auf einen sorgfältig gewählten Bluff. Frag dich, ob der Gegner setzen kann, welche besseren Hände er folden kann und ob deine Karten seine Calls blocken, ohne seine verfehlten Bluffs zu blocken.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/lYiQ0t8b1jk?rel=0&amp;playsinline=1" title="Spot du jour : raise river ? #cashgamepoker #poker #pokerstrategy" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Spot du jour : raise river ? #cashgamepoker #poker #pokerstrategy</figcaption></figure>
+<h2>Wie werden deine Check-Raise-Entscheidungen reproduzierbar?</h2>
+<p>Sieh dir nach einer Session die Hände an, in denen du zwischen Check-Call und Check-Raise geschwankt hast. Notiere dein Ziel, die schwächeren Hände, die mitgehen könnten, und die Karten, die deinen Plan ändern. So kannst du eine überlegte Entscheidung von einer Erhöhung unterscheiden, die nur aus Frust entstanden ist.</p>
+<img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/article-44c7b6a1-aef6-4c5a-bcce-754d8c7d40e4-img-2.webp" alt="Infografik in vier Schritten: Range, Equity, Gegnerprofil und Plan vor einer Erhöhung prüfen." style="display:block;width:auto;height:auto;max-width:100%;max-width:min(100%,800px);max-height:520px;margin:0 auto;object-fit:contain" loading="lazy" />
+<p>Frequenzdaten können Kontext liefern, ersetzen aber nicht die Analyse deiner eigenen Situation. In seinem Populationsreport 2026 zu GG-Poker-Spielen von NL10 bis NL50 misst <a href="https://gtokiller.com/population-report/gtokiller-population-report-gg-nl10-50-2026.pdf#page=2" rel="noopener noreferrer" target="_blank">der Report von GTOkiller</a> 13,1 % Check-Raises gegen eine C-Bet auf niedrigen, verbundenen Flops, gegenüber 5,1 % auf Boards mit Ass-High und Broadway. Diese Zahlen beschreiben diesen Pool und diese Texturen, keine allgemeingültige Frequenz.</p>
+<p>Um dein Denken zu strukturieren, stell dir vier Fragen: Stellt meine Range eine starke Hand dar? Habe ich Equity, wenn ich gecallt werde? Kann mein Gegner folden? Wie sieht mein Plan für die nächste Street aus? Du kannst dein Wissen auch mit <a href="/blog/quiz-poker-cbet-donkbet-et-probe-bet/" hreflang="fr">dem Quiz zu C-Bet, Donk Bet und Probe Bet</a> testen.</p>
+<section class="article-conclusion"><h2>Das Wichtigste zum Check-Raise</h2><p>Der <strong>Check-Raise</strong> wird stimmiger, wenn du zuerst zwischen Value, Semi-Bluff und reinem Bluff wählst. Verknüpfe diese Absicht dann mit der Board-Textur, dem Gegnerprofil, der Stacktiefe und den kommenden Karten. Auf dem River denkst du ohne künftige Equity und wählst deine Bluffs danach aus, welche Hände deine Blocker tatsächlich aus seiner Range nehmen.</p></section>
+<section class="brand-cta"><h2>Strukturiere deine Entscheidungen nach dem Flop</h2><p>Ein gelungener Check-Raise beruht auf einer stimmigen Einschätzung von Ranges, Gegnern und deinen eigenen Tendenzen. Um aus diesen Analysen eine Methode zu machen, arbeiten wir im Raum der Zeit an diesen Entscheidungen, mit persönlicher Betreuung, die zu deinem Format und deinen Schwierigkeiten passt.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"></div><p>Unser Mentoring-Programm verbindet die Diagnose deiner Leaks, das Lesen gegnerischer Muster und eine Entscheidungsmatrix vom Preflop bis zum River. Dazu gehören außerdem persönliche Betreuung, Arbeitsmaterial und eine Community von Spielern. Der Zugang erfolgt auf Bewerbung, beginnend mit der kostenlosen Diagnose, damit wir deine Ziele und deine Herangehensweise einschätzen können. Am besten startest du damit, <a href="/de/diagnose/">die kostenlose Diagnose für dein Pokerspiel zu machen</a>.</p></section>
+<section class="article-faq"><h2>Häufig gestellte Fragen</h2><h3>Was ist ein Check-Raise?</h3><p>Du checkst und erhöhst dann nach dem Einsatz eines Gegners in derselben Setzrunde. Der Zug wird für Value, als Semi-Bluff oder als reiner Bluff eingesetzt.</p><h3>Wann erhöhst du für Value?</h3><p>Erhöhe, wenn schwächere Hände mitgehen können und deine Hand den weiteren Verlauf verkraftet. Berücksichtige die vorhandenen Draws und die Stacks, die noch gespielt werden müssen.</p><h3>Wann wählst du einen Semi-Bluff?</h3><p>Wähle einen Draw, der nützliche Equity behält, wenn der Gegner mitgeht. Der Zug ist interessanter, wenn deine Erhöhung auch bessere Hände zum Folden bringen kann.</p><h3>Kann ein Check-Raise auf dem River ein Bluff sein?</h3><p>Ja, aber er hat keine Draw-Equity mehr und hängt vollständig von der Fold Equity ab. Prüfe, ob deine Linie eine starke Hand darstellt und ob der Gegner eine Hand weglegen kann, die dich schlägt.</p><h3>Wie arbeitest du an deinen Check-Raise-Entscheidungen?</h3><p>Sieh dir die Hände an und notiere dein Ziel, die weiterspielenden Ranges und deinen Plan für die nächsten Streets. Im Raum der Zeit arbeitest du an diesen Entscheidungen in einem Mentoring-Programm, das zu Format und Problemen des Spielers passt.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Welcher Leak kostet dich am meisten?</p>
+        <p>Die kostenlose Diagnose in 9 Fragen: sofort dein Leak Nr. 1, danach deine vollständige Rangliste und der Guide zu den 7 Leaks.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Den YouTube-Kanal entdecken (auf Französisch)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/de/">Vincent Coach Poker</a>
+        <p>Meine Mission: Pokerspielern zu helfen, mit der Methode der 3D-Gleichung ein regelmäßiges, dauerhaftes Einkommen am Tisch aufzubauen.</p>
+      </div>
+      <div>
+        <h3>Netzwerke</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="/de/">Startseite</a></li>
+          <li><a href="/de/mein-weg/">Mein Weg</a></li>
+          <li><a href="/de/poker-coaching/">Der Raum der Zeit</a></li>
+          <li><a href="/de/poker-coaching/" data-seo="coaching">Poker Coaching</a></li>
+          <li><a href="/de/erfahrungen/">Erfahrungsberichte</a></li>
+          <li><a href="/de/blog/">Blog</a></li>
+          <li><a href="/de/poker-leaks-ratgeber/">Guide zu den 7 Leaks</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">AGB (auf Französisch)</a> · <a href="/mentions-legales/" hreflang="fr">Impressum (auf Französisch)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/de/diagnose/">Die kostenlose Diagnose machen</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
