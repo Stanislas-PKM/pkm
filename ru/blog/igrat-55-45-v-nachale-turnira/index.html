@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPT7XVET5W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPT7XVET5W');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>Стоит ли играть 55/45 в начале турнира по покеру? · Vincent Coach Poker</title>
+<meta name="description" content="Эквити в покере и 55/45 в начале турнира: как учесть цену колла, эффективный стек, ICM и риск вылета, прежде чем идти в олл-ин.">
+<link rel="canonical" href="https://vincentcoachpoker.com/ru/blog/igrat-55-45-v-nachale-turnira/">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/blog.css?v=5">
+<link rel="stylesheet" href="/assets/clair.css?v=13">
+<style>
+  .post-list { display: grid; gap: 1.5rem; margin-top: 3.5rem; }
+  .post-card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .post-card:hover { border-color: var(--gold-dim); transform: translateY(-2px); }
+  .post-card h2 {
+    font-size: 1.45rem;
+    color: var(--ivory);
+    margin: .35rem 0 .6rem;
+  }
+  .post-card p { color: var(--muted); margin: 0; }
+  .post-date {
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .post-empty { color: var(--muted); margin-top: 3rem; }
+  .blog-head {
+    max-width: 840px;
+    margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+    background: var(--card);
+    border: 1px solid var(--gold-dim);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 44px rgba(200, 165, 95, .10);
+  }
+  .blog-head img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21 / 8;
+    object-fit: cover;
+    object-position: 50% 28%;
+  }
+  .blog-head-text { padding: 2rem 1.8rem 2.5rem; }
+  .blog-head-text h1 { font-size: clamp(2.1rem, 4.2vw, 3rem); margin: 0; }
+  .blog-head-text .lead { margin: .8rem auto 0; max-width: 46ch; }
+  @media (min-width: 961px) {
+    .blog-head { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; text-align: left; }
+    .blog-head img { aspect-ratio: 16 / 9; height: 100%; }
+    .blog-head-text { padding: 2.5rem 3rem; }
+    .blog-head-text .lead { margin-left: 0; }
+  }
+  .post-header { max-width: 760px; margin-inline: auto; }
+  .post-header h1 { font-size: clamp(2rem, 4.5vw, 3rem); max-width: none; margin-inline: 0; text-align: left; }
+  .post-cover {
+    width: 100%;
+    max-width: 760px;
+    margin: 2.5rem auto 0;
+  }
+  .post-cover img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .prose img { max-width: 100%; height: auto; border-radius: 8px; }
+  .prose h3 { font-size: 1.2rem; margin-top: 2rem; }
+  .prose a { color: var(--gold); }
+  .prose ul, .prose ol { padding-left: 1.3rem; }
+  .prose li { margin-bottom: .4rem; }
+  .prose blockquote {
+    border-left: 2px solid var(--gold-dim);
+    margin: 1.5rem 0;
+    padding-left: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0;
+    font-size: .95rem;
+  }
+  .prose th, .prose td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .prose th {
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    background: rgba(200, 165, 95, .07);
+  }
+  .prose td { color: var(--body); }
+  .prose tbody tr:nth-child(even) { background: rgba(255, 255, 255, .025); }
+  @media (max-width: 700px) {
+    .prose table { display: block; overflow-x: auto; }
+  }
+</style>
+<meta property="og:site_name" content="Vincent Coach Poker">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vincentcoachpoker.com/ru/blog/igrat-55-45-v-nachale-turnira/">
+<meta property="og:title" content="Стоит ли играть 55/45 в начале турнира по покеру?">
+<meta property="og:description" content="Эквити в покере и 55/45 в начале турнира: как учесть цену колла, эффективный стек, ICM и риск вылета, прежде чем идти в олл-ин.">
+<meta property="og:image" content="https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Стоит ли играть 55/45 в начале турнира по покеру?", "description": "Эквити в покере и 55/45 в начале турнира: как учесть цену колла, эффективный стек, ICM и риск вылета, прежде чем идти в олл-ин.", "url": "https://vincentcoachpoker.com/ru/blog/igrat-55-45-v-nachale-turnira/", "mainEntityOfPage": "https://vincentcoachpoker.com/ru/blog/igrat-55-45-v-nachale-turnira/", "image": "https://vincentcoachpoker.com/assets/img/og/og-vincent-coach-poker.jpg", "inLanguage": "ru", "datePublished": "2027-01-02T11:32:43Z", "dateModified": "2027-01-02T11:32:43Z", "author": {"@type": "Person", "@id": "https://vincentcoachpoker.com/#vincent", "name": "Vincent Bellepaume", "alternateName": "Vincent Coach Poker", "url": "https://vincentcoachpoker.com/ru/moya-istoriya/", "jobTitle": "Покерный тренер", "sameAs": ["https://www.youtube.com/@vincentcoachpoker"]}, "publisher": {"@id": "https://vincentcoachpoker.com/#vincent"}, "translationOfWork": {"@id": "https://vincentcoachpoker.com/blog/le-debat-du-jour-faut-il-jouer-un-55-45-en-debut-de-tournoi/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://vincentcoachpoker.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://vincentcoachpoker.com/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Стоит ли играть 55/45 в начале турнира по покеру?", "item": "https://vincentcoachpoker.com/ru/blog/igrat-55-45-v-nachale-turnira/"}]}]}</script>
+<script src="/assets/i18n/ru.js?v=1"></script>
+<!-- seo:lang -->
+<link rel="alternate" hreflang="fr" href="https://vincentcoachpoker.com/blog/le-debat-du-jour-faut-il-jouer-un-55-45-en-debut-de-tournoi/">
+<link rel="alternate" hreflang="ru" href="https://vincentcoachpoker.com/ru/blog/igrat-55-45-v-nachale-turnira/">
+<link rel="alternate" hreflang="x-default" href="https://vincentcoachpoker.com/blog/le-debat-du-jour-faut-il-jouer-un-55-45-en-debut-de-tournoi/">
+<!-- /seo:lang -->
+<!-- seo:faq --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужно ли всегда коллировать с 55 % эквити?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Колл зависит от суммы к доплате, размера банка и турнирного контекста, а не только от вашего сырого эквити."}}, {"@type": "Question", "name": "Выгоден ли 55/45 вдали от баббла?", "acceptedAnswer": {"@type": "Answer", "text": "Он может быть положительным в фишках, если цена колла достаточно низкая. ICM обычно слабее вдали от призовых мест, но формат выплат и стеки всё равно нужно учитывать."}}, {"@type": "Question", "name": "Стоит ли избегать коинфлипов в начале турнира?", "acceptedAnswer": {"@type": "Answer", "text": "Не обязательно. Не рискуйте стеком без достаточного преимущества, но и не отказывайтесь от выгодного спота только ради того, чтобы остаться в игре."}}, {"@type": "Question", "name": "Как посчитать эквити руки?", "acceptedAnswer": {"@type": "Answer", "text": "Сравните свою руку с вероятным диапазоном соперника и оцените долю исходов, в которых вы забираете банк, включая ничьи. Затем сопоставьте это число с порогом, который задаёт цена колла."}}, {"@type": "Question", "name": "Может ли менторство помочь разбирать такие споты?", "acceptedAnswer": {"@type": "Answer", "text": "В нашем менторстве «Комната времени» мы работаем над принятием решений, чтением соперников и психологическими аспектами. Сопровождение начинается с заявки и бесплатной диагностики, чтобы оценить, насколько оно подходит вам."}}]}</script><!-- /seo:faq -->
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/ru/">Vincent Coach Poker</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="/ru/">Главная</a></li>
+      <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+      <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+      <li><a href="/ru/otzyvy/">Отзывы</a></li>
+      <li><a href="/ru/blog/">Блог</a></li>
+      <li><a class="btn" href="/ru/diagnostika/">Бесплатная диагностика</a></li>
+      <li><a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a></li>
+      <li class="lang-sw" data-lang><details><summary aria-label="Язык : Русский"><span data-flag="ru">RU</span></summary><span class="lang-list"><a href="/blog/le-debat-du-jour-faut-il-jouer-un-55-45-en-debut-de-tournoi/" hreflang="fr" lang="fr" data-flag="fr">Français</a><span lang="ru" data-flag="ru" aria-current="true">Русский</span></span></details></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="post-header">
+      <span class="post-date">Опубликовано 2 января 2027</span>
+      <h1>Стоит ли играть 55/45 в начале турнира по покеру?</h1>
+    </div>
+  </section>
+  <article class="section wrap prose">
+<div class="resume"><strong>Кратко:</strong> Да, играть 55/45 в начале турнира может быть правильно, если ваше оценочное эквити выше необходимого порога, а матожидание розыгрыша положительное. Но 55 % эквити не делают колл выгодным автоматически: эффективный стек, количество фишек к доплате и контекст турнира меняют решение.</div>
+<p>Хватает ли преимущества в 55 %, чтобы рискнуть всем стеком с первых уровней? Само по себе нет. Ответ зависит от того, сколько фишек нужно доплатить, какой банк вы можете выиграть и какие варианты игры у вас останутся. Чтобы рассмотреть решение в контексте глубины стека, почитайте также <a href="/blog/le-jeu-en-tournoi-avec-un-tapis-de-30-40bb/" hreflang="fr" title="Comment jouer en tournoi avec 30 à 40 BB de tapis effectif">Игра в турнире со стеком 30-40 BB</a>.</p>
+<p>Спот 55/45 в турнире по покеру часто сталкивает две интуиции: сохранить стек или принять статистическое преимущество. В обоих случаях нужно больше, чем оценка самой руки. Анализ, опубликованный в 2025 году <a href="https://blog.gtowizard.com/how-icm-quietly-shapes-postflop-strategy-from-the-start/" rel="noopener noreferrer" target="_blank">GTO Wizard</a>, показывает премию за риск в 1,8 % уже с первой раздачи в конкретном сценарии турнира на 200 игроков. Значит, ICM иногда давит даже на старте, но его влияние зависит от выбранной модели выплат.</p>
+<h2>Выгоден ли 55/45 сам по себе?</h2>
+<p>Представьте, что карты открыты и ваша рука выигрывает у руки соперника в 55 % случаев. Это <strong>эквити в покере</strong> в данном противостоянии, а не автоматическая выгодность вашего решения. Результат зависит ещё от уже вложенной суммы, доступного банка и того, сколько вам ещё предстоит заплатить.</p>
+<p>Если два игрока ставят по 100 больших блайндов в олл-ин, без других фишек в банке и без ничьей, ваш чистый выигрыш равен 100 BB при победе, а проигрыш равен 100 BB при поражении. Матожидание розыгрыша: 0,55 × 100 минус 0,45 × 100, то есть +10 BB. В этой упрощённой модели 55/45 выгоден в фишках.</p>
+<p>Но если нужно доплатить дополнительную ставку, сравните своё эквити с порогом, который задаёт цена колла. Рука с 55 % может быть прибыльной против разумной ставки, а затем стать убыточной, если сумма к доплате слишком велика по сравнению с банком. Чтобы потренировать этот расчёт, <a href="/ru/blog/shansy-banka-i-ekviti-v-pokere/" title="Comment calculer sa cote et son équité au poker efficacement">Как считать эквити руки в покере</a> помогает отделить оценку силы руки от запрашиваемой цены.</p>
+<p>Наконец, 55 % должны опираться на правдоподобную оценку диапазона соперника, а не на ощущение. Если вы не знаете его карты, ваш расчёт строится на возможных руках соперника. Ошибка в диапазоне способна превратить предполагаемое преимущество в отрицательное решение.</p>
+<h2>Разберём пример с цифрами: эквити и цена</h2>
+<p>Вы стоите перед олл-ином соперника и выбираете между коллом и фолдом. Прежде чем смотреть на процент победы, посчитайте сумму к доплате и размер итогового банка. Порог безубыточности равен коллу, делённому на банк после вашего колла, с учётом уже лежащих ставок.</p>
+<p>Например, если нужно доплатить 100, чтобы забрать итоговый банк в 200, для безубыточности в фишках нужно 50 % эквити, без учёта других факторов. При 55 % у колла положительный запас. Если итоговый банк всего 170, порог превышает 58 %, и 55 % уже не хватает.</p>
+<p>Если олл-ин делаете вы сами, появляется ещё одна составляющая: соперники могут сфолдить. Ваше матожидание тогда включает случаи, когда вы забираете банк без вскрытия, плюс ваше эквити, когда ставку заколлировали. Поэтому «55/45» на вскрытии не описывает полную ценность пуша.</p>
+<p>Не считайте уже вложенные фишки так, будто их можно вернуть фолдом. Они входят в банк, но решение касается будущих выигрышей и потерь. Это правило не позволяет коллировать только потому, что вы уже вложили значительную часть стека.</p>
+<h2>Эффективный стек меняет цену риска</h2>
+<p>Представьте, что у вас 100 BB, а у соперника только 25. Максимум, который вы можете против него проиграть, ограничен 25 BB, даже если ваш стек глубже. Именно эта общая сумма определяет <strong>эффективный стек</strong> розыгрыша.</p>
+<p>С глубоким стеком олл-ин ставит на кон большую часть вашей возможности играть следующие раздачи. Проигранный колл выбивает вас, если стеки равны, а выигранный банк может дать больше свободы. При небольшой глубине префлоп-решения становятся жёстче, а возможностей для манёвра после флопа меньше.</p>
+<p>Глубина не диктует фолд или колл сама по себе. Она уточняет цену ошибки и будущие варианты. Если вы изучаете промежуточные глубины, работа со стеком 30-40 BB помогает встроить спот в стратегию стека, а не рассматривать его как изолированную «монетку».</p>
+<h2>ICM меняет решение, когда выплаты приближаются</h2>
+<p>По мере приближения призовых мест или ступеней выплат ценность фишек перестаёт быть просто пропорциональной их количеству. <strong>ICM</strong> оценивает долю призового фонда, соответствующую стекам и структуре выплат. Колл может в среднем выигрывать фишки, но при этом подвергать риску значительную часть вашей турнирной ценности.</p>
+<p>Это давление зависит от вашего стека, стеков соперников, числа оставшихся игроков и разрыва в выплатах. Вдали от призовых мест оно обычно слабее, но не обязательно исчезает с первой раздачи. Пример GTO Wizard 2025 года иллюстрирует случай скромного риска на старте, а не универсальное правило для всех турниров.</p>
+<p>Эмпирическая работа, опубликованная на <a href="https://arxiv.org/abs/2506.00180" rel="noopener noreferrer" target="_blank">arXiv в 2025 году</a> и основанная на результатах более чем 10 000 турниров, показывает, что ICM занижает последующие результаты игроков с большим стеком и завышает результаты игроков с маленьким. Это напоминание: модель помогает принять решение, но не описывает идеально все различия в уровне игры и будущие ситуации.</p>
+<p>Чтобы применить этот принцип, сначала определите стадию турнира и последствия вылета. 55/45 вдали от денег и колл на баббле или финальном столе обрабатываются по-разному. <a href="/ru/blog/strategiya-turnirnogo-pokera/" title="Stratégie de tournoi de poker : adapter son jeu à chaque phase">Как адаптировать игру к каждой фазе турнира</a> помогает увидеть спот в этой динамике.</p>
+<h2>Ждать лучшего спота: осторожность или упущенная возможность?</h2>
+<p>У вас оценочное преимущество в 5 пунктов, но вы считаете, что позже сможете эксплуатировать более слабых соперников. Ожидание можно обосновать, если другая линия даёт лучшее матожидание в деньгах или если турнирные факторы оправдывают снижение риска. А вот отказ от спота только потому, что вылет будет неприятным, расчётом не является.</p>
+<p>В 2024 году исследование 25 турниров WSOP Circuit и 17 852 входов показало, что игроки, дошедшие до финального стола, после первого дня имели примерно на 50 % больше фишек, чем средний стек. Эта связь подчёркивает значение накопления фишек для результата, но не доказывает, что каждое близкое противостояние выгодно или желательно.</p>
+<p>Ваше будущее преимущество тоже важно, но оно должно быть конкретным: позиция, выявленные типы соперников, качество решений и остающийся стек. Расплывчатая уверенность, что «спот ещё придёт», не заменяет сравнения вариантов. Чтобы легче переносить колебания в турнирах, <a href="/ru/blog/dispersiya-v-pokere/" title="Comment gérer la variance au poker et protéger sa bankroll">Управление дисперсией в покере</a> помогает отделять качество решения от результата раздачи.</p>
+<p><strong>Дисперсия в турнирном покере</strong> означает, что хорошее решение может проиграть в отдельной раздаче. Она не оправдывает ни поиск каждого противостояния, ни систематический отказ от олл-инов. Верный ориентир: сравнивать матожидание спота, его турнирную ценность и реально доступные альтернативы.</p>
+<h2>Быстрый метод перед коллом олл-ина</h2>
+<p>Перед тем как нажать «колл», пройдите четыре вопроса в одном и том же порядке. Эта рутина заставляет проверить диапазон, цену, эффективный стек и контекст выплат, а не решать по одному показанному проценту.</p>
+
+
+<ol>
+<li><strong>Оцените диапазон</strong> соперника и своё эквити против него. Если оценка шаткая, не считайте 55 % твёрдым фактом.</li>
+<li><strong>Посчитайте цену</strong> колла от итогового банка. Отделите уже вложенные фишки от суммы, которую ещё нужно доплатить.</li>
+<li><strong>Проверьте эффективный стек</strong> и долю вашего стека, реально подвергаемую риску. Учтите игроков, которые ещё должны говорить, и риск ре-рейза.</li>
+<li><strong>Оцените ICM</strong>, ступени выплат и своё будущее преимущество. Сравните колл с лучшим вариантом: фолдом или игрой без олл-ина.</li>
+</ol>
+<p>Поэтому на 55/45 нужен условный ответ. Играйте его, когда преимущество надёжно, а цена и турнирная ценность делают решение прибыльным. Фолдите, если порог не достигнут или если контекст превращает этот выигрыш в фишках в потерю турнирной ценности.</p>
+<figure class="sorank-youtube-embed"><iframe src="https://www.youtube.com/embed/BOAaVqByTuA?rel=0&amp;playsinline=1" title="Je Fold KK Préflop ? Les Joueurs Sont Choqués !" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe><figcaption>Je Fold KK Préflop ? Les Joueurs Sont Choqués !</figcaption></figure>
+<section class="article-conclusion"><h2>Верное решение зависит от спота, а не только от 55/45</h2><p>В начале турнира 55/45 может давать положительное матожидание в фишках, но только если оценочное эквити выше порога, заданного банком. Затем проверьте эффективный стек, риск вылета, ступени выплат и будущие возможности. Не путайте математическое качество решения с результатом раздачи.</p></section>
+<section class="brand-cta"><h2>Разобрать свою турнирную стратегию</h2><p>Если вы часто колеблетесь между сохранением стека и ограниченным преимуществом, диагностика ваших решений помогает найти ошибки в расчётах, диапазонах и управлении риском. Цель: выстроить метод, который учитывает ваш формат и ваш уровень.</p><div class="article-homepage-screenshot" style="margin:40px 0;text-align:center"><img src="https://vjkhwddoclptfmqwvfsf.supabase.co/storage/v1/object/public/article-images/profiles/528829f8-f103-485c-92f6-2e7ffa1cfb7b/homepage/6f0ce77a-92ef-5ff1-b1f8-8e62e493a9b8/d57d57df-d5d7-4140-b2a0-f67e971ba092.webp" width="1440" height="810" style="display:block;width:800px;aspect-ratio:1440/810;margin:0 auto;max-width:100%;height:auto" loading="lazy" decoding="async" alt="vincentcoachpoker.com"/></div><p>Наша программа менторства «Комната времени» сочетает индивидуальное сопровождение, техническую работу и ментальную подготовку со структурированным методом от префлопа до ривера. Винсент Беллепом сообщает, что в 2025 году заработал за столами более 100 000 € прибыли; этот личный результат является частью его пути и не гарантирует такого же результата игроку, с которым он работает. Доступ к менторству открыт по заявке, начиная с бесплатной диагностики. <a href="/ru/diagnostika/">Пройти диагностику своей игры в покер</a>, чтобы разобрать свои решения и понять, подходит ли вам такое сопровождение.</p></section>
+<section class="article-faq"><h2>Часто задаваемые вопросы</h2><h3>Нужно ли всегда коллировать с 55 % эквити?</h3><p>Нет. Колл зависит от суммы к доплате, размера банка и турнирного контекста, а не только от вашего сырого эквити.</p><h3>Выгоден ли 55/45 вдали от баббла?</h3><p>Он может быть положительным в фишках, если цена колла достаточно низкая. ICM обычно слабее вдали от призовых мест, но формат выплат и стеки всё равно нужно учитывать.</p><h3>Стоит ли избегать коинфлипов в начале турнира?</h3><p>Не обязательно. Не рискуйте стеком без достаточного преимущества, но и не отказывайтесь от выгодного спота только ради того, чтобы остаться в игре.</p><h3>Как посчитать эквити руки?</h3><p>Сравните свою руку с вероятным диапазоном соперника и оцените долю исходов, в которых вы забираете банк, включая ничьи. Затем сопоставьте это число с порогом, который задаёт цена колла.</p><h3>Может ли менторство помочь разбирать такие споты?</h3><p>В нашем менторстве «Комната времени» мы работаем над принятием решений, чтением соперников и психологическими аспектами. Сопровождение начинается с заявки и бесплатной диагностики, чтобы оценить, насколько оно подходит вам.</p></section>
+  </article>
+  <section class="section wrap blog-cta-wrap">
+    <div class="blog-cta">
+      <div>
+        <p class="blog-cta-title">Какой лик обходится вам дороже всего?</p>
+        <p>Бесплатная диагностика из 9 вопросов: сразу ваш лик №1, затем полный рейтинг и руководство по 7 ликам.</p>
+      </div>
+      <div class="blog-cta-btns">
+        <a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap center">
+    <a class="btn" href="https://www.youtube.com/@vincentcoachpoker" target="_blank" rel="noopener">Посмотрите канал на YouTube (на французском)</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/ru/">Vincent Coach Poker</a>
+        <p>Моя миссия: помогать игрокам в покер выстроить стабильный, долгосрочный доход за столами с помощью метода «Уравнение 3D».</p>
+      </div>
+      <div>
+        <h3>Соцсети</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/@vincentcoachpoker" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ссылки</h3>
+        <ul>
+          <li><a href="/ru/">Главная</a></li>
+          <li><a href="/ru/moya-istoriya/">Моя история</a></li>
+          <li><a href="/ru/trener-po-pokeru/">Комната времени</a></li>
+          <li><a href="/ru/trener-po-pokeru/" data-seo="coaching">Коучинг по покеру</a></li>
+          <li><a href="/ru/otzyvy/">Отзывы</a></li>
+          <li><a href="/ru/blog/">Блог</a></li>
+          <li><a href="/ru/gid-po-likam/">Руководство по 7 ликам</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vincent Coach Poker</span>
+      <span class="footer-legal">
+        <a href="/cgv/" hreflang="fr">Условия продажи (на французском)</a> · <a href="/mentions-legales/" hreflang="fr">Юридическая информация (на французском)</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const toggle = nav.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    nav.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+<div class="sticky-cta"><a class="btn" href="/ru/diagnostika/">Пройти бесплатную диагностику</a></div>
+<script src="/assets/blog.js?v=6" defer></script>
+
+</body>
+</html>
